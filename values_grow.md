@@ -1,105 +1,107 @@
-# New card values 2026-11-27
-19 cards added from PriceCharting at US$1 = A$1.5075 (open.er-api.com); 181 not matched; 8282 unvalued cards still waiting; 625 cards valued in all.
+# New card values 2026-11-28
+21 cards added from PriceCharting at US$1 = A$1.5038 (open.er-api.com); 179 not matched; 8201 unvalued cards still waiting; 646 cards valued in all.
 
 ## Added
-- Japanese Scarlet & Violet 151 Mew EX #195   Pokemon Japanese Scarlet & Violet 151 195/165 (JP): Raw A$30, PSA 8 A$31, PSA 9 A$46, PSA 10 A$128 — from “Mew ex 195/165 SR Pokemon Card 151 SV2A Pokemon Card Japanese Near Min” · https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/mew-ex-195
-- Japanese Premium File Charizard #6   Pokemon Japanese Neo Premium File No.6 (JP): Raw A$474, PSA 4 A$45, PSA 5 A$219, PSA 6 A$266, PSA 7 A$329, PSA 8 A$403, PSA 9 A$678, PSA 10 A$3,166 — from “Charizard No.006 Neo Premium File 2 Japanese Nm” · https://www.pricecharting.com/game/pokemon-japanese-neo-premium-file/charizard-6
-- Japanese Reviving Legends Steelix [1st Edition] #47   Pokemon Japanese Reviving Legends 47/80 (JP): Raw A$77, PSA 8 A$151, PSA 9 A$219, PSA 10 A$1,334 — from “PSA 10 Steelix 047/080 Holo 1st Edition Japanese Pokemon Reviving Lege” · https://www.pricecharting.com/game/pokemon-japanese-reviving-legends/steelix-1st-edition-47
-- Japanese Collection Pack Eevee #11   Pokemon Japanese Collection Pack 11/12 (JP): Raw A$47, PSA 8 A$81, PSA 9 A$157, PSA 10 A$896 — from “【PSA 10】 Eevee [PtS 011/012] Shaymin LV.X Pokemon from Japan” · https://www.pricecharting.com/game/pokemon-japanese-collection-pack/eevee-11
-- Japanese Collection Pack Shaymin LV.X #3   Pokemon Japanese Collection Pack 3/12 (JP): Raw A$53, PSA 4 A$20, PSA 5 A$22, PSA 6 A$78, PSA 7 A$90, PSA 8 A$101, PSA 9 A$166, PSA 10 A$917 — from “【PSA 10】 Shaymin LV.X [PtS 003/012] Shaymin LV.X Pokemon from Japan” · https://www.pricecharting.com/game/pokemon-japanese-collection-pack/shaymin-lvx-3
-- Japanese Collection Pack Time-Space Distortion #12   Pokemon Japanese Collection Pack 12/12 (JP): Raw A$51, PSA 4 A$29, PSA 5 A$33, PSA 6 A$42, PSA 7 A$53, PSA 8 A$121, PSA 9 A$185, PSA 10 A$562 — from “PSA 10 Time Space Distortion 012/012 Regigigas LV.X Collection Pokemon” · https://www.pricecharting.com/game/pokemon-japanese-collection-pack/time-space-distortion-12
-- Japanese Lucario Starter Lucario V #4   Pokemon Japanese Lucario Starter 4/DP-P (promo) (JP): Raw A$5, PSA 8 A$18, PSA 9 A$20, PSA 10 A$171 — from “PSA 8 Lucario LV.X Holo 004/DP-P Promo 2006 Japanese Pokemon Card” · https://www.pricecharting.com/game/pokemon-japanese-lucario-starter/lucario-v-4
-- Japanese Dragon Storm Victini Prism Star #4   Pokemon Japanese Dragon Storm 4/53 (JP): Raw A$6, PSA 9 A$156, PSA 10 A$712 — from “PSA 10 Victini Prism Star Holo Dragon Storm 004/053 Pokemon Card 2018 ” · https://www.pricecharting.com/game/pokemon-japanese-dragon-storm/victini-prism-star-4
-- Japanese Ex Battle Boost Riolu [Reverse Holo] #63   Pokemon Japanese EX Battle Boost 63/93 (JP): Raw A$20, PSA 9 A$15, PSA 10 A$754 — from “PSA 10 Riolu Reverse Foil 063/093 EX Battle Boost EBB 1st Edition 2013” · https://www.pricecharting.com/game/pokemon-japanese-ex-battle-boost/riolu-reverse-holo-63
-- Japanese Dream Shine Celebi #1   Pokemon Japanese Dream Shine Collection 1/36 (JP): Raw A$48, PSA 4 A$11, PSA 5 A$12, PSA 6 A$15, PSA 7 A$20, PSA 8 A$83, PSA 9 A$151, PSA 10 A$376 — from “PSA 10 Celebi 001/036 CP5 Mythical & Legendary Dream Shine Japanese Po” · https://www.pricecharting.com/game/pokemon-japanese-dream-shine-collection/celebi-1
-- Japanese Classic Charizard Charizard #3   Pokemon Japanese Classic: Charizard 3/32 (JP): Raw A$384, PSA 4 A$89, PSA 5 A$104, PSA 6 A$133, PSA 7 A$166, PSA 8 A$199, PSA 9 A$283, PSA 10 A$614 — from “Charizard 003/032 CLL Pokemon Card Classic Japanese Game Holo Japan Po” · https://www.pricecharting.com/game/pokemon-japanese-classic-charizard/charizard-3
-- Japanese Tag All Stars Ditto Prism Star #108   Pokemon Japanese Tag All Stars 108/173 (JP): Raw A$45, PSA 9 A$98, PSA 10 A$596 — from “PSA 10 Ditto Prism Star PR 108/173 Pokemon Card SM12a Tag All Stars Ja” · https://www.pricecharting.com/game/pokemon-japanese-tag-all-stars/ditto-prism-star-108
-- Japanese Arceus Lvx Deck Gastly [1st Edition] #4   Pokemon Japanese Arceus LV.X Deck 4/17 (JP): Raw A$8, PSA 9 A$54, PSA 10 A$220 — from “PSA 10 Gastly 004/017 Arceus LV.X Deck 1st Edition 2009 Japanese Pokem” · https://www.pricecharting.com/game/pokemon-japanese-arceus-lvx-deck/gastly-1st-edition-4
-- Japanese Bonds To The End Of Time Flygon LV.X [1st Edition] #73   Pokemon Japanese Bonds to the End of Time 73/90 (JP): Raw A$38, PSA 4 A$39, PSA 5 A$45, PSA 6 A$57, PSA 7 A$72, PSA 8 A$90, PSA 9 A$251, PSA 10 A$2,444 — from “Flygon LV.X   PSA 9 073/090   Bonds To The End of Time Rare 1st ED   J” · https://www.pricecharting.com/game/pokemon-japanese-bonds-to-the-end-of-time/flygon-lvx-1st-edition-73
-- Japanese Bulbasaur Deck Pikachu #13   Pokemon Japanese Bulbasaur Deck No.13 (promo) (JP): Raw A$125, PSA 4 A$27, PSA 5 A$32, PSA 6 A$39, PSA 7 A$66, PSA 8 A$82, PSA 9 A$140, PSA 10 A$1,779 — from “PIKACHU 1999 POKEMON JAPANESE BULBASAUR VHS PROMO DECK CARD #13 - PSA ” · https://www.pricecharting.com/game/pokemon-japanese-bulbasaur-deck/pikachu-13
-- Japanese Gx Ultra Shiny Shaymin Prism Star #6   Pokemon Japanese GX Ultra Shiny 6/150 (JP): Raw A$9, PSA 9 A$29, PSA 10 A$151 — from “PSA 10 Shaymin PR 006/150 Pokemon Card Ultra Shiny GX Prism Star Japan” · https://www.pricecharting.com/game/pokemon-japanese-gx-ultra-shiny/shaymin-prism-star-6
-- Japanese Advent Of Arceus Tangrowth LV.X #4   Pokemon Japanese Advent of Arceus 4/90 (JP): Raw A$29, PSA 8 A$51, PSA 9 A$146, PSA 10 A$313 — from “Tangrowth LV.X 004/090 Near Mint Pt4 Advent of Arceus 2009 Japanese Po” · https://www.pricecharting.com/game/pokemon-japanese-advent-of-arceus/tangrowth-lvx-4
-- Japanese Meiji Promo Cubone #60   Pokemon Japanese Meiji Promo 60/ADV-P (JP): Raw A$45, PSA 4 A$19, PSA 5 A$27, PSA 6 A$33, PSA 7 A$41, PSA 8 A$52, PSA 9 A$187, PSA 10 A$1,305 — from “Cubone 060/ADV-P Meiji Promo 2004 Japanese Pokemon Card Near Mint” · https://www.pricecharting.com/game/pokemon-japanese-meiji-promo/cubone-60
-- Japanese 11Th Movie Mamoswine #6   Pokemon Japanese 11th Movie Commemoration Promo 6/9 (JP): Raw A$12, PSA 4 A$12, PSA 5 A$14, PSA 6 A$17, PSA 7 A$18, PSA 8 A$23, PSA 9 A$72, PSA 10 A$211 — from “Mamoswine Holo 006/009 11th Movie Commemoration Promo Japanese Pokemon” · https://www.pricecharting.com/game/pokemon-japanese-11th-movie-commemoration-promo/mamoswine-6
+- Japanese Premium File Entei [Reverse Holo] #244   Pokemon Japanese Neo Premium File No.244 (promo) (JP): Raw A$45, PSA 4 A$21, PSA 5 A$24, PSA 6 A$30, PSA 7 A$42, PSA 8 A$60, PSA 9 A$84, PSA 10 A$940 — from “Entei No.244 Reverse Holo Promo Neo Premium File 2 2000 Pokemon Japane” · https://www.pricecharting.com/game/pokemon-japanese-neo-premium-file/entei-reverse-holo-244
+- Japanese Premium File Eevee #133   Pokemon Japanese Neo Premium File No.133 (promo) (JP): Raw A$68, PSA 4 A$26, PSA 5 A$31, PSA 6 A$48, PSA 7 A$60, PSA 8 A$51, PSA 9 A$123, PSA 10 A$600 — from “😍EEVEE #133 PSA 10 2000 Japanese Neo Premium File 2 Promo Card POKEMON” · https://www.pricecharting.com/game/pokemon-japanese-neo-premium-file/eevee-133
+- Japanese Mega Brave Mega Venusaur ex #87   Pokemon Japanese Mega Brave 87/63 (JP): Raw A$53, PSA 4 A$44, PSA 5 A$51, PSA 6 A$63, PSA 7 A$65, PSA 8 A$74, PSA 9 A$79, PSA 10 A$108 — from “Mega Venusaur ex SAR 087/063 M1L Mega Brave Pokemon Card Japanese [Nea” · https://www.pricecharting.com/game/pokemon-japanese-mega-brave/mega-venusaur-ex-87
+- Japanese Melee Pokemon Scramble Mew #10   Pokemon Japanese Melee Pokemon Scramble 10/16 (promo) (JP): Raw A$902, PSA 4 A$146, PSA 5 A$171, PSA 6 A$214, PSA 7 A$266, PSA 8 A$333, PSA 9 A$2,845, PSA 10 A$20,902 — from “PSA 10 Mew 010/016 Pt-R Melee! Pokemon Scramble 2009 Promo Pokemon Car” · https://www.pricecharting.com/game/pokemon-japanese-melee-pokemon-scramble/mew-10
+- Japanese Clash At The Summit Kyogre & Groudon Legend #71   Pokemon Japanese Clash at the Summit 71/80 (JP): Raw A$59, PSA 4 A$41, PSA 5 A$48, PSA 6 A$60, PSA 8 A$267, PSA 9 A$669, PSA 10 A$803 — from “PSA 10 Kyogre Groudon LEGEND 070 071/080 Clash at Summit Pokemon Card ” · https://www.pricecharting.com/game/pokemon-japanese-clash-at-the-summit/kyogre-&-groudon-legend-71
+- Japanese Bonds To The End Of Time Hippowdon LV.X [1st Edition] #56   Pokemon Japanese Bonds to the End of Time 56/90 (JP): Raw A$8, PSA 9 A$64, PSA 10 A$712 — from “PSA 10 Hippowdon LV.X 056/090 1st Edition Pt2 Bonds to the End of Time” · https://www.pricecharting.com/game/pokemon-japanese-bonds-to-the-end-of-time/hippowdon-lvx-1st-edition-56
+- Japanese Bandit Ring Sceptile EX #82   Pokemon Japanese Bandit Ring 82/81 (JP): Raw A$65, PSA 8 A$53, PSA 9 A$164, PSA 10 A$752 — from “Sceptile-EX SR 082/081 Bandit Ring - Pokemon Card Japanese” · https://www.pricecharting.com/game/pokemon-japanese-bandit-ring/sceptile-ex-82
+- Japanese Heartgold Collection Octillery #29   Pokemon Japanese HeartGold Collection 29/70 (JP): Raw A$20, PSA 4 A$14, PSA 5 A$17, PSA 8 A$16, PSA 9 A$70, PSA 10 A$241 — from “PSA 10 Octillery Holo 029/070 HeartGold Collection 1st Ed 2009 Pokemon” · https://www.pricecharting.com/game/pokemon-japanese-heartgold-collection/octillery-29
+- Japanese 11Th Movie Magnezone #4   Pokemon Japanese 11th Movie Commemoration Promo 4/9 (JP): Raw A$24, PSA 4 A$14, PSA 5 A$15, PSA 6 A$19, PSA 8 A$19, PSA 9 A$28, PSA 10 A$188 — from “PSA 10 Magnezone LV.53 Holo 004/009 11th Movie Promo Set 2008 Japanese” · https://www.pricecharting.com/game/pokemon-japanese-11th-movie-commemoration-promo/magnezone-4
+- Japanese Amazing Volt Tackle Charizard #12   Pokemon Japanese Amazing Volt Tackle 12/100 (JP): Raw A$8, PSA 4 A$6, PSA 5 A$8, PSA 6 A$10, PSA 7 A$10, PSA 8 A$20, PSA 9 A$30, PSA 10 A$105 — from “Pokemon 2020 Charizard 012/100 Holo R Amazing Volt Tackle Japanese GEM” · https://www.pricecharting.com/game/pokemon-japanese-amazing-volt-tackle/charizard-12
+- Japanese Southern Island Exeggutor #103   Pokemon Japanese Southern Islands No.103 (promo) (JP): Raw A$38, PSA 4 A$14, PSA 5 A$17, PSA 6 A$21, PSA 7 A$31, PSA 8 A$38, PSA 9 A$74, PSA 10 A$150 — from “PSA 9 Exeggutor #103 Japanese Promo Southern Islands T.I. Pokemon 1999” · https://www.pricecharting.com/game/pokemon-japanese-southern-islands/exeggutor-103
+- Japanese Spiral Force Latios EX #39   Pokemon Japanese Spiral Force 39/51 (JP): Raw A$10, PSA 4 A$15, PSA 5 A$18, PSA 6 A$23, PSA 7 A$28, PSA 8 A$33, PSA 9 A$41, PSA 10 A$525 — from “Latios EX 039/051 Rare Spiral Force Pokemon Japanese 1st Edition Holo ” · https://www.pricecharting.com/game/pokemon-japanese-spiral-force/latios-ex-39
+- Japanese Beat Of The Frontier Blaziken #20   Pokemon Japanese Beat of the Frontier 20/100 (JP): Raw A$53, PSA 4 A$36, PSA 5 A$42, PSA 6 A$53, PSA 7 A$66, PSA 8 A$83, PSA 9 A$305, PSA 10 A$3,053 — from “[NM] Blaziken FB LV.X Pokemon Card Japanese 020/100 Beat of the Fronti” · https://www.pricecharting.com/game/pokemon-japanese-beat-of-the-frontier/blaziken-20
+- Japanese Rising Fist Dragonite EX #69   Pokemon Japanese Rising Fist 69/96 (JP): Raw A$17, PSA 4 A$9, PSA 5 A$11, PSA 9 A$222, PSA 10 A$266 — from “Dragonite EX 069/096 Rising Fist Japanese Pokemon Card TCG” · https://www.pricecharting.com/game/pokemon-japanese-rising-fist/dragonite-ex-69
+- Japanese Bandit Ring Porygon-Z [1st Edition] #67   Pokemon Japanese Bandit Ring 67/80 (JP): Raw A$21, PSA 9 A$33, PSA 10 A$165 — from “PSA 9 Japanese Porygon-Z 067/080 L3 Pokemon Card 1st Edition Holo Foil” · https://www.pricecharting.com/game/pokemon-japanese-bandit-ring/porygon-z-1st-edition-67
+- Japanese Southern Island Vileplume #45   Pokemon Japanese Southern Islands No.45 (JP): Raw A$45, PSA 4 A$30, PSA 5 A$36, PSA 6 A$40, PSA 7 A$56, PSA 8 A$83, PSA 9 A$122, PSA 10 A$1,842 — from “Pokemon Vileplume No.045 Southern Islands Holo PSA 8 Japanese 1999 Vin” · https://www.pricecharting.com/game/pokemon-japanese-southern-islands/vileplume-45
+- Japanese Golden Sky Porygon2 #85   Pokemon Japanese Golden Sky, Silvery Ocean 85/106 (JP): Raw A$20, PSA 4 A$8, PSA 5 A$9, PSA 6 A$12, PSA 8 A$67, PSA 9 A$90, PSA 10 A$941 — from “Porygon2 085/106 Rare Golden Sky Silvery Ocean Japanese Pokemon Card N” · https://www.pricecharting.com/game/pokemon-japanese-golden-sky-silvery-ocean/porygon2-85
+- Japanese Neo Genesis Bellossom #182   Pokemon Japanese Gold, Silver, New World No.182 (JP): Raw A$21, PSA 4 A$20, PSA 5 A$23, PSA 6 A$33, PSA 7 A$35, PSA 8 A$53, PSA 9 A$90, PSA 10 A$421 — from “PSA 9 Bellossom Holo Neo Genesis No.182 2000 Japanese Old Back Pokemon” · https://www.pricecharting.com/game/pokemon-japanese-gold-silver-new-world/bellossom-182
+- Japanese Miracle Twins Celebi #3   Pokemon Japanese Miracle Twins 3/94 (JP): Raw A$10, PSA 8 A$15, PSA 9 A$17, PSA 10 A$120 — from “PSA 10 Celebi R 003/094 SM11 Miracle Twins 2019 Pokemon Card Japanese” · https://www.pricecharting.com/game/pokemon-japanese-miracle-twins/celebi-3
+- Japanese Regigigas Lvx Collection Leafeon #2   Pokemon Japanese Regigigas LV.X Collection 2/12 (deck) (JP): Raw A$35, PSA 4 A$21, PSA 5 A$25, PSA 6 A$33, PSA 7 A$41, PSA 8 A$50, PSA 9 A$91, PSA 10 A$752 — from “Leafeon 002/012 Holo Regigigas LV.X Half Deck PtR Pokemon Card Japanes” · https://www.pricecharting.com/game/pokemon-japanese-regigigas-lvx-collection/leafeon-2
+- Japanese Shining Darkness Palkia #DPBP523   Pokemon Japanese Shining Darkness No.523 (JP): Raw A$28, PSA 4 A$23, PSA 5 A$27, PSA 6 A$33, PSA 7 A$42, PSA 8 A$53, PSA 9 A$235, PSA 10 A$2,835 — from “PALKIA LV.X DPBP#523 DP3 SHINING DARKNESS JAPANESE POKEMON NEAR MINT” · https://www.pricecharting.com/game/pokemon-japanese-shining-darkness/palkia-dpbp523
 
 ## Not matched (retried after 14 days)
-- PSA 10 Darkrai Prism Star PR 077/173 SM12a Japanese Pokemon Card TAG Team GX: no PriceCharting card fit (top result /game/pokemon-japanese-tag-all-stars/mewtwo-&-mew-gx-52)
-- Mew CP5 016/036 PSA 9 Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-japanese-mystery-of-the-fossils/mew-151)
-- PSA 10 2018 Ditto Prism Star 043/060 Thunderclap Spark SM7a Pokemon Japanese: PriceCharting page /game/pokemon-japanese-thunderclap-spark/ditto-prism-star-43 is already in values.json under another name
-- PSA 10 Pikachu Promo 272/S-P PROMO Japanese Pokemon Card Pokemon GO: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-227s-p)
-- PSA 10 Dialga 005/PPP Players Club Promo 2007 Japanese Pokemon Card: no PriceCharting card fit (top result /game/pokemon-platinum/dialga-5)
-- PSA 10 Celebi 002/036 CP5 1ED Holo Phantom Legend Dream Pokemon Card Japanese: PriceCharting page /game/pokemon-japanese-dream-shine-collection/celebi-2 is already in values.json under another name
-- PSA 9 Entei EX Full Art SR 070/069 Dark Rush 1st Edition 2011 Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-neo-revelation/entei-1st-edition-6)
-- Pokemon PSA 10 Pikachu Yu Nagaba S-P Promo 208/S-P Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-227s-p)
-- PSA 10 Pokemon Entei Crystal Tower 2007 10th Movie Promo #244 Japanese Card F/S: no PriceCharting card fit (top result /game/pokemon-promo/entei-reverse-holo-34)
-- PSA 10 Manaphy Mythical Legendary Dream Shine Coll 012/036 CP5 Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-legendary-collection/gyarados-reverse-holo-12)
-- Pokemon Japanese Eevee PSA 9 Mint BW-P Promotional cards BW-P 235 #8531: no PriceCharting card fit (top result /game/pokemon-japanese-promo/rayquaza-144bw-p)
-- PSA 8 Salamence LV.X Holo 1st Edition 072 Advent Arceus 2009 Japanese Pokemon: PriceCharting page /game/pokemon-japanese-advent-of-arceus/salamence-lvx-1st-edition-72 is already in values.json under another name
-- PSA 10 MEGA Feraligatr ex 169/742 MC Reverse Holo Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-ascended-heroes/mega-feraligatr-ex-274)
-- PSA 10 Mega Emboar ex 113/742 MC Reverse Holo 2025 Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-storm-emeralda/mega-rayquaza-ex-113)
-- PSA 10 Pikachu 272/S-P Pokemon GO Card File Set JP 2022 Promo Holo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-227s-p)
-- Hoopa 155/XY-P  Holo XY Promo JP Pokemon Card Rare [NM]: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mario-pikachu-294xy-p)
-- [Sealed] Pokepark's Celebi 044/PCG-P PROMO Pokemon Card Japanese 2005: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
-- PSA 10 - Venusaur EX 233/XY-P Gym Stamp Campaign Japanese Promo x606 - Pokemon: no PriceCharting card fit (top result /game/pokemon-japanese-promo/hoopa-155xy-p)
-- PSA 8 Swampert EX 137/XY-P Promo Rayquaza Mega Battle Japanese Pokemon Card 2015: no PriceCharting card fit (top result /game/pokemon-japanese-storm-emeralda/mega-rayquaza-ex-110)
-- Piplup 232/S-P Sealed x3 Japanese Project Piplup Promo Pokemon Card 2021: no PriceCharting card fit (top result /game/pokemon-phantasmal-flames/piplup-98)
-- Lugia V Promo 324/S-P Sword & Shield Promos - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-paradigm-trigger/lugia-v-110)
-- Eevee Holo 245/SM-P GX Start Deck Promo Japanese Pokemon [NM] (1): no PriceCharting card fit (top result /game/pokemon-japanese-promo/eevee-munch-a-retrospective-287sm-p)
-- Power Band 125/XY-P PR XY Promo Pokemon Card Japanese Near Mint: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mario-pikachu-294xy-p)
-- Professor Platane 028/XY-P PR XY Promo Pokemon Card Japanese Near Mint: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mario-pikachu-294xy-p)
-- PSA 10 Pokémon XY ~ PRETEND MAGIKARP PIKACHU Poncho ~ ~ JPN Promo ~ 150 XY-P: no PriceCharting card fit (top result /game/pokemon-japanese-promo/poncho-wearing-pikachu-231xy-p)
-- PSA 10 Ultra Ball 058/051 UR Gold Spiral Force 2012 Pokemon Japanese 1st Ed: PriceCharting page /game/pokemon-japanese-spiral-force/ultra-ball-58 is already in values.json under another name
-- PSA 8 MEWTWO #150 Glossy Japanese CD Promo 1999 - Pokemon Card: Japanese No. card with no set named in the title (the same number is in several sets)
-- 2009 POKEMON JPN CHARIZARD HALF DECK #002 CHARIZARD G LV.X-HOLO PSA 10: PriceCharting page /game/pokemon-japanese-charizard-half-deck/charizard-g-lv-x-2 is already in values.json under another name
-- PSA 10 Lugia EX 031 Play Promo 4th Season Subscription Japanese POKEMON: no PriceCharting card fit (top result /game/pokemon-plasma-storm/lugia-ex-134)
-- PSA 10 Team Japan's Pikachu 050/XY-P XY-P Promo Pokemon Card Japanese 2014: no PriceCharting card fit (top result /game/pokemon-japanese-promo/poncho-wearing-pikachu-231xy-p)
-- PSA 10 Palkia G LV.X Holo 033/096 1st Edition Pt1 2008 Japanese Pokemon Card: no PriceCharting card fit (top result /game/pokemon-30th-celebration/palkia-lvx-106)
-- PSA 10 Pretend Boss Pikachu Team Aqua 192/SM-P Promo Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/red%27s-pikachu-270sm-p)
-- PSA 10 Flygon P 033 ADV-P Japanese Pokemon Card GEM MINT: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mew-mcdonalds-promo-33p)
-- PSA 10 Dialga G LV.X #066 Galactic's Conquest 1st Ed 2008 Pokemon Card Japanese: PriceCharting page /game/pokemon-japanese-galactic%27s-conquest/dialga-g-lvx-66 is already in values.json under another name
-- Pokemon Articuno EX 010/032 PSA 10 Japanese Play Promo 2004 Graded Holo: no PriceCharting card fit (top result /game/pokemon-plasma-storm/articuno-ex-132)
-- PSA 10 Pikachu Holo 291/SM-P Daiichi Pan Promo 2018 Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-nagaba-holo-208s-p)
-- [PSA 8] __'S Rayquaza Holo Play Promo 021 3rd Season 2005 Pokemon Japanese: no PriceCharting card fit (top result /game/pokemon-pop-series-1/rayquaza-holo-3)
-- 2017 POKEMON JAPANESE S&M SHINING LEGENDS #041 SHINING MEW-HOLO PSA 10: PriceCharting page /game/pokemon-japanese-shining-legends/shining-mew-41 is already in values.json under another name
-- Pokemon PSA 10 Garchomp C LV.X 1st Edition Holo 007/016 Japanese: PriceCharting page /game/pokemon-japanese-garchomp-c-half-deck/garchomp-c-lvx-1st-edition-7 is already in values.json under another name
-- PSA 10 Shining Mew 041/072 Pokemon Card Sun Moon SM3 Plus Japanese 2017 Holo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/shining-mew-corocoro-151)
-- PSA 10 Pokemon Plusle Holo Japanese PLAY Promo 2,000 EXP PTS 004/PLAY: no PriceCharting card fit (top result /game/pokemon-japanese-player%27s-club/_____%27s-mew-13play)
-- PSA 10 Tepig Reverse Foil 017/093 EX Battle Boost 1st Edition Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-japanese-ex-battle-boost/charizard-1st-edition-11)
-- Pokemon PSA 10 Raichu Promo ADV Promo Meiji Chocolate 058/ADV-P Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mewtwo-meiji-chocolate-107pcg-p)
-- PSA 7 Rayquaza Shiny #021 PLAY Promo 3rd Gen Players 2005 Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-25th-anniversary-promo/m-rayquaza-ex-24)
-- PSA 10 Armored Mewtwo PROMO 365/SM-P SM-P Movie Limited Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/psyduck-286sm-p)
-- PSA 10 Charmeleon Reverse Foil Pokemon EX Battle Boost #010 Japanese 2013: Japanese No. card with no set named in the title (the same number is in several sets)
-- PSA 10 Pokemon Card Shaymin LV.X 003/012 Shaymin LV.X Collection from Japan: PriceCharting page /game/pokemon-japanese-collection-pack/shaymin-lvx-3 is already in values.json under another name
-- Pikachu M Lv. X Movie Limited Promo 043/DPt-P NM Japanese Pokemon Card Japan TCG: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-227s-p)
-- 【PSA 10】 Pikachu: PROMO[SM-P 200] SM-P Promotional cards Pokemon from Japan: no PriceCharting card fit (top result /game/pokemon-japanese-promo/red%27s-pikachu-270sm-p)
-- PSA 10 Jirachi Prism Star Holo Celestial Storm SM7 057/096 Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-celestial-storm/latios-prism-star-108)
-- PSA 10 Solosis Reverse Foil 058/093 EX Battle Boost EBB Unlimited 2013 Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-ex-battle-boost/lugia-ex-86)
-- PSA 10 Celebi 002/036 1st Edition CP5 Mythical & Legendary Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-neo-destiny/shining-celebi-1st-edition-106)
-- PSA 8 Pikachu Outbreak PROMO 069/XY-P Pokemon Card Japanese 2014 Gem Mint: no PriceCharting card fit (top result /game/pokemon-japanese-promo/poncho-wearing-pikachu-231xy-p)
-- Slowking Promo 030/L-P LEGEND Promos - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-gold-silver-new-world/slowking-199)
-- PSA 10 Pokemon Card Celebi Holo Super Burst Impact 2018 015 Japanese: PriceCharting page /game/pokemon-japanese-super-burst-impact/celebi-prism-star-15 is already in values.json under another name
-- Pokemon TCG Pikachu 068/XY-P Outbreak! at Yokohama Promo 2014 Japanese NM Sealed: no PriceCharting card fit (top result /game/pokemon-japanese-promo/poncho-wearing-pikachu-231xy-p)
-- PSA 10 Pikachu 001/028 Terastal Fest ex 2023 Japanese Pokemon Card: no PriceCharting card fit (top result /game/pokemon-japanese-terastal-festival/umbreon-ex-217)
-- PSA 10 Vulpix Reverse Holo 012/093 EX Battle Boost 1st Edition Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-japanese-ex-battle-boost/lugia-ex-1st-edition-86)
-- PSA 9 Celebi No.251 Holo Promo Old Back Japanese Pokemon Card: PriceCharting page /game/pokemon-japanese-neo-premium-file/celebi-251 is already in values.json under another name
-- PSA 9 Pokemon Card Dialga LV.X Japanese Holo Promo 107/DP-P Ship From Japan: no PriceCharting card fit (top result /game/pokemon-promo/dialga-lvx-dp17)
-- 2016 Japanese ALOLAN MEOWTH-HOLO #010 GEO PURCHASE GIVEAWAY POKEMON SM-P PSA 10: no PriceCharting card fit (top result /game/pokemon-30th-celebration/alolan-meowth-139)
-- PSA 10 Pokemon Celebi 001/036 Holo Myth Leg. DRM.SHN.COLL. 2016 JP: PriceCharting page /game/pokemon-japanese-awakening-legends/celebi-251 is already in values.json under another name
-- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #7d5f: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
-- Pokemon Turtwig 2007 Players Club 2000 EXP Promo 001/PPP PSA 9 Japanese Card: no PriceCharting card fit (top result /game/pokemon-japanese-player%27s-club/_____%27s-mew-13play)
-- Pokemon Japanese Magnezone PSA 10 Gem Mint DP-P Promotional cards DP-P 093 #9b83: no PriceCharting card fit (top result /game/pokemon-japanese-promo/darkrai-46dp-p)
-- Sealed Lugia Promo 038/PCG-P PCG-P Promotional cards - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
-- Pokemon Japanese Shaymin Prism Star PR PSA 10 Gem Mint SM8b 006/150 #14f4: no PriceCharting card fit (top result /game/pokemon-promo/shaymin-lvx-dp39)
-- [NM] Forina's Absol Pokemon Card Japanes 040/ADV-P Players Fan Club Promo HA30: no PriceCharting card fit (top result /game/pokemon-japanese-promo/eevee-500-pt-fan-club-133)
-- Visitor Deoxys R 005/011 10th Movie Commemoration Set - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-11th-movie-commemoration-promo/pikachu-3)
-- PSA 10 Pokemon Japanese Solgaleo Prism Star PR Gem Mint SM8b 082/150: no PriceCharting card fit (top result /game/pokemon-cosmic-eclipse/solgaleo-&-lunala-gx-216)
-- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #6fda: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
-- 2015 Pokemon Japanese Mewtwo 176/XY-P Star Promo Battle Festa PSA 8: no PriceCharting card fit (top result /game/pokemon-japanese-promo/hoopa-155xy-p)
-- PSA 10 Pokemon Shining Celebi 004/072 SSR SM3+ 2017 JP: no PriceCharting card fit (top result /game/pokemon-30th-celebration/shining-celebi-106)
-- Lugia Promo 047/L-P LEGEND Promos - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-heartgold-&-soulsilver/lugia-legend-114)
-- Sealed Rayquaza Promo 041/PCG-P PCG-P Promotional cards - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
-- Pokemon Japanese Solgaleo Prism Star PR PSA 10 Gem Mint SM5S 043/066 #5733: no PriceCharting card fit (top result /game/pokemon-cosmic-eclipse/solgaleo-&-lunala-gx-216)
-- Pokemon Card Mew LV.23 Old Back Holo No.151 Japanese: PriceCharting page /game/pokemon-japanese-mystery-of-the-fossils/mew-151 is already in values.json under another name
-- PSA 9 Dragonite EX SR Full Art 100/096 1st Edition Rising Fist Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-fossil/dragonite-1st-edition-4)
-- PSA 9 Pokepark's Jirachi 050/PCG-P PokePark PROMO Japanese Pokemon Card from JPN: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
-- PSA 10 Pokemon Teddiursa 010/L-P HG SS Release Campaign Holo Promo Japanese 2009: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-pokemon-center-20th-anniversary-campaign-224sm-p)
+- PSA 10 Victini Full Art SR 070/066 Red Collection 1st Ed 2011 Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-japanese-dream-shine-collection/victini-7)
+- PSA10 GEM MINT Victory Medal Promo DPt-P 031/DPt-P 2009 Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-m-lvx-43dpt-p)
+- Darkrai PR 031/066 SM5S Ultra Sun - Pokemon Card Japanese: PriceCharting page /game/pokemon-japanese-ultra-sun/darkrai-prism-star-31 is already in values.json under another name
+- All Night Party 139/XY-P PR XY Promo Pokemon Card Japanese Near Mint: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mario-pikachu-294xy-p)
+- Hoopa  155/XY-P PROMO HOLO Japanese Pokemon Card Movie Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mario-pikachu-294xy-p)
+- Pokémon TCG Cynthia Japanese S-P Promo 155/S-P 2021: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-227s-p)
+- PSA 10 Palkia Holo Promo L-P 073/L-P LGDRY Present Camp Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-nagaba-holo-208s-p)
+- PSA 10 Snorlax LV.X Pokemon 2008 Rare Holo Domino's Pizza Promo Japanese #127: no PriceCharting card fit (top result /game/pokemon-legendary-collection/snorlax-reverse-holo-64)
+- PSA 10 Minun 050/ADV-P McDonald's Original ADV Promo Pokemon Card Japanese Rare: no PriceCharting card fit (top result /game/pokemon-japanese-promo/umbreon-mcdonald%27s-promo-25p)
+- 2018 Pokemon Japanese Pretend Boss Pikachu Team Flare 196/SM-P PSA 10 GEM MINT: no PriceCharting card fit (top result /game/pokemon-japanese-promo/red%27s-pikachu-270sm-p)
+- PSA 10 Minun P 050 ADV-P Japanese Pokemon Card GEM MINT: no PriceCharting card fit (top result /game/pokemon-japanese-promo/team-japan%27s-pikachu-50xy-p)
+- PSA 10 Meowth P 028 ADV-P Japanese Pokemon Card GEM MINT: no PriceCharting card fit (top result /game/pokemon-chinese-gem-pack-3/meowth-207)
+- Masked Pikachu 247/XY-P PR Sealed XY Promo Pokemon Card Japanese Near Mint: no PriceCharting card fit (top result /game/pokemon-japanese-promo/poncho-wearing-pikachu-231xy-p)
+- PSA 10 Dialga X 107 DP-P Japanese Pokemon Card GEM MINT: no PriceCharting card fit (top result /game/pokemon-japanese-promo/darkrai-46dp-p)
+- PSA 10 Totodile Holo 007/L-P HG SS Release Campaign Promo 2009 Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-pokemon-center-20th-anniversary-campaign-224sm-p)
+- PSA 9 Pokemon Poncho Wearing Leafeon Eevee Promo 142/SM-P Mega Campaign MINT JP: no PriceCharting card fit (top result /game/pokemon-japanese-promo/poncho-wearing-pikachu-231xy-p)
+- PSA 10 Raichu LV.45 Holo 025/092 Stormfront DP 1st Edition 2008 Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-team-rocket/dark-raichu-1st-edition-83)
+- Pokemon Sapporo's Pikachu 005/SM-P SM-P Promo Japanese Holo Promo Card: no PriceCharting card fit (top result /game/pokemon-japanese-promo/red%27s-pikachu-270sm-p)
+- PSA 8 Mew #85 McDonald's Promo 2005 Pokemon Japanese NM-MT: no PriceCharting card fit (top result /game/pokemon-japanese-mystery-of-the-fossils/mew-151)
+- PSA 10 Celebi Holo 001/036 Dream Shine collection 1st ED Pokemon Card Japanese: PriceCharting page /game/pokemon-japanese-dream-shine-collection/celebi-1 is already in values.json under another name
+- Lugia 141/PCG-P Meiji Chocolate Promo Japanese Pokemon TCG Card 2006 Sealed: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- PSA 10 Reshiram 161/XY-P Promo Pokemon Center Holo Japanese POKEMON: no PriceCharting card fit (top result /game/pokemon-japanese-promo/hoopa-155xy-p)
+- 1998 Pokemon Japanese Promo Game Boy No.149 Dragonite Holo PSA 7 NM Vintage: no PriceCharting card fit (top result /game/pokemon-team-rocket/dark-dragonite-holo-5)
+- Pikachu Promo 120/BW-P BW-P Promotional cards - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/red%27s-pikachu-270sm-p)
+- PSA 10 Pikachu 108/SM-P SM-P Promo Pokemon Card Japanese 2017 GEM MINT: no PriceCharting card fit (top result /game/pokemon-japanese-promo/red%27s-pikachu-270sm-p)
+- PSA 10 Team Aqua's Poochyena 020/033 Aqua Half Deck ADV 2003 Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-double-crisis/team-aqua%27s-kyogre-ex-6)
+- Shopping Pikachu 079/L-P Pokemon Center 2010 Japanese Exclusive Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-227s-p)
+- Pokemon Team Aqua's Walrein Holo 005/034 1st Edition Japanese PSA 10: no PriceCharting card fit (top result /game/pokemon-team-rocket/dark-dragonite-1st-edition-5)
+- Lugia Holo 237/SM-P Gx Starter Deck Campaign Pokemon Japanese PSA 10 Gem Mint: no PriceCharting card fit (top result /game/pokemon-japanese-10th-movie-commemoration-promo/explosive-birth-lugia-holo)
+- Aura's Lucario 093/PCG-P PokePark 2005 Promo Pokemon Card Japanese Sealed: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- PSA 10 Jolteon EX P XY-P 195 Fire / Thunder Pokemon XY Promos 2015 Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/hoopa-155xy-p)
+- Latias Promo 045/L-P LEGEND Promos - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-tag-bolt/latias-&-latios-gx-105)
+- Latios Promo 046/L-P LEGEND Promos - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-tag-bolt/latias-&-latios-gx-105)
+- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #9bbd: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
+- Sealed Suicune Promo 039/PCG-P PCG-P Promotional cards - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- Poke park's Celebi 044/PCG-P PROMO Sealed Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- Pikachu - 179/SM-P - Friendly Shop - Japanese - Pokemon Card - NM/M: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-20m-p)
+- Pokepark's Whismur 046/PCG-P Promo Pokemon Card Japanese [Sealed]: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-whismur-46pcg-p)
+- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #558a: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
+- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #0f39: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
+- Pokemon Japanese DPt Pt Arceus Grass 005/017 Holo 1s LV. X 2009 PSA 9 68891236: no PriceCharting card fit (top result /game/pokemon-arceus/gengar-lv-x-97)
+- Pokemon Team Magma's Baltoy 2015 Double Crisis CP1 010/034 PSA 10 Japanese Card: no PriceCharting card fit (top result /game/pokemon-double-crisis/team-magma%27s-groudon-ex-15)
+- PSA 8 unlimited　Shaymin Lv.X 012/092 Pokemon Card 2008 Japanese Stormfront: no PriceCharting card fit (top result /game/pokemon-promo/shaymin-lvx-dp39)
+- [NM] Dialga G LV.X Pokemon Card Japanese 066/096 Galactic's Conquest Holo HA8: PriceCharting page /game/pokemon-japanese-galactic%27s-conquest/dialga-g-lvx-66 is already in values.json under another name
+- [NM] Pikachu 392/SM-P Sun Moon Promo Pokemon Card Japan: no PriceCharting card fit (top result /game/pokemon-team-up/pikachu-&-zekrom-gx-33)
+- [NM] Eevee Pokemon Card Japanese 235/BW-P Seven Eleven Limited PROMO EG88: no PriceCharting card fit (top result /game/pokemon-japanese-promo/eevee-nagaba-62sv-p)
+- Pokemon PSA 10 Alolan Vulpix Jump Festa 2017 Promo SM-P Promo 023/SM-P Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/psyduck-286sm-p)
+- PSA 10 M Lucario EX #063 The Best of XY 2017 Pokemon Japanese 2017 GEM MT: PriceCharting page /game/pokemon-japanese-best-of-xy/m-lucario-ex-63 is already in values.json under another name
+- Poke Park's Suicune 039/PCG-P Promo Sealed Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #55db: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
+- Psa 10 Espeon Master Ball Holo 062/187 Terastal Festival Ex Pokemon Card Jpn: no PriceCharting card fit (top result /game/pokemon-japanese-terastal-festival/espeon-ex-211)
+- PSA 8 Raichu Holo Old Back NO.026 Japanese Pokemon Card: Japanese No. card with no set named in the title (the same number is in several sets)
+- PokePark's Mudkip Promo 048/PCG-P PCG-P Promotional cards Pokemon Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- PSA 10 Celebi VMAX HR 084/070 S6K Japanese Pokemon Card 2021: no PriceCharting card fit (top result /game/pokemon-japanese-30th-celebration/shining-celebi-141)
+- PSA 10 Pikachu ex 227/742 Reverse Holo MC Japanese Pokemon: no PriceCharting card fit (top result /game/pokemon-legendary-collection/pikachu-reverse-holo-86)
+- [Sealed] Suicune 039/PCG-P PCG-P Poke Park Promo Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- 【PSA 8 】MARILL SOUTHERN ISLANDS 1999 HOLO PROMO 183 POKEMON CARD JAPANESE: no PriceCharting card fit (top result /game/pokemon-southern-islands/mew-1)
+- 2022 Pokemon Japanese Pikachu Corocoro Comic Promo Card 265/S-P PSA 10: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-227s-p)
+- PSA 10 2020 Charizard 143/S-P Promo Illustration Grand Prix Pokemon Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/charizard-illustration-grand-prix-143s-p)
+- Pokemon Japanese Mew ex PSA 10 Gem Mint S8a-P 014/025 #ccc8: no PriceCharting card fit (top result /game/pokemon-scarlet-&-violet-151/mew-ex-205)
+- Pokemon Japanese Mew ex PSA 10 Gem Mint S8a-P 014/025 #766a: no PriceCharting card fit (top result /game/pokemon-scarlet-&-violet-151/mew-ex-205)
+- Pokepark's Jirachi 050/PCG-P PokePark Promo 2005 Japanese Pokemon Card Sealed: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- Groudon 042/PCG-P Pokemon Card Poke Park Promo Japanese Sealed Authentic: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-pikachu-43pcg-p)
+- Victini 234/BW-P Promo Japanese Pokemon Card Near Mint Black White TCG: no PriceCharting card fit (top result /game/pokemon-japanese-promo/rayquaza-144bw-p)
+- Pokemon Card Mew 342/SM-P Bench Barrier Holo Promo 2019 Japanese Sun and Moon NM: no PriceCharting card fit (top result /game/pokemon-sun-&-moon/dragonite-cosmos-holo-96)
+- PSA 9 Sceptile #046 Pokemon Adv-P Jp McDonald's 2004 Card Japanese MINT: no PriceCharting card fit (top result /game/pokemon-japanese-promo/darkrai-46dp-p)
+- 2025 POKEMON JAPANESE MBG-MEGA STARTER SET MEGA GENGAR EX #022 HAUNTER PSA 10: no PriceCharting card fit (top result /game/pokemon-ascended-heroes/mega-gengar-ex-284)
+- 2015 Japanese GRENINJA #209 CRACKED ICE HOLOFOIL POKEMON XY-P PROMO PSA 9: no PriceCharting card fit (top result /game/pokemon-japanese-promo/hoopa-155xy-p)
+- PSA 10 Team Magma's Groudon 011/025 Japan Pokemon Card: no PriceCharting card fit (top result /game/pokemon-double-crisis/team-magma%27s-groudon-ex-15)
+- Lost Remover Promo 057/L-P LEGEND Promos - Pokemon Card Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/red-gyarados-holo-4l-p)
+- PSA 8 Latios ADV-P 007 McDonald's Promo 2003 Japanese Pokemon Card Gem Mint: no PriceCharting card fit (top result /game/pokemon-mcdonalds-2022/pikachu-holo-7)
+- Pokemon Cards Hoopa Pikachu PROMO 155/XY-P XY-P EX/NM Japanese: no PriceCharting card fit (top result /game/pokemon-japanese-promo/poncho-wearing-pikachu-231xy-p)
+- 2019 POKEMON TAG TEAM GX DLX.STRT.SET Japanese MEW 342/SM-P PCG Gem Mint 10: no PriceCharting card fit (top result /game/pokemon-japanese-tag-all-stars/mewtwo-&-mew-gx-52)
+- PSA 9 Raticate #20 Japanese Promo Southern Islands R.I. Pokemon 1999: no PriceCharting card fit (top result /game/pokemon-southern-islands/mew-1)
+- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #17a5: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
+- PSA 9 Primeape #57 Japanese Promo Southern Islands T.I. Pokemon 1999: no PriceCharting card fit (top result /game/pokemon-southern-islands/mew-1)
+- Celebi VMAX HR 084/070 PSA GEM MT 10 Japanese Pokemon Card: PriceCharting page /game/pokemon-japanese-jet-black-spirit/celebi-vmax-84 is already in values.json under another name
+- Pokemon Eevee Terastal Festival 125/187 Reverse Holo Japanese PSA 10 Gem Mint: no PriceCharting card fit (top result /game/pokemon-japanese-terastal-festival/eevee-ex-223)
+- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #4d4d: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
+- Pokemon Japanese Garchomp C LV.X PSA 10 Gem Mint S8a-P 018 #5b20: no PriceCharting card fit (top result /game/pokemon-promo/rayquaza-c-lvx-dp47)
