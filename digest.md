@@ -1,5 +1,5 @@
 # Slab Finder summary 2026-11-29
-65,715 live listings · 1,841 new · 1,511 price drops · 4,096 relisted · 3,773 with a card value
+66,131 live listings · 1,851 new · 1,512 price drops · 4,094 relisted · 3,760 with a card value
 Default view: no US/UK/CA sellers, damaged/reprint/wrong-grader tags hidden, slabs over A$1,000 hidden. Prices are landed (postage, plus GST on overseas items). Highlights need a sold value at or under the price, or, where there's no sold value yet, a price well under the other live copies.
 
 ## SIR/SAR & IR/AR bulk — 581 bundles live, best value for show stock first
@@ -22,34 +22,34 @@ Ranked by price per card against other live bundles of the same rarity and langu
 
 ## Gem buys — 13 live NM raw copies at or under their max raw (weekly gem-rate list)
 Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up to 20% PSA 9 — fewer for cards that rarely get a 9; WotC and e-Card cards a grade lower; PSA 10s not counted) with at least A$100 profit at a PSA 9. Sorted by who's selling, then expected profit: pawn shops and general sellers first (they don't sort for grading), then private sellers and condition-ranked JP shops, then card shops. Last, judged near a PSA 7: stock or single-photo listings, and card shops selling raw at under 1/5 of the PSA 9 price (they'd have graded a copy that looked like a 9). Net = after A$90 all-in grading, with graded values counted at 90% (Australian resale) less eBay fees, and thin-sales grades at 80%.
-- A$425 M Charizard EX #108 (flashfire) · 10 hunt · expected +A$466 · PSA 7 +A$188 · PSA 8 ~A$1,016 (+A$281) · PSA 9 ~A$2,374 (+A$1,344) · PSA 10 ~A$13,827 · gem 5.4% · max A$862 · AU, hunhay31 · private seller · new https://www.ebay.com.au/itm/407395471425
-- A$119 Latios EX #101 (roaring-skies) · 10 hunt · expected +A$146 · PSA 7 −A$33 · PSA 8 ~A$301 (+A$27) · PSA 9 ~A$1,349 (+A$847) · PSA 10 ~A$4,879 · gem 3.1% · max A$231 · AU, red_painting_table · private seller · price drop https://www.ebay.com.au/itm/267815005852
+- A$433 M Charizard EX #108 (flashfire) · 10 hunt · expected +A$457 · PSA 7 +A$179 · PSA 8 ~A$1,016 (+A$273) · PSA 9 ~A$2,374 (+A$1,336) · PSA 10 ~A$13,827 · gem 5.4% · max A$862 · AU, hunhay31 · private seller · new https://www.ebay.com.au/itm/407395471425
+- A$128 Latios EX #101 (roaring-skies) · 10 hunt · expected +A$138 · PSA 7 −A$42 · PSA 8 ~A$301 (+A$18) · PSA 9 ~A$1,349 (+A$838) · PSA 10 ~A$4,879 · gem 3.1% · max A$231 · AU, red_painting_table · private seller https://www.ebay.com.au/itm/267815005852
 - A$215 Lucario EX #107 (furious-fists) · SAFE · expected +A$129 · PSA 7 −A$105 · PSA 8 ~A$421 (+A$25) · PSA 9 ~A$2,382 (+A$1,560) · PSA 10 ~A$3,662 · gem 1.7% · max A$273 · AU, jari_5320 · private seller https://www.ebay.com.au/itm/366703203427
-- A$531 Magikarp [Reverse Holo] #118 (expedition) · 10 hunt · expected +A$127 · PSA 7 −A$255 · PSA 8 ~A$1,055 (+A$205) · PSA 9 ~A$1,959 (+A$913) · PSA 10 ~A$6,088 · gem 9.6% · max A$775 · AU, lrdavies42 · private seller https://www.ebay.com.au/itm/227152491440
 - A$289 Victini EX #131 (plasma-storm) · 10 hunt · expected +A$124 · PSA 7 −A$216 · PSA 8 ~A$474 (−A$8) · PSA 9 ~A$2,639 (+A$1,687) · PSA 10 ~A$3,206 · gem 0.9% · max A$362 · AU, jays.arcade · private seller https://www.ebay.com.au/itm/198518173037
+- A$539 Magikarp [Reverse Holo] #118 (expedition) · 10 hunt · expected +A$119 · PSA 7 −A$263 · PSA 8 ~A$1,055 (+A$197) · PSA 9 ~A$1,959 (+A$905) · PSA 10 ~A$6,088 · gem 9.6% · max A$775 · AU, lrdavies42 · private seller https://www.ebay.com.au/itm/227152491440
 - A$96 Gyarados #21 (ancient-origins) · 10 hunt · expected +A$116 · PSA 7 −A$56 · PSA 8 ~A$333 (+A$75) · PSA 9 ~A$845 (+A$476) · PSA 10 ~A$5,824 · gem 5.8% · max A$295 · AU, al-366814 · private seller https://www.ebay.com.au/itm/407380289584
 - A$330 Mewtwo EX #164 (breakthrough) · 10 hunt · expected +A$94 · PSA 7 −A$176 · PSA 8 ~A$512 (−A$19) · PSA 9 ~A$1,533 (+A$780) · PSA 10 ~A$14,467 · gem 7.6% · max A$843 · AU, mick--85 · private seller https://www.ebay.com.au/itm/880059098496
 - A$56 Dragonite #52 (roaring-skies) · SAFE · expected +A$82 · PSA 7 −A$45 · PSA 8 ~A$199 (+A$10) · PSA 9 ~A$769 (+A$456) · PSA 10 ~A$3,134 · gem 1.4% · max A$101 · AU, dauthau2014 · private seller https://www.ebay.com.au/itm/267823172587
 - A$600 Mew #10 (legend-maker) · 10 hunt · expected +A$57 · PSA 7 −A$306 · PSA 8 ~A$769 (−A$88) · PSA 9 ~A$2,110 (+A$962) · PSA 10 ~A$4,896 · gem 7.6% · max A$698 · AU, jays.arcade · private seller https://www.ebay.com.au/itm/198661336962
 - A$180 Fearow #11 (expedition) · 10 hunt · expected +A$45 · PSA 7 −A$112 · PSA 8 ~A$384 (+A$31) · PSA 9 ~A$995 (+A$509) · PSA 10 ~A$9,955 · gem 4.7% · max A$373 · AU, hntrstcs · private seller https://www.ebay.com.au/itm/137948166428
-- A$218 Dark Celebi #4 (hidden-legends) · SAFE · expected +A$26 · PSA 7 −A$162 · PSA 8 ~A$384 (−A$7) · PSA 9 ~A$896 (+A$394) · PSA 10 ~A$3,874 · gem 5.9% · max A$235 · AU, jef_7459 · private seller https://www.ebay.com.au/itm/237187252715
+- A$225 Dark Celebi #4 (hidden-legends) · SAFE · expected +A$20 · PSA 7 −A$169 · PSA 8 ~A$384 (−A$14) · PSA 9 ~A$896 (+A$387) · PSA 10 ~A$3,874 · gem 5.9% · max A$235 · AU, jef_7459 · private seller https://www.ebay.com.au/itm/237187252715
 - A$242 Alakazam EX #125 (fates-collide) · 10 hunt · expected +A$67 · PSA 7 −A$132 · PSA 8 ~A$430 (+A$5) · PSA 9 ~A$1,089 (+A$521) · PSA 10 ~A$10,700 · gem 9.4% · max A$713 · AU, Pokemon Cards Perth · card shop https://pokemoncardsperth.com.au/products/pokemon-tcg-alakazam-ex-secret-rare-125-124-fates-collide-nm
 - A$324 Mewtwo EX #163 (breakthrough) · 10 hunt · expected +A$47 · PSA 7 −A$190 · PSA 8 ~A$481 (−A$37) · PSA 9 ~A$1,315 (+A$616) · PSA 10 ~A$16,577 · gem 6.9% · max A$786 · AU, Pokemon Cards Perth · card shop https://pokemoncardsperth.com.au/products/pokemon-tcg-mewtwo-ex-secret-rare-163-162-breakthrough-nm
 
 ## Grade plays (want list) — 7 listings, 0 new, 0 drops, 0 under value
 - A$430 Charizard EX | 100/106 | NEAR MINT | Flashfire | Pokemon Card (AU, pokeology): grade play: A$430 landed raw → PSA 7 ~A$445 · PSA 8 ~A$735 · PSA 9 ~A$2,110 · PSA 10 ~A$46,868; net after A$90 grading and fees: PSA 7 −A$171 · PSA 8 +A$56 · PSA 9 +A$1,132 · expected +A$203 — card shop — PriceCharting 2026-11-23. Check the photos: raw 'NM' is the seller's word (+2 more copies also flagged) https://www.ebay.com.au/itm/147338854445
-- A$400 Zekrom - 115/113 - Secret Rare - Legendary Treasures - Pokemon NM (AU, ctcollectable): grade play: A$400 landed raw → PSA 7 ~A$490 · PSA 8 ~A$750 · PSA 9 ~A$1,172 · PSA 10 ~A$23,382; net after A$90 grading and fees: PSA 7 −A$106 · PSA 8 +A$97 · PSA 9 +A$428 · expected +A$102 — card shop (PSA 10 rest on few sales) — PriceCharting 2026-11-26. Check the photos: raw 'NM' is the seller's word (+1 more copy also flagged) https://www.ebay.com.au/itm/307280351487
+- A$408 Zekrom - 115/113 - Secret Rare - Legendary Treasures - Pokemon NM (AU, ctcollectable): grade play: A$408 landed raw → PSA 7 ~A$490 · PSA 8 ~A$750 · PSA 9 ~A$1,172 · PSA 10 ~A$23,382; net after A$90 grading and fees: PSA 7 −A$115 · PSA 8 +A$89 · PSA 9 +A$419 · expected +A$94 — card shop (PSA 10 rest on few sales) — PriceCharting 2026-11-26. Check the photos: raw 'NM' is the seller's word (+1 more copy also flagged) https://www.ebay.com.au/itm/307280351487
 - A$333 Deoxys EX SR 053/051 BW8 Plasma Gale Full Art Japanese Pokemon Card (JP, qesora08): grade play: A$333 landed raw incl. GST → PSA 7 ~A$478 · PSA 8 ~A$670 · PSA 9 ~A$828 · PSA 10 ~A$6,784; net after A$90 grading and fees: PSA 7 −A$49 · PSA 8 +A$102 · PSA 9 +A$225 · expected +A$81 — private seller (PSA 8 rest on few sales) — PriceCharting 2026-11-27. Check the photos: raw 'NM' is the seller's word https://www.ebay.com.au/itm/920158917667
 - A$242 Pokemon TCG - Alakazam EX Secret Rare - #125/124 - Fates Collide - NM (AU, Pokemon Cards Perth): grade play: A$242 landed raw → PSA 7 ~A$255 · PSA 8 ~A$430 · PSA 9 ~A$1,089 · PSA 10 ~A$10,700; net after A$90 grading and fees: PSA 7 −A$132 · PSA 8 +A$5 · PSA 9 +A$521 · expected +A$67 — card shop — PriceCharting 2026-11-23. Check the photos: raw 'NM' is the seller's word · gem rate 9% (824 PSA 10s of 8,791 graded); 10 hunt max raw A$713 https://pokemoncardsperth.com.au/products/pokemon-tcg-alakazam-ex-secret-rare-125-124-fates-collide-nm
 
 ## Slab plays (want list) — 4 listings, 0 new, 1 drops, 0 under value
 - A$124 Charizard ex 012/052 Holo Charizard Starter Deck 2004 Pokemon Card Japanese (JP, hanacardsjp): slab play: low grade (PSA 1–4) ~A$300 → +A$32; PSA 7 ~A$503 → +A$191 after grading and fees (eBay sold Sep–Oct 2026; PSA 7 US$354 Jul 2026) (+3 more copies also flagged) https://www.ebay.com.au/itm/820404551529
 
-## e-Card era — 1,086 listings, 20 new, 52 drops, 0 under value
+## e-Card era — 1,085 listings, 20 new, 52 drops, 0 under value
 - A$527 PSA 9 Latios R 019/027 CP2 Legendary Shine Collection 1st Ed Pokemon Japanese (JP, japanseller777): no sold value yet — A$527 landed incl. GST, 20% under the next-cheapest other seller A$662, typical asking A$946 across 4 sellers https://www.ebay.com.au/itm/147654765769
 - A$414 PSA 10 Regigigas R 1ED 023/027 (CP2) Japanese Pokemon Card (JP, jpretrogame): price dropped A$397 → A$376; no sold value yet — A$414 landed incl. GST, the cheapest live copy (next-cheapest other seller A$480, typical asking A$490 across 3 sellers) https://www.ebay.com.au/itm/377583422127
 
-## EX era (want list) — 1,410 listings, 43 new, 71 drops, 0 under value
+## EX era (want list) — 1,410 listings, 43 new, 70 drops, 0 under value
 - A$235 Team Magma Groudon Holo 019/033 Japanese Pokemon PSA 1 Creased (JP, kominatosupply): no sold value yet — A$235 landed incl. GST, 20% under the next-cheapest other seller A$295, typical asking A$484 across 3 sellers https://www.ebay.com.au/itm/800917902249
 - A$839 Pokemon PSA 10 Rayquaza EX Emerald Break Campaign Promo 122/XY-P Japanese (JP, chikuwastorejapan): relisted cheaper (A$815 → A$763); no sold value yet — A$839 landed incl. GST, the cheapest live copy (next-cheapest other seller A$879, typical asking A$1,050 across 6 sellers) https://www.ebay.com.au/itm/960240014853
 
@@ -59,17 +59,17 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 
 ## HGSS & Prime (want list) — 115 listings, 3 new, 7 drops, 0 under value
 
-## XY Generations — 363 listings, 3 new, 4 drops, 0 under value
+## XY Generations — 362 listings, 3 new, 4 drops, 0 under value
 - A$45 Vaporeon EX 24/83 Holo EX Rare Generations Pokemon NM/M (AU, snorlaxsingles): price dropped A$50 → A$45; no sold value yet — A$45 landed, the cheapest live copy (next-cheapest other seller A$45, typical asking A$54 across 5 sellers) https://www.ebay.com.au/itm/327354759468
 
-## Celebi / Prism Star / promos (want list) — 2,021 listings, 55 new, 73 drops, 3 under value
+## Celebi / Prism Star / promos (want list) — 2,020 listings, 55 new, 73 drops, 3 under value
 - A$5 CELEBI SM11 003/094 R HOLO Miracle Twin Pokemon Japanese NM (AU, rich_cultur): A$5 landed, 53% under A$10 value (Raw, PriceCharting 2026-11-28) https://www.ebay.com.au/itm/128145983934
 - A$5 Celebi 003/094 Rare Miracle Twin Pokemon Japanese Holo Near Mint (AU, cosmoscollectibles24): A$5 landed, 45% under A$10 value (Raw, PriceCharting 2026-11-28); next-cheapest other seller A$5, typical asking A$14 across 3 sellers (+1 more copy also flagged) https://www.ebay.com.au/itm/940061163072
 - A$510 Lunala 047/150 PR Ultra Shiny GX 2018 Pokemon Japanese PSA 10 (JP, miyaga-72): no sold value yet — A$510 landed incl. GST, 33% under the next-cheapest other seller A$761, typical asking A$837 across 3 sellers https://www.ebay.com.au/itm/820252064410
 - A$510 Solgaleo 082/150 PR Ultra Shiny GX 2018 Pokemon Japanese PSA 10 (JP, miyaga-72): no sold value yet — A$510 landed incl. GST, 28% under the next-cheapest other seller A$703, typical asking A$815 across 4 sellers https://www.ebay.com.au/itm/820248655510
 - A$32 Celebi 009/076 Amazing Rare Pokemon Japanese Legendary Heartbeat Holo NM (AU, blk-collectibles): 45% under the next-cheapest other seller; A$32 landed is 89% of A$36 value (Raw, PriceCharting 2026-11-27) https://www.ebay.com.au/itm/128170591681
 
-## WotC classics — 3,141 listings, 72 new, 216 drops, 3 under value
+## WotC classics — 3,151 listings, 74 new, 216 drops, 3 under value
 - A$24 Magneton - Pokemon TCG Base Set Holo Foil 009/102 (AU, chimptcgbazaar): A$24 landed, 50% under A$47 value (Raw, PriceCharting 2026-11-23) https://www.ebay.com.au/itm/128205970749
 - A$1,030 PSA 9 Umbreon Holo #197 Neo Discovery 2000 Japanese Pokemon Card Old Back (JP, itsuwa-shop): A$1,030 landed incl. GST, 32% under A$1,507 value (PSA 9, PriceCharting 2026-11-23); next-cheapest other seller A$2,070, typical asking A$2,331 across 9 sellers (+1 more copy also flagged) https://www.ebay.com.au/itm/366770328443
 - A$94 Pokémon TCG 1997 Japanese Jungle Mr. Mime Holo Rare #122 PSA 9 (AU, bdc.ko98, auction, + postage): auction ends in 15h (Sun 7:37pm): A$94 now, 38% under A$151 value (PSA 9; 16 bids) — the bid will rise https://www.ebay.com.au/itm/227623883863
@@ -92,14 +92,14 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 ## Undaunted reverse & Scyther (want list) — 38 listings, 0 new, 0 drops, 0 under value
 
 ## Want list: other (want list) — 302 listings, 9 new, 6 drops, 0 under value
-- A$362 PSA 10 2017 COSMOG 081/SM-P SM PROMO (AU, Purplish TCG): no sold value yet — A$362 landed, 25% under the next-cheapest other seller A$485, typical asking A$983 across 3 sellers · shop listing, last checked 29 Nov 5:36am https://purplishtcg.com/products/psa-10-2017-cosmog-081sm-p-sm-promo-157703549
+- A$362 PSA 10 2017 COSMOG 081/SM-P SM PROMO (AU, Purplish TCG): no sold value yet — A$362 landed, 25% under the next-cheapest other seller A$485, typical asking A$983 across 3 sellers · shop listing, last checked 29 Nov 10:16am https://purplishtcg.com/products/psa-10-2017-cosmog-081sm-p-sm-promo-157703549
 
-## XY Evolutions (want list) — 194 listings, 1 new, 1 drops, 0 under value
+## XY Evolutions (want list) — 226 listings, 1 new, 1 drops, 0 under value
 
 ## Shining / Legend / POP — 8 listings, 1 new, 0 drops, 0 under value
 
-## BW & XY era — 585 listings, 14 new, 29 drops, 2 under value
-- A$400 Zekrom - 115/113 - Secret Rare - Legendary Treasures - Pokemon NM (AU, ctcollectable): A$400 landed, 34% under A$603 value (Raw, PriceCharting 2026-11-26) (+1 more copy also flagged) https://www.ebay.com.au/itm/307280351487
+## BW & XY era — 585 listings, 14 new, 28 drops, 2 under value
+- A$408 Zekrom - 115/113 - Secret Rare - Legendary Treasures - Pokemon NM (AU, ctcollectable): A$408 landed, 32% under A$603 value (Raw, PriceCharting 2026-11-26) (+1 more copy also flagged) https://www.ebay.com.au/itm/307280351487
 - A$696 2001 Karen's Rapidash 087/141 1st Edition PSA 10 Japanese Pokemon VS Series (JP, shop-japan-ayame): price dropped A$704 → A$632; no sold value yet — A$696 landed incl. GST, the cheapest live copy (next-cheapest other seller A$697, typical asking A$861 across 4 sellers) https://www.ebay.com.au/itm/407371919363
 
 ## Primes & chase cards (want list) — 310 listings, 15 new, 16 drops, 1 under value
@@ -119,11 +119,11 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$124 Pokemon Pikachu 095/DP-P DP-P Promos Japanese NM (AU, vaulted2): no sold value yet — A$124 landed, 37% under the next-cheapest other seller A$198, typical asking A$278 across 4 sellers https://www.ebay.com.au/itm/147667963866
 - A$433 Lugia Promo 038/PCG-P PCG-P Promotional cards - Pokemon Card Japanese (JP, katanacards): no sold value yet — A$433 landed incl. GST, 35% under the next-cheapest other seller A$667, typical asking A$882 across 6 sellers (+1 more copy also flagged) https://www.ebay.com.au/itm/188377316588
 
-## Promos: BW & XY (want list) — 1,407 listings, 57 new, 40 drops, 0 under value
+## Promos: BW & XY (want list) — 1,408 listings, 57 new, 40 drops, 0 under value
 - A$38 Arceus XY116 NM Full Art XY Series: Black Star Promo 2016 Pokémon Card (AU, jessiejaimaui, + postage): no sold value yet — A$38 landed, 46% under the next-cheapest other seller A$70, typical asking A$80 across 3 sellers https://www.ebay.com.au/itm/187509963084
 - A$99 PSA 10 VENUSAUR EX 233/XY-P JAPANESE PROMO CARD GYM STAMPED POKEMON #233 XY 2016 (AU, platformpokemon): no sold value yet — A$99 landed, 34% under the next-cheapest other seller A$149, typical asking A$201 across 3 sellers https://www.ebay.com.au/itm/198447386877
 - A$359 Rayquaza EX 122/XY-P Japanese Promo Pokemon Card 2015 (AU, pullstorm.tcg): no sold value yet — A$359 landed, 32% under the next-cheapest other seller A$528, typical asking A$605 across 4 sellers https://www.ebay.com.au/itm/940085721337
-- A$112 Japanese Pokemon Greninja (PROMO){W}〈209/XY-P〉[XY-P] (JP, Hareruya 2): no sold value yet — A$112 landed incl. GST, 29% under the next-cheapest other seller A$158, typical asking A$198 across 3 sellers · shop listing, last checked 29 Nov 5:36am https://www.hareruya2.com/en/products/9015685448000
+- A$112 Japanese Pokemon Greninja (PROMO){W}〈209/XY-P〉[XY-P] (JP, Hareruya 2): no sold value yet — A$112 landed incl. GST, 29% under the next-cheapest other seller A$158, typical asking A$198 across 3 sellers · shop listing, last checked 29 Nov 10:16am https://www.hareruya2.com/en/products/9015685448000
 - A$439 Pokemon Card Rayquaza Nobunaga 144/BW-P Promo Sealed Holo Japanese NM (JP, tetsai_0): price dropped A$788 → A$399; no sold value yet — A$439 landed incl. GST, the cheapest live copy (next-cheapest other seller A$517, typical asking A$689 across 5 sellers) https://www.ebay.com.au/itm/336831592577
 
 ## Promos: SM / SWSH / SV / Mega (want list) — 3,380 listings, 144 new, 29 drops, 0 under value
@@ -143,7 +143,7 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 
 ## Southern Islands (want list) — 252 listings, 4 new, 12 drops, 0 under value
 
-## Mega Cash list (want list) — 287 listings, 14 new, 5 drops, 0 under value
+## Mega Cash list (want list) — 288 listings, 14 new, 5 drops, 0 under value
 - A$94 Pokémon TCG 1997 Japanese Jungle Mr. Mime Holo Rare #122 PSA 9 (AU, bdc.ko98, auction, + postage): auction ends in 15h (Sun 7:37pm): A$94 now, 38% under A$151 value (PSA 9; 16 bids) — the bid will rise https://www.ebay.com.au/itm/227623883863
 
 ## Pawn shops (want list) — 67 listings, 0 new, 0 drops, 0 under value
@@ -151,13 +151,13 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 ## Slab play cards (want list) — 4 listings, 0 new, 0 drops, 0 under value
 
 ## BW / Plasma-era secret rares (want list) — 377 listings, 5 new, 2 drops, 2 under value
-- A$400 Zekrom - 115/113 - Secret Rare - Legendary Treasures - Pokemon NM (AU, ctcollectable): A$400 landed, 34% under A$603 value (Raw, PriceCharting 2026-11-26) (+1 more copy also flagged) https://www.ebay.com.au/itm/307280351487
+- A$408 Zekrom - 115/113 - Secret Rare - Legendary Treasures - Pokemon NM (AU, ctcollectable): A$408 landed, 32% under A$603 value (Raw, PriceCharting 2026-11-26) (+1 more copy also flagged) https://www.ebay.com.au/itm/307280351487
 
-## Sealed: ETBs & booster boxes — 686 listings, 35 new, 5 drops, 10 under value
-- A$200 Mega Dream EX Booster Box - Pokemon TCG (AU, The Card Spot): at or under RRP: A$200 vs A$306 Booster box (36 packs) RRP (35% under) · shop listing, last checked 29 Nov 5:36am https://thecardspot.com.au/products/mega-dream-ex-booster-box-pokemon-tcg
-- A$268 Pokémon - Perfect Order Booster Box (AU, Mega Cash): at or under RRP: A$268 vs A$306 Booster box (36 packs) RRP (12% under) · shop listing, last checked 29 Nov 5:36am https://megacash.com.au/products/pokemon-perfect-order-booster-box
+## Sealed: ETBs & booster boxes — 664 listings, 35 new, 5 drops, 10 under value
+- A$200 Mega Dream EX Booster Box - Pokemon TCG (AU, The Card Spot): at or under RRP: A$200 vs A$306 Booster box (36 packs) RRP (35% under) · shop listing, last checked 29 Nov 10:16am https://thecardspot.com.au/products/mega-dream-ex-booster-box-pokemon-tcg
+- A$268 Pokémon - Perfect Order Booster Box (AU, Mega Cash): at or under RRP: A$268 vs A$306 Booster box (36 packs) RRP (12% under) · shop listing, last checked 29 Nov 10:16am https://megacash.com.au/products/pokemon-perfect-order-booster-box
 - A$276 Pokemon TCG Pitch Black Booster Box Brand New Factory Sealed 2026 36 Packs (AU, alexxu1357_8): at or under RRP: A$276 vs A$306 Booster box (36 packs) RRP (10% under) https://www.ebay.com.au/itm/920189232137
-- A$285 Pokemon TCG - Perfect Order Booster Box (AU, Good Games): at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 29 Nov 5:36am https://goodgames.com.au/products/pokemon-tcg-perfect-order-booster-box
+- A$285 Pokemon TCG - Perfect Order Booster Box (AU, Good Games): at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 29 Nov 10:16am https://goodgames.com.au/products/pokemon-tcg-perfect-order-booster-box
 - A$290 Pokemon TCG Mega Evolution Perfect Order Booster Box Sealed Brand New (AU, jigglydeals): at or under RRP: A$290 vs A$306 Booster box (36 packs) RRP (5% under) https://www.ebay.com.au/itm/820387269559
 
 ## Binders & lots — 263 listings, 95 new, 2 drops, 0 under value
@@ -174,12 +174,12 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$22 Pokemon 50 Cards Bulk - 10 Holos (7 Rares, 2xEX & 1x Illustration rare) (AU, anta-6439, + postage): best-value bundle: A$0.44 each for 50 IR/AR (EN), 85% under the typical live bundle. Check the photos: every card, condition, language https://www.ebay.com.au/itm/407376133839
 - A$36 Pokemon Card Japanese Lot 38 Cards AR RR ex V Sylveon Mega Golurk Holo Bulk NM (JP, kenshirosasaki): best-value bundle: A$0.96 each for 38 IR/AR (JP), 83% under the typical live bundle · chase: sylveon. Check the photos: every card, condition, language https://www.ebay.com.au/itm/198802530416
 
-## Under-labelled — 233 listings, 5 new, 6 drops, 0 under value
+## Under-labelled — 237 listings, 5 new, 6 drops, 0 under value
 
 ## Soccer: Nyoni (want list) — 2 listings, 0 new, 0 drops, 0 under value
 
-## Other — 12,648 listings, 0 new, 1 drops, 0 under value
-- A$122 232/193 Mega Dragonite Ex PSA 10 - Pokemon TCG (AU, The Card Spot): no sold value yet — A$122 landed, 33% under the next-cheapest other seller A$182, typical asking A$318 across 4 sellers · shop listing, last checked 29 Nov 5:36am https://thecardspot.com.au/products/232-193-mega-dragonite-ex-psa-10-pokemon-tcg
+## Other — 13,046 listings, 9 new, 3 drops, 0 under value
+- A$122 232/193 Mega Dragonite Ex PSA 10 - Pokemon TCG (AU, The Card Spot): no sold value yet — A$122 landed, 33% under the next-cheapest other seller A$182, typical asking A$318 across 4 sellers · shop listing, last checked 29 Nov 10:16am https://thecardspot.com.au/products/232-193-mega-dragonite-ex-psa-10-pokemon-tcg
 
 ## Values to recheck — 1
 Most live copies sit well under these values, so the value or the card match is probably off. Not counted as under value.
