@@ -4,7 +4,7 @@ trollaustralia.com.au | Troll Australia | AU | shopify | psa-graded-pokemon-card
 ozziecollectables.com | Ozzie Collectables | AU | shopify | pokemon-graded-cards,pokemon-singles,auto
 clickandcollectables.com.au | Click and Collectables | AU | shopify | pokemon-graded-cards,auto
 mayhemcollectables.com.au | Mayhem Collectables | AU | shopify | pokemon-singles,auto
-gamerscombined.com.au | Gamers Combined | AU | shopify | auto
+gamerscombined.com.au | Gamers Combined | AU | shopify | poke:pokemon-nba-graded-specials,auto
 purplishtcg.com | Purplish TCG | AU | shopify | all
 cherrycollectables.com.au | Cherry Collectables | AU | shopify | graded-pokemon,auto
 mrcollectable.com.au | Mr Collectable | AU | shopify | auto
@@ -28,7 +28,7 @@ acecollectibles.com.au | Ace Collectibles | AU | shopify | auto
 darkwolfcollectibles.com.au | Darkwolf Collectibles | AU | woo | pokemon
 # houseofcardsnco.com.au | House of Cards | AU | shopify | auto
 #   (22 Nov 2026: site rebuilt on a custom front end; its Shopify catalogue isn't readable at this address any more)
-kollecter.com.au | Kollecter | AU | shopify | auto
+kollecter.com.au | Kollecter | AU | shopify | poke:graded-cards,original-era-singles,neo-era-singles,auto   # graded-cards mixes NBA/MTG slabs; era singles are Japanese vintage
 lunacards.com.au | Luna Cards | AU | shopify | auto
 mintcollectables.com.au | Mint Collectables | AU | shopify | auto
 # mistyscollectables.com.au | Mistys Collectables | AU | shopify | auto
@@ -46,14 +46,15 @@ gameology.com.au | Gameology | AU | shopify | sealed-only
 dropstore.com.au | Dropstore | AU | shopify | sealed-only
 pokesource.com.au | PokeSource | AU | shopify | sealed-only
 collectiblemadness.com.au | Collectible Madness | AU | shopify | sealed-only
-megacash.com.au | Mega Cash | AU | shopify | auto
+# Mega Cash: named collections (30+ collections, too many for auto). raw:pokemon-2 is the whole Pokemon range, trimmed to older cards
+megacash.com.au | Mega Cash | AU | shopify | pokemon-graded-cards,wotc-graded,ex-ruby-sapphire-graded,diamond-peal-graded,heart-gold-soul-silver-graded,black-white-graded,x-y-graded,sun-moon-graded,sword-shield-graded,scarlet-violet-graded,mega-evolution-graded,base,raw:pokemon-2,raw:pokemon-raw-singles,raw:new-pokemon-arrivals
 # Added 13 Nov 2026: general TCG shops that may hold raw older Pokemon singles (auto finds graded + raw singles)
 goodgames.com.au | Good Games | AU | shopify | auto
-gapgames.com.au | Gap Games | AU | shopify | auto
-roningames.com.au | Ronin Games | AU | shopify | auto
-beholdgames.com.au | Behold Games | AU | shopify | auto
+gapgames.com.au | Gap Games | AU | shopify | sealed-only   # no Pokemon singles/graded collections (checked 29 Nov 2026)
+roningames.com.au | Ronin Games | AU | shopify | sealed-only   # no Pokemon singles/graded collections (checked 29 Nov 2026)
+beholdgames.com.au | Behold Games | AU | shopify | sealed-only   # no Pokemon collections (checked 29 Nov 2026)
 tcg.irresistibleforce.com.au | Irresistible Force | AU | shopify | auto
-gamesportal.com.au | Games Portal | AU | shopify | auto
+gamesportal.com.au | Games Portal | AU | shopify | sealed-only   # no Pokemon collections (checked 29 Nov 2026)
 otakumart.co.nz | Otaku Mart | NZ | shopify | auto
 # Japanese shop (added 23 Nov 2026). English titles via /en; vintage-to-XY series collections only, so modern stock stays out.
 # store_scan.py keeps only cards from ¥1,500 up, skips commons/uncommons and lower-condition copies.

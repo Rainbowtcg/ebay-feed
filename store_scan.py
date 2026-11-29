@@ -98,13 +98,34 @@ def auto_collections(shop):
     Raw collections come back as "raw:<handle>" so their rows can be trimmed to older cards (keep_raw)."""
     cols = get(f"https://{shop['domain']}/collections.json?limit=250").get("collections") or []
     named = [(c.get("handle") or "", c.get("title") or "") for c in cols]
-    both = [h for h, t in named if POKE_RX.search(h + " " + t) and AUTO_RX.search(h + " " + t)]
+    ht = lambda h, t: h + " " + t
+    # graded: "Pokemon graded" collections, plus era-named graded collections ("WOTC Graded", "EX Ruby & Sapphire
+    # Graded") whose titles don't say Pokemon. Umbrella Pokemon collections first, so a cap never drops them.
+    both = [h for h, t in named if AUTO_RX.search(ht(h, t)) and not NOT_POKE_COLL.search(ht(h, t))
+            and (POKE_RX.search(ht(h, t)) or ERA_COLL.search(ht(h, t)))]
+    both.sort(key=lambda h: (not POKE_RX.search(h), len(h)))
     raw = [h for h, t in named if h not in both and (
-             (POKE_RX.search(h + " " + t) and re.search(r"single|card|secret|vintage|japanese|black.?white|plasma", h + " " + t, re.I))
-             or re.search(r"secret.?rare|pokemon.?singles|vintage.?pokemon", h + " " + t, re.I))
-           and not re.search(r"seal|box|pack|bulk|lot|accessor|supplies|magic|mtg|yu-?gi|one.?piece|lorcana", h + " " + t, re.I)]
-    picked = both[:4] + ["raw:" + h for h in raw[:4]]
+             (POKE_RX.search(ht(h, t)) and re.search(r"single|card|secret|vintage|japanese|black.?white|plasma", ht(h, t), re.I))
+             or re.search(r"secret.?rare|pokemon.?singles|vintage.?pokemon", ht(h, t), re.I)
+             or (ERA_COLL.search(ht(h, t)) and re.search(r"single|card|raw", ht(h, t), re.I)))
+           and not re.search(r"seal|box|pack|bulk|lot|accessor|supplies", ht(h, t), re.I)
+           and not NOT_POKE_COLL.search(ht(h, t))
+           and not MODERN_RX.search(t)]          # modern set-singles collections: keep_raw would drop every row anyway
+    raw.sort(key=lambda h: len(h))               # umbrella collections ("pokemon-raw-singles") before narrow ones
+    # WOTC-era raw collections ("Fossil WOTC Singles") are vintage throughout, and their product titles often don't
+    # name the set, so they're read whole instead of trimmed by keep_raw
+    named_t = dict(named)
+    picked = both[:12] + [(h if VINTAGE_COLL.search(ht(h, named_t.get(h, ""))) else "raw:" + h) for h in raw[:6]]
     return picked or ["raw:all"]
+
+
+NOT_POKE_COLL = re.compile(r"magic|mtg|yu-?gi|one.?piece|lorcana|dragon.?ball|digimon|riftbound|weiss|gundam|"
+                           r"sport|nba|nfl|afl|soccer|football|panini|topps|marvel|star.?wars|flesh|hololive|cyberpunk", re.I)
+ERA_COLL = re.compile(r"wotc|base.?set|jungle|fossil|team.?rocket|\bneo\b|neo.?era|original.?era|\bgym\b|e-?card|"
+                      r"ex.?ruby|ruby.?sapphire|diamond|pearl|peal|platinum|heart.?gold|soul.?silver|hgss|black.?white|"
+                      r"\bx-?y\b|x-y|sun.?moon|sword.?shield|scarlet.?violet|mega.?evolution", re.I)
+
+VINTAGE_COLL = re.compile(r"wotc|base.?set|jungle|fossil|team.?rocket|\bneo\b|neo.?era|original.?era|\bgym\b|e-?card", re.I)
 
 
 # Raw singles collections are big and mostly modern: keep graded copies, and raw cards from older eras only.
@@ -319,6 +340,8 @@ def main():
         if "sealed-only" in colls:
             colls = []
         for c in colls:
+            poke = c.startswith("poke:")     # mixed collection (all games' slabs): Pokemon rows only
+            c = c[5:] if poke else c
             raw = c.startswith("raw:")
             c = c[4:] if raw else c
             try:
@@ -326,6 +349,8 @@ def main():
             except Exception as e:  # one broken shop must not stop the rest
                 err = f"{c}: {type(e).__name__} {str(e)[:120]}"
                 continue
+            if poke:
+                rows = [r for r in rows if POKE.search(r["title"]) and not JUNK.search(r["title"])]
             if raw:
                 rows = [r for r in rows if keep_raw(r["title"])]
             if s["country"] == "JP":
@@ -367,6 +392,7 @@ def main():
             except Exception as e:
                 print(f"{s['name']}: sealed search failed: {type(e).__name__} {str(e)[:100]}")
         status.append({"shop": s["name"], "domain": s["domain"], "items": got, "sealed": n_sealed, "error": err,
+                       "collections": [c for c in (colls if isinstance(colls, list) else [])],
                        "photos": photo_label(s["name"]), "photo_hints": PHOTOS.get(s["name"], {})})
         print(f"{s['name']}: {got} items, {n_sealed} sealed, photos {photo_label(s['name']) or 'n/a'} {err}")
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M+00:00"),
