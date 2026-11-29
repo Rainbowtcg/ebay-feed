@@ -125,7 +125,7 @@ ERA_COLL = re.compile(r"wotc|base.?set|jungle|fossil|team.?rocket|\bneo\b|neo.?e
                       r"ex.?ruby|ruby.?sapphire|diamond|pearl|peal|platinum|heart.?gold|soul.?silver|hgss|black.?white|"
                       r"\bx-?y\b|x-y|sun.?moon|sword.?shield|scarlet.?violet|mega.?evolution", re.I)
 
-VINTAGE_COLL = re.compile(r"wotc|base.?set|jungle|fossil|team.?rocket|\bneo\b|neo.?era|original.?era|\bgym\b|e-?card", re.I)
+VINTAGE_COLL = re.compile(r"wotc|base.?set|jungle|fossil|team.?rocket|\bneo\b|neo.?era|original.?era|\bgym\b|\be-?card\b", re.I)
 
 
 # Raw singles collections are big and mostly modern: keep graded copies, and raw cards from older eras only.
