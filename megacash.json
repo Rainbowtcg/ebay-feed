@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:27+00:00",
+ "generated": "2026-11-29T18:53+00:00",
  "usd_aud": 1.503,
  "rate_source": "open.er-api.com",
  "lookups_this_run": 0,
@@ -810,8 +810,8 @@
    "live": {
     "aud": 398.77,
     "country": "JP",
-    "url": "https://www.ebay.com.au/itm/336831592577",
-    "copies": 12
+    "url": "https://www.ebay.com.au/itm/336651090821",
+    "copies": 15
    },
    "auction": false,
    "offers": false,
@@ -9331,7 +9331,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 444.2,
+    "aud": 468.03,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342694933",
     "copies": 2
@@ -10915,7 +10915,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=kyogre+ex+%28148%2F160%29+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=kyogre+ex+%28148%2F160%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 205.0,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/147703198808",
+    "copies": 1
+   },
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-primal-clash/kyogre-ex-148",
@@ -11123,10 +11128,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=gardevoir+ex+%28116%2F114%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 138.5,
+    "aud": 260.0,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/377683603484",
-    "copies": 2
+    "url": "https://www.ebay.com.au/itm/800796502106",
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -11307,7 +11312,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%28123%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1954.14,
+    "aud": 1952.17,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
     "copies": 2
@@ -11424,7 +11429,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+dragonite+ex+%28246%2F193%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 376.76,
+    "aud": 376.59,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/227137658682",
     "copies": 5
@@ -11732,7 +11737,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=mew+lv+dpbp+dpbp182+japanese&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mew+lv+dpbp+dpbp182+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 804.65,
+    "country": "JP",
+    "url": "https://www.ebay.com.au/itm/407397053009",
+    "copies": 3
+   },
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -14813,10 +14823,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=dragonite+dpbp+dpbp180+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 324.85,
+    "aud": 7.54,
     "country": "JP",
-    "url": "https://www.ebay.com.au/itm/800651527405",
-    "copies": 2
+    "url": "https://www.ebay.com.au/itm/800951515991",
+    "copies": 3
    },
    "auction": false,
    "offers": false,
@@ -16940,10 +16950,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+charizard+ex+%28110%2F080%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1278.58,
+    "aud": 1666.42,
     "country": "JP",
-    "url": "https://www.ebay.com.au/itm/389416558808",
-    "copies": 7
+    "url": "https://www.ebay.com.au/itm/306538096918",
+    "copies": 6
    },
    "auction": false,
    "offers": false,
@@ -21365,6 +21375,29 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-shrouded-fable/persian-78)"
+  },
+  {
+   "title": "Pokemon - 30TH Celebrations ETB",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-30th-celebrations-etb",
+   "listed": "",
+   "price": 229.0,
+   "post": 0.0,
+   "cost": 229.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-30th-celebration/lugia-149)"
   },
   {
    "title": "Pokemon - Prismatic Evolutions Pokemon Center ETB",
