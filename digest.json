@@ -2,11 +2,11 @@
  "day": "2026-11-29",
  "generated": "2026-11-28T18:01+00:00",
  "totals": {
-  "listings": 65678,
-  "new": 1845,
-  "drops": 1516,
-  "relisted": 4082,
-  "valued": 3771
+  "listings": 69742,
+  "new": 6707,
+  "drops": 1522,
+  "relisted": 4048,
+  "valued": 3755
  },
  "first_day": false,
  "warnings": [],
@@ -110,8 +110,8 @@
   {
    "cat": "e-Card era",
    "want": false,
-   "total": 1085,
-   "new": 20,
+   "total": 1084,
+   "new": 21,
    "drops": 52,
    "relisted": 78,
    "under": 0,
@@ -149,7 +149,7 @@
   {
    "cat": "EX era",
    "want": true,
-   "total": 1409,
+   "total": 1405,
    "new": 43,
    "drops": 70,
    "relisted": 131,
@@ -198,10 +198,10 @@
   {
    "cat": "DP & Platinum",
    "want": true,
-   "total": 1429,
+   "total": 1426,
    "new": 64,
    "drops": 80,
-   "relisted": 140,
+   "relisted": 138,
    "under": 0,
    "hi": []
   },
@@ -243,8 +243,8 @@
   {
    "cat": "Celebi / Prism Star / promos",
    "want": true,
-   "total": 2020,
-   "new": 55,
+   "total": 2019,
+   "new": 56,
    "drops": 73,
    "relisted": 139,
    "under": 3,
@@ -353,10 +353,10 @@
   {
    "cat": "WotC classics",
    "want": false,
-   "total": 3139,
-   "new": 72,
+   "total": 3132,
+   "new": 74,
    "drops": 216,
-   "relisted": 217,
+   "relisted": 215,
    "under": 3,
    "hi": [
     {
@@ -477,10 +477,10 @@
   {
    "cat": "Japanese vintage",
    "want": false,
-   "total": 1784,
-   "new": 53,
+   "total": 1777,
+   "new": 54,
    "drops": 183,
-   "relisted": 135,
+   "relisted": 133,
    "under": 2,
    "hi": [
     {
@@ -497,20 +497,6 @@
      "post?": 0,
      "ck": "No.197|N2||PSA 9|JP|umbreon",
      "more": 1
-    },
-    {
-     "id": "407384552453",
-     "t": "1998 Pokemon Pocket Monsters Japanese Gym Rocket's Moltres #146 Holo PSA 9 EC56",
-     "p": 114.31,
-     "pl": 125.74,
-     "cc": "CN",
-     "seller": "gecards_shop",
-     "url": "https://www.ebay.com.au/itm/407384552453",
-     "why": "auction ends in 8h (Sun 12:45pm): A$126 incl. GST now, 40% under A$211 value (PSA 9; 14 bids) — the bid will rise",
-     "auc": true,
-     "shop": 0,
-     "post?": 0,
-     "ck": "No.146|||PSA 9|JP|moltres"
     },
     {
      "id": "198809028200",
@@ -539,20 +525,6 @@
      "shop": 0,
      "post?": 0,
      "ck": "No.107|||PSA 10|JP|hitmonchan"
-    },
-    {
-     "id": "198447386877",
-     "t": "PSA 10 VENUSAUR EX 233/XY-P JAPANESE PROMO CARD GYM STAMPED POKEMON #233 XY 2016",
-     "p": 99.0,
-     "pl": 99.0,
-     "cc": "AU",
-     "seller": "platformpokemon",
-     "url": "https://www.ebay.com.au/itm/198447386877",
-     "why": "no sold value yet — A$99 landed, 34% under the next-cheapest other seller A$149, typical asking A$201 across 3 sellers",
-     "auc": false,
-     "shop": 0,
-     "post?": 0,
-     "ck": "233/XY-P||stamp|PSA 10|JP|venusaur"
     },
     {
      "id": "407354360520",
@@ -595,13 +567,41 @@
      "shop": 0,
      "post?": 1,
      "ck": "No.160|||PSA 10|JP|feraligatr"
+    },
+    {
+     "id": "377622889813",
+     "t": "PSA 9 Porygon2 Holo No.233 Neo Revelation 2000 Old Back Pokemon Card Japanese",
+     "p": 325.96,
+     "pl": 358.56,
+     "cc": "JP",
+     "seller": "japanseller2",
+     "url": "https://www.ebay.com.au/itm/377622889813",
+     "why": "no sold value yet — A$359 landed incl. GST, 22% under the next-cheapest other seller A$462, typical asking A$467 across 4 sellers",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "No.233|N3||PSA 9|JP|porygon"
+    },
+    {
+     "id": "389688431694",
+     "t": "IN STOCK Pokemon S-Chinese Sun & Moon GYM Promo Card 010/SM-P Dedenne NM",
+     "p": 27.09,
+     "pl": 29.8,
+     "cc": "CN",
+     "seller": "collectiongallerys",
+     "url": "https://www.ebay.com.au/itm/389688431694",
+     "why": "no sold value yet — A$30 landed incl. GST, 22% under the next-cheapest other seller A$38, typical asking A$39 across 3 sellers",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "10/SM-P|||Raw|CN|stock"
     }
    ]
   },
   {
    "cat": "Misspellings",
    "want": false,
-   "total": 78,
+   "total": 79,
    "new": 1,
    "drops": 3,
    "relisted": 1,
@@ -611,7 +611,7 @@
   {
    "cat": "Trusted sellers",
    "want": false,
-   "total": 3378,
+   "total": 3364,
    "new": 221,
    "drops": 368,
    "relisted": 456,
@@ -661,9 +661,9 @@
    "cat": "Want list: other",
    "want": true,
    "total": 302,
-   "new": 9,
+   "new": 10,
    "drops": 6,
-   "relisted": 22,
+   "relisted": 21,
    "under": 0,
    "hi": [
     {
@@ -674,7 +674,7 @@
      "cc": "AU",
      "seller": "Purplish TCG",
      "url": "https://purplishtcg.com/products/psa-10-2017-cosmog-081sm-p-sm-promo-157703549",
-     "why": "no sold value yet — A$362 landed, 25% under the next-cheapest other seller A$485, typical asking A$983 across 3 sellers · shop listing, last checked 29 Nov 12:18pm",
+     "why": "no sold value yet — A$362 landed, 25% under the next-cheapest other seller A$485, typical asking A$983 across 3 sellers · shop listing, last checked 29 Nov 6:18pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -685,7 +685,7 @@
   {
    "cat": "XY Evolutions",
    "want": true,
-   "total": 181,
+   "total": 166,
    "new": 1,
    "drops": 1,
    "relisted": 5,
@@ -695,17 +695,17 @@
   {
    "cat": "Shining / Legend / POP",
    "want": false,
-   "total": 8,
+   "total": 7,
    "new": 1,
    "drops": 0,
-   "relisted": 1,
+   "relisted": 0,
    "under": 0,
    "hi": []
   },
   {
    "cat": "BW & XY era",
    "want": false,
-   "total": 584,
+   "total": 579,
    "new": 14,
    "drops": 28,
    "relisted": 26,
@@ -745,10 +745,10 @@
   {
    "cat": "Primes & chase cards",
    "want": true,
-   "total": 310,
+   "total": 309,
    "new": 15,
    "drops": 16,
-   "relisted": 15,
+   "relisted": 14,
    "under": 1,
    "hi": [
     {
@@ -770,8 +770,8 @@
   {
    "cat": "Under-watched",
    "want": true,
-   "total": 997,
-   "new": 39,
+   "total": 1001,
+   "new": 46,
    "drops": 41,
    "relisted": 92,
    "under": 1,
@@ -809,10 +809,10 @@
   {
    "cat": "Promos: WotC & Japanese vintage",
    "want": true,
-   "total": 1173,
-   "new": 31,
+   "total": 1164,
+   "new": 33,
    "drops": 30,
-   "relisted": 77,
+   "relisted": 73,
    "under": 1,
    "hi": [
     {
@@ -834,10 +834,10 @@
   {
    "cat": "Promos: EX / DP / HGSS",
    "want": true,
-   "total": 1094,
-   "new": 21,
+   "total": 1088,
+   "new": 23,
    "drops": 20,
-   "relisted": 92,
+   "relisted": 91,
    "under": 0,
    "hi": [
     {
@@ -959,9 +959,9 @@
    "cat": "Promos: BW & XY",
    "want": true,
    "total": 1407,
-   "new": 57,
+   "new": 58,
    "drops": 40,
-   "relisted": 96,
+   "relisted": 95,
    "under": 0,
    "hi": [
     {
@@ -977,20 +977,6 @@
      "shop": 0,
      "post?": 1,
      "ck": "XY116|AR||Raw|EN|arceus"
-    },
-    {
-     "id": "198447386877",
-     "t": "PSA 10 VENUSAUR EX 233/XY-P JAPANESE PROMO CARD GYM STAMPED POKEMON #233 XY 2016",
-     "p": 99.0,
-     "pl": 99.0,
-     "cc": "AU",
-     "seller": "platformpokemon",
-     "url": "https://www.ebay.com.au/itm/198447386877",
-     "why": "no sold value yet — A$99 landed, 34% under the next-cheapest other seller A$149, typical asking A$201 across 3 sellers",
-     "auc": false,
-     "shop": 0,
-     "post?": 0,
-     "ck": "233/XY-P||stamp|PSA 10|JP|venusaur"
     },
     {
      "id": "940085721337",
@@ -1014,7 +1000,7 @@
      "cc": "JP",
      "seller": "Hareruya 2",
      "url": "https://www.hareruya2.com/en/products/9015685448000",
-     "why": "no sold value yet — A$112 landed incl. GST, 29% under the next-cheapest other seller A$158, typical asking A$198 across 3 sellers · shop listing, last checked 29 Nov 12:18pm",
+     "why": "no sold value yet — A$112 landed incl. GST, 29% under the next-cheapest other seller A$158, typical asking A$198 across 3 sellers · shop listing, last checked 29 Nov 6:18pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1075,16 +1061,30 @@
      "shop": 0,
      "post?": 0,
      "ck": "125/XY-P|||Raw|JP|power"
+    },
+    {
+     "id": "920195149982",
+     "t": "Professor Platane 028/XY-P PR XY Promo Pokemon Card Japanese Near Mint",
+     "p": 26.27,
+     "pl": 28.9,
+     "cc": "JP",
+     "seller": "green-teajapan",
+     "url": "https://www.ebay.com.au/itm/920195149982",
+     "why": "new, cheapest of 5 copies seen in 30 days; no sold value yet — A$29 landed incl. GST, the cheapest live copy (next-cheapest other seller A$30, typical asking A$34 across 3 sellers)",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "28/XY-P|||Raw|JP|professor"
     }
    ]
   },
   {
    "cat": "Promos: SM / SWSH / SV / Mega",
    "want": true,
-   "total": 3379,
-   "new": 144,
+   "total": 3374,
+   "new": 146,
    "drops": 29,
-   "relisted": 186,
+   "relisted": 185,
    "under": 0,
    "hi": [
     {
@@ -1166,7 +1166,7 @@
      "cc": "AU",
      "seller": "Purplish TCG",
      "url": "https://purplishtcg.com/products/psa-10-2017-cosmog-081sm-p-sm-promo-157703549",
-     "why": "no sold value yet — A$362 landed, 25% under the next-cheapest other seller A$485, typical asking A$983 across 3 sellers · shop listing, last checked 29 Nov 12:18pm",
+     "why": "no sold value yet — A$362 landed, 25% under the next-cheapest other seller A$485, typical asking A$983 across 3 sellers · shop listing, last checked 29 Nov 6:18pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1230,8 +1230,8 @@
   {
    "cat": "Mew",
    "want": true,
-   "total": 877,
-   "new": 34,
+   "total": 876,
+   "new": 35,
    "drops": 38,
    "relisted": 64,
    "under": 0,
@@ -1293,8 +1293,8 @@
   {
    "cat": "Mega Cash list",
    "want": true,
-   "total": 287,
-   "new": 14,
+   "total": 290,
+   "new": 18,
    "drops": 5,
    "relisted": 10,
    "under": 0,
@@ -1320,7 +1320,7 @@
    "want": true,
    "total": 67,
    "new": 0,
-   "drops": 0,
+   "drops": 4,
    "relisted": 10,
    "under": 0,
    "hi": []
@@ -1328,10 +1328,10 @@
   {
    "cat": "Slab play cards",
    "want": true,
-   "total": 4,
+   "total": 3,
    "new": 0,
    "drops": 0,
-   "relisted": 1,
+   "relisted": 0,
    "under": 0,
    "hi": []
   },
@@ -1364,11 +1364,11 @@
   {
    "cat": "Sealed: ETBs & booster boxes",
    "want": false,
-   "total": 685,
-   "new": 38,
-   "drops": 6,
-   "relisted": 32,
-   "under": 10,
+   "total": 665,
+   "new": 42,
+   "drops": 7,
+   "relisted": 29,
+   "under": 11,
    "hi": [
     {
      "id": "s-thecardspot.com.au-sealed-9953682719018",
@@ -1378,7 +1378,7 @@
      "cc": "AU",
      "seller": "The Card Spot",
      "url": "https://thecardspot.com.au/products/mega-dream-ex-booster-box-pokemon-tcg",
-     "why": "at or under RRP: A$200 vs A$306 Booster box (36 packs) RRP (35% under) · shop listing, last checked 29 Nov 12:18pm",
+     "why": "at or under RRP: A$200 vs A$306 Booster box (36 packs) RRP (35% under) · shop listing, last checked 29 Nov 6:18pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1392,7 +1392,7 @@
      "cc": "AU",
      "seller": "Mega Cash",
      "url": "https://megacash.com.au/products/pokemon-perfect-order-booster-box",
-     "why": "at or under RRP: A$268 vs A$306 Booster box (36 packs) RRP (12% under) · shop listing, last checked 29 Nov 12:18pm",
+     "why": "at or under RRP: A$268 vs A$306 Booster box (36 packs) RRP (12% under) · shop listing, last checked 29 Nov 6:18pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1413,6 +1413,20 @@
      "ck": ""
     },
     {
+     "id": "s-gameology.com.au-sealed-8178342396019",
+     "t": "Pokemon TCG Mega Evolution Perfect Order Booster Box",
+     "p": 279.95,
+     "pl": 279.95,
+     "cc": "AU",
+     "seller": "Gameology",
+     "url": "https://gameology.com.au/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 29 Nov 6:18pm",
+     "auc": false,
+     "shop": 1,
+     "post?": 0,
+     "ck": ""
+    },
+    {
      "id": "s-goodgames.com.au-sealed-15008471482732",
      "t": "Pokemon TCG - Perfect Order Booster Box",
      "p": 285.0,
@@ -1420,7 +1434,7 @@
      "cc": "AU",
      "seller": "Good Games",
      "url": "https://goodgames.com.au/products/pokemon-tcg-perfect-order-booster-box",
-     "why": "at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 29 Nov 12:18pm",
+     "why": "at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 29 Nov 6:18pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1462,21 +1476,7 @@
      "cc": "AU",
      "seller": "Frenly Bricks",
      "url": "https://frenlybricks.store/products/pokemon-tcg-mega-evolution-pitch-black-booster-box-me05",
-     "why": "at or under RRP: A$295 vs A$306 Booster box (36 packs) RRP (4% under) · shop listing, last checked 29 Nov 12:18pm",
-     "auc": false,
-     "shop": 1,
-     "post?": 0,
-     "ck": ""
-    },
-    {
-     "id": "s-frenlybricks.store-sealed-15457837318445",
-     "t": "Pokemon TCG Mega Evolution Chaos Rising Booster Box Factory Sealed",
-     "p": 295.0,
-     "pl": 295.0,
-     "cc": "AU",
-     "seller": "Frenly Bricks",
-     "url": "https://frenlybricks.store/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
-     "why": "at or under RRP: A$295 vs A$306 Booster box (36 packs) RRP (4% under) · shop listing, last checked 29 Nov 12:18pm",
+     "why": "at or under RRP: A$295 vs A$306 Booster box (36 packs) RRP (4% under) · shop listing, last checked 29 Nov 6:18pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1487,7 +1487,7 @@
   {
    "cat": "Binders & lots",
    "want": false,
-   "total": 262,
+   "total": 257,
    "new": 95,
    "drops": 2,
    "relisted": 0,
@@ -1929,8 +1929,8 @@
   {
    "cat": "Under-labelled",
    "want": false,
-   "total": 232,
-   "new": 5,
+   "total": 241,
+   "new": 10,
    "drops": 6,
    "relisted": 9,
    "under": 0,
@@ -1949,10 +1949,10 @@
   {
    "cat": "Not in a category",
    "want": false,
-   "total": 12643,
-   "new": 2,
-   "drops": 6,
-   "relisted": 71,
+   "total": 16841,
+   "new": 4804,
+   "drops": 7,
+   "relisted": 72,
    "under": 0,
    "hi": [
     {
@@ -1963,7 +1963,7 @@
      "cc": "AU",
      "seller": "The Card Spot",
      "url": "https://thecardspot.com.au/products/232-193-mega-dragonite-ex-psa-10-pokemon-tcg",
-     "why": "no sold value yet — A$122 landed, 33% under the next-cheapest other seller A$182, typical asking A$318 across 4 sellers · shop listing, last checked 29 Nov 12:18pm",
+     "why": "no sold value yet — A$122 landed, 33% under the next-cheapest other seller A$182, typical asking A$318 across 4 sellers · shop listing, last checked 29 Nov 6:18pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2710,27 +2710,6 @@
     "rank": 2,
     "who_txt": "card shop",
     "ok": 0
-   }
-  ],
-  "/game/pokemon-emerald/deoxys-2": [
-   {
-    "id": "287714700350",
-    "t": "Deoxys 2/106 Rare Holo EX Deoxys Pokémon TCG English 2005 NM",
-    "pl": 260,
-    "cc": "AU",
-    "seller": "dardatcg",
-    "url": "https://www.ebay.com.au/itm/287714700350",
-    "shop": 0,
-    "new": 0,
-    "drop": 0,
-    "post?": 1,
-    "stock": 0,
-    "net7": -67,
-    "ev": 147,
-    "who": "shop",
-    "rank": 2,
-    "who_txt": "card shop",
-    "ok": 1
    }
   ],
   "/game/pokemon-roaring-skies/dragonite-52": [
@@ -5438,27 +5417,6 @@
     "ok": 0
    }
   ],
-  "/game/pokemon-evolutions/pikachu-cracked-ice-holo-35": [
-   {
-    "id": "s-trollaustralia.com.au-7717502877952",
-    "t": "Pikachu (35/108) [XY: Evolutions] [Near Mint Non Holo]",
-    "pl": 14,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/pikachu-35-108-xy-evolutions",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -64,
-    "ev": -61,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
-    "ok": 0
-   }
-  ],
   "/game/pokemon-roaring-skies/m-rayquaza-ex-61": [
    {
     "id": "s-mayhemcollectables.com.au-15420621750586",
@@ -5582,6 +5540,27 @@
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
+    "ok": 0
+   }
+  ],
+  "/game/pokemon-fates-collide/lugia-78": [
+   {
+    "id": "s-lunacards.com.au-9029949522218-48046354530602",
+    "t": "Lugia (78/124) [XY: Fates Collide] [Near Mint]",
+    "pl": 22,
+    "cc": "AU",
+    "seller": "Luna Cards",
+    "url": "https://lunacards.com.au/products/lugia-78-124-xy-fates-collide?variant=48046354530602",
+    "shop": 1,
+    "new": 1,
+    "drop": 0,
+    "post?": 0,
+    "stock": 1,
+    "net7": -85,
+    "ev": -70,
+    "who": "shop",
+    "rank": 3,
+    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
     "ok": 0
    }
   ],
@@ -6174,41 +6153,6 @@
    },
    "net8": 73,
    "net9": 261
-  },
-  {
-   "id": "287714700350",
-   "t": "Deoxys 2/106 Rare Holo EX Deoxys Pokémon TCG English 2005 NM",
-   "pl": 260,
-   "cc": "AU",
-   "seller": "dardatcg",
-   "url": "https://www.ebay.com.au/itm/287714700350",
-   "shop": 0,
-   "new": 0,
-   "drop": 0,
-   "post?": 1,
-   "stock": 0,
-   "net7": -67,
-   "ev": 147,
-   "who": "shop",
-   "rank": 2,
-   "who_txt": "card shop",
-   "ok": 1,
-   "pc": "/game/pokemon-emerald/deoxys-2",
-   "name": "Deoxys #2   Pokemon Emerald",
-   "set": "pokemon-emerald",
-   "kind": "HUNT",
-   "max_raw": 564,
-   "room": 304,
-   "gem": 0.118,
-   "v": {
-    "Raw": 211,
-    "PSA 7": 361,
-    "PSA 8": 602,
-    "PSA 9": 1128,
-    "PSA 10": 10460
-   },
-   "net8": 121,
-   "net9": 533
   },
   {
    "id": "s-pokemoncardsperth.com.au-15407728918624",
