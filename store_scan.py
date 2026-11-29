@@ -350,7 +350,8 @@ def main():
                 err = f"{c}: {type(e).__name__} {str(e)[:120]}"
                 continue
             if poke:
-                rows = [r for r in rows if POKE.search(r["title"]) and not JUNK.search(r["title"])]
+                # POKE also matches "PSA"/"holo", which every slab has, so ask for the game by name
+                rows = [r for r in rows if re.search(r"pok[eé]mon|pocket monsters", r["title"], re.I) and not JUNK.search(r["title"])]
             if raw:
                 rows = [r for r in rows if keep_raw(r["title"])]
             if s["country"] == "JP":
