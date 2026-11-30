@@ -1,9 +1,8 @@
-# Card value refresh 2026-11-29
-49 cards refreshed at US$1 = A$1.503; 31 still due.
+# Card value refresh 2026-11-30
+49 cards refreshed at US$1 = A$1.5048; 155 still due.
 
 ## Big jumps not written (check the match)
 - Japanese Hail Blizzard Kyurem-EX 053/052 PSA 9: was A$123, PriceCharting now A$377 — kept the old value; check the match [Kyurem EX #53   Pokemon Japanese Hail Blizzard](https://www.pricecharting.com/game/pokemon-japanese-hail-blizzard/kyurem-ex-53)
-- Japanese Megalo Cannon Virizion 084/076 1st Ed Raw: was A$44, PriceCharting now A$138 — kept the old value; check the match [Virizion [1st Edition] #84   Pokemon Japanese Megalo Cannon](https://www.pricecharting.com/game/pokemon-japanese-megalo-cannon/virizion-1st-edition-84)
 
 ## Not found on PriceCharting
 - Gym Heroes 1st Edition Blaine's Moltres 1/132: no PriceCharting card fit (top result /game/pokemon-gym-heroes/blaine%27s-moltres-1st-edition-1)
