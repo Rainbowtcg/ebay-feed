@@ -27,5 +27,5 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           for f in values.json values_check.md megacash.json megacash.md mc_cache.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet || git commit -m "Price refresh $(date -u +%F)"
-          git pull --rebase || true
+          git stash -q || true; git pull --rebase -X theirs origin main || true
           git push
