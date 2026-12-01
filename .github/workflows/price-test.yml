@@ -1,0 +1,38 @@
+name: Price sources check
+# A short run of the TCGplayer and PriceCharting value steps, for checking changes to them without a full eBay scan.
+on:
+  workflow_dispatch: {}
+  push:
+    paths: [".github/workflows/price-test.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: feed-data
+  cancel-in-progress: false
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: TCGplayer market prices (tcgcsv.com)
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python tcg_prices.py
+      - name: Add values for unvalued cards (PriceCharting, short run)
+        continue-on-error: true
+        timeout-minutes: 12
+        env:
+          GROW_MAX: "80"
+          GROW_SECS: "600"
+        run: python values_grow.py
+      - name: Save
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          for f in tcg.json values.json values_grow.json values_grow.md; do if [ -f "$f" ]; then git add "$f"; fi; done
+          git commit -m "Price sources check $(date -u +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
