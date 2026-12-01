@@ -128,8 +128,9 @@ def value_for(info, c):
     if v is None:
         return None, note
     f = FACTOR.get(gr, OTHER_FACTOR)
-    if gr == "BGS" and g == "10":
-        f = 1.0
+    if g == "10" and gr != "PSA":   # same shares of the PSA 10 price as the eBay feed (enrich.py GEM_EQ_F)
+        f = {"BGS": 1.0 if sp == "black" else 0.9, "CGC": 0.85 if sp == "pristine" else FACTOR["CGC"],
+             "TAG": 0.7}.get(gr, f)
     if f != 1.0 or (gr != "PSA" and g == "10"):
         note = dict(note, estimate=f"{gr} valued at {f:.0%} of the PSA/BGS price (no {gr} {g} column)")
         v = v * f
