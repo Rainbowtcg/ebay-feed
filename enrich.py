@@ -587,6 +587,17 @@ GEM_WOTC = re.compile(r"^(base-set|jungle|fossil|team-rocket$|gym-|neo-|legendar
 GEM_NOT_EN = re.compile(r"japanese|\bjpn?\b|korean|chinese|\bjapan\b|italian|german|french|spanish|portuguese", re.I)
 
 
+REPRINT_SET = re.compile(r"classic collection|celebrations|trick or trade|mcdonald", re.I)
+REPRINT_SET_T = re.compile(r"celebrations?|classic collection|25th|trick or trade|mcdonald", re.I)
+
+
+def set_hit(gset, tl):
+    """Does the listing title name this TCGplayer set? ('SM9: Tag Bolt' -> 'tag bolt'; 'Base Set 2' needs the 2)."""
+    g = re.sub(r"^[a-z0-9-]+:\s*", "", gset.lower())
+    g = re.sub(r"\(.*?\)", "", g).strip()
+    return bool(g) and re.search(r"\b" + re.escape(g) + r"\b", tl.replace("'", "")) is not None
+
+
 class TcgPrices:
     """TCGplayer market prices (tcg.json from tcg_prices.py) for raw Near Mint copies: a second opinion next to
     PriceCharting's NM raw price, and the only raw value for cards PriceCharting has none for."""
@@ -624,10 +635,18 @@ class TcgPrices:
             fits.append((len(words), name, gset, sub, aud, pid))
         if not fits:
             return None
+        if not REPRINT_SET_T.search(title):   # Celebrations Classic Collection reuses 4/102, 15/102...
+            fits = [f for f in fits if not REPRINT_SET.search(f[2])] or []
+        if not fits:
+            return None
         top = max(f[0] for f in fits)
         best = {(f[2], f[3]): f for f in fits if f[0] == top}
         if len({f[2] for f in best.values()}) > 1:
-            return None        # same name and number in two sets: can't tell which
+            # same name and number in two sets: keep the set the title names, else give up
+            named = {k: f for k, f in best.items() if set_hit(f[2], tl)}
+            if len({f[2] for f in named.values()}) != 1:
+                return None
+            best = named
         f = min(best.values(), key=lambda f: f[4])   # Holofoil vs Normal etc.: take the cheaper (conservative)
         return f[4], f"{f[1]} ({f[2]}{', ' + f[3] if f[3] else ''})", f"https://www.tcgplayer.com/product/{f[5]}"
 
