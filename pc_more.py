@@ -40,6 +40,8 @@ JP_SETS = [
     (r"\brocket gang\b|\bteam rocket\b(?!'s)", ["pokemon-japanese-rocket-gang"], ["rocket gang", "team rocket"]),
     (r"leaders'? stadium|gym heroes|\bgym 1\b", ["pokemon-japanese-leaders'-stadium", "pokemon-japanese-leaders%27-stadium"], ["leaders stadium", "leaders' stadium", "gym heroes", "gym 1"]),
     (r"challenge from the darkness|gym challenge|\bgym 2\b", ["pokemon-japanese-challenge-from-the-darkness"], ["challenge from the darkness", "gym challenge", "gym 2"]),
+    # just "Gym": either Gym set (the card name and number tell them apart)
+    (r"\bgym\b", ["pokemon-japanese-leaders'-stadium", "pokemon-japanese-leaders%27-stadium", "pokemon-japanese-challenge-from-the-darkness"], ["gym"]),
     (r"gold,? silver,? (to )?(a )?new world|neo genesis|\bneo 1\b", ["pokemon-japanese-gold-silver-new-world"], ["neo genesis", "neo 1", "new world"]),
     (r"crossing the ruins|neo discovery|\bneo 2\b(?!.*premium)", ["pokemon-japanese-crossing-the-ruins"], ["neo discovery", "neo 2", "crossing the ruins"]),
     (r"awakening legends|neo revelation|\bneo 3\b", ["pokemon-japanese-awakening-legends"], ["neo revelation", "neo 3", "awakening legends"]),
@@ -90,7 +92,7 @@ def set_words(c):
 
 def score(path, c):
     """0 = wrong card; higher = better fit."""
-    p = H.unescape(path).split("?")[0].lower().rstrip("/")
+    p = urllib.parse.unquote(H.unescape(path)).split("?")[0].lower().rstrip("/").replace("'", "")
     parts = p.split("/")
     if len(parts) < 4 or not parts[2].startswith("pokemon"):
         return 0
@@ -123,8 +125,10 @@ def score(path, c):
             bonus += 0.5
     elif c["first"] and not c["jp"]:
         return 0
+    if c.get("promo"):        # promo numbers (81/SM-P, 57/ADV-P) are unique within the promo pages: no set words needed
+        return (3 + bonus) if "promo" in cset and (slug == c["num"] or slug.endswith("-" + c["num"])) else 0
     if c.get("pcsets"):       # a Japanese title naming a known set: only that set's PriceCharting page(s) will do
-        if H.unescape(cset) not in [H.unescape(x) for x in c["pcsets"]]:
+        if cset not in [urllib.parse.unquote(H.unescape(x)).lower().replace("'", "") for x in c["pcsets"]]:
             return 0
         return 3 + bonus
     sw = set_words(c)

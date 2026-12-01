@@ -587,6 +587,68 @@ GEM_WOTC = re.compile(r"^(base-set|jungle|fossil|team-rocket$|gym-|neo-|legendar
 GEM_NOT_EN = re.compile(r"japanese|\bjpn?\b|korean|chinese|\bjapan\b|italian|german|french|spanish|portuguese", re.I)
 
 
+class TcgPrices:
+    """TCGplayer market prices (tcg.json from tcg_prices.py) for raw Near Mint copies: a second opinion next to
+    PriceCharting's NM raw price, and the only raw value for cards PriceCharting has none for."""
+    GENERIC = set("holo rare card pokemon japanese promo full art the of ex gx".split())
+
+    def __init__(self, data):
+        self.date = (data.get("generated") or "")[:10]
+        self.by = {}
+        for num, name, gset, sub, usd, aud, lang, pid in data.get("cards", []):
+            self.by.setdefault((lang, num.upper()), []).append((name, gset, sub, aud, pid))
+
+    def find(self, title):
+        """(A$ market, label, url) for a raw listing's card and printing, or None when unsure."""
+        if not self.by:
+            return None
+        title = fix_spelling(title)
+        if REPRINT.search(title):
+            return None
+        lang, tl = lang_of(title), norm(title)
+        nums = Values.nums(title)
+        nums |= {f"{a.upper()}{int(b)}" for a, b in re.findall(r"\b(SWSH|SM|XY|BW|HGSS|DP|SV)0*(\d{1,3})\b", title, re.I)}
+        nums = {n for n in nums if not n.startswith("No.")}
+        if len(nums) != 1:
+            return None
+        rows = self.by.get((lang, next(iter(nums)).upper()), [])
+        first, rev, sl = bool(FIRST.search(title)), bool(REV.search(title)), "shadowless" in tl
+        fits = []
+        for name, gset, sub, aud, pid in rows:
+            words = [w for w in re.findall(r"[a-z]{3,}", name.lower().replace("'", "")) if w not in self.GENERIC]
+            if not words or not all(w in tl.replace("'", "") for w in words):
+                continue
+            s_ = sub.lower()
+            if ("reverse" in s_) != rev or ("1st" in s_) != first or ("shadowless" in gset.lower()) != sl:
+                continue
+            fits.append((len(words), name, gset, sub, aud, pid))
+        if not fits:
+            return None
+        top = max(f[0] for f in fits)
+        best = {(f[2], f[3]): f for f in fits if f[0] == top}
+        if len({f[2] for f in best.values()}) > 1:
+            return None        # same name and number in two sets: can't tell which
+        f = min(best.values(), key=lambda f: f[4])   # Holofoil vs Normal etc.: take the cheaper (conservative)
+        return f[4], f"{f[1]} ({f[2]}{', ' + f[3] if f[3] else ''})", f"https://www.tcgplayer.com/product/{f[5]}"
+
+
+def with_tcg(val, title, nm, T):
+    """Raw NM value with TCGplayer as the second opinion: the lower of PriceCharting and TCGplayer, or TCGplayer alone."""
+    if not nm or (val and val[1] != "Raw") or grade_of(title) not in ("", "Raw"):
+        return val
+    t = T.find(title)
+    if not t:
+        return val
+    aud, label, url = t
+    if val:
+        c, g, v = val
+        if aud < v:
+            return dict(c, src=f"TCGplayer market {T.date}, under PriceCharting's A${v:,} ({c.get('src', '')})", tcg=url), g, aud
+        return dict(c, src=f"{c.get('src', '')}; TCGplayer market A${aud:,}", tcg=url), g, v
+    return {"id": "tcg:" + url.rsplit("/", 1)[-1], "label": label, "g": {"Raw": aud}, "thin": [],
+            "src": f"TCGplayer market price {T.date} (no PriceCharting value)", "tcg": url}, "Raw", aud
+
+
 class GemMatcher:
     def __init__(self, targets):
         self.idx = {}
@@ -641,6 +703,7 @@ def main():
     L = load("listings.json", {"items": []})
     S = load("stores.json", {"items": []})
     V = Values(load("values.json", {"cards": []}).get("cards", []))
+    T = TcgPrices(load("tcg.json", {}))
     # gem-rate targets from gemrates.py (weekly): PriceCharting card path -> kind (SAFE / HUNT), max raw price, gem rate
     GEM = load("gemrates.json", {}).get("targets") or {}
     GM = GemMatcher(GEM)
@@ -733,7 +796,8 @@ def main():
         now = datetime.now(timezone.utc)
     vals, groups = {}, {}
     for i, x in cur.items():
-        val = None if x.get("lot") else V.find(x.get("title", ""), x.get("nm") == 1)
+        val = None if x.get("lot") else with_tcg(V.find(x.get("title", ""), x.get("nm") == 1), x.get("title", ""),
+                                                    x.get("nm") == 1, T)
         vals[i] = val
         if val and "AUCTION" not in (x.get("options") or []) and x.get("country") not in SKIP_CC and not x.get("flag"):
             groups.setdefault((val[0].get("id") or val[0]["label"], val[1]), []).append(

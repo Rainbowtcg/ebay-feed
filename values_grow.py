@@ -27,7 +27,8 @@ from megacash_prices import card_of  # noqa: E402
 from feedlib import grade_of, lang_of, land_aud, norm, REPRINT, fix_spelling  # noqa: E402
 from enrich import Values, MODERN, NEWER, SV_MEP, SKIP_CC, FIRST, REV, PRE, ODD, NOSYM  # noqa: E402
 
-GROW_MAX = int(os.environ.get("GROW_MAX", "200"))
+GROW_MAX = int(os.environ.get("GROW_MAX", "400"))
+GROW_SECS = int(os.environ.get("GROW_SECS", str(21 * 60)))   # stop before the workflow's 25-minute step limit
 RETRY_DAYS = 14
 MIN_PRICE = 30                       # A$: cheaper cards aren't worth a lookup
 GRADES = [("Raw", "raw"), ("PSA 4", "g4"), ("PSA 5", "g5"), ("PSA 6", "g6"), ("PSA 7", "g7"), ("PSA 8", "g8"), ("PSA 9", "g9"), ("PSA 10", "g10")]
@@ -35,6 +36,10 @@ USEFUL = {"Raw", "PSA 7", "PSA 8", "PSA 9", "PSA 10"}   # listings worth a looku
 # words card_of() sometimes takes for the card's name that are really set codes, rarities or packaging
 NOT_NAME = set("xy sm bw dp neo sealed promo mc rr rrr hr sr ur ar chr csr sar sir pokemon japanese holo rare lv "
                "nm no near mint dpbp vintage unlimited card old back".split())
+
+
+PROMO_NUM = re.compile(r"\b0*(\d{1,3})\s*/\s*((?:SM|XY|BW|DPT?|L|S|SV|M|ADV|PCG|DP)\s*-?\s*P)\b", re.I)
+TAIL_SKIP = set("psa cgc bgs gem mint mt holo rare card cards pokemon japanese promo 1st edition ed unlimited the of".split())
 
 
 def name_of(title):
@@ -51,7 +56,24 @@ def name_of(title):
         setname = js[0][0].replace("pokemon-japanese-", "").replace("-", " ").replace("%27", "'")
         c["query"] = " ".join(name + [str(c.get("num") or "").replace("#", ""), "japanese", setname]).strip()
     if not any(len(w) >= 3 for w in name):
-        return None
+        # "1998 Pokemon Japanese Gym #107 Rocket's Hitmonchan Holo": the name comes after the number
+        m = re.search(r"#?\b\d{1,3}(?:/\S+)?\s+(.*)", re.sub(r"^\s*(19|20)\d\d\b", "", fix_spelling(title)))
+        tail = re.findall(r"[a-z][a-z'.]+", m.group(1).lower()) if m else []
+        name = [w for w in tail if w not in NOT_NAME and w not in drop and w not in TAIL_SKIP][:3]
+        if not any(len(w) >= 3 for w in name):
+            return None
+        if js:
+            setname = js[0][0].replace("pokemon-japanese-", "").replace("-", " ").replace("%27", "'")
+            c["query"] = " ".join(name + [str(c.get("num") or "").replace("#", ""), "japanese", setname]).strip()
+        else:
+            c["query"] = " ".join(name + [str(c.get("num") or "")]).strip()
+    pm = PROMO_NUM.search(title)
+    if pm:   # promo numbers: PriceCharting writes them 81/SM-P (slug "81sm-p"), so search and match that way
+        n, code = str(int(pm.group(1))), pm.group(2).upper().replace(" ", "")
+        code = code if code.endswith("-P") else code[:-1] + "-P"
+        c["num"], c["promo"] = f"{n}{code.lower()}", True
+        c["query"] = " ".join(name + [f"{n}/{code}", "japanese" if c.get("jp") else ""]).strip()
+        c.pop("pcsets", None)
     c["name"] = name
     c["query"] = " ".join(w for w in c["query"].split() if w.lower() not in ("sealed",))
     return c
@@ -153,6 +175,14 @@ def entry_for(cand, url, info, rate, today):
     return row, ""
 
 
+def save(data, tried):
+    # forget tries older than 60 days so the file doesn't grow forever
+    old = (date.today() - timedelta(days=60)).isoformat()
+    tried["tried"] = {k: v for k, v in tried["tried"].items() if v.get("day", "") >= old}
+    json.dump(data, open(P("values.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(tried, open(P("values_grow.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     today = date.today().isoformat()
     L = load("listings.json", {"items": []})
@@ -165,20 +195,39 @@ def main():
     cands = candidates(items, V)
     retry = (date.today() - timedelta(days=RETRY_DAYS)).isoformat()
     todo = [(i, c) for i, c in cands.items() if tried["tried"].get(i, {}).get("day", "") < retry]
-    todo.sort(key=lambda ic: (not ic[1]["want"], ic[1]["lang"] != "JP", -ic[1]["n"], -ic[1]["top"]))
+    # want-list cards, then dearer cards (where a missing value matters most), then Japanese, then the most-listed
+    todo.sort(key=lambda ic: (not ic[1]["want"], ic[1]["top"] < 150, ic[1]["lang"] != "JP", -ic[1]["n"], -ic[1]["top"]))
+    t0 = time.time()
     rate, rate_src = usd_aud()
     added, missed = [], []
+    done = 0
     for ident, cand in todo[:GROW_MAX]:
+        if time.time() - t0 > GROW_SECS:
+            break
+        done += 1
+        if done % 25 == 0:   # save as it goes, so a timeout doesn't lose the run
+            save(data, tried)
         c = name_of(cand["t"])
         c["first"], c["rev"], c["sl"] = cand["first"], cand["rev"], cand["sl"]
         try:
-            url, page = find_card(c)
+            try:
+                url, page = find_card(c)
+            except RuntimeError:
+                # second try with just the name and number (seller wording like "campaign", "sealed" or "festa"
+                # pushes the right card off PriceCharting's first page of results)
+                simple = " ".join(c["name"] + [cand["num"].replace("No.", "#")] + (["japanese"] if c.get("jp") else []))
+                if simple.lower() == c["query"].lower():
+                    raise
+                time.sleep(1.5)
+                url, page = find_card(dict(c, query=simple))
             info = read_page(page)
             path = urllib.parse.urlparse(url).path
-            if path in known_pc:
-                row, why = None, f"PriceCharting page {path} is already in values.json under another name"
-            else:
-                row, why = entry_for(cand, url, info, rate, today)
+            row, why = entry_for(cand, url, info, rate, today)
+            if row and path in known_pc:
+                # the page is already valued under another label that this listing's title doesn't match:
+                # keep a second row for the same page so listings worded this way get the value too
+                row["alias"] = 1
+                row["id"] += ":" + ident[:60]
         except Exception as ex:
             row, why = None, str(ex)[:160]
         tried["tried"][ident] = {"day": today, "ok": bool(row), "why": why}
@@ -191,12 +240,8 @@ def main():
         else:
             missed.append(f"- {cand['t'][:80]}: {why}")
         time.sleep(1.5)
-    # forget tries older than 60 days so the file doesn't grow forever
-    old = (date.today() - timedelta(days=60)).isoformat()
-    tried["tried"] = {k: v for k, v in tried["tried"].items() if v.get("day", "") >= old}
-    json.dump(data, open(P("values.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    json.dump(tried, open(P("values_grow.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    left = max(0, len(todo) - GROW_MAX)
+    save(data, tried)
+    left = max(0, len(todo) - done)
     md = [f"# New card values {today}",
           f"{len(added)} cards added from PriceCharting at US$1 = A${rate} ({rate_src}); {len(missed)} not matched; "
           f"{left} unvalued cards still waiting; {len(data['cards'])} cards valued in all.", ""]
