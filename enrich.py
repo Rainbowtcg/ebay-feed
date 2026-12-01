@@ -428,12 +428,16 @@ class Values:
             g = "Raw"
         if not g or g == "graded?":
             return None
+        eq = gem_eq(title, g)   # CGC Pristine / BGS 10 / Black Label / TAG 10: valued off the PSA 10 price
+        if g in ("CGC 10", "BGS 10", "TAG 10") and not eq:
+            return None
+        label, gl, f = (eq[0], "PSA 10", eq[1]) if eq else (g, g, 1.0)
         tl, lang = norm(title), lang_of(title)
         first, rev, sl = bool(FIRST.search(title)), bool(REV.search(title)), "shadowless" in tl
         best = []
         for n in self.nums(title):
             for c in self.by.get(n, []):
-                if c["lang"] != lang or g not in c["g"]:
+                if c["lang"] != lang or gl not in c["g"]:
                     continue
                 if c["keys"] and not any(k in neo_n(tl) for k in c["keys"]):
                     continue
@@ -453,7 +457,31 @@ class Values:
         if not best:
             return None
         c = max(best, key=lambda b: b[0])[1]
+        if eq:
+            return c, f"{label} (valued at {f:.0%} of PSA 10)", int(round(c["g"][gl] * f))
         return c, g, c["g"][g]
+
+
+# Other graders' top grades count as gem copies for buying slabs (grading plays stay PSA-only). No sold columns for
+# them, so each is valued at a share of the card's PSA 10 price: Black Label 100%, BGS 10 90%, CGC Pristine 85%, TAG 70%.
+# A plain CGC 10 (Gem Mint, not Pristine) isn't counted.
+GEM_EQ_F = {"black": ("BGS Black Label 10", 1.0), "BGS 10": ("BGS 10", 0.9), "CGC 10": ("CGC Pristine 10", 0.85), "TAG 10": ("TAG 10", 0.7)}
+
+
+def gem_eq(title, g):
+    """(label, share of PSA 10) for a BGS 10 / Black Label / CGC Pristine 10 / TAG 10 slab, else None."""
+    if g == "BGS 10":
+        return GEM_EQ_F["black"] if re.search(r"black\s*label", title, re.I) else GEM_EQ_F["BGS 10"]
+    if g == "CGC 10":
+        return GEM_EQ_F["CGC 10"] if re.search(r"pristine", title, re.I) else None
+    if g == "TAG 10":
+        return GEM_EQ_F["TAG 10"]
+    return None
+
+
+def base_g(g):
+    """The value column a grade label was read from ('PSA 10' for the other graders' gem grades)."""
+    return "PSA 10" if g and "of PSA 10)" in g else g
 
 
 # corrections.txt: your own condition calls on listings the title gets wrong. One per line:
@@ -719,7 +747,7 @@ def main():
         med = sorted(r[0] for r in rs)[len(rs) // 2]
         if len(under) >= SUSPECT_MIN and med <= SUSPECT_MED:
             c = vals[rs[0][2]][0]
-            suspect[(vid, g)] = {"label": c["label"], "grade": g, "value": c["g"][g], "copies": len(rs), "under": len(under),
+            suspect[(vid, g)] = {"label": c["label"], "grade": g, "value": vals[rs[0][2]][2], "copies": len(rs), "under": len(under),
                                  "sellers": len({r[1] for r in rs}), "median_ratio": round(med, 2), "src": c.get("src", ""),
                                  "pc": c.get("pc", ""), "id": vid}
 
@@ -907,7 +935,7 @@ def main():
         tags = "".join(c for c, on in (("n", new), ("d", drop), ("r", bool(r.get("re"))), ("l", lowest), ("s", bool(slab)), ("g", gp), ("m", bool(x.get("var")))) if on)
         X[i] = [[cats.index(c) for c in cs], r["f"], r.get("pp") if drop else None, round(low[k], 2) if k in low else None,
                 live_n.get(k, 0) if k else 0, val[2] if val else None, (val[0]["label"] + " · " + val[1]) if val else "", tags,
-                (1 if val[1] in (val[0].get("thin") or []) else 0) if val else 0,   # value rests on few sales
+                (1 if base_g(val[1]) in (val[0].get("thin") or []) else 0) if val else 0,   # value rests on few sales
                 search_words(val[0]) if val else "", (val[0].get("checked") or "") if val else ""]
 
         # binders & lots: no values, so the summary shows what's fresh or about to end, cheapest per card first
@@ -993,7 +1021,7 @@ def main():
         vs_next = round(pl / ask["next"], 3) if ask else None
         ask_ok = bool(ask and pl >= ASK_FLOOR * ask["med"])          # not so cheap it's probably a different card
         ask_txt = (f"next-cheapest other seller A${ask['next']:,.0f}, typical asking A${ask['med']:,.0f} across {ask['n']} sellers" if ask else "")
-        thin_val = bool(val and val[1] in (val[0].get("thin") or []))
+        thin_val = bool(val and base_g(val[1]) in (val[0].get("thin") or []))
         src = val[0]["src"].split("(")[0].strip() if val else ""
         relist_cheaper = bool(r.get("re") and not auc and r.get("p0") and p < r["p0"] * 0.95)
         if sealed:
