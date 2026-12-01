@@ -20,7 +20,7 @@ jobs:
           python-version: "3.12"
       - name: TCGplayer market prices (tcgcsv.com)
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 16
         run: python tcg_prices.py
       - name: Add values for unvalued cards (PriceCharting, short run)
         continue-on-error: true
@@ -33,6 +33,6 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          for f in tcg.json values.json values_grow.json values_grow.md; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in tcg.json tcg_names.json values.json values_grow.json values_grow.md; do if [ -f "$f" ]; then git add "$f"; fi; done
           git commit -m "Price sources check $(date -u +%F)" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

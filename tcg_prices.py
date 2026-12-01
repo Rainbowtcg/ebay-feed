@@ -21,12 +21,14 @@ from pc_prices import usd_aud  # noqa: E402
 BASE = "https://tcgcsv.com/tcgplayer"
 CATS = {3: "EN", 85: "JP"}       # Pokemon, Pokemon Japan
 MIN_USD = 3.0
-PAUSE = 0.15
+PAUSE = 0.3
 UA = {"User-Agent": "Mozilla/5.0 (personal collection price guide; github.com/Rainbowtcg/ebay-feed)"}
-MAX_SECS = int(os.environ.get("TCG_SECS", str(12 * 60)))
+MAX_SECS = int(os.environ.get("TCG_SECS", str(13 * 60)))
+NAMES = os.path.join(HERE, "tcg_names.json")   # productId -> [number, name], refreshed weekly (products rarely change)
+NAMES_DAYS = 7
 
 
-def get_json(url, tries=3):
+def get_json(url, tries=4):
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
@@ -34,7 +36,7 @@ def get_json(url, tries=3):
         except Exception:
             if i == tries - 1:
                 raise
-            time.sleep(3 * (i + 1))
+            time.sleep(5 * (i + 1))   # tcgcsv answers 401 when asked too fast: back off and retry
 
 
 def norm_num(n):
@@ -56,6 +58,11 @@ def norm_num(n):
 def main():
     t0 = time.time()
     rate, rate_src = usd_aud()
+    try:
+        cache = json.load(open(NAMES, encoding="utf-8"))
+    except Exception:
+        cache = {"groups": {}}
+    today = datetime.now(timezone.utc).date()
     out, n_groups, errors = [], 0, []
     for cat, lang in CATS.items():
         try:
@@ -68,21 +75,28 @@ def main():
                 errors.append("stopped at the time limit; the rest of the sets are kept from the last run")
                 break
             gid, gname = g.get("groupId"), g.get("name") or ""
+            key = f"{cat}:{gid}"
+            cg = cache["groups"].get(key)
             try:
-                prods = get_json(f"{BASE}/{cat}/{gid}/products").get("results", [])
-                time.sleep(PAUSE)
+                if not cg or cg.get("day", "") < str(today.fromordinal(today.toordinal() - NAMES_DAYS)):
+                    prods = get_json(f"{BASE}/{cat}/{gid}/products").get("results", [])
+                    time.sleep(PAUSE)
+                    names = {}
+                    for p in prods:
+                        ext = {e.get("name"): e.get("value") for e in (p.get("extendedData") or [])}
+                        num = norm_num(ext.get("Number"))
+                        if num:
+                            names[str(p["productId"])] = [num, p.get("cleanName") or p.get("name") or ""]
+                    cg = cache["groups"][key] = {"day": str(today), "names": names}
+                if not cg["names"]:
+                    continue          # sealed-only sets: no singles to price
                 prices = get_json(f"{BASE}/{cat}/{gid}/prices").get("results", [])
                 time.sleep(PAUSE)
             except Exception as ex:
                 errors.append(f"{gname}: {str(ex)[:80]}")
                 continue
             n_groups += 1
-            info = {}
-            for p in prods:
-                ext = {e.get("name"): e.get("value") for e in (p.get("extendedData") or [])}
-                num = norm_num(ext.get("Number"))
-                if num:
-                    info[p["productId"]] = (num, p.get("cleanName") or p.get("name") or "")
+            info = {int(k): tuple(v) for k, v in cg["names"].items()}
             for pr in prices:
                 pid, m = pr.get("productId"), pr.get("marketPrice")
                 if pid in info and m and m >= MIN_USD:
@@ -98,6 +112,7 @@ def main():
             out += old
         except Exception:
             pass
+    json.dump(cache, open(NAMES, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     if not out:
         print("tcg prices: nothing fetched; tcg.json left as it was", errors[:3])
         return

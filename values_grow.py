@@ -207,6 +207,8 @@ def main():
         done += 1
         if done % 25 == 0:   # save as it goes, so a timeout doesn't lose the run
             save(data, tried)
+        if V.find(cand["t"], cand["nm"]):
+            continue      # valued by a row added earlier in this run (same card, other wording)
         c = name_of(cand["t"])
         c["first"], c["rev"], c["sl"] = cand["first"], cand["rev"], cand["sl"]
         try:
