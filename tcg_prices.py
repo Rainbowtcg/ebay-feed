@@ -21,7 +21,7 @@ from pc_prices import usd_aud  # noqa: E402
 BASE = "https://tcgcsv.com/tcgplayer"
 CATS = {3: "EN", 85: "JP"}       # Pokemon, Pokemon Japan
 MIN_USD = 3.0
-PAUSE = 0.3
+PAUSE = 0.6
 UA = {"User-Agent": "Mozilla/5.0 (personal collection price guide; github.com/Rainbowtcg/ebay-feed)"}
 MAX_SECS = int(os.environ.get("TCG_SECS", str(13 * 60)))
 NAMES = os.path.join(HERE, "tcg_names.json")   # productId -> [number, name], refreshed weekly (products rarely change)
@@ -36,7 +36,7 @@ def get_json(url, tries=4):
         except Exception:
             if i == tries - 1:
                 raise
-            time.sleep(5 * (i + 1))   # tcgcsv answers 401 when asked too fast: back off and retry
+            time.sleep(12 * (i + 1))   # tcgcsv answers 401 when asked too fast: back off and retry
 
 
 def norm_num(n):

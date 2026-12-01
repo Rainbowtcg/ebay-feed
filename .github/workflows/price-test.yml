@@ -1,5 +1,5 @@
 name: Price sources check
-# A short run of the TCGplayer and PriceCharting value steps, for checking changes to them without a full eBay scan.
+# A short run (re-run 1 Dec) of the TCGplayer and PriceCharting value steps, for checking changes to them without a full eBay scan.
 on:
   workflow_dispatch: {}
   push:
