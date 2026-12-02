@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T16:23+00:00",
+ "generated": "2026-12-02T19:17+00:00",
  "usd_aud": 1.5087,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 153,
+ "lookups_this_run": 0,
  "cards": [
   {
    "title": "Pokemon - Lanturn 031/P PSA 10",
@@ -1296,7 +1296,7 @@
     "aud": 398.77,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/336831592577",
-    "copies": 14
+    "copies": 13
    },
    "auction": false,
    "offers": false,
@@ -9395,7 +9395,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 464.73,
+    "aud": 466.89,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342694933",
     "copies": 2
@@ -11217,7 +11217,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%28123%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1941.53,
+    "aud": 1945.46,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
     "copies": 3
@@ -11337,7 +11337,7 @@
     "aud": 361.02,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/227137658682",
-    "copies": 7
+    "copies": 5
    },
    "auction": false,
    "offers": false,
@@ -16071,7 +16071,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=hoopa+%28155%2Fxy-p%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 9.44,
+    "aud": 9.81,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/800960700137",
     "copies": 20
@@ -20952,29 +20952,6 @@
    "psa9_net": null
   },
   {
-   "title": "Pokemon- Temporal Forces ETB Scarlet & Violet",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-scarlet-violet-temporal-forces-elite-trainer-box",
-   "listed": "",
-   "price": 249.0,
-   "post": 0.0,
-   "cost": 249.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Temporal+Forces+ETB+Scarlet+%26+Violet+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Temporal+Forces+ETB+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Temporal+Forces+ETB+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Temporal+Forces+ETB+Scarlet+%26+Violet+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-temporal-forces/gastly-177)"
-  },
-  {
    "title": "Pokemon- Paradox Rift ETB Scarlet & Violet",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-2023-paradox-rift-elite-trainer-box-1",
@@ -21090,6 +21067,29 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-surging-sparks/latios-203)"
   },
   {
+   "title": "Pokemon- Ascended Heroes ETB Mega Evolutions",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/ascended-heroes-elite-trainer-box",
+   "listed": "",
+   "price": 269.0,
+   "post": 0.0,
+   "cost": 269.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-ascended-heroes/mega-gengar-ex-284)"
+  },
+  {
    "title": "Pokemon- Brilliant Stars ETB Sword & Shield",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-brilliant-stars-etb-sword-shield-copy",
@@ -21113,44 +21113,27 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-brilliant-stars/flareon-tg01)"
   },
   {
-   "title": "Pokemon - Prismatic Evolutions Pokemon Center ETB",
+   "title": "Pokemon- Temporal Forces ETB Scarlet & Violet",
    "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-prismatic-evolutions-pokemon-center-etb",
+   "url": "https://megacash.com.au/products/pokemon-scarlet-violet-temporal-forces-elite-trainer-box",
    "listed": "",
-   "price": 649.0,
+   "price": 249.0,
    "post": 0.0,
-   "cost": 649.0,
+   "cost": 249.0,
    "grader": null,
    "grade": null,
    "jp": false,
    "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Prismatic+Evolutions+Center+ETB+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Prismatic+Evolutions+Center+ETB+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Prismatic+Evolutions+Center+ETB+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Prismatic+Evolutions+Center+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Temporal+Forces+ETB+Scarlet+%26+Violet+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Temporal+Forces+ETB+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Temporal+Forces+ETB+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Temporal+Forces+ETB+Scarlet+%26+Violet+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box-pokemon-center",
-   "matched": "Elite Trainer Box [Pokemon Center]   Pokemon Prismatic Evolutions",
-   "aud": {
-    "raw": 539
-   },
-   "basis": {
-    "n90": 60,
-    "last": "2026-11-30",
-    "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 357.13,
-    "grade": "raw (NM)"
-   },
-   "value": 581,
-   "landed": 666,
-   "gap": 0.12,
-   "thin": false,
-   "signal": "OVER-US",
-   "psa8_net": null,
-   "psa9_net": null
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-temporal-forces/gastly-177)"
   },
   {
    "title": "Pokemon - Obsidian Flames ETB",
