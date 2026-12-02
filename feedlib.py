@@ -176,7 +176,7 @@ VARIANTS = [
     ("goldstar", re.compile(r"gold ?star|☆", re.I)),
     ("nonholo", re.compile(r"non[- ]?holo", re.I)),
 ]
-REPRINT = re.compile(r"celebrations|classic collection|25th|30th|20th anniv|anniversary|\bcp6\b|reprint|復刻", re.I)
+REPRINT = re.compile(r"jumbo|oversi[sz]ed|celebrations|classic collection|25th|30th|20th anniv|anniversary|\bcp6\b|reprint|復刻", re.I)
 STOP = set(("pokemon pokémon card cards tcg japanese japan english psa cgc bgs gem mint mt nm near holo rare promo the 1st edition ed graded jp jpn "
             "of in game base set jungle fossil team rocket gym heroes challenge neo genesis discovery revelation destiny expedition aquapolis skyridge "
             "legendary collection unlimited shadowless generations radiant evolutions celebrations dragon frontiers crystal guardians holon "

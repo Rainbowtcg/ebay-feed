@@ -12,7 +12,7 @@ PAUSE = 1.5             # seconds between requests, to be polite
 CUR = {"AU": "AUD", "NZ": "NZD", "JP": "JPY", "UK": "GBP"}
 POST = {"AU": "12", "NZ": "25", "JP": "30", "UK": "50"}   # A$ postage estimates to Australia
 POKE = re.compile(r"pok[eé]mon|pocket monsters|\bpsa\b|\bcgc\b|\bbgs\b|holo|1st edition|wotc", re.I)
-JUNK = re.compile(r"\b(sleeves?|binder|deck box|playmat|toploader|case|figure|plush|booster pack|booster box|bundle|tin|elite trainer|etb|lot of|mystery|repack|proxy|custom|magic|mtg|yu-?gi-?oh|one piece|lorcana|dragon ball|flesh and blood|digimon|sports?|nba|nfl|afl)\b", re.I)
+JUNK = re.compile(r"\b(sleeves?|binder|deck box|playmat|toploader|case|figure|plush|booster pack|booster box|bundle|tin|elite trainer|etb|lot of|mystery|repack|proxy|custom|jumbo|oversi[sz]ed|magic|mtg|yu-?gi-?oh|one piece|lorcana|dragon ball|flesh and blood|digimon|sports?|nba|nfl|afl)\b", re.I)
 
 
 def get(url, tries=3):
