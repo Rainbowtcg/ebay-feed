@@ -167,7 +167,7 @@ POKEDEX_SETS = {"BS", "JU", "FO", "TR", "G1", "G2", "N1", "N2", "N3", "N4", "SI"
 CN_RAW_MIN = 0.6                 # raw cards from China under 60% of value: usually fakes, not highlighted
 CHEAPER_ELSEWHERE = 1.2          # an under-value copy isn't a highlight when another seller has it 20%+ cheaper
 UNDER_HI = round(0.85 * AU_RESALE, 3)   # a deal = 15%+ under the Australian resale value (90% of US-converted), not the US value
-RAW_HI_MIN = 30                  # raw singles under A$30 landed aren't highlighted as under-value deals (still listed on the page)
+RAW_HI_MIN = 50                  # raw singles under A$50 landed aren't highlighted as under-value deals (still listed on the page)
 SUSPECT_MIN = 3                  # a value is "suspect" when 3+ live copies sit 15%+ under it ...
 SUSPECT_MED = 0.75               # ... and the typical (median) live copy is under 75% of it
 MODERN = re.compile(r'\b(2019|202\d)\b|\b151\b|\bsar\b|\bsir\b|\bsv\d|scarlet|violet|vmax|vstar|master ball'
