@@ -166,6 +166,7 @@ def neo_n(t):
 POKEDEX_SETS = {"BS", "JU", "FO", "TR", "G1", "G2", "N1", "N2", "N3", "N4", "SI", "VS", "WEB"}  # numbered No.xxx in Japan
 CN_RAW_MIN = 0.6                 # raw cards from China under 60% of value: usually fakes, not highlighted
 CHEAPER_ELSEWHERE = 1.2          # an under-value copy isn't a highlight when another seller has it 20%+ cheaper
+UNDER_HI = round(0.85 * AU_RESALE, 3)   # a deal = 15%+ under the Australian resale value (90% of US-converted), not the US value
 RAW_HI_MIN = 30                  # raw singles under A$30 landed aren't highlighted as under-value deals (still listed on the page)
 SUSPECT_MIN = 3                  # a value is "suspect" when 3+ live copies sit 15%+ under it ...
 SUSPECT_MED = 0.75               # ... and the typical (median) live copy is under 75% of it
@@ -1173,15 +1174,15 @@ def main():
             pass  # far too cheap for the card: nearly always a reprint, fake, wrong version or played copy; not a highlight
         elif ratio is not None and ratio < CN_RAW_MIN and x.get("country") == "CN" and val[1] == "Raw":
             pass  # raw cards from China far under value: usually fakes
-        elif ratio is not None and ratio <= 0.85 and sus:
+        elif ratio is not None and ratio <= UNDER_HI and sus:
             pass  # most live copies sit under this value too, so the value (or the card match) is what's wrong: listed under
                   # "Values to recheck", never as a deal
-        elif ratio is not None and ratio <= 0.85 and val[1] == "Raw" and pl < RAW_HI_MIN:
+        elif ratio is not None and ratio <= UNDER_HI and val[1] == "Raw" and pl < RAW_HI_MIN:
             pass  # cheap raw single: under value, but not worth a highlight
-        elif ratio is not None and ratio <= 0.85 and ask and pl > ask["next"] * CHEAPER_ELSEWHERE:
+        elif ratio is not None and ratio <= UNDER_HI and ask and pl > ask["next"] * CHEAPER_ELSEWHERE:
             pass  # under value, but another seller has the same card well cheaper: that one is the deal, not this
-        elif ratio is not None and ratio <= 0.85 and not auc:
-            reason, pri, score = (f"A${pl:,.0f} landed{gst}, {round((1 - ratio) * 100)}% under A${val[2]:,} value ({val[1]}, {src}"
+        elif ratio is not None and ratio <= UNDER_HI and not auc:
+            reason, pri, score = (f"A${pl:,.0f} landed{gst}, {round((1 - ratio) * 100)}% under A${val[2]:,} value, A${val[2] * AU_RESALE:,.0f} at Australian resale ({val[1]}, {src}"
                                   + (", few sales" if thin_val else "") + ")"
                                   + (f"; {ask_txt}" if ask else "")), 0, ratio
         elif auc:
@@ -1227,7 +1228,7 @@ def main():
             d["new"] += bool(new)
             d["drops"] += bool(drop)
             d["relisted"] += bool(r.get("re"))
-            d["under"] += bool(ratio is not None and ((0.6 <= ratio <= 1.0) if sealed else 0.4 <= ratio <= 0.85) and not auc and not sus)
+            d["under"] += bool(ratio is not None and ((0.6 <= ratio <= 1.0) if sealed else 0.4 <= ratio <= UNDER_HI) and not auc and not sus)
             if reason:
                 d["hi"].append((pri, score, pl, hi_entry(i, x, t, p, pl, reason + (f" · shop listing, last checked {shop_seen}" if x["shop"] and shop_seen else ""), auc)))
     # SIR/SAR & IR/AR bulk: judge each bundle's price per card against the other live bundles of the same rarity and
