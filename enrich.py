@@ -167,6 +167,7 @@ POKEDEX_SETS = {"BS", "JU", "FO", "TR", "G1", "G2", "N1", "N2", "N3", "N4", "SI"
 CN_RAW_MIN = 0.6                 # raw cards from China under 60% of value: usually fakes, not highlighted
 CHEAPER_ELSEWHERE = 1.2          # an under-value copy isn't a highlight when another seller has it 20%+ cheaper
 UNDER_HI = round(0.85 * AU_RESALE, 3)   # a deal = 15%+ under the Australian resale value (90% of US-converted), not the US value
+RAW_HI_GAP = 20                  # ... unless it's at least A$20 under its Australian resale value
 RAW_HI_MIN = 50                  # raw singles under A$50 landed aren't highlighted as under-value deals (still listed on the page)
 SUSPECT_MIN = 3                  # a value is "suspect" when 3+ live copies sit 15%+ under it ...
 SUSPECT_MED = 0.75               # ... and the typical (median) live copy is under 75% of it
@@ -1177,8 +1178,8 @@ def main():
         elif ratio is not None and ratio <= UNDER_HI and sus:
             pass  # most live copies sit under this value too, so the value (or the card match) is what's wrong: listed under
                   # "Values to recheck", never as a deal
-        elif ratio is not None and ratio <= UNDER_HI and val[1] == "Raw" and pl < RAW_HI_MIN:
-            pass  # cheap raw single: under value, but not worth a highlight
+        elif ratio is not None and ratio <= UNDER_HI and val[1] == "Raw" and pl < RAW_HI_MIN and val[2] * AU_RESALE - pl < RAW_HI_GAP:
+            pass  # cheap raw single with only a few dollars in it: under value, but not worth a highlight
         elif ratio is not None and ratio <= UNDER_HI and ask and pl > ask["next"] * CHEAPER_ELSEWHERE:
             pass  # under value, but another seller has the same card well cheaper: that one is the deal, not this
         elif ratio is not None and ratio <= UNDER_HI and not auc:
