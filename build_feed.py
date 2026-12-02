@@ -67,13 +67,46 @@ except Exception as e: print('shop photo labels not used:',e)
 try:
   out['sealed']=json.load(open('sealed.json',encoding='utf8')).get('items',[])
 except Exception as e: print('sealed.json not used:',e)
-s='window.FEED='+json.dumps(out,ensure_ascii=True,separators=(',',':'))+';'
+# Smaller, faster feed.js: sellers, shop link prefixes, flag texts and value labels are sent once each (rows point at
+# them by number), the data is read with JSON.parse (much faster than a JS object literal this size on phones), and a few
+# lines at the top of feed.js rebuild the usual rows, so the page sees exactly the same window.FEED as before.
+def js_json(o):
+  t=json.dumps(o,ensure_ascii=True,separators=(',',':'))
+  return "JSON.parse('"+t.replace('\\','\\\\').replace("'","\\'")+"')"
+def packed(o):
+  o=dict(o); S,Si,U,Ui,FL,FLi,L,Li={},{},{},{},{},{},{},{}
+  def ix(d,v):
+    if v not in d: d[v]=len(d)
+    return d[v]
+  rows=[]
+  for r in o['items']:
+    r=list(r); r[5]=ix(S,r[5])
+    if len(r)>10 and r[10]:
+      m=re.match(r'(https?://[^/]+/(?:products/|product/|item/|itm/)?)(.*)$',r[10])
+      if m: r[10]=[ix(U,m.group(1)),m.group(2)]
+    rows.append(r)
+  o['items']=rows
+  o['flags']={k:ix(FL,v) for k,v in o.get('flags',{}).items()}
+  if 'x' in o:
+    xs=[]
+    for x in o['x']:
+      if x and len(x)>6 and isinstance(x[6],str): x=list(x); x[6]=ix(L,x[6])
+      xs.append(x)
+    o['x']=xs
+  o['S'],o['U'],o['FL'],o['L']=list(S),list(U),list(FL),list(L)
+  return o
+DECODE=("(function(F){var S=F.S,U=F.U,L=F.L,FL=F.FL,i,r,x,k;"
+        "for(i=0;i<F.items.length;i++){r=F.items[i];r[5]=S[r[5]];if(r.length>10&&Array.isArray(r[10]))r[10]=U[r[10][0]]+r[10][1];}"
+        "if(F.x)for(i=0;i<F.x.length;i++){x=F.x[i];if(x&&x.length>6&&typeof x[6]==='number')x[6]=L[x[6]];}"
+        "for(k in F.flags)F.flags[k]=FL[F.flags[k]];"
+        "delete F.S;delete F.U;delete F.L;delete F.FL;return F;})")
+s='window.FEED='+DECODE+'('+js_json(packed(out))+');'
 open(sys.argv[2],'w').write(s)
 # feed-lite.js: what the Deals tab needs when the page opens (price, post, bids, end time per eBay listing, plus the
 # daily shop scan bits), so the full feed.js only loads when the Feed or Wants tab is opened.
 lite={'generated':out.get('generated'),'shopPhotos':out.get('shopPhotos',{}),'sealed':out.get('sealed',[]),
       'items':[[r[0],r[2],r[3],r[6],r[8],r[9]] for r in rows if len(r)<=10]}
-ls='window.FEEDLITE='+json.dumps(lite,ensure_ascii=True,separators=(',',':'))+';'
+ls='window.FEEDLITE='+js_json(lite)+';'
 lp=os.path.join(os.path.dirname(os.path.abspath(sys.argv[2])),'feed-lite.js')
 open(lp,'w').write(ls)
 print('feed-lite.js',len(lite['items']),'rows',round(len(ls)/1e6,2),'MB')

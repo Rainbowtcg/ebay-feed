@@ -327,6 +327,9 @@ def main():
                      "grade_cost": GRADE_COST, "fee_tiers": FEE_TIERS, "half_grade_worse": HALF_GRADE_WORSE,
                      "max_buy": MAX_BUY, "usd_aud": rate}
     json.dump(data, open(P("gemrates.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # gems.json: just what gems.html shows (targets and rules), about a seventh of gemrates.json, so the page opens faster
+    json.dump({k: data.get(k) for k in ("updated", "rules", "targets")}, open(P("gems.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, separators=(",", ":"))
 
     # 5. the readable list
     left_pop = max(0, len(todo) - POP_MAX)

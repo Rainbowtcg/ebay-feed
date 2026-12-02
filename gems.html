@@ -279,7 +279,9 @@ $("buy").addEventListener("click", () => { st.live = !st.live; if (st.live && st
 // live copies come from the daily feed summary (enrich.py → digest.json "gem_live"); the page still works without it
 const liveP = fetch("digest.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
   .then(dg => { LIVE = dg.gem_live || {}; LIVE_DAY = dg.generated ? new Date(dg.generated).toLocaleString("en-AU", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : ""; });
-Promise.all([fetch("gemrates.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }), liveP])
+// gems.json is the page's slice of gemrates.json (targets and rules only); the full file is the fallback
+const getJ = f => fetch(f, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+Promise.all([getJ("gems.json").catch(() => getJ("gemrates.json")), liveP])
   .then(([d]) => { if (!Object.keys(LIVE).length) st.live = false; build(d); })
   .catch(e => { $("meta").innerHTML = `<span class="err">Couldn't load gemrates.json (${esc(e.message)}). Is this page in the same folder as gemrates.json?</span>`; });
 </script>
