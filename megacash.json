@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T13:18+00:00",
+ "generated": "2026-12-02T16:23+00:00",
  "usd_aud": 1.5087,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 0,
+ "lookups_this_run": 153,
  "cards": [
   {
    "title": "Pokemon - Lanturn 031/P PSA 10",
@@ -406,12 +406,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/venusaur-15",
    "matched": "Venusaur #15   Pokemon Base Set",
    "aud": {
-    "raw": 117,
-    "g7": 309,
-    "g8": 392,
-    "g9": 830,
-    "g95": 913,
-    "g10": 5808
+    "raw": 110,
+    "g7": 264,
+    "g8": 385,
+    "g9": 713,
+    "g95": 785,
+    "g10": 5619
    },
    "basis": {
     "grade": "PSA 6",
@@ -901,22 +901,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-reviving-legends/kingdra-1st-edition-15",
    "matched": "Kingdra [1st Edition] #15   Pokemon Japanese Reviving Legends",
    "aud": {
-    "raw": 97,
-    "g8": 93,
+    "raw": 103,
+    "g8": 92,
     "g9": 437,
     "g95": 480,
     "g10": 1635
    },
    "basis": {
-    "n90": 5,
+    "n90": 6,
     "last": "2026-11-25",
     "basis": "90-day NM median",
-    "pc_avg": 63.97,
+    "pc_avg": 68.5,
     "grade": "raw (NM)"
    },
-   "value": 104,
-   "landed": 142,
-   "gap": -0.33,
+   "value": 116,
+   "landed": 155,
+   "gap": -0.4,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -82,
@@ -986,10 +986,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+dragonite+ex+%28271%2F217%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 318.7,
+    "aud": 170.3,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/800888343790",
-    "copies": 1
+    "url": "https://www.ebay.com.au/itm/198839078583",
+    "copies": 2
    },
    "auction": false,
    "offers": false,
@@ -1407,12 +1407,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+sm86+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+sm86+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 392.9,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/377595966109",
-    "copies": 1
-   },
+   "live": null,
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-promo/pikachu-general-mills-2017-sm86",
@@ -3102,10 +3097,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=meganium+%2853%2F165%2C053%2F165%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 144.98,
+    "aud": 188.88,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/377605516799",
-    "copies": 2
+    "url": "https://www.ebay.com.au/itm/198433736979",
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -3377,7 +3372,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=scyther+%28106%2F147%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 432.48,
+    "aud": 431.76,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377576483047",
     "copies": 1
@@ -6897,7 +6892,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=delibird+%2849%2F144%2C049%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 241.19,
+    "aud": 240.79,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377471602085",
     "copies": 2
@@ -9400,7 +9395,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 468.53,
+    "aud": 464.73,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342694933",
     "copies": 2
@@ -11222,7 +11217,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%28123%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1954.26,
+    "aud": 1941.53,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
     "copies": 3
@@ -11339,10 +11334,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+dragonite+ex+%28246%2F193%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 377.92,
+    "aud": 361.02,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/227137658682",
-    "copies": 6
+    "copies": 7
    },
    "auction": false,
    "offers": false,
@@ -11648,7 +11643,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mew+lv+dpbp+dpbp182+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 805.51,
+    "aud": 802.7,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/407397053009",
     "copies": 3
@@ -12825,7 +12820,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=ditto+charmander+%28012%2F086%2C12%2F086%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 2228.94,
+    "aud": 2225.24,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820222452248",
     "copies": 1
@@ -13218,25 +13213,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/shining-celebi-106",
    "matched": "Shining Celebi #106   Pokemon Neo Destiny",
    "aud": {
-    "raw": 586,
-    "g7": 1041,
+    "raw": 579,
+    "g7": 1015,
     "g8": 1282,
-    "g9": 2050,
+    "g9": 2037,
     "g95": 2716,
     "g10": 10665
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-25",
+    "n90": 3,
+    "last": "2026-12-01",
     "basis": "90-day NM median",
-    "pc_avg": 388.32,
+    "pc_avg": 383.58,
     "grade": "raw (NM)"
    },
-   "value": 871,
-   "landed": 985,
-   "gap": -0.07,
+   "value": 1018,
+   "landed": 1148,
+   "gap": -0.2,
    "thin": false,
-   "signal": "FAIR",
+   "signal": "UNDER",
    "psa8_net": 103,
    "psa9_net": 986
   },
@@ -13263,18 +13258,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/espeon-reverse-holo-11",
    "matched": "Espeon [Reverse Holo] #11   Pokemon Aquapolis",
    "aud": {
-    "raw": 298,
+    "raw": 259,
     "g7": 588,
     "g8": 735,
-    "g9": 1924,
-    "g95": 3671,
+    "g9": 1119,
+    "g95": 3634,
     "g10": 5431
    },
    "basis": {
-    "n90": 9,
-    "last": "2026-11-22",
+    "n90": 10,
+    "last": "2026-11-26",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 197.47,
+    "pc_avg": 171.95,
     "grade": "raw (NM)"
    },
    "value": 385,
@@ -13283,7 +13278,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -221,
-   "psa9_net": 665
+   "psa9_net": 19
   },
   {
    "title": "Pokemon - Espeon 11/147 Rev Holo Aquapolis",
@@ -13308,18 +13303,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/espeon-reverse-holo-11",
    "matched": "Espeon [Reverse Holo] #11   Pokemon Aquapolis",
    "aud": {
-    "raw": 298,
+    "raw": 259,
     "g7": 588,
     "g8": 735,
-    "g9": 1924,
-    "g95": 3671,
+    "g9": 1119,
+    "g95": 3634,
     "g10": 5431
    },
    "basis": {
-    "n90": 9,
-    "last": "2026-11-22",
+    "n90": 10,
+    "last": "2026-11-26",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 197.47,
+    "pc_avg": 171.95,
     "grade": "raw (NM)"
    },
    "value": 385,
@@ -13328,7 +13323,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -181,
-   "psa9_net": 705
+   "psa9_net": 59
   },
   {
    "title": "Pokemon - Golem Rev Holo 148/144 Skyridge",
@@ -13353,26 +13348,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/golem-reverse-holo-148",
    "matched": "Golem [Reverse Holo] #148   Pokemon Skyridge",
    "aud": {
-    "raw": 489,
-    "g7": 703,
-    "g8": 1098,
-    "g9": 2029,
-    "g95": 2233,
+    "raw": 449,
+    "g7": 610,
+    "g8": 1203,
+    "g9": 2210,
+    "g95": 2432,
     "g10": 6035
    },
    "basis": {
-    "n90": 3,
-    "last": "2026-11-13",
+    "n90": 4,
+    "last": "2026-12-01",
     "basis": "90-day NM median",
-    "pc_avg": 324.07,
+    "pc_avg": 297.92,
     "grade": "raw (NM)"
    },
-   "value": 883,
-   "landed": 998,
-   "gap": -0.19,
+   "value": 818,
+   "landed": 928,
+   "gap": -0.13,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 50,
+   "psa8_net": 41,
    "psa9_net": 930
   },
   {
@@ -13443,18 +13438,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/crobat-reverse-holo-147",
    "matched": "Crobat [Reverse Holo] #147   Pokemon Skyridge",
    "aud": {
-    "raw": 512,
-    "g7": 687,
+    "raw": 513,
+    "g7": 689,
     "g8": 1102,
-    "g9": 1515,
-    "g95": 1667,
-    "g10": 13883
+    "g9": 1517,
+    "g95": 1669,
+    "g10": 13746
    },
    "basis": {
     "n90": 4,
     "last": "2026-11-19",
     "basis": "90-day NM median",
-    "pc_avg": 339.31,
+    "pc_avg": 340.01,
     "grade": "raw (NM)"
    },
    "value": 701,
@@ -13462,7 +13457,7 @@
    "gap": -0.06,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 112,
+   "psa8_net": 76,
    "psa9_net": 581
   },
   {
@@ -13533,18 +13528,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/arcanine-reverse-holo-2",
    "matched": "Arcanine [Reverse Holo] #2   Pokemon Aquapolis",
    "aud": {
-    "raw": 288,
-    "g7": 307,
+    "raw": 287,
+    "g7": 215,
     "g8": 706,
-    "g9": 1253,
-    "g95": 1377,
+    "g9": 1170,
+    "g95": 1287,
     "g10": 2716
    },
    "basis": {
-    "n90": 9,
-    "last": "2026-11-19",
+    "n90": 12,
+    "last": "2026-11-29",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 191.12,
+    "pc_avg": 190.42,
     "grade": "raw (NM)"
    },
    "value": 317,
@@ -13553,7 +13548,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -169,
-   "psa9_net": 359
+   "psa9_net": 280
   },
   {
    "title": "Pokemon - Kabutops 150/144 Rev Holo Skyridge",
@@ -13578,18 +13573,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/kabutops-reverse-holo-150",
    "matched": "Kabutops [Reverse Holo] #150   Pokemon Skyridge",
    "aud": {
-    "raw": 445,
+    "raw": 373,
     "g7": 492,
-    "g8": 1084,
-    "g9": 1714,
-    "g95": 1886,
+    "g8": 962,
+    "g9": 1677,
+    "g95": 1845,
     "g10": 5581
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-15",
+    "last": "2026-11-26",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 295.0,
+    "pc_avg": 247.01,
     "grade": "raw (NM)"
    },
    "value": 754,
@@ -13597,8 +13592,8 @@
    "gap": -0.19,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 191,
-   "psa9_net": 1090
+   "psa8_net": 181,
+   "psa9_net": 679
   },
   {
    "title": "Pokemon - Shining Noctowl 110/105 Neo Destiny",
@@ -13623,26 +13618,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/shining-noctowl-110",
    "matched": "Shining Noctowl #110   Pokemon Neo Destiny",
    "aud": {
-    "raw": 377,
-    "g7": 726,
-    "g8": 834,
+    "raw": 401,
+    "g7": 754,
+    "g8": 785,
     "g9": 1212,
     "g95": 1429,
-    "g10": 5355
+    "g10": 5279
    },
    "basis": {
-    "n90": 23,
-    "last": "2026-11-19",
+    "n90": 22,
+    "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 250.0,
+    "pc_avg": 265.62,
     "grade": "raw (NM)"
    },
-   "value": 490,
-   "landed": 567,
-   "gap": 0.25,
+   "value": 516,
+   "landed": 595,
+   "gap": 0.18,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -65,
+   "psa8_net": -70,
    "psa9_net": 309
   },
   {
@@ -13668,27 +13663,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/shining-kabutops-108",
    "matched": "Shining Kabutops #108   Pokemon Neo Destiny",
    "aud": {
-    "raw": 558,
-    "g7": 862,
+    "raw": 513,
+    "g7": 830,
     "g8": 1158,
-    "g9": 1588,
-    "g95": 1747,
+    "g9": 1551,
+    "g95": 1705,
     "g10": 7837
    },
    "basis": {
     "n90": 23,
-    "last": "2026-11-20",
+    "last": "2026-11-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 369.99,
+    "pc_avg": 339.75,
     "grade": "raw (NM)"
    },
-   "value": 792,
-   "landed": 899,
-   "gap": -0.23,
+   "value": 769,
+   "landed": 874,
+   "gap": -0.21,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 256,
-   "psa9_net": 572
+   "psa9_net": 545
   },
   {
    "title": "Pokemon - Mewtwo 56/165 Rev Holo Expedition",
@@ -13713,27 +13708,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/mewtwo-reverse-holo-56",
    "matched": "Mewtwo [Reverse Holo] #56   Pokemon Expedition",
    "aud": {
-    "raw": 257,
+    "raw": 215,
     "g7": 456,
-    "g8": 1457,
-    "g9": 2527,
-    "g95": 2781,
+    "g8": 1309,
+    "g9": 2640,
+    "g95": 2904,
     "g10": 15530
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-23",
+    "n90": 12,
+    "last": "2026-11-29",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 170.29,
+    "pc_avg": 142.56,
     "grade": "raw (NM)"
    },
-   "value": 415,
-   "landed": 484,
-   "gap": 0.47,
+   "value": 377,
+   "landed": 442,
+   "gap": 0.62,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 273,
-   "psa9_net": 1190
+   "psa8_net": 185,
+   "psa9_net": 1278
   },
   {
    "title": "Pokemon - Light Arcanine 12/105 Holo Neo Destiny",
@@ -13758,23 +13753,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/light-arcanine-12",
    "matched": "Light Arcanine #12   Pokemon Neo Destiny",
    "aud": {
-    "raw": 391,
-    "g7": 676,
+    "raw": 339,
+    "g7": 675,
     "g8": 768,
-    "g9": 1801,
-    "g95": 1981,
-    "g10": 11251
+    "g9": 1787,
+    "g95": 1966,
+    "g10": 12531
    },
    "basis": {
-    "n90": 9,
-    "last": "2026-11-24",
+    "n90": 11,
+    "last": "2026-11-30",
     "basis": "90-day NM median",
-    "pc_avg": 258.94,
+    "pc_avg": 224.81,
     "grade": "raw (NM)"
    },
-   "value": 603,
-   "landed": 691,
-   "gap": -0.07,
+   "value": 566,
+   "landed": 650,
+   "gap": -0.01,
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -25,
@@ -13803,27 +13798,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/mewtwo-reverse-holo-56",
    "matched": "Mewtwo [Reverse Holo] #56   Pokemon Expedition",
    "aud": {
-    "raw": 257,
+    "raw": 215,
     "g7": 456,
-    "g8": 1457,
-    "g9": 2527,
-    "g95": 2781,
+    "g8": 1309,
+    "g9": 2640,
+    "g95": 2904,
     "g10": 15530
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-23",
+    "n90": 12,
+    "last": "2026-11-29",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 170.29,
+    "pc_avg": 142.56,
     "grade": "raw (NM)"
    },
-   "value": 415,
-   "landed": 484,
-   "gap": 0.23,
+   "value": 377,
+   "landed": 442,
+   "gap": 0.36,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 373,
-   "psa9_net": 1290
+   "psa8_net": 285,
+   "psa9_net": 1378
   },
   {
    "title": "Pokemon - Raichu 61/165 Rev Holo Expedition",
@@ -13893,18 +13888,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-legendary-collection/pidgey-reverse-holo-85",
    "matched": "Pidgey [Reverse Holo] #85   Pokemon Legendary Collection",
    "aud": {
-    "raw": 173,
-    "g7": 370,
-    "g8": 459,
-    "g9": 1431,
-    "g95": 1575,
-    "g10": 14009
+    "raw": 177,
+    "g7": 364,
+    "g8": 524,
+    "g9": 1433,
+    "g95": 1577,
+    "g10": 13951
    },
    "basis": {
     "n90": 4,
     "last": "2026-11-23",
     "basis": "90-day NM median",
-    "pc_avg": 114.97,
+    "pc_avg": 117.5,
     "grade": "raw (NM)"
    },
    "value": 261,
@@ -13962,10 +13957,10 @@
    "matched": "Oracle [Reverse Holo] #138   Pokemon Skyridge",
    "aud": {
     "raw": 128,
-    "g7": 228,
+    "g7": 227,
     "g8": 302,
-    "g9": 481,
-    "g95": 530,
+    "g9": 436,
+    "g95": 480,
     "g10": 1509
    },
    "basis": {
@@ -13981,7 +13976,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -90,
-   "psa9_net": 46
+   "psa9_net": 30
   },
   {
    "title": "Pokemon - Kangaskhan 88/147 Rev Holo Aquapolis",
@@ -14156,18 +14151,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-breakpoint/gyarados-ex-114",
    "matched": "Gyarados EX #114   Pokemon BREAKpoint",
    "aud": {
-    "raw": 96,
-    "g7": 143,
-    "g8": 243,
-    "g9": 460,
-    "g95": 505,
+    "raw": 100,
+    "g7": 151,
+    "g8": 241,
+    "g9": 453,
+    "g95": 498,
     "g10": 3291
    },
    "basis": {
-    "n90": 21,
-    "last": "2026-11-24",
+    "n90": 22,
+    "last": "2026-12-02",
     "basis": "90-day NM median",
-    "pc_avg": 63.95,
+    "pc_avg": 66.45,
     "grade": "raw (NM)"
    },
    "value": 118,
@@ -14175,7 +14170,7 @@
    "gap": 0.79,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -134,
+   "psa8_net": -124,
    "psa9_net": 68
   },
   {
@@ -14206,23 +14201,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
    "matched": "Kangaskhan #5   Pokemon Jungle",
    "aud": {
-    "raw": 12,
-    "g7": 59,
-    "g8": 98,
-    "g9": 187,
-    "g95": 197,
+    "raw": 7,
+    "g7": 56,
+    "g8": 100,
+    "g9": 130,
+    "g95": 188,
     "g10": 7544
    },
    "basis": {
-    "n90": 26,
-    "last": "2026-11-22",
+    "n90": 30,
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 124.07,
+    "pc_avg": 86.35,
     "grade": "PSA 9"
    },
-   "value": 174,
-   "landed": 240,
-   "gap": 0.5,
+   "value": 151,
+   "landed": 215,
+   "gap": 0.73,
    "thin": false,
    "signal": "OVER"
   },
@@ -14272,23 +14267,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
    "matched": "Kangaskhan #5   Pokemon Jungle",
    "aud": {
-    "raw": 12,
-    "g7": 59,
-    "g8": 98,
-    "g9": 187,
-    "g95": 197,
+    "raw": 7,
+    "g7": 56,
+    "g8": 100,
+    "g9": 130,
+    "g95": 188,
     "g10": 7544
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-25",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 39.0,
+    "pc_avg": 37.0,
     "grade": "PSA 7"
    },
-   "value": 59,
-   "landed": 114,
-   "gap": 0.71,
+   "value": 58,
+   "landed": 113,
+   "gap": 0.74,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -14315,11 +14310,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
    "matched": "Kangaskhan #5   Pokemon Jungle",
    "aud": {
-    "raw": 12,
-    "g7": 59,
-    "g8": 98,
-    "g9": 187,
-    "g95": 197,
+    "raw": 7,
+    "g7": 56,
+    "g8": 100,
+    "g9": 130,
+    "g95": 188,
     "g10": 7544
    },
    "basis": {
@@ -14354,11 +14349,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
    "matched": "Kangaskhan #5   Pokemon Jungle",
    "aud": {
-    "raw": 12,
-    "g7": 59,
-    "g8": 98,
-    "g9": 187,
-    "g95": 197,
+    "raw": 7,
+    "g7": 56,
+    "g8": 100,
+    "g9": 130,
+    "g95": 188,
     "g10": 7544
    },
    "basis": {
@@ -14393,11 +14388,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
    "matched": "Kangaskhan #5   Pokemon Jungle",
    "aud": {
-    "raw": 12,
-    "g7": 59,
-    "g8": 98,
-    "g9": 187,
-    "g95": 197,
+    "raw": 7,
+    "g7": 56,
+    "g8": 100,
+    "g9": 130,
+    "g95": 188,
     "g10": 7544
    },
    "basis": {
@@ -14435,11 +14430,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
    "matched": "Kangaskhan #5   Pokemon Jungle",
    "aud": {
-    "raw": 12,
-    "g7": 59,
-    "g8": 98,
-    "g9": 187,
-    "g95": 197,
+    "raw": 7,
+    "g7": 56,
+    "g8": 100,
+    "g9": 130,
+    "g95": 188,
     "g10": 7544
    },
    "basis": {
@@ -14472,7 +14467,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=dragonite+dpbp+dpbp180+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 18.15,
+    "aud": 61.9,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/800951515991",
     "copies": 3
@@ -14552,17 +14547,17 @@
    "matched": "Dark Alakazam #65   Pokemon Japanese Rocket Gang",
    "aud": {
     "raw": 38,
-    "g7": 84,
-    "g8": 113,
-    "g9": 209,
-    "g95": 219,
-    "g10": 1061
+    "g7": 86,
+    "g8": 112,
+    "g9": 189,
+    "g95": 217,
+    "g10": 1038
    },
    "basis": {
-    "n90": 25,
-    "last": "2026-11-17",
+    "n90": 27,
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 702.94,
+    "pc_avg": 687.99,
     "grade": "PSA 10"
    },
    "value": 1132,
@@ -14598,7 +14593,7 @@
     "g8": 19,
     "g9": 27,
     "g95": 30,
-    "g10": 116
+    "g10": 114
    },
    "basis": {
     "n90": 0,
@@ -14636,23 +14631,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-svg-special-set/charmander-51",
    "matched": "Charmander #51   Pokemon Japanese SVG Special Set",
    "aud": {
-    "raw": 155,
+    "raw": 154,
     "g7": 68,
-    "g8": 106,
-    "g9": 117,
-    "g95": 127,
-    "g10": 292
+    "g8": 121,
+    "g9": 133,
+    "g95": 146,
+    "g10": 290
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "basis": "90-day median",
-    "pc_avg": 193.58,
+    "pc_avg": 192.29,
     "grade": "PSA 10"
    },
-   "value": 292,
-   "landed": 371,
-   "gap": 0.24,
+   "value": 288,
+   "landed": 367,
+   "gap": 0.25,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -14679,23 +14674,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/alakazam-ex-203",
    "matched": "Alakazam EX #203   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
-    "raw": 67,
+    "raw": 65,
     "g7": 47,
     "g8": 59,
     "g9": 107,
     "g95": 118,
-    "g10": 180
+    "g10": 158
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-11-29",
     "basis": "90-day median",
-    "pc_avg": 119.0,
+    "pc_avg": 105.0,
     "grade": "PSA 10"
    },
-   "value": 168,
-   "landed": 235,
-   "gap": 0.26,
+   "value": 162,
+   "landed": 228,
+   "gap": 0.3,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -14750,27 +14745,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-mystery-of-the-fossils/haunter-93",
    "matched": "Haunter #93   Pokemon Japanese Mystery of the Fossils",
    "aud": {
-    "raw": 41,
-    "g7": 91,
-    "g8": 123,
-    "g9": 271,
-    "g95": 299,
-    "g10": 2331
+    "raw": 38,
+    "g7": 80,
+    "g8": 118,
+    "g9": 254,
+    "g95": 281,
+    "g10": 2324
    },
    "basis": {
-    "n90": 7,
-    "last": "2026-11-21",
+    "n90": 5,
+    "last": "2026-12-02",
     "basis": "90-day NM median",
-    "pc_avg": 27.49,
+    "pc_avg": 25.4,
     "grade": "raw (NM)"
    },
-   "value": 66,
-   "landed": 101,
-   "gap": 0.23,
+   "value": 60,
+   "landed": 94,
+   "gap": 0.35,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -65,
-   "psa9_net": 43
+   "psa9_net": 41
   },
   {
    "title": "Pokemon - PSA 10 Oricorio ex 024 - Mega Charizard UPC Promo",
@@ -14838,8 +14833,28 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-gym-challenge/lt-surge%27s-raichu-1st-edition-11)"
+   "pc": "https://www.pricecharting.com/game/pokemon-gym-challenge/lt-surge%27s-raichu-1st-edition-11?q=lt.+surges+raichu+11+1st+edition+gym+challenge",
+   "matched": "Lt. Surge's Raichu [1st Edition] #11   Pokemon Gym Challenge",
+   "aud": {
+    "raw": 244,
+    "g7": 275,
+    "g8": 416,
+    "g9": 762,
+    "g95": 839,
+    "g10": 5422
+   },
+   "basis": {
+    "n90": 18,
+    "last": "2026-11-25",
+    "basis": "90-day median",
+    "pc_avg": 3594.0,
+    "grade": "PSA 10"
+   },
+   "value": 8476,
+   "landed": 9373,
+   "gap": -0.2,
+   "thin": false,
+   "signal": "FAIR"
   },
   {
    "title": "Pokemon - Latias Ex 95/101 Ex Dragon Frontiers PSA 9",
@@ -14864,23 +14879,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/latias-ex-95",
    "matched": "Latias EX #95   Pokemon Dragon Frontiers",
    "aud": {
-    "raw": 255,
+    "raw": 205,
     "g7": 422,
-    "g8": 852,
-    "g9": 4976,
-    "g95": 5474,
-    "g10": 5971
+    "g8": 885,
+    "g9": 2882,
+    "g95": 3170,
+    "g10": 3458
    },
    "basis": {
-    "n90": 17,
-    "last": "2026-11-23",
+    "n90": 19,
+    "last": "2026-11-29",
     "basis": "90-day median",
-    "pc_avg": 3298.5,
+    "pc_avg": 1910.25,
     "grade": "PSA 9"
    },
-   "value": 3131,
-   "landed": 3493,
-   "gap": 1.14,
+   "value": 3017,
+   "landed": 3369,
+   "gap": 1.22,
    "thin": false,
    "signal": "OVER"
   },
@@ -14907,11 +14922,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-emerald/manectric-7",
    "matched": "Manectric #7   Pokemon Emerald",
    "aud": {
-    "raw": 16,
+    "raw": 18,
     "g7": 38,
     "g8": 91,
-    "g9": 162,
-    "g95": 178,
+    "g9": 156,
+    "g95": 172,
     "g10": 3319
    },
    "basis": {
@@ -14952,9 +14967,9 @@
    "aud": {
     "raw": 8,
     "g7": 35,
-    "g8": 42,
-    "g9": 69,
-    "g95": 75,
+    "g8": 49,
+    "g9": 86,
+    "g95": 95,
     "g10": 702
    },
    "basis": {
@@ -14993,11 +15008,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/computer-search-1st-edition-71",
    "matched": "Computer Search [1st Edition] #71   Pokemon Base Set",
    "aud": {
-    "raw": 195,
-    "g7": 189,
-    "g8": 263,
-    "g9": 407,
-    "g95": 448,
+    "raw": 178,
+    "g7": 198,
+    "g8": 298,
+    "g9": 414,
+    "g95": 456,
     "g10": 1735
    },
    "basis": {
@@ -15007,9 +15022,9 @@
     "thin": true,
     "grade": "PSA 9"
    },
-   "value": 407,
-   "landed": 497,
-   "gap": 1.48,
+   "value": 414,
+   "landed": 505,
+   "gap": 1.44,
    "thin": true,
    "signal": "OVER"
   },
@@ -15036,18 +15051,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-21",
    "matched": "Kangaskhan #21   Pokemon Jungle",
    "aud": {
-    "raw": 6,
+    "raw": 5,
     "g7": 26,
-    "g8": 42,
-    "g9": 47,
-    "g95": 51,
-    "g10": 355
+    "g8": 45,
+    "g9": 50,
+    "g95": 54,
+    "g10": 354
    },
    "basis": {
     "n90": 5,
     "last": "2026-10-04",
     "basis": "90-day median",
-    "pc_avg": 235.55,
+    "pc_avg": 234.44,
     "grade": "PSA 10"
    },
    "value": 377,
@@ -15079,7 +15094,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-25th-anniversary-promo/mew-ex-14",
    "matched": "Mew ex #14   Pokemon Japanese 25th Anniversary Promo",
    "aud": {
-    "raw": 75,
+    "raw": 78,
     "g8": 37,
     "g9": 83,
     "g95": 147,
@@ -15092,7 +15107,7 @@
     "thin": true
    },
    "value": 259,
-   "landed": 334,
+   "landed": 335,
    "gap": 0.39,
    "thin": true,
    "signal": "OVER"
@@ -15123,20 +15138,20 @@
     "raw": 3,
     "g7": 21,
     "g8": 24,
-    "g9": 51,
+    "g9": 50,
     "g95": 52,
-    "g10": 295
+    "g10": 287
    },
    "basis": {
-    "n90": 22,
-    "last": "2026-11-20",
+    "n90": 23,
+    "last": "2026-11-24",
     "basis": "90-day median",
-    "pc_avg": 195.74,
+    "pc_avg": 190.5,
     "grade": "PSA 10"
    },
-   "value": 298,
-   "landed": 377,
-   "gap": 0.04,
+   "value": 294,
+   "landed": 373,
+   "gap": 0.06,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -15163,18 +15178,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/pikachu-1st-edition-red-cheeks-58",
    "matched": "Pikachu [1st Edition Red Cheeks] #58   Pokemon Base Set",
    "aud": {
-    "raw": 584,
+    "raw": 598,
     "g7": 1297,
-    "g8": 1590,
-    "g9": 4038,
+    "g8": 1791,
+    "g9": 4017,
     "g95": 4149,
-    "g10": 43317
+    "g10": 43238
    },
    "basis": {
-    "n90": 16,
-    "last": "2026-11-10",
+    "n90": 20,
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 1054.09,
+    "pc_avg": 1186.9,
     "grade": "PSA 8"
    },
    "value": 1564,
@@ -15206,9 +15221,9 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/alakazam-33",
    "matched": "Alakazam #33   Pokemon Expedition",
    "aud": {
-    "raw": 28,
-    "g7": 72,
-    "g8": 91,
+    "raw": 24,
+    "g7": 79,
+    "g8": 87,
     "g9": 226,
     "g95": 283,
     "g10": 1282
@@ -15365,9 +15380,9 @@
    "aud": {
     "raw": 2,
     "g7": 18,
-    "g8": 42,
-    "g9": 45,
-    "g95": 93,
+    "g8": 43,
+    "g9": 47,
+    "g95": 83,
     "g10": 233
    },
    "basis": {
@@ -15406,11 +15421,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-gym-challenge/sabrina-1st-edition-20",
    "matched": "Sabrina [1st Edition] #20   Pokemon Gym Challenge",
    "aud": {
-    "raw": 195,
+    "raw": 193,
     "g7": 157,
     "g8": 245,
-    "g9": 488,
-    "g95": 537,
+    "g9": 445,
+    "g95": 490,
     "g10": 2711
    },
    "basis": {
@@ -15496,8 +15511,8 @@
     "raw": 54,
     "g7": 74,
     "g8": 128,
-    "g9": 399,
-    "g95": 439,
+    "g9": 396,
+    "g95": 436,
     "g10": 12373
    },
    "basis": {
@@ -15543,22 +15558,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-perfect-order/gengar-eb-games-stamped-50",
    "matched": "Gengar [EB Games Stamped] #50   Pokemon Perfect Order",
    "aud": {
-    "raw": 129,
+    "raw": 140,
     "g8": 90,
     "g9": 202,
     "g95": 222,
-    "g10": 1363
+    "g10": 1625
    },
    "basis": {
-    "n90": 1,
-    "last": "2026-09-27",
+    "n90": 2,
+    "last": "2026-11-28",
     "basis": "PriceCharting average",
     "thin": true,
     "grade": "PSA 10"
    },
-   "value": 1363,
-   "landed": 1549,
-   "gap": -0.04,
+   "value": 1625,
+   "landed": 1837,
+   "gap": -0.19,
    "thin": true,
    "signal": "FAIR"
   },
@@ -15582,8 +15597,28 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-destined-rivals/team-rocket%27s-nidoking-ex-233)"
+   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-nidoking-ex-233?q=team+rockets+nidoking+ex+233",
+   "matched": "Team Rocket's Nidoking ex #233   Pokemon Destined Rivals",
+   "aud": {
+    "raw": 102,
+    "g7": 66,
+    "g8": 83,
+    "g9": 115,
+    "g95": 201,
+    "g10": 298
+   },
+   "basis": {
+    "n90": 30,
+    "last": "2026-11-30",
+    "basis": "90-day median",
+    "pc_avg": 197.2,
+    "grade": "PSA 10"
+   },
+   "value": 298,
+   "landed": 377,
+   "gap": 0.04,
+   "thin": false,
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon- Hitmonchan 1ST Edition 7/102 ( Spanish )",
@@ -15631,18 +15666,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charmeleon-169",
    "matched": "Charmeleon #169   Pokemon Scarlet & Violet 151",
    "aud": {
-    "raw": 75,
+    "raw": 78,
     "g7": 74,
-    "g8": 74,
-    "g9": 106,
-    "g95": 118,
-    "g10": 590
+    "g8": 79,
+    "g9": 113,
+    "g95": 125,
+    "g10": 611
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 70.54,
+    "pc_avg": 75.0,
     "grade": "PSA 9"
    },
    "value": 113,
@@ -15674,7 +15709,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-unbroken-bonds/pokegear-30-233",
    "matched": "Pokegear 3.0 #233   Pokemon Unbroken Bonds",
    "aud": {
-    "raw": 54,
+    "raw": 53,
     "g7": 31,
     "g8": 52,
     "g9": 64,
@@ -15717,18 +15752,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-white-flare/hydreigon-ex-169",
    "matched": "Hydreigon ex #169   Pokemon White Flare",
    "aud": {
-    "raw": 97,
+    "raw": 87,
     "g7": 89,
     "g8": 101,
-    "g9": 106,
+    "g9": 110,
     "g95": 151,
-    "g10": 241
+    "g10": 229
    },
    "basis": {
     "n90": 4,
     "last": "2026-09-28",
     "basis": "90-day median",
-    "pc_avg": 66.67,
+    "pc_avg": 66.69,
     "grade": "PSA 8"
    },
    "value": 98,
@@ -15760,23 +15795,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-hidden-fates/moltres-&-zapdos-&-articuno-gx-69",
    "matched": "Moltres & Zapdos & Articuno GX #69   Pokemon Hidden Fates",
    "aud": {
-    "raw": 60,
+    "raw": 56,
     "g7": 58,
     "g8": 60,
     "g9": 77,
-    "g95": 113,
-    "g10": 207
+    "g95": 103,
+    "g10": 203
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 137.16,
+    "pc_avg": 134.75,
     "grade": "PSA 10"
    },
-   "value": 204,
-   "landed": 274,
-   "gap": 0.28,
+   "value": 203,
+   "landed": 273,
+   "gap": 0.29,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -15844,7 +15879,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-legendary-collection/hypno-reverse-holo-25)"
+   "why": "no PriceCharting card fit (top result /game/pokemon-neo-genesis/azumarill-1st-edition-2)"
   },
   {
    "title": "Pokemon - Reds Challenge 213/214 PSA 9 - Unbroken Bonds",
@@ -15866,8 +15901,28 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-unbroken-bonds/red%27s-challenge-213)"
+   "pc": "https://www.pricecharting.com/game/pokemon-unbroken-bonds/red%27s-challenge-213?q=reds+challenge+213+unbroken+bonds",
+   "matched": "Red's Challenge #213   Pokemon Unbroken Bonds",
+   "aud": {
+    "raw": 194,
+    "g7": 131,
+    "g8": 163,
+    "g9": 215,
+    "g95": 232,
+    "g10": 415
+   },
+   "basis": {
+    "n90": 8,
+    "last": "2026-11-30",
+    "basis": "90-day median",
+    "pc_avg": 142.68,
+    "grade": "PSA 9"
+   },
+   "value": 219,
+   "landed": 290,
+   "gap": 0.33,
+   "thin": false,
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - Dragonite VStar 081/078 PSA 10 - Pokemon Go",
@@ -15892,23 +15947,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-go/dragonite-vstar-81",
    "matched": "Dragonite VSTAR #81   Pokemon Go",
    "aud": {
-    "raw": 56,
+    "raw": 49,
     "g7": 42,
     "g8": 43,
-    "g9": 77,
-    "g95": 84,
-    "g10": 252
+    "g9": 72,
+    "g95": 78,
+    "g10": 259
    },
    "basis": {
     "n90": 29,
-    "last": "2026-11-12",
+    "last": "2026-11-28",
     "basis": "90-day median",
-    "pc_avg": 167.03,
+    "pc_avg": 171.49,
     "grade": "PSA 10"
    },
-   "value": 261,
-   "landed": 337,
-   "gap": -0.08,
+   "value": 256,
+   "landed": 332,
+   "gap": -0.06,
    "thin": false,
    "signal": "FAIR"
   },
@@ -15978,25 +16033,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-cosmic-eclipse/arceus-&-dialga-&-palkia-gx-156",
    "matched": "Arceus & Dialga & Palkia GX #156   Pokemon Cosmic Eclipse",
    "aud": {
-    "raw": 36,
+    "raw": 37,
     "g7": 44,
     "g8": 54,
-    "g9": 78,
-    "g95": 80,
-    "g10": 377
+    "g9": 83,
+    "g95": 92,
+    "g10": 380
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 51.5,
+    "pc_avg": 55.0,
     "grade": "PSA 9"
    },
-   "value": 81,
-   "landed": 139,
-   "gap": 0.74,
+   "value": 84,
+   "landed": 142,
+   "gap": 0.68,
    "thin": false,
-   "signal": "OVER"
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - Hoopa 155/XY-P Black Star Promo JPN",
@@ -16016,10 +16071,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=hoopa+%28155%2Fxy-p%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 9.07,
+    "aud": 9.44,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/800960700137",
-    "copies": 19
+    "copies": 20
    },
    "auction": false,
    "offers": false,
@@ -16047,25 +16102,25 @@
     "aud": 156.52,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
-    "copies": 8
+    "copies": 9
    },
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-rocket-gang/dark-magneton-82",
    "matched": "Dark Magneton #82   Pokemon Japanese Rocket Gang",
    "aud": {
-    "raw": 21,
+    "raw": 19,
     "g7": 46,
     "g8": 74,
-    "g9": 109,
+    "g9": 112,
     "g95": 151,
-    "g10": 733
+    "g10": 736
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-18",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 72.46,
+    "pc_avg": 74.37,
     "grade": "PSA 9"
    },
    "value": 120,
@@ -16125,25 +16180,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/magneton-9",
    "matched": "Magneton #9   Pokemon Base Set",
    "aud": {
-    "raw": 18,
-    "g7": 53,
-    "g8": 115,
-    "g9": 222,
+    "raw": 21,
+    "g7": 64,
+    "g8": 108,
+    "g9": 236,
     "g95": 240,
     "g10": 3319
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "basis": "90-day median",
-    "pc_avg": 76.01,
+    "pc_avg": 71.5,
     "grade": "PSA 8"
    },
-   "value": 121,
-   "landed": 182,
-   "gap": 0.41,
+   "value": 107,
+   "landed": 167,
+   "gap": 0.6,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - PSA 10 - Hilda - White Flare - 164/086",
@@ -16169,15 +16224,15 @@
    "matched": "Hilda #164   Pokemon White Flare",
    "aud": {
     "raw": 13,
-    "g7": 12,
+    "g7": 11,
     "g8": 18,
     "g9": 30,
     "g95": 33,
     "g10": 71
    },
    "basis": {
-    "n90": 15,
-    "last": "2026-11-20",
+    "n90": 17,
+    "last": "2026-11-26",
     "basis": "90-day median",
     "pc_avg": 47.0,
     "grade": "PSA 10"
@@ -16279,23 +16334,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-crown-zenith/deoxys-vmax-gg45",
    "matched": "Deoxys VMAX #GG45   Pokemon Crown Zenith",
    "aud": {
-    "raw": 70,
+    "raw": 72,
     "g7": 18,
     "g8": 77,
     "g9": 100,
-    "g95": 130,
-    "g10": 216
+    "g95": 117,
+    "g10": 211
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-22",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 66.05,
+    "pc_avg": 66.0,
     "grade": "PSA 9"
    },
-   "value": 115,
-   "landed": 176,
-   "gap": 0.14,
+   "value": 106,
+   "landed": 166,
+   "gap": 0.24,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16324,14 +16379,14 @@
    "aud": {
     "raw": 60,
     "g7": 57,
-    "g8": 60,
+    "g8": 65,
     "g9": 75,
-    "g95": 84,
-    "g10": 273
+    "g95": 83,
+    "g10": 264
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-23",
+    "last": "2026-11-29",
     "basis": "90-day median",
     "pc_avg": 50.0,
     "grade": "PSA 9"
@@ -16365,23 +16420,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-unbroken-bonds/lucario-&-melmetal-gx-120",
    "matched": "Lucario & Melmetal GX #120   Pokemon Unbroken Bonds",
    "aud": {
-    "raw": 45,
+    "raw": 50,
     "g7": 36,
     "g8": 48,
-    "g9": 69,
-    "g95": 77,
-    "g10": 373
+    "g9": 66,
+    "g95": 72,
+    "g10": 341
    },
    "basis": {
-    "n90": 17,
-    "last": "2026-11-23",
+    "n90": 18,
+    "last": "2026-11-25",
     "basis": "90-day median",
-    "pc_avg": 46.0,
+    "pc_avg": 44.0,
     "grade": "PSA 9"
    },
-   "value": 75,
-   "landed": 132,
-   "gap": 0.35,
+   "value": 72,
+   "landed": 129,
+   "gap": 0.4,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16408,12 +16463,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet/slowpoke-204",
    "matched": "Slowpoke #204   Pokemon Scarlet & Violet",
    "aud": {
-    "raw": 55,
+    "raw": 49,
     "g7": 42,
     "g8": 53,
-    "g9": 98,
-    "g95": 107,
-    "g10": 1509
+    "g9": 92,
+    "g95": 101,
+    "g10": 1535
    },
    "basis": {
     "grade": "CGC 10",
@@ -16421,9 +16476,9 @@
     "n90": null,
     "thin": true
    },
-   "value": 257,
-   "landed": 332,
-   "gap": 0.13,
+   "value": 242,
+   "landed": 316,
+   "gap": 0.2,
    "thin": true,
    "signal": "OVER-US"
   },
@@ -16450,23 +16505,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-paldea-evolved/tyranitar-222",
    "matched": "Tyranitar #222   Pokemon Paldea Evolved",
    "aud": {
-    "raw": 87,
+    "raw": 77,
     "g7": 80,
     "g8": 89,
-    "g9": 121,
+    "g9": 105,
     "g95": 136,
-    "g10": 1083
+    "g10": 1109
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 80.07,
+    "pc_avg": 69.68,
     "grade": "PSA 9"
    },
-   "value": 124,
-   "landed": 186,
-   "gap": 0.3,
+   "value": 121,
+   "landed": 182,
+   "gap": 0.33,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16544,22 +16599,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-inferno-x/mega-charizard-x-ex-110",
    "matched": "Mega Charizard X Ex #110   Pokemon Japanese Inferno X",
    "aud": {
-    "raw": 669,
-    "g7": 531,
-    "g8": 665,
-    "g9": 665,
-    "g95": 932,
-    "g10": 951
+    "raw": 618,
+    "g7": 510,
+    "g8": 637,
+    "g9": 680,
+    "g95": 935,
+    "g10": 939
    },
    "basis": {
-    "n90": 30,
-    "last": "2026-11-23",
+    "n90": 29,
+    "last": "2026-12-02",
     "basis": "90-day median",
-    "pc_avg": 630.51,
+    "pc_avg": 622.5,
     "grade": "PSA 10"
    },
-   "value": 928,
-   "landed": 1070,
+   "value": 927,
+   "landed": 1069,
    "gap": 0.2,
    "thin": false,
    "signal": "OVER"
@@ -16584,8 +16639,28 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-mega-dream-ex/hop%27s-trevenant-204)"
+   "pc": "https://www.pricecharting.com/game/pokemon-japanese-mega-dream-ex/hop%27s-trevenant-204?q=japanese+hop%27s+trevenant+204+mega+dream",
+   "matched": "Hop's Trevenant #204   Pokemon Japanese Mega Dream ex",
+   "aud": {
+    "raw": 3,
+    "g7": 13,
+    "g8": 15,
+    "g9": 18,
+    "g95": 18,
+    "g10": 50
+   },
+   "basis": {
+    "n90": 30,
+    "last": "2026-12-02",
+    "basis": "90-day median",
+    "pc_avg": 33.0,
+    "grade": "PSA 10"
+   },
+   "value": 50,
+   "landed": 104,
+   "gap": 0.62,
+   "thin": false,
+   "signal": "OVER-US"
   },
   {
    "title": "PSA 10 Jpn Pikachu 173/165 S&V 151",
@@ -16612,21 +16687,21 @@
    "aud": {
     "raw": 34,
     "g7": 26,
-    "g8": 51,
-    "g9": 60,
-    "g95": 71,
-    "g10": 144
+    "g8": 38,
+    "g9": 48,
+    "g95": 72,
+    "g10": 154
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 95.5,
+    "pc_avg": 102.0,
     "grade": "PSA 10"
    },
-   "value": 137,
-   "landed": 201,
-   "gap": 0.25,
+   "value": 139,
+   "landed": 203,
+   "gap": 0.23,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16674,25 +16749,25 @@
     "aud": 156.52,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
-    "copies": 8
+    "copies": 9
    },
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-rocket-gang/dark-magneton-82",
    "matched": "Dark Magneton #82   Pokemon Japanese Rocket Gang",
    "aud": {
-    "raw": 21,
+    "raw": 19,
     "g7": 46,
     "g8": 74,
-    "g9": 109,
+    "g9": 112,
     "g95": 151,
-    "g10": 733
+    "g10": 736
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-18",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 72.46,
+    "pc_avg": 74.37,
     "grade": "PSA 9"
    },
    "value": 120,
@@ -16724,23 +16799,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/charmeleon-169",
    "matched": "Charmeleon #169   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
-    "raw": 23,
-    "g7": 18,
-    "g8": 23,
-    "g9": 51,
-    "g95": 56,
-    "g10": 114
+    "raw": 21,
+    "g7": 17,
+    "g8": 20,
+    "g9": 48,
+    "g95": 53,
+    "g10": 107
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 75.25,
+    "pc_avg": 71.0,
     "grade": "PSA 10"
    },
-   "value": 114,
-   "landed": 174,
-   "gap": 0.41,
+   "value": 107,
+   "landed": 167,
+   "gap": 0.5,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16772,7 +16847,7 @@
     "g8": 85,
     "g9": 94,
     "g95": 103,
-    "g10": 635
+    "g10": 628
    },
    "basis": {
     "n90": 12,
@@ -16856,23 +16931,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-jungle/vaporeon-134",
    "matched": "Vaporeon #134   Pokemon Japanese Jungle",
    "aud": {
-    "raw": 44,
+    "raw": 50,
     "g7": 103,
-    "g8": 177,
-    "g9": 415,
-    "g95": 457,
-    "g10": 6011
+    "g8": 180,
+    "g9": 373,
+    "g95": 410,
+    "g10": 5140
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-17",
+    "last": "2026-11-29",
     "basis": "90-day median",
-    "pc_avg": 275.0,
+    "pc_avg": 247.5,
     "grade": "PSA 9"
    },
-   "value": 432,
-   "landed": 524,
-   "gap": -0.05,
+   "value": 415,
+   "landed": 506,
+   "gap": -0.01,
    "thin": false,
    "signal": "FAIR"
   },
@@ -16899,7 +16974,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-super-legend/yveltal-ex-6",
    "matched": "Yveltal EX #6   Pokemon Japanese Super Legend",
    "aud": {
-    "raw": 54,
+    "raw": 51,
     "g8": 136,
     "g9": 151,
     "g95": 332,
@@ -16909,7 +16984,7 @@
     "n90": 9,
     "last": "2026-11-14",
     "basis": "90-day median",
-    "pc_avg": 99.99,
+    "pc_avg": 100.0,
     "grade": "PSA 9"
    },
    "value": 151,
@@ -17053,23 +17128,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-night-wanderer/persian-75",
    "matched": "Persian #75   Pokemon Japanese Night Wanderer",
    "aud": {
-    "raw": 16,
+    "raw": 15,
     "g7": 24,
     "g8": 31,
     "g9": 35,
     "g95": 44,
-    "g10": 79
+    "g10": 78
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 52.25,
+    "pc_avg": 51.49,
     "grade": "PSA 10"
    },
-   "value": 80,
-   "landed": 137,
-   "gap": 0.26,
+   "value": 78,
+   "landed": 135,
+   "gap": 0.29,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17170,18 +17245,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-champion%27s-path/charizard-v-79",
    "matched": "Charizard V #79   Pokemon Champion's Path",
    "aud": {
-    "raw": 281,
+    "raw": 289,
     "g7": 207,
     "g8": 300,
     "g9": 330,
-    "g95": 363,
-    "g10": 542
+    "g95": 351,
+    "g10": 528
    },
    "basis": {
     "n90": 9,
     "last": "2026-11-23",
     "basis": "90-day median",
-    "pc_avg": 240.5,
+    "pc_avg": 232.72,
     "grade": "BGS 9.5"
    },
    "value": 347,
@@ -17213,12 +17288,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-gym-heroes/misty-1st-edition-18",
    "matched": "Misty [1st Edition] #18   Pokemon Gym Heroes",
    "aud": {
-    "raw": 244,
+    "raw": 219,
     "g7": 198,
-    "g8": 278,
-    "g9": 674,
-    "g95": 742,
-    "g10": 5205
+    "g8": 272,
+    "g9": 567,
+    "g95": 623,
+    "g10": 5280
    },
    "basis": {
     "n90": 4,
@@ -17256,23 +17331,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-paldea-evolved/magikarp-203",
    "matched": "Magikarp #203   Pokemon Paldea Evolved",
    "aud": {
-    "raw": 389,
-    "g7": 320,
-    "g8": 399,
-    "g9": 544,
-    "g95": 752,
-    "g10": 4998
+    "raw": 362,
+    "g7": 296,
+    "g8": 370,
+    "g9": 537,
+    "g95": 755,
+    "g10": 4854
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 360.89,
+    "pc_avg": 355.89,
     "grade": "PSA 9"
    },
-   "value": 528,
-   "landed": 630,
-   "gap": 0.14,
+   "value": 541,
+   "landed": 644,
+   "gap": 0.11,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17299,7 +17374,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-cosmic-eclipse/guzma-&-hala-229",
    "matched": "Guzma & Hala #229   Pokemon Cosmic Eclipse",
    "aud": {
-    "raw": 67,
+    "raw": 66,
     "g7": 39,
     "g8": 53,
     "g9": 61,
@@ -17307,8 +17382,8 @@
     "g10": 272
    },
    "basis": {
-    "n90": 1,
-    "last": "2026-10-23",
+    "n90": 2,
+    "last": "2026-11-29",
     "basis": "PriceCharting average",
     "thin": true,
     "grade": "PSA 10"
@@ -17365,23 +17440,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-white-flare/hilda-171",
    "matched": "Hilda #171   Pokemon White Flare",
    "aud": {
-    "raw": 52,
+    "raw": 51,
     "g7": 64,
-    "g8": 80,
-    "g9": 88,
-    "g95": 97,
-    "g10": 151
+    "g8": 70,
+    "g9": 77,
+    "g95": 77,
+    "g10": 143
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-22",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 100.0,
+    "pc_avg": 94.5,
     "grade": "PSA 10"
    },
-   "value": 140,
-   "landed": 204,
-   "gap": 0.22,
+   "value": 139,
+   "landed": 202,
+   "gap": 0.23,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17408,23 +17483,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/rotom-ex-126",
    "matched": "Rotom ex #126   Pokemon Phantasmal Flames",
    "aud": {
-    "raw": 18,
+    "raw": 17,
     "g7": 23,
-    "g8": 37,
+    "g8": 36,
     "g9": 41,
     "g95": 45,
-    "g10": 84
+    "g10": 75
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 56.0,
+    "pc_avg": 49.58,
     "grade": "PSA 10"
    },
-   "value": 84,
-   "landed": 142,
-   "gap": 0.56,
+   "value": 83,
+   "landed": 141,
+   "gap": 0.58,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17451,16 +17526,16 @@
    "pc": "https://www.pricecharting.com/game/pokemon-paldea-evolved/iono-269",
    "matched": "Iono #269   Pokemon Paldea Evolved",
    "aud": {
-    "raw": 63,
+    "raw": 60,
     "g7": 63,
     "g8": 82,
     "g9": 91,
-    "g95": 125,
-    "g10": 185
+    "g95": 126,
+    "g10": 187
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-18",
+    "last": "2026-11-25",
     "basis": "90-day median",
     "pc_avg": 60.0,
     "grade": "PSA 9"
@@ -17494,18 +17569,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-chaos-rising/crobat-93",
    "matched": "Crobat #93   Pokemon Chaos Rising",
    "aud": {
-    "raw": 3,
+    "raw": 4,
     "g7": 18,
     "g8": 18,
     "g9": 18,
     "g95": 22,
-    "g10": 64
+    "g10": 69
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-25",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 42.75,
+    "pc_avg": 45.56,
     "grade": "PSA 10"
    },
    "value": 68,
@@ -17537,18 +17612,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-ascended-heroes/snorunt-227",
    "matched": "Snorunt #227   Pokemon Ascended Heroes",
    "aud": {
-    "raw": 5,
+    "raw": 7,
     "g7": 6,
     "g8": 15,
     "g9": 25,
     "g95": 27,
-    "g10": 61
+    "g10": 62
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-23",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 40.5,
+    "pc_avg": 41.4,
     "grade": "PSA 10"
    },
    "value": 62,
@@ -17580,23 +17655,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-ascended-heroes/mawile-246",
    "matched": "Mawile #246   Pokemon Ascended Heroes",
    "aud": {
-    "raw": 6,
+    "raw": 8,
     "g7": 8,
-    "g8": 16,
+    "g8": 18,
     "g9": 23,
     "g95": 26,
-    "g10": 73
+    "g10": 71
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "basis": "90-day median",
-    "pc_avg": 48.45,
+    "pc_avg": 46.8,
     "grade": "PSA 10"
    },
-   "value": 75,
-   "landed": 132,
-   "gap": 0.35,
+   "value": 69,
+   "landed": 126,
+   "gap": 0.46,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17666,23 +17741,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-chaos-rising/tauros-96",
    "matched": "Tauros #96   Pokemon Chaos Rising",
    "aud": {
-    "raw": 4,
+    "raw": 5,
     "g7": 14,
     "g8": 22,
     "g9": 24,
     "g95": 27,
-    "g10": 83
+    "g10": 85
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "basis": "90-day median",
-    "pc_avg": 55.0,
+    "pc_avg": 56.45,
     "grade": "PSA 10"
    },
-   "value": 91,
-   "landed": 150,
-   "gap": 0.44,
+   "value": 83,
+   "landed": 141,
+   "gap": 0.58,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17706,8 +17781,28 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-ascended-heroes/team-rocket%27s-dugtrio-239)"
+   "pc": "https://www.pricecharting.com/game/pokemon-ascended-heroes/team-rocket%27s-dugtrio-239?q=team+rockets+dugtrio+239+ascended+heroes",
+   "matched": "Team Rocket's Dugtrio #239   Pokemon Ascended Heroes",
+   "aud": {
+    "raw": 7,
+    "g7": 6,
+    "g8": 8,
+    "g9": 27,
+    "g95": 30,
+    "g10": 78
+   },
+   "basis": {
+    "n90": 30,
+    "last": "2026-12-02",
+    "basis": "90-day median",
+    "pc_avg": 51.5,
+    "grade": "PSA 10"
+   },
+   "value": 69,
+   "landed": 126,
+   "gap": 0.75,
+   "thin": false,
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - PSA 10 Litten MEP044 First Partner Series 1",
@@ -17760,13 +17855,13 @@
     "g8": 30,
     "g9": 33,
     "g95": 34,
-    "g10": 66
+    "g10": 70
    },
    "basis": {
     "n90": 30,
     "last": "2026-11-24",
     "basis": "90-day median",
-    "pc_avg": 44.0,
+    "pc_avg": 46.5,
     "grade": "PSA 10"
    },
    "value": 72,
@@ -17796,7 +17891,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-ascended-heroes/ethan%27s-magcargo-222)"
+   "why": "page had no prices"
   },
   {
    "title": "Pokemon - M Charizard Ex 69/106 XY Flashfire",
@@ -17826,18 +17921,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-flashfire/m-charizard-ex-69",
    "matched": "M Charizard EX #69   Pokemon Flashfire",
    "aud": {
-    "raw": 128,
-    "g7": 336,
-    "g8": 339,
-    "g9": 617,
+    "raw": 188,
+    "g7": 279,
+    "g8": 361,
+    "g9": 611,
     "g95": 1044,
-    "g10": 3198
+    "g10": 2716
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-24",
+    "n90": 6,
+    "last": "2026-12-01",
     "basis": "90-day NM median",
-    "pc_avg": 85.0,
+    "pc_avg": 124.49,
     "grade": "raw (NM)"
    },
    "value": 362,
@@ -17845,8 +17940,8 @@
    "gap": -0.28,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -38,
-   "psa9_net": 137
+   "psa8_net": -56,
+   "psa9_net": 127
   },
   {
    "title": "Pokemon - Entei 011/171 Best Of XY Japanese",
@@ -17873,24 +17968,24 @@
    "aud": {
     "raw": 11,
     "g8": 38,
-    "g9": 92,
-    "g95": 101,
-    "g10": 400
+    "g9": 95,
+    "g95": 106,
+    "g10": 383
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-21",
+    "n90": 8,
+    "last": "2026-11-27",
     "basis": "90-day NM median",
-    "pc_avg": 7.42,
+    "pc_avg": 7.55,
     "grade": "raw (NM)"
    },
-   "value": 13,
-   "landed": 42,
-   "gap": 7.54,
+   "value": 12,
+   "landed": 41,
+   "gap": 8.25,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -171,
-   "psa9_net": -129
+   "psa9_net": -126
   },
   {
    "title": "Pokemon - PSA 10 Darkrai Vstar GG50/GG70",
@@ -17912,26 +18007,26 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-crown-zenith/darkrai-vstar-gg50?q=darkrai+vstar+gg50",
+   "pc": "https://www.pricecharting.com/game/pokemon-crown-zenith/darkrai-vstar-gg50",
    "matched": "Darkrai VStar #GG50   Pokemon Crown Zenith",
    "aud": {
-    "raw": 101,
+    "raw": 104,
     "g7": 31,
-    "g8": 107,
-    "g9": 113,
+    "g8": 106,
+    "g9": 118,
     "g95": 128,
-    "g10": 326
+    "g10": 315
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-23",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 216.28,
+    "pc_avg": 208.67,
     "grade": "PSA 10"
    },
-   "value": 331,
-   "landed": 413,
-   "gap": 0.3,
+   "value": 305,
+   "landed": 385,
+   "gap": 0.41,
    "thin": false,
    "signal": "OVER"
   },
@@ -18043,24 +18138,24 @@
    "matched": "Umbreon [GameStop] #130   Pokemon Obsidian Flames",
    "aud": {
     "raw": 40,
-    "g7": 31,
-    "g8": 56,
-    "g9": 75,
-    "g95": 83,
+    "g7": 35,
+    "g8": 44,
+    "g9": 63,
+    "g95": 64,
     "g10": 556
    },
    "basis": {
-    "n90": 8,
-    "last": "2026-11-23",
+    "n90": 9,
+    "last": "2026-12-01",
     "basis": "90-day median",
     "pc_avg": 368.27,
     "grade": "PSA 10"
    },
-   "value": 629,
-   "landed": 742,
-   "gap": 0.13,
+   "value": 588,
+   "landed": 697,
+   "gap": 0.21,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - PSA 10 Mega Lucario Ex 179/132",
@@ -18202,22 +18297,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-perfect-order/gengar-eb-games-stamped-50",
    "matched": "Gengar [EB Games Stamped] #50   Pokemon Perfect Order",
    "aud": {
-    "raw": 129,
+    "raw": 140,
     "g8": 90,
     "g9": 202,
     "g95": 222,
-    "g10": 1363
+    "g10": 1625
    },
    "basis": {
-    "n90": 1,
-    "last": "2026-09-27",
+    "n90": 2,
+    "last": "2026-11-28",
     "basis": "PriceCharting average",
     "thin": true,
     "grade": "PSA 10"
    },
-   "value": 1363,
-   "landed": 1549,
-   "gap": -0.26,
+   "value": 1625,
+   "landed": 1837,
+   "gap": -0.38,
    "thin": true,
    "signal": "UNDER"
   },
@@ -18270,9 +18365,9 @@
     "raw": 44,
     "g7": 33,
     "g8": 45,
-    "g9": 57,
+    "g9": 54,
     "g95": 60,
-    "g10": 132
+    "g10": 134
    },
    "basis": {
     "grade": "CGC 10",
@@ -18281,7 +18376,7 @@
     "thin": true
    },
    "value": 81,
-   "landed": 139,
+   "landed": 138,
    "gap": 0.62,
    "thin": true,
    "signal": "OVER-US"
@@ -18309,18 +18404,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-promo/reshiram-&-charizard-gx-sm247",
    "matched": "Reshiram & Charizard GX #SM247   Pokemon Promo",
    "aud": {
-    "raw": 54,
-    "g7": 56,
-    "g8": 75,
-    "g9": 90,
-    "g95": 100,
-    "g10": 775
+    "raw": 58,
+    "g7": 59,
+    "g8": 64,
+    "g9": 94,
+    "g95": 94,
+    "g10": 759
    },
    "basis": {
-    "n90": 27,
-    "last": "2026-11-23",
+    "n90": 30,
+    "last": "2026-12-02",
     "basis": "90-day median",
-    "pc_avg": 513.71,
+    "pc_avg": 503.0,
     "grade": "PSA 10"
    },
    "value": 830,
@@ -18352,23 +18447,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-paradox-rift/aegislash-210",
    "matched": "Aegislash #210   Pokemon Paradox Rift",
    "aud": {
-    "raw": 11,
+    "raw": 12,
     "g7": 13,
     "g8": 15,
-    "g9": 41,
-    "g95": 45,
-    "g10": 176
+    "g9": 44,
+    "g95": 48,
+    "g10": 187
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-10-12",
+    "n90": 6,
+    "last": "2026-11-28",
     "basis": "90-day median",
-    "pc_avg": 116.57,
+    "pc_avg": 123.76,
     "grade": "PSA 10"
    },
-   "value": 181,
-   "landed": 249,
-   "gap": 0.17,
+   "value": 187,
+   "landed": 255,
+   "gap": 0.13,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -18404,7 +18499,7 @@
     "n90": 3,
     "last": "2026-09-25",
     "basis": "90-day median",
-    "pc_avg": 52.49,
+    "pc_avg": 52.5,
     "grade": "PSA 10"
    },
    "value": 63,
@@ -18436,23 +18531,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-cosmic-eclipse/pikachu-241",
    "matched": "Pikachu #241   Pokemon Cosmic Eclipse",
    "aud": {
-    "raw": 255,
-    "g7": 256,
-    "g8": 276,
-    "g9": 324,
-    "g95": 542,
-    "g10": 2289
+    "raw": 241,
+    "g7": 207,
+    "g8": 258,
+    "g9": 320,
+    "g95": 549,
+    "g10": 2112
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-25",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 214.53,
+    "pc_avg": 212.0,
     "grade": "PSA 9"
    },
-   "value": 334,
-   "landed": 417,
-   "gap": 0.29,
+   "value": 319,
+   "landed": 400,
+   "gap": 0.35,
    "thin": false,
    "signal": "OVER"
   },
@@ -18646,8 +18741,8 @@
     "raw": 54,
     "g7": 74,
     "g8": 128,
-    "g9": 399,
-    "g95": 439,
+    "g9": 396,
+    "g95": 436,
     "g10": 12373
    },
    "basis": {
@@ -18688,27 +18783,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-5",
    "matched": "Kangaskhan #5   Pokemon Jungle",
    "aud": {
-    "raw": 12,
-    "g7": 59,
-    "g8": 98,
-    "g9": 187,
-    "g95": 197,
+    "raw": 7,
+    "g7": 56,
+    "g8": 100,
+    "g9": 130,
+    "g95": 188,
     "g10": 7544
    },
    "basis": {
-    "n90": 18,
-    "last": "2026-11-25",
+    "n90": 9,
+    "last": "2026-12-02",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 8.2,
+    "pc_avg": 4.92,
     "grade": "raw (NM)"
    },
-   "value": 13,
-   "landed": 41,
-   "gap": 2.92,
+   "value": 8,
+   "landed": 37,
+   "gap": 5.38,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -64,
-   "psa9_net": -5
+   "psa9_net": -23
   },
   {
    "title": "Pokemon - M Pidgeot Ex 097/087 CP6 XY Evolutions Japanese",
@@ -18761,18 +18856,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-breakthrough/m-glalie-ex-156",
    "matched": "M Glalie EX #156   Pokemon BREAKthrough",
    "aud": {
-    "raw": 24,
+    "raw": 26,
     "g7": 38,
-    "g8": 77,
-    "g9": 108,
+    "g8": 59,
+    "g9": 112,
     "g95": 302,
     "g10": 1151
    },
    "basis": {
-    "n90": 21,
-    "last": "2026-11-21",
+    "n90": 25,
+    "last": "2026-12-01",
     "basis": "90-day NM median",
-    "pc_avg": 16.06,
+    "pc_avg": 17.01,
     "grade": "raw (NM)"
    },
    "value": 30,
@@ -18780,7 +18875,7 @@
    "gap": 1.03,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -90,
+   "psa8_net": -91,
    "psa9_net": -68
   },
   {
@@ -18832,8 +18927,8 @@
     "raw": 54,
     "g7": 74,
     "g8": 128,
-    "g9": 399,
-    "g95": 439,
+    "g9": 396,
+    "g95": 436,
     "g10": 12373
    },
    "basis": {
@@ -18897,18 +18992,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-shiny-star-v/charizard-vmax-308",
    "matched": "Charizard VMAX #308   Pokemon Japanese Shiny Star V",
    "aud": {
-    "raw": 151,
+    "raw": 150,
     "g7": 101,
     "g8": 129,
-    "g9": 165,
+    "g9": 169,
     "g95": 231,
     "g10": 272
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 180.61,
+    "pc_avg": 180.0,
     "grade": "PSA 10"
    },
    "value": 272,
@@ -18950,7 +19045,7 @@
     "n90": 6,
     "last": "2026-10-27",
     "basis": "90-day median",
-    "pc_avg": 102.73,
+    "pc_avg": 103.03,
     "grade": "PSA 10"
    },
    "value": 153,
@@ -18986,18 +19081,18 @@
     "g8": 69,
     "g9": 109,
     "g95": 119,
-    "g10": 163
+    "g10": 167
    },
    "basis": {
-    "n90": 27,
-    "last": "2026-10-28",
+    "n90": 28,
+    "last": "2026-11-27",
     "basis": "90-day median",
-    "pc_avg": 108.35,
+    "pc_avg": 110.86,
     "grade": "PSA 10"
    },
-   "value": 166,
-   "landed": 232,
-   "gap": 0.21,
+   "value": 168,
+   "landed": 234,
+   "gap": 0.2,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19024,21 +19119,21 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/articuno-master-ball-144",
    "matched": "Articuno [Master Ball] #144   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
-    "raw": 26,
+    "raw": 23,
     "g8": 39,
     "g9": 44,
     "g95": 59,
-    "g10": 99
+    "g10": 95
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-21",
+    "n90": 6,
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 65.54,
+    "pc_avg": 63.17,
     "grade": "PSA 10"
    },
    "value": 93,
-   "landed": 151,
+   "landed": 152,
    "gap": 0.19,
    "thin": false,
    "signal": "OVER-US"
@@ -19112,12 +19207,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/mega-charizard-x-ex-13",
    "matched": "Mega Charizard X ex #13   Pokemon Phantasmal Flames",
    "aud": {
-    "raw": 7,
-    "g7": 20,
-    "g8": 20,
-    "g9": 37,
-    "g95": 41,
-    "g10": 88
+    "raw": 8,
+    "g7": 18,
+    "g8": 22,
+    "g9": 33,
+    "g95": 36,
+    "g10": 91
    },
    "basis": {
     "grade": "TAG 10",
@@ -19125,9 +19220,9 @@
     "n90": null,
     "thin": true
    },
-   "value": 121,
-   "landed": 182,
-   "gap": 0.41,
+   "value": 110,
+   "landed": 171,
+   "gap": 0.55,
    "thin": true,
    "signal": "OVER-US"
   },
@@ -19156,22 +19251,22 @@
    "aud": {
     "raw": 32,
     "g8": 40,
-    "g9": 54,
-    "g95": 59,
+    "g9": 51,
+    "g95": 56,
     "g10": 158
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-16",
+    "n90": 12,
+    "last": "2026-11-30",
     "basis": "90-day median",
     "pc_avg": 105.0,
     "grade": "PSA 10"
    },
-   "value": 168,
-   "landed": 234,
-   "gap": -0.1,
+   "value": 150,
+   "landed": 214,
+   "gap": 0.01,
    "thin": false,
-   "signal": "FAIR"
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - PSA 10 Medicham V 186/203 Evolving Skies",
@@ -19199,20 +19294,20 @@
     "raw": 26,
     "g7": 23,
     "g8": 25,
-    "g9": 30,
-    "g95": 32,
-    "g10": 125
+    "g9": 34,
+    "g95": 36,
+    "g10": 121
    },
    "basis": {
-    "n90": 26,
-    "last": "2026-11-22",
+    "n90": 29,
+    "last": "2026-12-01",
     "basis": "90-day median",
-    "pc_avg": 82.96,
+    "pc_avg": 80.0,
     "grade": "PSA 10"
    },
-   "value": 123,
-   "landed": 185,
-   "gap": 0.15,
+   "value": 122,
+   "landed": 184,
+   "gap": 0.16,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19243,18 +19338,18 @@
     "g8": 19,
     "g9": 22,
     "g95": 24,
-    "g10": 86
+    "g10": 83
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-09",
+    "n90": 6,
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 56.79,
+    "pc_avg": 55.3,
     "grade": "PSA 10"
    },
-   "value": 80,
-   "landed": 137,
-   "gap": 0.64,
+   "value": 74,
+   "landed": 131,
+   "gap": 0.77,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19281,8 +19376,8 @@
    "pc": "https://www.pricecharting.com/game/pokemon-temporal-forces/chatot-181",
    "matched": "Chatot #181   Pokemon Temporal Forces",
    "aud": {
-    "raw": 15,
-    "g7": 16,
+    "raw": 16,
+    "g7": 21,
     "g8": 27,
     "g9": 30,
     "g95": 42,
@@ -19324,21 +19419,21 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/muk-master-ball-89",
    "matched": "Muk [Master Ball] #89   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
-    "raw": 25,
+    "raw": 24,
     "g9": 16,
     "g95": 20,
     "g10": 85
    },
    "basis": {
-    "n90": 7,
-    "last": "2026-11-09",
+    "n90": 8,
+    "last": "2026-12-01",
     "basis": "90-day median",
     "pc_avg": 56.22,
     "grade": "PSA 10"
    },
-   "value": 78,
-   "landed": 135,
-   "gap": 1.06,
+   "value": 75,
+   "landed": 132,
+   "gap": 1.15,
    "thin": false,
    "signal": "OVER"
   },
@@ -19445,23 +19540,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/toxtricity-103",
    "matched": "Toxtricity #103   Pokemon Phantasmal Flames",
    "aud": {
-    "raw": 3,
+    "raw": 4,
     "g7": 14,
-    "g8": 18,
-    "g9": 26,
-    "g95": 29,
-    "g10": 57
+    "g8": 20,
+    "g9": 23,
+    "g95": 26,
+    "g10": 51
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 37.63,
+    "pc_avg": 33.51,
     "grade": "PSA 10"
    },
-   "value": 66,
-   "landed": 122,
-   "gap": 0.68,
+   "value": 60,
+   "landed": 115,
+   "gap": 0.85,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19516,16 +19611,16 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-m-master-deck-build-box/gengar-ex-10",
    "matched": "Gengar EX #10   Pokemon Japanese M Master Deck Build Box",
    "aud": {
-    "raw": 87,
+    "raw": 86,
     "g9": 305,
     "g95": 336,
-    "g10": 699
+    "g10": 709
    },
    "basis": {
     "n90": 5,
     "last": "2026-10-22",
     "basis": "90-day median",
-    "pc_avg": 463.28,
+    "pc_avg": 469.83,
     "grade": "PSA 10"
    },
    "value": 754,
@@ -19585,7 +19680,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-flashfire/pokemon-center-lady-105",
    "matched": "Pokemon Center Lady #105   Pokemon Flashfire",
    "aud": {
-    "raw": 53,
+    "raw": 47,
     "g7": 116,
     "g8": 138,
     "g9": 241,
@@ -19593,14 +19688,14 @@
     "g10": 3037
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-22",
+    "n90": 13,
+    "last": "2026-11-30",
     "basis": "90-day NM median",
-    "pc_avg": 34.99,
+    "pc_avg": 31.35,
     "grade": "raw (NM)"
    },
    "value": 84,
-   "landed": 120,
+   "landed": 119,
    "gap": 0.08,
    "thin": false,
    "signal": "OVER-US",
@@ -19689,33 +19784,33 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+lopunny+ex+%28128%2F094%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 117.3,
+    "aud": 70.0,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/137969749271",
-    "copies": 4
+    "url": "https://www.ebay.com.au/itm/820424791830",
+    "copies": 5
    },
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/mega-lopunny-ex-128",
    "matched": "Mega Lopunny ex #128   Pokemon Phantasmal Flames",
    "aud": {
-    "raw": 18,
-    "g7": 20,
-    "g8": 31,
-    "g9": 33,
-    "g95": 36,
-    "g10": 77
+    "raw": 19,
+    "g7": 23,
+    "g8": 30,
+    "g9": 32,
+    "g95": 35,
+    "g10": 80
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 50.72,
+    "pc_avg": 53.0,
     "grade": "PSA 10"
    },
-   "value": 72,
-   "landed": 129,
-   "gap": 0.54,
+   "value": 71,
+   "landed": 127,
+   "gap": 0.56,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19739,8 +19834,27 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70)"
+   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70?q=team+rocket%27s+zapdos+eb+games",
+   "matched": "Team Rocket's Zapdos [EB Games] #70   Pokemon Destined Rivals",
+   "aud": {
+    "raw": 80,
+    "g9": 71,
+    "g95": 78,
+    "g10": 194
+   },
+   "basis": {
+    "n90": 5,
+    "last": "2026-11-23",
+    "basis": "90-day median",
+    "pc_avg": 128.75,
+    "grade": "TAG 10",
+    "estimate": "TAG valued at 70% of the PSA/BGS price (no TAG 10 column)"
+   },
+   "value": 114,
+   "landed": 174,
+   "gap": 0.68,
+   "thin": false,
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - PSA 10 Iono 350/190 Shiny Treasures (JPN)",
@@ -19765,22 +19879,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-shiny-treasure-ex/iono-350",
    "matched": "Iono #350   Pokemon Japanese Shiny Treasure ex",
    "aud": {
-    "raw": 58,
+    "raw": 53,
     "g8": 69,
     "g9": 75,
     "g95": 106,
-    "g10": 157
+    "g10": 151
    },
    "basis": {
-    "n90": 17,
-    "last": "2026-11-16",
+    "n90": 18,
+    "last": "2026-11-25",
     "basis": "90-day median",
-    "pc_avg": 103.77,
+    "pc_avg": 100.0,
     "grade": "PSA 10"
    },
-   "value": 151,
-   "landed": 215,
-   "gap": 0.2,
+   "value": 149,
+   "landed": 214,
+   "gap": 0.21,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19830,7 +19944,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-burning-shadows/acerola-142",
    "matched": "Acerola #142   Pokemon Burning Shadows",
    "aud": {
-    "raw": 67,
+    "raw": 50,
     "g7": 51,
     "g8": 78,
     "g9": 157,
@@ -19896,12 +20010,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-battle-styles/rapid-strike-urshifu-vmax-170",
    "matched": "Rapid Strike Urshifu VMAX #170   Pokemon Battle Styles",
    "aud": {
-    "raw": 94,
+    "raw": 98,
     "g7": 77,
     "g8": 91,
-    "g9": 98,
+    "g9": 100,
     "g95": 128,
-    "g10": 250
+    "g10": 246
    },
    "basis": {
     "grade": "BGS 10",
@@ -20004,23 +20118,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-mystery-of-the-fossils/lapras-131",
    "matched": "Lapras #131   Pokemon Japanese Mystery of the Fossils",
    "aud": {
-    "raw": 29,
-    "g7": 102,
-    "g8": 117,
-    "g9": 221,
-    "g95": 383,
-    "g10": 1970
+    "raw": 28,
+    "g7": 84,
+    "g8": 112,
+    "g9": 219,
+    "g95": 306,
+    "g10": 2062
    },
    "basis": {
-    "n90": 28,
-    "last": "2026-11-22",
+    "n90": 30,
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 146.58,
+    "pc_avg": 144.88,
     "grade": "PSA 9"
    },
-   "value": 225,
-   "landed": 297,
-   "gap": 0.38,
+   "value": 224,
+   "landed": 296,
+   "gap": 0.39,
    "thin": false,
    "signal": "OVER"
   },
@@ -20045,7 +20159,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-team-rocket-returns/rocket%27s-hideout-reverse-holo-87)"
+   "why": "page had no prices"
   },
   {
    "title": "Pokemon - PSA 9 - JPN Psychic Energy Holo McDonalds",
@@ -20067,8 +20181,28 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-2002-mcdonald%27s/psychic-energy-holo)"
+   "pc": "https://www.pricecharting.com/game/pokemon-japanese-2002-mcdonald%27s/psychic-energy-holo?q=japanese+psychic+energy+holo+mcdonalds",
+   "matched": "Psychic Energy [Holo]   Pokemon Japanese 2002 McDonald's",
+   "aud": {
+    "raw": 151,
+    "g7": 45,
+    "g8": 97,
+    "g9": 128,
+    "g95": 142,
+    "g10": 336
+   },
+   "basis": {
+    "n90": 1,
+    "last": "2026-11-30",
+    "basis": "PriceCharting average",
+    "thin": true,
+    "grade": "PSA 9"
+   },
+   "value": 128,
+   "landed": 191,
+   "gap": 0.65,
+   "thin": true,
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - PSA 10 - JPN Blaziken - 101/098",
@@ -20093,18 +20227,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-glory-of-team-rocket/blaziken-101",
    "matched": "Blaziken #101   Pokemon Japanese Glory of Team Rocket",
    "aud": {
-    "raw": 8,
+    "raw": 9,
     "g7": 15,
     "g8": 18,
     "g9": 20,
     "g95": 21,
-    "g10": 53
+    "g10": 54
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-24",
+    "last": "2026-11-30",
     "basis": "90-day median",
-    "pc_avg": 35.0,
+    "pc_avg": 35.5,
     "grade": "PSA 10"
    },
    "value": 54,
@@ -20133,8 +20267,26 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70)"
+   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70?q=team+rocket%27s+zapdos+eb+games",
+   "matched": "Team Rocket's Zapdos [EB Games] #70   Pokemon Destined Rivals",
+   "aud": {
+    "raw": 80,
+    "g9": 71,
+    "g95": 78,
+    "g10": 194
+   },
+   "basis": {
+    "n90": 5,
+    "last": "2026-11-23",
+    "basis": "90-day median",
+    "pc_avg": 128.75,
+    "grade": "PSA 10"
+   },
+   "value": 162,
+   "landed": 228,
+   "gap": 0.43,
+   "thin": false,
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - CGC 8.5 - Ampharos Holo - 1/111 Neo Genesis",
@@ -20159,12 +20311,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-genesis/ampharos-1",
    "matched": "Ampharos #1   Pokemon Neo Genesis",
    "aud": {
-    "raw": 38,
-    "g7": 60,
-    "g8": 128,
-    "g9": 261,
-    "g95": 287,
-    "g10": 2501
+    "raw": 32,
+    "g7": 61,
+    "g8": 136,
+    "g9": 244,
+    "g95": 254,
+    "g10": 2403
    },
    "basis": {
     "grade": "CGC 8.5",
@@ -20401,7 +20553,7 @@
     "raw": 99,
     "g7": 88,
     "g8": 110,
-    "g9": 148,
+    "g9": 149,
     "g95": 163
    },
    "basis": {
@@ -20443,26 +20595,26 @@
    "matched": "Kabuto #50   Pokemon Fossil",
    "aud": {
     "raw": 3,
-    "g7": 27,
+    "g7": 26,
     "g8": 30,
-    "g9": 50,
-    "g95": 90,
-    "g10": 340
+    "g9": 31,
+    "g95": 40,
+    "g10": 339
    },
    "basis": {
     "n90": 20,
-    "last": "2026-11-21",
+    "last": "2026-12-02",
     "basis": "90-day NM median",
-    "pc_avg": 2.07,
+    "pc_avg": 1.79,
     "grade": "raw (NM)"
    },
    "value": 3,
-   "landed": 31,
+   "landed": 30,
    "gap": 8.0,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -93,
-   "psa9_net": -79
+   "psa9_net": -93
   },
   {
    "title": "Water Energy 102/102 1st Edition Shadowless Base Set 1999 NM",
@@ -20487,26 +20639,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/water-energy-1st-edition-102",
    "matched": "Water Energy [1st Edition] #102   Pokemon Base Set",
    "aud": {
-    "raw": 20,
-    "g7": 39,
-    "g8": 49,
+    "raw": 16,
+    "g7": 42,
+    "g8": 52,
     "g9": 114,
     "g95": 125,
-    "g10": 560
+    "g10": 557
    },
    "basis": {
     "n90": 0,
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "basis": "PriceCharting average (mixed condition)",
     "thin": true,
     "grade": "raw (NM)"
    },
-   "value": 20,
-   "landed": 49,
-   "gap": 0.6,
+   "value": 16,
+   "landed": 45,
+   "gap": 1.0,
    "thin": true,
    "signal": "OVER-US",
-   "psa8_net": -83,
+   "psa8_net": -81,
    "psa9_net": -33
   },
   {
@@ -20533,17 +20685,17 @@
    "matched": "Psychic Energy [1st Edition] #101   Pokemon Base Set",
    "aud": {
     "raw": 14,
-    "g7": 29,
+    "g7": 35,
     "g8": 36,
-    "g9": 68,
-    "g95": 75,
-    "g10": 467
+    "g9": 73,
+    "g95": 80,
+    "g10": 469
    },
    "basis": {
-    "n90": 23,
-    "last": "2026-11-23",
+    "n90": 24,
+    "last": "2026-11-25",
     "basis": "90-day NM median",
-    "pc_avg": 9.39,
+    "pc_avg": 9.13,
     "grade": "raw (NM)"
    },
    "value": 14,
@@ -20552,7 +20704,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -98,
-   "psa9_net": -67
+   "psa9_net": -65
   },
   {
    "title": "Fighting Energy 97/102 1st Edition Shadowless Base Set 1999 NM",
@@ -20577,18 +20729,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/fighting-energy-1st-edition-97",
    "matched": "Fighting Energy [1st Edition] #97   Pokemon Base Set",
    "aud": {
-    "raw": 10,
+    "raw": 9,
     "g7": 31,
-    "g8": 34,
-    "g9": 68,
-    "g95": 75,
-    "g10": 453
+    "g8": 41,
+    "g9": 71,
+    "g95": 78,
+    "g10": 451
    },
    "basis": {
-    "n90": 26,
-    "last": "2026-11-22",
+    "n90": 33,
+    "last": "2026-11-30",
     "basis": "90-day NM median",
-    "pc_avg": 6.71,
+    "pc_avg": 6.0,
     "grade": "raw (NM)"
    },
    "value": 9,
@@ -20596,7 +20748,7 @@
    "gap": 2.56,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -90,
+   "psa8_net": -85,
    "psa9_net": -64
   },
   {
@@ -20624,10 +20776,10 @@
    "aud": {
     "raw": 14,
     "g7": 27,
-    "g8": 34,
-    "g9": 93,
+    "g8": 42,
+    "g9": 92,
     "g95": 101,
-    "g10": 572
+    "g10": 616
    },
    "basis": {
     "n90": 17,
@@ -20641,8 +20793,8 @@
    "gap": 1.29,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -92,
-   "psa9_net": -51
+   "psa8_net": -89,
+   "psa9_net": -47
   },
   {
    "title": "Electric Energy 100/102 1st Edition Shadowless Base Set 1999 NM",

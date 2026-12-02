@@ -1,10 +1,9 @@
-# Card value refresh 2026-12-01
-89 cards refreshed at US$1 = A$1.5119; 158 still due.
+# Card value refresh 2026-12-02
+89 cards refreshed at US$1 = A$1.5087; 300 still due.
 
 ## Big jumps not written (check the match)
-- Japanese Megalo Cannon Virizion 084/076 1st Ed Raw: was A$44, PriceCharting now A$139 — kept the old value; check the match [Virizion [1st Edition] #84   Pokemon Japanese Megalo Cannon](https://www.pricecharting.com/game/pokemon-japanese-megalo-cannon/virizion-1st-edition-84)
-- EX Team Rocket Returns Rocket's Mewtwo ex 99/109 PSA 10: was A$32933, PriceCharting now A$113392 — kept the old value; check the match [Rocket's Mewtwo EX #99   Pokemon Team Rocket Returns](https://www.pricecharting.com/game/pokemon-team-rocket-returns/rocket%27s-mewtwo-ex-99?q=ex+team+rocket+returns+rocket%27s+mewtwo+ex+99)
-- Japanese Hail Blizzard Kyurem-EX 053/052 PSA 9: was A$123, PriceCharting now A$379 — kept the old value; check the match [Kyurem EX #53   Pokemon Japanese Hail Blizzard](https://www.pricecharting.com/game/pokemon-japanese-hail-blizzard/kyurem-ex-53)
+- Japanese Hail Blizzard Kyurem-EX 053/052 PSA 9: was A$123, PriceCharting now A$370 — kept the old value; check the match [Kyurem EX #53   Pokemon Japanese Hail Blizzard](https://www.pricecharting.com/game/pokemon-japanese-hail-blizzard/kyurem-ex-53)
+- Japanese Megalo Cannon Virizion 084/076 1st Ed Raw: was A$44, PriceCharting now A$138 — kept the old value; check the match [Virizion [1st Edition] #84   Pokemon Japanese Megalo Cannon](https://www.pricecharting.com/game/pokemon-japanese-megalo-cannon/virizion-1st-edition-84)
 
 ## Not found on PriceCharting
 - Stormfront Raichu LV.X 99/100: no PriceCharting card fit (top result /game/pokemon-stormfront/raichu-lv-x-99)
