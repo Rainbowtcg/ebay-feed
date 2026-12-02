@@ -307,7 +307,7 @@ details.wcard:not([open]) .wlabel{display:none}
 <div class="wrap">
   <header class="hero">
     <h1>Vintage Slab Finder <span>AU &amp; NZ</span></h1>
-    <p>Pre-2018 Pokémon holos at PSA 9–10 or Near Mint, posted to Australia. No US, UK or Canadian sellers. Checked 18 Nov 2026.<span id="hero-feed"></span></p>
+    <p>Pre-2018 Pokémon holos at PSA 9–10 or Near Mint, posted to Australia. No US, UK or Canadian sellers. Updated after every feed run; hand-checked list from 18 Nov 2026.<span id="hero-feed"></span></p>
   </header>
 
   <div class="tabs" role="tablist">
@@ -321,6 +321,59 @@ details.wcard:not([open]) .wlabel{display:none}
   </div>
 
   <div class="view" id="view-deals">
+  <div class="notes" id="today-box" style="padding:12px 14px" hidden>
+    <b>Today's best <span class="ev" id="today-when"></span></b>
+    <div class="row" role="group" aria-label="Today's best filter" style="margin:8px 0 4px;gap:6px">
+      <button class="chip td-f" data-f="all" aria-pressed="true">All</button>
+      <button class="chip td-f" data-f="under" aria-pressed="false">Under value</button>
+      <button class="chip td-f" data-f="grade" aria-pressed="false">Grade plays</button>
+      <button class="chip td-f" data-f="sealed" aria-pressed="false">Sealed</button>
+      <button class="chip td-f" data-f="want" aria-pressed="false">★ Want list</button>
+    </div>
+    <style>#today-list li>*{grid-column:2/-1;min-width:0;overflow-wrap:anywhere}#today-list li .ev{margin-top:2px}</style>
+    <ol id="today-list" class="picks"></ol>
+    <button class="chip" id="today-more" hidden>Show more</button>
+    <p class="ev" style="margin:6px 0 0">From this morning's feed and the latest shop scan, best first. Values come from sold prices and titles, so check the photos, condition and item details before buying.</p>
+  </div>
+  <script>
+  /* Today's best: the daily feed's highlights (digest.json), one line per listing, ranked like the morning summary:
+     grade plays and gem targets by expected profit, under-value by % under, sealed at RRP, then price drops. */
+  window.renderToday=function(d){
+    const box=document.getElementById("today-box"), ol=document.getElementById("today-list"), more=document.getElementById("today-more");
+    if(!d||!d.categories) return;
+    const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+    const SKIP=/SIR\/SAR|bulk|Values to recheck|Not in a category/i, seen=new Map();
+    for(const c of d.categories){ if(SKIP.test(c.cat)) continue;
+      for(const h of (c.hi||[])){ if(["US","GB","UK","CA"].includes(h.cc)) continue;
+        const w=h.why||"", k=h.url||h.id; let kind="", score=0, m;
+        if(/^grade play|^10 hunt|^gem target/.test(w)){ kind="grade"; m=/expected ([+−-])A\$([\d,]+)/.exec(w); score=m?(m[1]==="+"?1:-1)*+m[2].replace(/,/g,""):0; if(score<=0) continue; score=1000+score; }
+        else if(/^at or under RRP|far under the A\$[\d,]+ RRP/.test(w)){ kind="sealed"; score=600; }
+        else if((m=/(\d+)% under A\$[\d,]+ value/.exec(w))){ kind="under"; score=500+(+m[1]); }
+        else if(/price dropped|relisted cheaper|lowest/.test(w) && !h.auc){ kind="drop"; score=100; }
+        else continue;
+        const prev=seen.get(k);
+        if(!prev||score>prev.score) seen.set(k,{h,kind,score,cat:c.cat.replace(/\s+—.*$/,""),want:!!c.want||(prev&&prev.want)});
+        else if(c.want) prev.want=true; } }
+    const all=[...seen.values()].sort((a,b)=>b.score-a.score||(a.h.pl||0)-(b.h.pl||0));
+    if(!all.length) return;
+    // the summary line: grade plays keep their net figures, everything drops the trailing seller/source notes
+    const short=w=>{ w=String(w||""); const n=w.indexOf("net after"); if(/^grade play/.test(w)&&n>0) w=w.slice(0,w.indexOf(" →"))+"; "+w.slice(n);
+      w=w.split(" — ")[0]; return w.length>220?w.slice(0,217)+"…":w; };
+    let f="all", shown=25;
+    const draw=()=>{ const L=all.filter(e=>f==="all"||(f==="want"?e.want:e.kind===f));
+      ol.innerHTML=L.slice(0,shown).map(e=>{ const h=e.h, pl=Math.round(h.pl||h.p||0).toLocaleString();
+        return `<li><a href="${esc(h.url)}" target="_blank" rel="noopener"><b>A$${pl}</b> ${esc(h.t)}</a>`+
+          `<div class="ev">${e.want?"★ ":""}${esc(e.cat)} · ${esc(h.cc)}${h.seller?", "+esc(h.seller):""}${h.auc?" · auction":""}</div>`+
+          `<div class="ev" title="${esc(h.why)}">${esc(short(h.why))}</div></li>`; }).join("")||`<li class="ev">Nothing in this group today.</li>`;
+      more.hidden=L.length<=shown; };
+    document.querySelectorAll(".td-f").forEach(b=>b.addEventListener("click",()=>{ f=b.dataset.f; shown=25;
+      document.querySelectorAll(".td-f").forEach(x=>x.setAttribute("aria-pressed",x===b)); draw(); }));
+    more.addEventListener("click",()=>{ shown+=25; draw(); });
+    const when=d.generated?new Date(d.generated.replace(/\+00:00$/,"Z")):null;
+    document.getElementById("today-when").textContent="· "+all.length+" listings"+(when&&!isNaN(when)?", "+when.toLocaleString("en-AU",{weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}):"");
+    box.hidden=false; draw(); };
+  </script>
+  <p class="ev" id="checked-note" style="margin:0 0 6px">Below: listings checked by hand on the last rescan (18 Nov 2026). Ones that have since sold or ended are flagged.</p>
   <div class="tiles" id="deal-overview"></div>
 
   <section class="sec" id="ebay">
@@ -331,7 +384,7 @@ details.wcard:not([open]) .wlabel{display:none}
     <div class="notes" id="sl-box" style="padding:10px 14px"><b>Shortlist <span id="sl-count"></span></b><div id="shortlist"></div></div>
     <p class="ev" style="margin:0 0 6px">💎 <a href="gems.html#buy"><b>Gem buys<span id="gem-n"></span></b></a>: Near Mint raw copies listed today at or under their gem-rate max price, with grade values, pop and links. Updated with every scan.</p>
     <p class="ev" style="margin:0 0 6px">🃏 <a href="bulk.html"><b>SIR/SAR &amp; IR/AR bulk<span id="bulk-n"></span></b></a>: modern Special Illustration / Special Art Rare and Illustration / Art Rare bundles for card-show stock, cheapest per card first. Updated daily.</p>
-    <script>fetch("digest.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).then(d=>{const n=(d.bulk||[]).length;if(n)document.getElementById("bulk-n").textContent=" ("+n+" live)";const g=Object.values(d.gem_live||{}).filter(a=>a.some(c=>c.ok)).length;if(g)document.getElementById("gem-n").textContent=" ("+g+" today)";}).catch(()=>{});</script>
+    <script>fetch("digest.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).then(d=>{try{window.renderToday&&window.renderToday(d);}catch(e){}const n=(d.bulk||[]).length;if(n)document.getElementById("bulk-n").textContent=" ("+n+" live)";const g=Object.values(d.gem_live||{}).filter(a=>a.some(c=>c.ok)).length;if(g)document.getElementById("gem-n").textContent=" ("+g+" today)";}).catch(()=>{});</script>
     <p class="ev" style="margin:0">Your want list and everything found for it now has its own tab: <a href="#wants" onclick="document.getElementById('tab-wants').click();return false">★ Wants</a>.</p>
     <details class="notes" id="add-box" style="padding:10px 14px">
       <summary><b>Send me listings you found</b></summary>
