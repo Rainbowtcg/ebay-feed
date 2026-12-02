@@ -56,7 +56,7 @@ def jp_tidy(r):
 AUTO_RX = re.compile(r"graded|slab|psa|cgc", re.I)
 POKE_RX = re.compile(r"pok[eé]mon", re.I)
 SEALED_Q = ["elite trainer box", "pokemon elite trainer box", "pokemon booster box", "japanese booster box"]
-SEALED_SKIP = re.compile(r"\bcase\b|empty|sleeve|binder|deck box|playmat|code card|\bpromo\b|opened|damaged|pre-?owned|\bsingle pack\b|\bbundle\b|\btin\b|\bmini\b|half box", re.I)
+SEALED_SKIP = re.compile(r"\b(psa|cgc|bgs|tag|ace|sgc)\s*\d|\bgraded\b|\bslab\b|acrylic|protector|magnetic|\bholder\b|storage|\bcase\b|empty|sleeve|binder|deck box|playmat|code card|\bpromo\b|opened|damaged|pre-?owned|\bsingle pack\b|\bbundle\b|\btin\b|\bmini\b|half box", re.I)
 
 
 PHOTOS = {}   # shop name -> image hints from its products

@@ -25,7 +25,10 @@ MAX_ITEMS = 20
 SKIP_CC = {"US", "GB", "UK", "CA"}
 
 UNDER_RX = re.compile(r"(\d+)% under A\$[\d,]+ value")
-GRADE_RX = re.compile(r"PSA 9 ~A\$[\d,]+ = \+A\$([\d,]+)")
+# grade-play text (enrich.py): "...; net after A$90 grading and fees: PSA 7 −A$171 · PSA 8 +A$56 · PSA 9 +A$1,132 · expected +A$203"
+GRADE_RX = re.compile(r"PSA 9 ([+−-])A\$([\d,]+)")
+EXP_RX = re.compile(r"expected ([+−-])A\$([\d,]+)")
+MIN_GRADE_EXP = 100   # ... and at least A$100 expected on the realistic grade mix
 
 
 def pick(h):
@@ -40,9 +43,9 @@ def pick(h):
     if why.startswith("best-value bundle"):           # SIR/SAR & IR/AR bundle in the cheapest quarter per card
         return ("Bulk show stock", 0)
     if why.startswith("grade play"):
-        m = GRADE_RX.search(why)
-        net = int(m.group(1).replace(",", "")) if m else 0
-        return ("Grade play", net) if net >= MIN_GRADE_NET else None
+        signed = lambda m: (-1 if m.group(1) != "+" else 1) * int(m.group(2).replace(",", "")) if m else 0
+        net9, exp = signed(GRADE_RX.search(why.split("net", 1)[-1])), signed(EXP_RX.search(why))
+        return ("Grade play", exp) if net9 >= MIN_GRADE_NET and exp >= MIN_GRADE_EXP else None
     if h.get("auc") or "live copies are" in why:   # auctions climb; "but N of M live copies are…" = doubtful value
         return None
     m = UNDER_RX.search(why)

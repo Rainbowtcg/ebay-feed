@@ -83,10 +83,24 @@ OTHER_TCG = re.compile(r"yu-?gi-?oh|magic|\bmtg\b|one piece|lorcana|digimon|drag
                        r"star wars|gundam|grand archive|sorcery|altered|riftbound|naruto|disney", re.I)
 
 
+# not sealed product even though the title says "elite trainer box" / "booster box": a graded promo card that came in one,
+# empty boxes, and display cases / protectors made for them
+NOT_SEALED = re.compile(r"\b(PSA|CGC|BGS|BECKETT|TAG|ACE|SGC|GMA)\s*\d|\b(graded|slab|acrylic|protector|magnetic|display case|"
+                        r"storage|holder|empty|promo card|code card|sleeves?|playmat|binder)\b", re.I)
+# Japanese / Asian sets: their boxes are smaller and priced differently, so the English RRPs don't apply
+JP_SEALED = re.compile(r"mega dream|high[- ]class|terastal festival|battle partners|night wanderer|super electric breaker|paradise dragona|"
+                       r"stellar miracle|shiny treasure|raging surf|ancient roar|future flash|wild force|cyber judge|crimson haze|"
+                       r"mask of change|clay burst|snow hazard|triplet beat|ruler of the black flame|vstar universe|vmax climax|"
+                       r"incandescent arcana|paradigm trigger|lost abyss|dark phantasma|space juggler|time gazer|star birth|"
+                       r"battle region|inferno x|mega brave|mega symphonia|glory of team rocket|heat wave arena|\b(?:sv|s|sm|m)\d{1,2}[a-z]\b|"
+                       r"\b30 packs\b|\b10 packs\b", re.I)
+
+
 def sealed_kind(x):
     """"ETB" / "Box" for sealed listings (eBay @sealed searches and shop sealed scans), else None."""
     k = x.get("sealed")
-    if k in RRP and not OTHER_TCG.search(x.get("title", "")):
+    t = x.get("title", "")
+    if k in RRP and not OTHER_TCG.search(t) and not NOT_SEALED.search(t):
         return k
     return None
 
@@ -96,7 +110,7 @@ def rrp_value(x):
     Japanese product, Pokemon Center ETBs, half/mini/enhanced boxes and anything that isn't a standard ETB or 36-pack box."""
     k = sealed_kind(x)
     t = x.get("title", "")
-    if not k or OTHER_TCG.search(t) or re.search(r"japan|\bjp\b|\bjpn\b|korean|chinese|pok[eé]mon center|\bpc\b|half|mini|enhanced|18 packs|bundle", t, re.I):
+    if not k or OTHER_TCG.search(t) or JP_SEALED.search(t) or re.search(r"japan|\bjp\b|\bjpn\b|korean|chinese|pok[eé]mon center|\bpc\b|half|mini|enhanced|18 packs|bundle", t, re.I):
         return None
     name = "Elite Trainer Box" if k == "ETB" else "Booster box (36 packs)"
     return ({"label": name, "id": "rrp-" + k, "thin": [], "src": "Australian RRP", "words": [], "num": ""}, "RRP", RRP[k])
@@ -151,6 +165,8 @@ def neo_n(t):
 
 POKEDEX_SETS = {"BS", "JU", "FO", "TR", "G1", "G2", "N1", "N2", "N3", "N4", "SI", "VS", "WEB"}  # numbered No.xxx in Japan
 CN_RAW_MIN = 0.6                 # raw cards from China under 60% of value: usually fakes, not highlighted
+CHEAPER_ELSEWHERE = 1.2          # an under-value copy isn't a highlight when another seller has it 20%+ cheaper
+RAW_HI_MIN = 30                  # raw singles under A$30 landed aren't highlighted as under-value deals (still listed on the page)
 SUSPECT_MIN = 3                  # a value is "suspect" when 3+ live copies sit 15%+ under it ...
 SUSPECT_MED = 0.75               # ... and the typical (median) live copy is under 75% of it
 MODERN = re.compile(r'\b(2019|202\d)\b|\b151\b|\bsar\b|\bsir\b|\bsv\d|scarlet|violet|vmax|vstar|master ball'
@@ -249,10 +265,27 @@ def sort_risk(who, gv, pl, stock):
     return {"pawn": 0, "private": 1, "ranked": 1, "shop": 2}[who], False, SELLER_LABEL[who]
 
 
+PSA_ORDER = ["PSA 10", "PSA 9", "PSA 8", "PSA 7", "PSA 6", "PSA 5", "PSA 4", "PSA 3", "PSA 2", "PSA 1"]
+
+
+def sane_gv(gv):
+    """Grade values in order: a lower grade is never worth more than the grade above it (a thin PSA 8 sale over the PSA 9
+    price is counted at the PSA 9 price). PSA 10s are left as they are: they're shown but never part of the profit sums."""
+    gv = dict(gv or {})
+    top = None
+    for g in PSA_ORDER:
+        if gv.get(g):
+            if top is not None and gv[g] > top:
+                gv[g] = top
+            top = gv[g]
+    return gv
+
+
 def safe_gv(gv, thin):
-    """Grade values with thin-sales grades counted at THIN_KEEP (used for every profit sum on raw cards to grade)."""
+    """Grade values with thin-sales grades counted at THIN_KEEP (used for every profit sum on raw cards to grade),
+    then put in order (sane_gv)."""
     thin = set(thin or [])
-    return {g: (round(v * THIN_KEEP) if g in thin and v else v) for g, v in (gv or {}).items()}
+    return sane_gv({g: (round(v * THIN_KEEP) if g in thin and v else v) for g, v in (gv or {}).items()})
 
 
 def grade_price(gv, g):
@@ -352,6 +385,13 @@ def day_of(iso):
 
 
 # ---------------------------------------------------------------- card values
+def vkey(val):
+    """Same-card key for a value: the TCGplayer product when TCGplayer priced it (so copies priced by PriceCharting+TCGplayer
+    and by TCGplayer alone count as one card), else the value card's id."""
+    c, g = val[0], val[1]
+    return (c.get("tcg") or c.get("id") or c["label"], g)
+
+
 class Values:
     def __init__(self, cards):
         self.by = {}
@@ -388,6 +428,15 @@ class Values:
         return not (want and named and want not in named)
 
     @staticmethod
+    def _same_set(title, c):
+        """Japanese titles that name a set must match the value card's set: "CP5 Mythical & Legendary 001/036" Celebi is
+        not the Awakening Legends (Neo 3) Celebi that also got filed under 1/36. English cards are told apart by x/102 totals."""
+        if c.get("lang") != "JP":
+            return True
+        a, b = set_of(title), set_of(c["label"])
+        return not (a and b and a != b)
+
+    @staticmethod
     def _score(tl, c):
         """How specifically the title names this card's set: longest matching key wins."""
         tl = neo_n(tl)
@@ -414,7 +463,7 @@ class Values:
                     continue
                 if bool(NOSYM.search(title)) != bool(NOSYM.search(c["label"])):
                     continue
-                if not self._fits_set(title, c):
+                if not self._fits_set(title, c) or not self._same_set(title, c):
                     continue
                 best.append((self._score(tl, c), c))
         return max(best, key=lambda b: b[0])[1] if best else None
@@ -451,8 +500,8 @@ class Values:
                     continue  # promo / premium file / vending / deck printings are different cards from the set card
                 if bool(NOSYM.search(title)) != bool(NOSYM.search(c["label"])):
                     continue  # no-symbol / no-rarity printings are different cards (and values) from the normal one
-                if not self._fits_set(title, c):
-                    continue  # same number, different set (Japanese No.229 Houndoom is in Neo 2 and Neo 3)
+                if not self._fits_set(title, c) or not self._same_set(title, c):
+                    continue  # same number, different set (Japanese No.229 Houndoom is in Neo 2 and Neo 3; CP5 vs Neo 3 1/36)
                 best.append((self._score(tl, c), c))
         if not best:
             return None
@@ -819,7 +868,7 @@ def main():
                                                     x.get("nm") == 1, T)
         vals[i] = val
         if val and "AUCTION" not in (x.get("options") or []) and x.get("country") not in SKIP_CC and not x.get("flag"):
-            groups.setdefault((val[0].get("id") or val[0]["label"], val[1]), []).append(
+            groups.setdefault(vkey(val), []).append(
                 (landed_aud(x, ids[i]["p"]) / val[2], str(x.get("seller") or ""), i))
     for i, x in cur.items():  # sealed ETBs / boxes are judged against RRP, not a card value
         if sealed_kind(x):
@@ -888,7 +937,7 @@ def main():
         k = r.get("k")
         lowest = bool(k and not auc and seen_n.get(k, 0) >= 3 and p <= low.get(k, 0) + 0.01)
         ratio = round(pl / val[2], 3) if val else None
-        sus = suspect.get((val[0].get("id") or val[0]["label"], val[1])) if val else None
+        sus = suspect.get(vkey(val)) if val else None
         hours = None
         if auc and x.get("ends"):
             try:
@@ -1127,6 +1176,10 @@ def main():
         elif ratio is not None and ratio <= 0.85 and sus:
             pass  # most live copies sit under this value too, so the value (or the card match) is what's wrong: listed under
                   # "Values to recheck", never as a deal
+        elif ratio is not None and ratio <= 0.85 and val[1] == "Raw" and pl < RAW_HI_MIN:
+            pass  # cheap raw single: under value, but not worth a highlight
+        elif ratio is not None and ratio <= 0.85 and ask and pl > ask["next"] * CHEAPER_ELSEWHERE:
+            pass  # under value, but another seller has the same card well cheaper: that one is the deal, not this
         elif ratio is not None and ratio <= 0.85 and not auc:
             reason, pri, score = (f"A${pl:,.0f} landed{gst}, {round((1 - ratio) * 100)}% under A${val[2]:,} value ({val[1]}, {src}"
                                   + (", few sales" if thin_val else "") + ")"

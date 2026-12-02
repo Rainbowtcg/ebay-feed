@@ -97,6 +97,21 @@ def card_of(title):
             "other": other.group(1) if other else None, "special": special}
 
 
+# played raw copies: the PriceCharting raw price is a Near Mint price, so it's cut to a rough played-copy value
+PLAYED = [(re.compile(r"\(DMG\)|\bdamaged\b|\bcreased?\b", re.I), "damaged", 0.2),
+          (re.compile(r"\(HP\)|heavily played", re.I), "HP", 0.35),
+          (re.compile(r"\(MP\)|moderately played", re.I), "MP", 0.55),
+          (re.compile(r"\(LP\)|lightly played|\(EX\)", re.I), "LP", 0.75)]
+
+
+def played_of(title):
+    """("MP", 0.55) etc. for a played raw copy, else None."""
+    for rx, name, f in PLAYED:
+        if rx.search(title):
+            return name, f
+    return None
+
+
 def key_of(c):
     return "|".join([" ".join(c["name"]), c["num"] or "", c["tot"] or "", "jp" if c["jp"] else "en",
                      "rev" if c["rev"] else "", "1st" if c["first"] else ""])
@@ -280,12 +295,17 @@ def main():
             row.update(signal="UNPRICED", why=f"no PriceCharting value at {note.get('grade')}")
             out.append(row)
             continue
+        played = None if c["grade"] else played_of(c["title"])
+        if played:
+            usd = usd * played[1]
+            note = dict(note, estimate=f"{played[0]} copy: valued at {played[1]:.0%} of the Near Mint price")
+            row["basis"] = note
         val = round(usd * rate)
         landed = round((usd * rate + (SHIP_SLAB if c["grade"] else SHIP_RAW)) * GST)
         row.update(value=val, landed=landed, gap=round(cost / val - 1, 2), thin=bool(note.get("thin")))
         row["signal"] = ("UNDER" if cost <= val * UNDER else "FAIR" if cost <= val * FAIR
                          else "OVER-US" if cost <= landed else "OVER")
-        if not c["grade"]:
+        if not c["grade"] and not played:   # played copies won't grade 8-9
             for gk, lab in (("g8", "psa8_net"), ("g9", "psa9_net")):
                 gv, _ = value(info, gk)
                 row[lab] = round(gv * rate * SELL_KEEP - cost - GRADING) if gv else None
