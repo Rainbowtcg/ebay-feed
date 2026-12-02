@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02T07:20+00:00",
+ "generated": "2026-12-02T13:18+00:00",
  "usd_aud": 1.5087,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 207,
+ "lookups_this_run": 0,
  "cards": [
   {
    "title": "Pokemon - Lanturn 031/P PSA 10",
@@ -191,54 +191,6 @@
    "gap": 0.19,
    "thin": false,
    "signal": "OVER"
-  },
-  {
-   "title": "Pokemon - Gengar 5/62 Holo Fossil PSA 8",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-gengar-5-62-holo-fossil-psa-8",
-   "listed": "2026-11-30",
-   "price": 549.0,
-   "post": 12.0,
-   "cost": 561.0,
-   "grader": "PSA",
-   "grade": "8",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+%285%2F62%2C005%2F62%29+-1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+%285%2F62%2C005%2F62%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+%285%2F62%2C005%2F62%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+%285%2F62%2C005%2F62%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 799.95,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/168789775370",
-    "copies": 1
-   },
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-fossil/gengar-5",
-   "matched": "Gengar #5   Pokemon Fossil",
-   "aud": {
-    "raw": 153,
-    "g7": 317,
-    "g8": 490,
-    "g9": 890,
-    "g95": 979,
-    "g10": 4810
-   },
-   "basis": {
-    "n90": 30,
-    "last": "2026-11-29",
-    "basis": "90-day median",
-    "pc_avg": 325.0,
-    "grade": "PSA 8"
-   },
-   "value": 524,
-   "landed": 626,
-   "gap": 0.07,
-   "thin": false,
-   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - Espeon Holo Japanese Neo 2 PSA 8",
@@ -469,45 +421,6 @@
    },
    "signal": "UNPRICED",
    "why": "no PriceCharting value at PSA 6"
-  },
-  {
-   "title": "Pokemon - Blastoise Holo 2/102 Base Set Unlimited Red Dot Error PSA 5",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-blastoise-holo-2-102-base-set-unlimited-red-dot-error-psa-5",
-   "listed": "2026-11-30",
-   "price": 189.0,
-   "post": 12.0,
-   "cost": 201.0,
-   "grader": "PSA",
-   "grade": "5",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=blastoise+%282%2F102%2C002%2F102%29+-1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=blastoise+%282%2F102%2C002%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=blastoise+%282%2F102%2C002%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=blastoise+%282%2F102%2C002%2F102%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-base-set/blastoise-2",
-   "matched": "Blastoise #2   Pokemon Base Set",
-   "aud": {
-    "raw": 116,
-    "g7": 358,
-    "g8": 539,
-    "g9": 1242,
-    "g95": 1367,
-    "g10": 13831
-   },
-   "basis": {
-    "grade": "PSA 5",
-    "basis": "PriceCharting full price list",
-    "n90": null,
-    "thin": true
-   },
-   "signal": "UNPRICED",
-   "why": "no PriceCharting value at PSA 5"
   },
   {
    "title": "Pokemon - Bulbasaur PSA 10 166/165 - Japanese 151 2023 Art Rare",
@@ -21157,29 +21070,6 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-phantasmal-flames/mega-charizard-x-ex-125)"
   },
   {
-   "title": "Pokemon- Surging Sparks Booster Box- Scarlet & Violet",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-scarlet-violet-surging-sparks-booster-box",
-   "listed": "",
-   "price": 429.0,
-   "post": 0.0,
-   "cost": 429.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Surging+Sparks+Booster+Box+Scarlet+%26+Violet+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Surging+Sparks+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Surging+Sparks+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Surging+Sparks+Booster+Box+Scarlet+%26+Violet+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-surging-sparks/latios-203)"
-  },
-  {
    "title": "Pokemon- Sword & Shield BATTLE STYLES booster box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-sword-shield-battle-styles-booster-box",
@@ -21201,6 +21091,29 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-140)"
+  },
+  {
+   "title": "Pokemon- Surging Sparks Booster Box- Scarlet & Violet",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-scarlet-violet-surging-sparks-booster-box",
+   "listed": "",
+   "price": 429.0,
+   "post": 0.0,
+   "cost": 429.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Surging+Sparks+Booster+Box+Scarlet+%26+Violet+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Surging+Sparks+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Surging+Sparks+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Surging+Sparks+Booster+Box+Scarlet+%26+Violet+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-surging-sparks/latios-203)"
   },
   {
    "title": "Pokemon- Scarlet & Violet Base booster box",
