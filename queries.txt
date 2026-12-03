@@ -159,8 +159,8 @@ pokemon ("gem mnt","psa 1o","mint 1o","gem mnit") holo -"psa 9" @c=AU,NZ,JP,HK
 (bakphoon,bakuphoon,ordile,okutank,myuutsu,myuu) (holo,psa,"old back") pokemon @c=AU,NZ,JP,HK
 # ---------- Trusted sellers ----------
 # Whole stock of the sellers in trusted_sellers.txt (Japan, 99.5%+ feedback); era-checked, no grade word needed.
-pokemon holo @trusted
-pokemon (psa,cgc,bgs,1st,promo) @trusted
+pokemon holo @trusted @c=JP,AU
+pokemon (psa,cgc,bgs,1st,promo) @trusted @c=JP,AU
 # ---------- Undaunted reverse & Scyther ----------
 +pokemon undaunted reverse holo psa
 +pokemon undaunted reverse holo near mint

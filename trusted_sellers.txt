@@ -1,6 +1,7 @@
 # Trusted sellers for "@trusted" lines in queries.txt: their whole stock is searched (no grade word needed),
 # so badly titled listings are found too. Japan-based, 99.5%+ feedback, 40+ listings in the feed, few damaged.
 # One eBay username per line; add or remove freely (max 250).
+# Australian sellers are searched too (the @trusted lines in queries.txt cover JP and AU).
 japancultureshop888
 actionfiguresjapan
 mayumi_card_shop
@@ -41,3 +42,5 @@ japan_eastwind_trading
 wa-yashop
 e-life_japan
 japan.harbor
+# Watched AU sellers
+2026bankstarman
