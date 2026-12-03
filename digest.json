@@ -2,11 +2,11 @@
  "day": "2026-12-03",
  "generated": "2026-12-02T18:01+00:00",
  "totals": {
-  "listings": 72722,
-  "new": 1691,
-  "drops": 959,
-  "relisted": 4475,
-  "valued": 8217
+  "listings": 72820,
+  "new": 1872,
+  "drops": 1011,
+  "relisted": 4453,
+  "valued": 8201
  },
  "first_day": false,
  "warnings": [],
@@ -211,7 +211,7 @@
   {
    "cat": "e-Card era",
    "want": false,
-   "total": 1112,
+   "total": 1111,
    "new": 30,
    "drops": 32,
    "relisted": 88,
@@ -320,10 +320,10 @@
   {
    "cat": "EX era",
    "want": true,
-   "total": 1483,
+   "total": 1481,
    "new": 48,
    "drops": 59,
-   "relisted": 143,
+   "relisted": 142,
    "under": 0,
    "hi": []
   },
@@ -340,10 +340,10 @@
   {
    "cat": "DP & Platinum",
    "want": true,
-   "total": 1536,
+   "total": 1532,
    "new": 37,
    "drops": 26,
-   "relisted": 154,
+   "relisted": 153,
    "under": 2,
    "hi": [
     {
@@ -375,10 +375,10 @@
   {
    "cat": "XY Generations",
    "want": false,
-   "total": 365,
+   "total": 364,
    "new": 8,
    "drops": 4,
-   "relisted": 12,
+   "relisted": 11,
    "under": 4,
    "hi": []
   },
@@ -508,7 +508,7 @@
   {
    "cat": "WotC classics",
    "want": false,
-   "total": 3175,
+   "total": 3168,
    "new": 88,
    "drops": 118,
    "relisted": 234,
@@ -631,7 +631,7 @@
   {
    "cat": "Japanese vintage",
    "want": false,
-   "total": 1875,
+   "total": 1874,
    "new": 60,
    "drops": 88,
    "relisted": 143,
@@ -764,10 +764,10 @@
   {
    "cat": "Trusted sellers",
    "want": false,
-   "total": 3400,
-   "new": 117,
+   "total": 3402,
+   "new": 118,
    "drops": 308,
-   "relisted": 522,
+   "relisted": 520,
    "under": 2,
    "hi": [
     {
@@ -923,10 +923,10 @@
   {
    "cat": "XY Evolutions",
    "want": true,
-   "total": 184,
+   "total": 197,
    "new": 0,
-   "drops": 0,
-   "relisted": 10,
+   "drops": 1,
+   "relisted": 11,
    "under": 0,
    "hi": []
   },
@@ -943,8 +943,8 @@
   {
    "cat": "BW & XY era",
    "want": false,
-   "total": 583,
-   "new": 13,
+   "total": 584,
+   "new": 14,
    "drops": 8,
    "relisted": 34,
    "under": 4,
@@ -1091,10 +1091,10 @@
   {
    "cat": "Under-watched",
    "want": true,
-   "total": 1038,
+   "total": 1035,
    "new": 24,
    "drops": 31,
-   "relisted": 122,
+   "relisted": 121,
    "under": 3,
    "hi": [
     {
@@ -1158,7 +1158,7 @@
   {
    "cat": "Promos: WotC & Japanese vintage",
    "want": true,
-   "total": 1187,
+   "total": 1186,
    "new": 47,
    "drops": 9,
    "relisted": 77,
@@ -1183,10 +1183,10 @@
   {
    "cat": "Promos: EX / DP / HGSS",
    "want": true,
-   "total": 1127,
-   "new": 50,
+   "total": 1126,
+   "new": 53,
    "drops": 11,
-   "relisted": 107,
+   "relisted": 106,
    "under": 14,
    "hi": [
     {
@@ -1308,8 +1308,8 @@
   {
    "cat": "Promos: BW & XY",
    "want": true,
-   "total": 1392,
-   "new": 34,
+   "total": 1391,
+   "new": 35,
    "drops": 24,
    "relisted": 113,
    "under": 23,
@@ -1433,10 +1433,10 @@
   {
    "cat": "Promos: SM / SWSH / SV / Mega",
    "want": true,
-   "total": 3311,
-   "new": 72,
+   "total": 3308,
+   "new": 74,
    "drops": 22,
-   "relisted": 177,
+   "relisted": 176,
    "under": 42,
    "hi": [
     {
@@ -1570,7 +1570,7 @@
    "want": true,
    "total": 868,
    "new": 21,
-   "drops": 12,
+   "drops": 13,
    "relisted": 77,
    "under": 0,
    "hi": []
@@ -1588,7 +1588,7 @@
   {
    "cat": "Mega Cash list",
    "want": true,
-   "total": 304,
+   "total": 302,
    "new": 14,
    "drops": 2,
    "relisted": 13,
@@ -1686,9 +1686,9 @@
   {
    "cat": "Sealed: ETBs & booster boxes",
    "want": false,
-   "total": 708,
-   "new": 47,
-   "drops": 10,
+   "total": 691,
+   "new": 50,
+   "drops": 11,
    "relisted": 22,
    "under": 18,
    "hi": [
@@ -1700,7 +1700,7 @@
      "cc": "AU",
      "seller": "Gameology",
      "url": "https://gameology.com.au/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$252 vs A$306 Booster box (36 packs) RRP (18% under) · shop listing, last checked 3 Dec 12:22pm",
+     "why": "at or under RRP: A$252 vs A$306 Booster box (36 packs) RRP (18% under) · shop listing, last checked 3 Dec 6:22pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1714,7 +1714,7 @@
      "cc": "AU",
      "seller": "Pokeworld Australia",
      "url": "https://pwatcg.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 3 Dec 12:22pm",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 3 Dec 6:22pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1756,7 +1756,7 @@
      "cc": "AU",
      "seller": "Good Games",
      "url": "https://goodgames.com.au/products/pokemon-tcg-perfect-order-booster-box",
-     "why": "at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 3 Dec 12:22pm",
+     "why": "at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 3 Dec 6:22pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1770,7 +1770,7 @@
      "cc": "AU",
      "seller": "Gameology",
      "url": "https://gameology.com.au/products/mega-evolution-pitch-black-booster-box-pokemon-tcg",
-     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 3 Dec 12:22pm",
+     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 3 Dec 6:22pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1784,7 +1784,7 @@
      "cc": "AU",
      "seller": "Gameology",
      "url": "https://gameology.com.au/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
-     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 3 Dec 12:22pm",
+     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 3 Dec 6:22pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1809,7 +1809,7 @@
   {
    "cat": "Binders & lots",
    "want": false,
-   "total": 239,
+   "total": 237,
    "new": 103,
    "drops": 1,
    "relisted": 0,
@@ -2030,7 +2030,7 @@
   {
    "cat": "Modern SIR/SAR & IR/AR bulk",
    "want": false,
-   "total": 577,
+   "total": 576,
    "new": 27,
    "drops": 11,
    "relisted": 1,
@@ -2254,7 +2254,7 @@
    "total": 248,
    "new": 6,
    "drops": 9,
-   "relisted": 9,
+   "relisted": 8,
    "under": 1,
    "hi": [
     {
@@ -2286,10 +2286,10 @@
   {
    "cat": "Not in a category",
    "want": false,
-   "total": 18590,
-   "new": 39,
-   "drops": 19,
-   "relisted": 122,
+   "total": 18729,
+   "new": 187,
+   "drops": 68,
+   "relisted": 123,
    "under": 0,
    "hi": []
   }
@@ -2892,6 +2892,25 @@
    }
   ],
   "/game/pokemon-base-set/charizard-4": [
+   {
+    "id": "s-thecardcave.com.au-15356313337965",
+    "t": "POKEMON TCG - Charizard 004/102 ME 30th Celebration Classic Collection - Classic Collectio",
+    "pl": 234,
+    "cc": "AU",
+    "seller": "The Card Cave",
+    "url": "https://thecardcave.com.au/products/pokemon-tcg-charizard-004-102-me-30th-celebration-classic-collection-classic-collection",
+    "shop": 1,
+    "new": 0,
+    "drop": 0,
+    "post?": 0,
+    "stock": 1,
+    "net7": 573,
+    "ev": 471,
+    "who": "shop",
+    "rank": 3,
+    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
+    "ok": 1
+   },
    {
     "id": "307311661130",
     "t": "Wizards of the Coast Charizard 4/102 Base Set Holo Rare 1999 English",
@@ -6196,7 +6215,7 @@
    {
     "id": "s-lunacards.com.au-9029949522218-48046354530602",
     "t": "Lugia (78/124) [XY: Fates Collide] [Near Mint]",
-    "pl": 22,
+    "pl": 23,
     "cc": "AU",
     "seller": "Luna Cards",
     "url": "https://lunacards.com.au/products/lugia-78-124-xy-fates-collide?variant=48046354530602",
@@ -6205,8 +6224,8 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -85,
-    "ev": -70,
+    "net7": -86,
+    "ev": -71,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
@@ -6268,27 +6287,6 @@
     "stock": 0,
     "net7": -164,
     "ev": -131,
-    "who": "shop",
-    "rank": 2,
-    "who_txt": "card shop",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-evolutions/mew-holo-53": [
-   {
-    "id": "s-mintcollectables.com.au-10364347744420",
-    "t": "Mew 53/108 (XY - Evolutions)  - Holofoil [NM]",
-    "pl": 62,
-    "cc": "AU",
-    "seller": "Mint Collectables",
-    "url": "https://mintcollectables.com.au/products/mew-53-108-xy-evolutions-holofoil",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 0,
-    "net7": -107,
-    "ev": -76,
     "who": "shop",
     "rank": 2,
     "who_txt": "card shop",
@@ -6856,6 +6854,41 @@
    },
    "net8": -37,
    "net9": 616
+  },
+  {
+   "id": "s-thecardcave.com.au-15356313337965",
+   "t": "POKEMON TCG - Charizard 004/102 ME 30th Celebration Classic Collection - Classic Collectio",
+   "pl": 234,
+   "cc": "AU",
+   "seller": "The Card Cave",
+   "url": "https://thecardcave.com.au/products/pokemon-tcg-charizard-004-102-me-30th-celebration-classic-collection-classic-collection",
+   "shop": 1,
+   "new": 0,
+   "drop": 0,
+   "post?": 0,
+   "stock": 1,
+   "net7": 573,
+   "ev": 471,
+   "who": "shop",
+   "rank": 3,
+   "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
+   "ok": 1,
+   "pc": "/game/pokemon-base-set/charizard-4",
+   "name": "Charizard #4   Pokemon Base Set",
+   "set": "pokemon-base-set",
+   "kind": "SAFE",
+   "max_raw": 738,
+   "room": 504,
+   "gem": 0.005,
+   "v": {
+    "Raw": 564,
+    "PSA 7": 1145,
+    "PSA 8": 1828,
+    "PSA 9": 4560,
+    "PSA 10": 53905
+   },
+   "net8": 1107,
+   "net9": 3246
   },
   {
    "id": "147703198808",
@@ -20923,32 +20956,6 @@
    "new": 0,
    "drop": 0,
    "first": "2026-12-02",
-   "graded": 0,
-   "post?": 0,
-   "vs": null,
-   "score": 3.45,
-   "best": 0
-  },
-  {
-   "id": "206731791198",
-   "t": "PokeSP Pokemon Special Illustration Collection Art Book",
-   "pl": 49.82,
-   "n": null,
-   "each": null,
-   "filler": 0,
-   "lang": "EN",
-   "tier": "SIR/SAR",
-   "chase": [],
-   "lp": 0,
-   "cc": "JP",
-   "seller": "ginza_books",
-   "url": "https://www.ebay.com.au/itm/206731791198",
-   "auc": 1,
-   "bids": 0,
-   "ends_h": 10.3,
-   "new": 0,
-   "drop": 0,
-   "first": "2026-11-29",
    "graded": 0,
    "post?": 0,
    "vs": null,
