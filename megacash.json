@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-03T07:22+00:00",
+ "generated": "2026-12-03T13:31+00:00",
  "usd_aud": 1.5075,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 24,
+ "lookups_this_run": 3,
  "cards": [
   {
    "title": "Pokemon - Rockets Meowth 059/084 Rockets Gang Strikes Back PSA 10",
@@ -544,7 +544,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28200%2F165%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 534.06,
+    "aud": 532.61,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/226688858069",
     "copies": 1
@@ -998,7 +998,7 @@
     "aud": 150.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/257734523576",
-    "copies": 1
+    "copies": 2
    },
    "auction": false,
    "offers": false,
@@ -1196,56 +1196,6 @@
    "psa9_net": -83
   },
   {
-   "title": "Pokemon TCG - Vaporeon - 12 / 64 - Holo - Jungle Unlimited",
-   "shop": "Mega Cash eBay",
-   "url": "https://www.ebay.com.au/itm/840180263002",
-   "listed": "2026-12-02",
-   "price": 25.0,
-   "post": 0.0,
-   "cost": 25.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=vaporeon+%2812%2F64%2C012%2F64%29+-1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=vaporeon+%2812%2F64%2C012%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=vaporeon+%2812%2F64%2C012%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=vaporeon+%2812%2F64%2C012%2F64%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 185.99,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/920185951478",
-    "copies": 1
-   },
-   "auction": false,
-   "offers": true,
-   "pc": "https://www.pricecharting.com/game/pokemon-jungle/vaporeon-12",
-   "matched": "Vaporeon #12   Pokemon Jungle",
-   "aud": {
-    "raw": 24,
-    "g7": 112,
-    "g8": 182,
-    "g9": 411,
-    "g95": 439,
-    "g10": 11591
-   },
-   "basis": {
-    "n90": 10,
-    "last": "2026-12-01",
-    "basis": "90-day NM median",
-    "pc_avg": 16.09,
-    "grade": "raw (NM)"
-   },
-   "value": 60,
-   "landed": 94,
-   "gap": -0.58,
-   "thin": false,
-   "signal": "UNDER",
-   "psa8_net": 33,
-   "psa9_net": 92
-  },
-  {
    "title": "Pokemon - PSA 10 Umbreon Vmax 215/203 ( Moonbreon )",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-psa-10-umbreon-vmax-215-203-moonbreon",
@@ -1438,9 +1388,9 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=radiant+eevee+swsh230+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 439.0,
+    "aud": 400.0,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/880087965405",
+    "url": "https://www.ebay.com.au/itm/168463846528",
     "copies": 3
    },
    "auction": false,
@@ -2110,10 +2060,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+dragonite+ex+%28271%2F217%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 170.3,
+    "aud": 318.7,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/198839078583",
-    "copies": 2
+    "url": "https://www.ebay.com.au/itm/800888343790",
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -2662,48 +2612,6 @@
    "landed": 182,
    "gap": 0.41,
    "thin": false,
-   "signal": "OVER-US"
-  },
-  {
-   "title": "Pokemon - Charmander 46/102 Base Set CGC 10",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-charmander-46-102-base-set-cgc-10",
-   "listed": "2026-11-23",
-   "price": 149.0,
-   "post": 12.0,
-   "cost": 161.0,
-   "grader": "CGC",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charmander+%2846%2F102%2C046%2F102%29+-1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charmander+%2846%2F102%2C046%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charmander+%2846%2F102%2C046%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charmander+%2846%2F102%2C046%2F102%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-base-set/charmander-46",
-   "matched": "Charmander #46   Pokemon Base Set",
-   "aud": {
-    "raw": 4,
-    "g7": 47,
-    "g8": 56,
-    "g9": 83,
-    "g95": 90,
-    "g10": 467
-   },
-   "basis": {
-    "grade": "CGC 10",
-    "basis": "PriceCharting full price list",
-    "n90": null,
-    "thin": true
-   },
-   "value": 149,
-   "landed": 214,
-   "gap": 0.08,
-   "thin": true,
    "signal": "OVER-US"
   },
   {
@@ -4496,7 +4404,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=scyther+%28106%2F147%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 431.76,
+    "aud": 430.59,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377576483047",
     "copies": 1
@@ -7928,7 +7836,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=delibird+%2849%2F144%2C049%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 240.79,
+    "aud": 240.14,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377471602085",
     "copies": 2
@@ -8991,56 +8899,6 @@
    "signal": "OVER",
    "psa8_net": -72,
    "psa9_net": 74
-  },
-  {
-   "title": "Pokemon- Quagsire 30/147 Rev Holo Aquapolis",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-quagsire-30-147-rev-holo-aquapolis",
-   "listed": "2026-11-11",
-   "price": 189.0,
-   "post": 12.0,
-   "cost": 201.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=quagsire+%2830%2F147%2C030%2F147%29+%28reverse%2Crev%29&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=quagsire+%2830%2F147%2C030%2F147%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=quagsire+%2830%2F147%2C030%2F147%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=quagsire+%2830%2F147%2C030%2F147%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 757.98,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/237104939838",
-    "copies": 1
-   },
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/quagsire-reverse-holo-30",
-   "matched": "Quagsire [Reverse Holo] #30   Pokemon Aquapolis",
-   "aud": {
-    "raw": 148,
-    "g7": 329,
-    "g8": 410,
-    "g9": 644,
-    "g95": 1275,
-    "g10": 4447
-   },
-   "basis": {
-    "n90": 5,
-    "last": "2026-11-28",
-    "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 97.85,
-    "grade": "raw (NM)"
-   },
-   "value": 196,
-   "landed": 243,
-   "gap": 0.03,
-   "thin": false,
-   "signal": "OVER-US",
-   "psa8_net": 81,
-   "psa9_net": 214
   },
   {
    "title": "Pokemon- Kingdra 19/147 Rev Holo Aquapolis",
@@ -10386,7 +10244,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 466.89,
+    "aud": 467.64,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342694933",
     "copies": 2
@@ -11490,7 +11348,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=dark+vaporeon+%289%2F110%2C009%2F110%29+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=dark+vaporeon+%289%2F110%2C009%2F110%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 233.85,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/880033835463",
+    "copies": 1
+   },
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -12208,7 +12071,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%28123%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1945.46,
+    "aud": 1949.38,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
     "copies": 3
@@ -12302,7 +12165,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+dragonite+ex+%28246%2F193%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 361.02,
+    "aud": 359.71,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/227137658682",
     "copies": 5
@@ -12634,7 +12497,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mew+lv+dpbp+dpbp182+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 802.7,
+    "aud": 800.27,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/407397053009",
     "copies": 3
@@ -13811,7 +13674,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=ditto+charmander+%28012%2F086%2C12%2F086%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 2225.24,
+    "aud": 2219.21,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820222452248",
     "copies": 1
@@ -15182,9 +15045,9 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=kangaskhan+%285%2F64%2C005%2F64%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 287.98,
+    "aud": 275.24,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/860193252739",
+    "url": "https://www.ebay.com.au/itm/257871182126",
     "copies": 2
    },
    "auction": false,
@@ -15458,7 +15321,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=dragonite+dpbp+dpbp180+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 61.9,
+    "aud": 109.91,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/800951515991",
     "copies": 3
@@ -16933,7 +16796,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=hoopa+%28155%2Fxy-p%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 9.81,
+    "aud": 24.5,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/800960700137",
     "copies": 20
@@ -16964,7 +16827,7 @@
     "aud": 156.52,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
-    "copies": 9
+    "copies": 11
    },
    "auction": false,
    "offers": false,
@@ -17611,7 +17474,7 @@
     "aud": 156.52,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
-    "copies": 9
+    "copies": 11
    },
    "auction": false,
    "offers": false,
@@ -21909,46 +21772,6 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-ascended-heroes/mega-gengar-ex-284)"
   },
   {
-   "title": "Pokemon - Prismatic Evolutions Pokemon Center ETB",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-prismatic-evolutions-pokemon-center-etb",
-   "listed": "",
-   "price": 649.0,
-   "post": 0.0,
-   "cost": 649.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Prismatic+Evolutions+Center+ETB+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Prismatic+Evolutions+Center+ETB+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Prismatic+Evolutions+Center+ETB+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Prismatic+Evolutions+Center+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/elite-trainer-box-pokemon-center",
-   "matched": "Elite Trainer Box [Pokemon Center]   Pokemon Prismatic Evolutions",
-   "aud": {
-    "raw": 538
-   },
-   "basis": {
-    "n90": 60,
-    "last": "2026-11-30",
-    "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 357.13,
-    "grade": "raw (NM)"
-   },
-   "value": 580,
-   "landed": 666,
-   "gap": 0.12,
-   "thin": false,
-   "signal": "OVER-US",
-   "psa8_net": null,
-   "psa9_net": null
-  },
-  {
    "title": "Pokemon- Brilliant Stars ETB Sword & Shield",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-brilliant-stars-etb-sword-shield-copy",
@@ -22354,6 +22177,75 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
+  },
+  {
+   "title": "Giovannis Nidoking Holo Rare No.034 Gym Japanese Vintage Pokemon TCG",
+   "shop": "Mega Cash eBay",
+   "url": "https://www.ebay.com.au/itm/840186428498",
+   "listed": "",
+   "price": 50.0,
+   "post": 0.0,
+   "cost": 50.0,
+   "grader": null,
+   "grade": null,
+   "jp": true,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=giovannis+nidoking+no+34+japanese&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=giovannis+nidoking+no+34+japanese&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=giovannis+nidoking+no+34+japanese&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=giovannis+nidoking+no+34+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": true,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-evolutions/nidoking-holo-45)"
+  },
+  {
+   "title": "Pokemon TCG - Snorlax - SWSH032 - Sword & Shield Promo",
+   "shop": "Mega Cash eBay",
+   "url": "https://www.ebay.com.au/itm/840186422626",
+   "listed": "",
+   "price": 45.0,
+   "post": 0.0,
+   "cost": 45.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+swsh032+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+swsh032+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+swsh032+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+swsh032+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": true,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-vmax-142)"
+  },
+  {
+   "title": "Pokemon TCG Sun and Moon Charizard SM226 Black Star Promo Holo",
+   "shop": "Mega Cash eBay",
+   "url": "https://www.ebay.com.au/itm/840186428787",
+   "listed": "",
+   "price": 60.0,
+   "post": 0.0,
+   "cost": 60.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=sun+and+moon+sm226+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=sun+and+moon+sm226+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=sun+and+moon+sm226+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=sun+and+moon+sm226+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": true,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-promo/charizard-sm226)"
   }
  ]
 }
