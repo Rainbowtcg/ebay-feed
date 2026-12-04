@@ -257,6 +257,17 @@ SELLER_LABEL = {"pawn": "pawn / general seller: likely unsorted", "ranked": "con
                 "shop": "card shop", "private": "private seller"}
 
 
+TEN_RX = re.compile(r"\b(psa|cgc|bgs|beckett|tag|sgc|ace)\s*(gem\s*mint|gem\s*mt|pristine|black\s*label)?\s*10\b(?!\s*(of|/|x)\b)|black\s*label", re.I)
+
+
+def sort_risk_10(who, gv, pl, stock, tens):
+    """sort_risk, then sellers who also list graded 10s move down one place (never above card shops)."""
+    rank, judged7, label = sort_risk(who, gv, pl, stock)
+    if tens and rank < 3:
+        rank, label = max(rank + 1, 2), label + " · also lists graded 10s (likely grades their own)"
+    return rank, judged7, label
+
+
 def sort_risk(who, gv, pl, stock):
     """(rank for sorting, judged-near-PSA-7?, label). Lower rank = better odds the copy wasn't already sorted out."""
     p9 = grade_price(gv, "PSA 9")
@@ -800,6 +811,10 @@ def main():
         trusted_set = set()
 
     items = [dict(x, shop=0) for x in L.get("items", [])] + [dict(x, shop=1) for x in S.get("items", []) if x.get("available", True)]
+    # sellers who list graded 10s grade their own copies, so their raw cards have likely been picked over (pawn shops excepted:
+    # they buy slabs in). Same rule as build_feed.py's tenSellers; pushes them down the gem-buy and grade-play lists.
+    tens_set = {str(x.get("seller") or "").lower() for x in items if x.get("seller") and TEN_RX.search(x.get("title") or "")
+                and not PAWN_NAME.search(str(x.get("seller"))) and str(x.get("seller")).lower() not in pawn_set}
     CORR = corrections()
     for x in items:
         m = re.search(r"(\d{9,15})", str(x.get("id") or "")) or re.search(r"/itm/(?:[^/]*/)?(\d{9,15})", str(x.get("url") or ""))
@@ -1010,7 +1025,7 @@ def main():
             gv_ = safe_gv(g_.get("v"), g_.get("thin"))
             vint_ = bool(GEM_VINTAGE.search(g_.get("set", "").replace("pokemon-", "")))
             o_ = outcomes(gv_, pl)
-            rank_, judged7_, who_txt_ = sort_risk(who, gv_, pl, stock)
+            rank_, judged7_, who_txt_ = sort_risk_10(who, gv_, pl, stock, str(x.get("seller") or "").lower() in tens_set)
             ev_ = exp_net(gv_, pl, vint_, judged7_, p9_of(g_))
             GEM_LIVE.setdefault(gem_pc, []).append({
                 "id": i, "t": t[:90], "pl": round(pl), "cc": x.get("country") or "", "seller": x.get("seller") or "",
@@ -1033,7 +1048,7 @@ def main():
                 pw = None   # graded price over 15x raw: usually a mismatched value, not a real spread
             if pw:
                 o = outcomes(gv, pl)
-                rank, judged7, who_txt = sort_risk(who, gv, pl, stock)
+                rank, judged7, who_txt = sort_risk_10(who, gv, pl, stock, str(x.get("seller") or "").lower() in tens_set)
                 ev = exp_net(gv, pl, old, judged7, p9_of(gem))
                 net_low = plow * SELL_KEEP - GRADE_COST - pl if plow else None
                 want_net = pw * SELL_KEEP - GRADE_COST - pl
@@ -1057,7 +1072,7 @@ def main():
                 gv = safe_gv(gem["v"], gem.get("thin"))
                 vint = bool(GEM_VINTAGE.search(gem.get("set", "").replace("pokemon-", "")))
                 o = outcomes(gv, pl)
-                rank, judged7, who_txt = sort_risk(who, gv, pl, stock)
+                rank, judged7, who_txt = sort_risk_10(who, gv, pl, stock, str(x.get("seller") or "").lower() in tens_set)
                 ev = exp_net(gv, pl, vint, judged7, p9_of(gem))
                 if ev >= 0 and o["PSA 9"] >= MIN_UPSIDE:
                     gp, gp_net = True, ev
