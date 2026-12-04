@@ -34,6 +34,9 @@ AU_GRADER = re.compile(r"\b(CGA|OCE|TGA|GAG|game addict|card grading australia|t
 AU_GRADE_WORDS = re.compile(r"\b(CGA|OCE|TGA|GAG|game addict|card grading australia|tcg grading australia|graded|slab(bed)?|"
                             r"gem\s*mint|gem\s*mt|mint|nm-?mt|pristine|black\s*label)(\s*-?\s*\d{1,2}(\.5)?)?\b|\b\d{1,2}(\.5)?\s*/\s*10\b|(?<![/\d])\b(10|9\.5|9|8\.5|8|7\.5|7)\b(?!\s*/)", re.I)
 CRACK_UNDER = 0.80               # crack play: landed at or under 80% of the raw NM value, or ...
+CRACK_UNDER_HI = 1.00            # ... at or under the raw NM value when the AU slab says 9 or higher (cleaner copy, some leniency)
+AU_SLAB_GRADE = re.compile(r"\b(?:CGA|OCE|TGA|GAG|game addict)\b\D{0,15}?(10|9\.5|9|8\.5|8|7\.5|7|6|5)\b|"
+                           r"\b(10|9\.5|9|8\.5|8)\b\D{0,12}\b(?:CGA|OCE|TGA|GAG)\b", re.I)
 GRADE_CAT = "Grade plays"        # Near Mint raw copies where landed cost + grading is well under the PSA 9 price
 BULK_CAT = "Modern SIR/SAR & IR/AR bulk"   # heading in queries.txt; @bulk listings (card-show stock, ranked per card)
 LOTS_CAT = "Binders & lots"       # heading in queries.txt; @lots listings (never valued as single cards)
@@ -1008,7 +1011,8 @@ def main():
                             at7, floor = net, (net_low if net_low is not None else net)
                             cs = [SLAB_CAT] + [c for c in cs if c != SLAB_CAT]
         # crack play: an Australian-graded slab (CGA, OCE, TGA, Game Addict) valued as the raw NM card inside. Flagged when it
-        # costs 20%+ under that raw value, or when cracking it and sending it to PSA pays at a PSA 7 without a big loss at PSA 6.
+        # costs 20%+ under that raw value (any price up to raw if the slab says 9+), or when cracking it and sending it to PSA pays
+        # at a PSA 7 without a big loss at PSA 6 (slabs labelled 9+: at a PSA 8, PSA 7 downside).
         crack, crack_why, crack_net = False, "", 0
         if (AU_GRADER.search(t) and not auc and x.get("country") not in SKIP_CC and not x.get("lot")
                 and not SLAB.search(t) and not flag.startswith(("reprint", "grader", "damage"))):
@@ -1020,13 +1024,18 @@ def main():
                 n7 = p7 * SELL_KEEP - GRADE_COST - pl if p7 else None
                 n6 = p6 * SELL_KEEP - GRADE_COST - pl if p6 else None
                 n8 = p8 * SELL_KEEP - GRADE_COST - pl if p8 else None
-                under = pl <= CRACK_UNDER * raw
-                pays7 = n7 is not None and n7 >= max(GRADE_MIN_NET, GRADE_MIN_SHARE * pl) and (n6 is None or n6 >= -GRADE_MAX_LOSS * pl)
+                gm = AU_SLAB_GRADE.search(t)
+                hi9 = bool(gm and float(gm.group(1) or gm.group(2)) >= 9)
+                # labelled 9+: flagged up to the raw value, and judged at PSA 8 with PSA 7 as the downside (else PSA 7, PSA 6 downside)
+                under = pl <= (CRACK_UNDER_HI if hi9 else CRACK_UNDER) * raw
+                up, down = (n8, n7) if hi9 else (n7, n6)
+                pays7 = up is not None and up >= max(GRADE_MIN_NET, GRADE_MIN_SHARE * pl) and (down is None or down >= -GRADE_MAX_LOSS * pl)
                 if under or pays7:
-                    crack, crack_net = True, max(n7 or 0, raw * AU_RESALE - pl)
+                    crack, crack_net = True, max((n8 if hi9 else n7) or 0, raw * AU_RESALE - pl)
                     gr = AU_GRADER.search(t).group(1).upper()
                     sg = lambda v: ("+" if v >= 0 else "−") + f"A${abs(v):,.0f}"
-                    crack_why = (f"crack play ({gr} slab, valued as the raw card): A${pl:,.0f} landed{gst_of(pl, p)} vs raw NM ~A${raw:,}"
+                    glab = (" " + (gm.group(1) or gm.group(2))) if gm else ""
+                    crack_why = (f"crack play ({gr}{glab} slab, valued as the raw card{'; labelled 9+, judged at PSA 8' if hi9 else ''}): A${pl:,.0f} landed{gst_of(pl, p)} vs raw NM ~A${raw:,}"
                                  + (f" ({round((1 - pl / raw) * 100)}% under)" if pl < raw else "")
                                  + (f"; cracked and sent to PSA: PSA 7 ~A${p7:,} = {sg(n7)}" if p7 else "")
                                  + (f", PSA 8 ~A${p8:,} = {sg(n8)}" if p8 else "")
