@@ -2,11 +2,11 @@
  "day": "2026-12-04",
  "generated": "2026-12-03T18:01+00:00",
  "totals": {
-  "listings": 72962,
-  "new": 608,
-  "drops": 177,
-  "relisted": 4428,
-  "valued": 8425
+  "listings": 72957,
+  "new": 661,
+  "drops": 184,
+  "relisted": 4422,
+  "valued": 8432
  },
  "first_day": false,
  "warnings": [],
@@ -225,7 +225,7 @@
   {
    "cat": "e-Card era",
    "want": false,
-   "total": 1115,
+   "total": 1114,
    "new": 4,
    "drops": 5,
    "relisted": 89,
@@ -407,8 +407,8 @@
   {
    "cat": "HGSS & Prime",
    "want": true,
-   "total": 130,
-   "new": 1,
+   "total": 131,
+   "new": 2,
    "drops": 0,
    "relisted": 12,
    "under": 0,
@@ -980,8 +980,8 @@
   {
    "cat": "XY Evolutions",
    "want": true,
-   "total": 171,
-   "new": 0,
+   "total": 178,
+   "new": 1,
    "drops": 0,
    "relisted": 10,
    "under": 0,
@@ -1000,7 +1000,7 @@
   {
    "cat": "BW & XY era",
    "want": false,
-   "total": 568,
+   "total": 567,
    "new": 5,
    "drops": 0,
    "relisted": 34,
@@ -1067,8 +1067,8 @@
   {
    "cat": "Primes & chase cards",
    "want": true,
-   "total": 324,
-   "new": 1,
+   "total": 325,
+   "new": 2,
    "drops": 2,
    "relisted": 16,
    "under": 4,
@@ -1121,8 +1121,8 @@
   {
    "cat": "Under-watched",
    "want": true,
-   "total": 1035,
-   "new": 1,
+   "total": 1036,
+   "new": 2,
    "drops": 6,
    "relisted": 118,
    "under": 2,
@@ -1174,7 +1174,7 @@
   {
    "cat": "Promos: WotC & Japanese vintage",
    "want": true,
-   "total": 1145,
+   "total": 1144,
    "new": 7,
    "drops": 7,
    "relisted": 74,
@@ -1450,10 +1450,10 @@
   {
    "cat": "Promos: SM / SWSH / SV / Mega",
    "want": true,
-   "total": 3317,
+   "total": 3315,
    "new": 33,
    "drops": 6,
-   "relisted": 171,
+   "relisted": 170,
    "under": 42,
    "hi": [
     {
@@ -1574,10 +1574,10 @@
   {
    "cat": "Movie & event promos",
    "want": true,
-   "total": 444,
+   "total": 443,
    "new": 1,
    "drops": 1,
-   "relisted": 43,
+   "relisted": 42,
    "under": 1,
    "hi": [
     {
@@ -1673,10 +1673,10 @@
   {
    "cat": "Pawn shops",
    "want": true,
-   "total": 67,
+   "total": 66,
    "new": 0,
    "drops": 0,
-   "relisted": 11,
+   "relisted": 10,
    "under": 0,
    "hi": []
   },
@@ -1693,7 +1693,7 @@
   {
    "cat": "BW / Plasma-era secret rares",
    "want": true,
-   "total": 359,
+   "total": 358,
    "new": 5,
    "drops": 2,
    "relisted": 18,
@@ -1732,10 +1732,10 @@
   {
    "cat": "Sealed: ETBs & booster boxes",
    "want": false,
-   "total": 701,
-   "new": 7,
+   "total": 723,
+   "new": 8,
    "drops": 0,
-   "relisted": 23,
+   "relisted": 24,
    "under": 16,
    "hi": [
     {
@@ -1746,7 +1746,7 @@
      "cc": "AU",
      "seller": "Gameology",
      "url": "https://gameology.com.au/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$252 vs A$306 Booster box (36 packs) RRP (18% under) · shop listing, last checked 4 Dec 5:36am",
+     "why": "at or under RRP: A$252 vs A$306 Booster box (36 packs) RRP (18% under) · shop listing, last checked 4 Dec 12:25pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1774,7 +1774,7 @@
      "cc": "AU",
      "seller": "Pokeworld Australia",
      "url": "https://pwatcg.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 4 Dec 5:36am",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 4 Dec 12:25pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1816,7 +1816,7 @@
      "cc": "AU",
      "seller": "Good Games",
      "url": "https://goodgames.com.au/products/pokemon-tcg-perfect-order-booster-box",
-     "why": "at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 4 Dec 5:36am",
+     "why": "at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 4 Dec 12:25pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1844,7 +1844,7 @@
      "cc": "AU",
      "seller": "Gameology",
      "url": "https://gameology.com.au/products/mega-evolution-pitch-black-booster-box-pokemon-tcg",
-     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 4 Dec 5:36am",
+     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 4 Dec 12:25pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2076,7 +2076,7 @@
   {
    "cat": "Modern SIR/SAR & IR/AR bulk",
    "want": false,
-   "total": 577,
+   "total": 576,
    "new": 10,
    "drops": 1,
    "relisted": 1,
@@ -2346,10 +2346,10 @@
   {
    "cat": "Not in a category",
    "want": false,
-   "total": 18715,
-   "new": 76,
-   "drops": 0,
-   "relisted": 120,
+   "total": 18696,
+   "new": 125,
+   "drops": 6,
+   "relisted": 118,
    "under": 0,
    "hi": []
   }
@@ -5868,7 +5868,7 @@
    {
     "id": "s-mayhemcollectables.com.au-15427914694970",
     "t": "Victini EX 131/135 (Plasma Storm)  - Holofoil [NM]",
-    "pl": 344,
+    "pl": 345,
     "cc": "AU",
     "seller": "Mayhem Collectables",
     "url": "https://mayhemcollectables.com.au/products/victini-ex-131-135-plasma-storm-holofoil",
@@ -5878,7 +5878,7 @@
     "post?": 0,
     "stock": 1,
     "net7": -272,
-    "ev": -188,
+    "ev": -189,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
@@ -6032,6 +6032,27 @@
     "ok": 0
    }
   ],
+  "/game/pokemon-evolutions/pikachu-cracked-ice-holo-35": [
+   {
+    "id": "s-trollaustralia.com.au-7717502877952",
+    "t": "Pikachu (35/108) [XY: Evolutions] [Near Mint Non Holo]",
+    "pl": 14,
+    "cc": "AU",
+    "seller": "Troll Australia",
+    "url": "https://www.trollaustralia.com.au/products/pikachu-35-108-xy-evolutions",
+    "shop": 1,
+    "new": 0,
+    "drop": 0,
+    "post?": 0,
+    "stock": 1,
+    "net7": -64,
+    "ev": -61,
+    "who": "shop",
+    "rank": 3,
+    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
+    "ok": 0
+   }
+  ],
   "/game/pokemon-roaring-skies/m-rayquaza-ex-61": [
    {
     "id": "s-mayhemcollectables.com.au-15420621750586",
@@ -6177,6 +6198,48 @@
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
     "ok": 0
+   }
+  ],
+  "/game/pokemon-legend-maker/solrock-reverse-holo-25": [
+   {
+    "id": "s-urbanempirecollectables.com-15658992697533",
+    "t": "Pokémon Solrock 25/92 EX Legend Maker Stamped Reverse Holo NM",
+    "pl": 71,
+    "cc": "AU",
+    "seller": "Urban Empire Collectables",
+    "url": "https://urbanempirecollectables.com/products/pokemon-solrock-2592-ex-legend-maker-stamped-reverse-holo-nm",
+    "shop": 1,
+    "new": 1,
+    "drop": 0,
+    "post?": 0,
+    "stock": 1,
+    "net7": -120,
+    "ev": -96,
+    "who": "shop",
+    "rank": 3,
+    "who_txt": "card shop, stock / single photo",
+    "ok": 0
+   }
+  ],
+  "/game/pokemon-ruby-&amp;-sapphire/mudkip-reverse-holo-60": [
+   {
+    "id": "s-urbanempirecollectables.com-15659083530429",
+    "t": "Pokémon Mudkip 60/109 EX Ruby & Sapphire Reverse Holo NM",
+    "pl": 161,
+    "cc": "AU",
+    "seller": "Urban Empire Collectables",
+    "url": "https://urbanempirecollectables.com/products/pokemon-mudkip-60109-ex-ruby-sapphire-reverse-holo-nm",
+    "shop": 1,
+    "new": 1,
+    "drop": 0,
+    "post?": 0,
+    "stock": 1,
+    "net7": -162,
+    "ev": 50,
+    "who": "shop",
+    "rank": 3,
+    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
+    "ok": 1
    }
   ],
   "/game/pokemon-neo-genesis/heracross-6": [
@@ -6878,6 +6941,41 @@
    },
    "net8": 1107,
    "net9": 3246
+  },
+  {
+   "id": "s-urbanempirecollectables.com-15659083530429",
+   "t": "Pokémon Mudkip 60/109 EX Ruby & Sapphire Reverse Holo NM",
+   "pl": 161,
+   "cc": "AU",
+   "seller": "Urban Empire Collectables",
+   "url": "https://urbanempirecollectables.com/products/pokemon-mudkip-60109-ex-ruby-sapphire-reverse-holo-nm",
+   "shop": 1,
+   "new": 1,
+   "drop": 0,
+   "post?": 0,
+   "stock": 1,
+   "net7": -162,
+   "ev": 50,
+   "who": "shop",
+   "rank": 3,
+   "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
+   "ok": 1,
+   "pc": "/game/pokemon-ruby-&amp;-sapphire/mudkip-reverse-holo-60",
+   "name": "Mudkip [Reverse Holo] #60   Pokemon Ruby & Sapphire",
+   "set": "pokemon-ruby-&-sapphire",
+   "kind": "SAFE",
+   "max_raw": 398,
+   "room": 237,
+   "gem": 0.043,
+   "v": {
+    "Raw": 90,
+    "PSA 7": 114,
+    "PSA 8": 791,
+    "PSA 9": 1790,
+    "PSA 10": 1790
+   },
+   "net8": 368,
+   "net9": 1151
   },
   {
    "id": "147703198808",
@@ -21009,32 +21107,6 @@
    "post?": 0,
    "vs": 3.12,
    "score": 3.12,
-   "best": 0
-  },
-  {
-   "id": "800993953328",
-   "t": "Iron Bundle 071/066 AR SV4M Future Flash Japanese Pokemon Card Art Rare NM/Mint",
-   "pl": 3.99,
-   "n": null,
-   "each": null,
-   "filler": 0,
-   "lang": "JP",
-   "tier": "IR/AR",
-   "chase": [],
-   "lp": 0,
-   "cc": "AU",
-   "seller": "ione2662",
-   "url": "https://www.ebay.com.au/itm/800993953328",
-   "auc": 1,
-   "bids": 1,
-   "ends_h": 3.1,
-   "new": 0,
-   "drop": 0,
-   "first": "2026-12-03",
-   "graded": 0,
-   "post?": 0,
-   "vs": null,
-   "score": 3.174,
    "best": 0
   },
   {
