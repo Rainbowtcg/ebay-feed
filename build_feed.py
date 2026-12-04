@@ -17,6 +17,9 @@ if len(sys.argv)>3 and sys.argv[3]!='-':
 def wanted(t):
   tl=t.lower(); return any(all(w in tl for w in ws) for ws in WANT)
 rows=[]
+# Sellers who list graded 10s: they grade themselves, so their raw copies have likely been sorted already (the page
+# can filter on this; nothing is removed). PSA/CGC/BGS/TAG/SGC/ACE 10, Pristine 10, Black Label.
+TEN=re.compile(r"\b(psa|cgc|bgs|beckett|tag|sgc|ace)\s*(gem\s*mint|gem\s*mt|pristine|black\s*label)?\s*10\b(?!\s*(of|/|x)\b)|black\s*label",re.I)
 flags={}  # id -> 'damage: crease' / 'unverified' from ebay_search.py; the finder hides damage by default
 items=list(d['items'])
 if len(sys.argv)>4:
@@ -37,7 +40,14 @@ for it in items:
   bo=1 if 'BEST_OFFER' in (it.get('options') or []) else 0
   if it.get('flag'): flags[str(it['id'])]=it['flag'][:40]
   rows.append([it['id'],t,round(p,2),round(post,2),it.get('country') or '',it.get('seller') or '',auc,bo,it.get('bids') or 0,(it.get('ends') or '')[:16]]+([it.get('url') or ''] if it.get('shop') else []))
-out={'generated':d.get('generated'),'count':len(rows),'shops':sum(1 for r in rows if len(r)>10),'items':rows,'flags':flags}
+# pawn shops / general sellers buy slabs in rather than grading their own, so they're never tagged
+PAWN=re.compile(r"mega ?cash|cash ?converters|cash ?stop|cashies|pawn",re.I)
+try: pawn={l.split('#')[0].strip().lower() for l in open('pawn_sellers.txt',encoding='utf8') if l.split('#')[0].strip()}
+except Exception: pawn=set()
+tens=sorted({str(it.get('seller') or '') for it in items if it.get('seller') and TEN.search(it.get('title') or '')
+             and not PAWN.search(str(it.get('seller'))) and str(it.get('seller')).lower() not in pawn})
+print('sellers listing graded 10s:',len(tens))
+out={'tenSellers':tens,'generated':d.get('generated'),'count':len(rows),'shops':sum(1 for r in rows if len(r)>10),'items':rows,'flags':flags}
 # enrich.json (from enrich.py): categories, price history and card values, one entry per row in the same order as items.
 # x[i] = 0 or [category indexes, days since first seen, previous price if it dropped, lowest A$ for this card in 30 days,
 #              live copies of this card, card value A$ at this grade, value label, tags (n new, d dropped, r relisted, l lowest in 30 days)]
