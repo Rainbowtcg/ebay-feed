@@ -28,6 +28,12 @@ KEEP_DAYS = 30
 PAWN_CAT = "Pawn shops"          # heading in queries.txt; also every listing from a pawn_sellers seller
 TRUSTED_CAT = "Trusted sellers"  # heading in queries.txt; also every listing from a trusted_sellers.txt seller
 SLAB_CAT = "Slab plays"          # played raw copies of cards whose low-grade slabs sell for more than raw + grading
+CRACK_CAT = "Crack plays (AU graders)"   # CGA / OCE / TGA / Game Addict slabs priced under the raw card, or that pay cracked and sent to PSA
+# Australian graders: their slabs sell for little more than the raw card, so they're valued as the raw card inside
+AU_GRADER = re.compile(r"\b(CGA|OCE|TGA|GAG|game addict|card grading australia|tcg grading australia)\b", re.I)
+AU_GRADE_WORDS = re.compile(r"\b(CGA|OCE|TGA|GAG|game addict|card grading australia|tcg grading australia|graded|slab(bed)?|"
+                            r"gem\s*mint|gem\s*mt|mint|nm-?mt|pristine|black\s*label)(\s*-?\s*\d{1,2}(\.5)?)?\b|\b\d{1,2}(\.5)?\s*/\s*10\b|(?<![/\d])\b(10|9\.5|9|8\.5|8|7\.5|7)\b(?!\s*/)", re.I)
+CRACK_UNDER = 0.80               # crack play: landed at or under 80% of the raw NM value, or ...
 GRADE_CAT = "Grade plays"        # Near Mint raw copies where landed cost + grading is well under the PSA 9 price
 BULK_CAT = "Modern SIR/SAR & IR/AR bulk"   # heading in queries.txt; @bulk listings (card-show stock, ranked per card)
 LOTS_CAT = "Binders & lots"       # heading in queries.txt; @lots listings (never valued as single cards)
@@ -795,9 +801,9 @@ def main():
 
     qcat = categories(P("queries.txt"))
     cat_of_q = dict(qcat)
-    cats = [GRADE_CAT, SLAB_CAT] + [c for c in dict.fromkeys(c for _, c in qcat) if c not in (SLAB_CAT, GRADE_CAT)]
+    cats = [GRADE_CAT, SLAB_CAT, CRACK_CAT] + [c for c in dict.fromkeys(c for _, c in qcat) if c not in (SLAB_CAT, GRADE_CAT, CRACK_CAT)]
     want_cat = {c: any(q.startswith("+") for q, cc in qcat if cc == c) for c in cats}
-    want_cat[SLAB_CAT] = want_cat[GRADE_CAT] = True
+    want_cat[SLAB_CAT] = want_cat[GRADE_CAT] = want_cat[CRACK_CAT] = True
     shop_seen = ""
     try:
         shop_seen = datetime.fromisoformat(str(S.get("generated")).replace("Z", "+00:00")).astimezone(SYD).strftime("%-d %b %-I:%M%p").replace("AM", "am").replace("PM", "pm")
@@ -1001,6 +1007,32 @@ def main():
                                         + f" — {pv[0]['label']}. Check the photos: the condition is the seller's word")
                             at7, floor = net, (net_low if net_low is not None else net)
                             cs = [SLAB_CAT] + [c for c in cs if c != SLAB_CAT]
+        # crack play: an Australian-graded slab (CGA, OCE, TGA, Game Addict) valued as the raw NM card inside. Flagged when it
+        # costs 20%+ under that raw value, or when cracking it and sending it to PSA pays at a PSA 7 without a big loss at PSA 6.
+        crack, crack_why, crack_net = False, "", 0
+        if (AU_GRADER.search(t) and not auc and x.get("country") not in SKIP_CC and not x.get("lot")
+                and not SLAB.search(t) and not flag.startswith(("reprint", "grader", "damage"))):
+            t_raw = re.sub(r"\s+", " ", AU_GRADE_WORDS.sub(" ", t)).strip() + " near mint"
+            cv = V.find(t_raw, True)
+            if cv and cv[1] == "Raw" and cv[2]:
+                gv, raw = cv[0]["g"], cv[2]
+                p7, p6, p8 = gv.get("PSA 7"), gv.get("PSA 6"), gv.get("PSA 8")
+                n7 = p7 * SELL_KEEP - GRADE_COST - pl if p7 else None
+                n6 = p6 * SELL_KEEP - GRADE_COST - pl if p6 else None
+                n8 = p8 * SELL_KEEP - GRADE_COST - pl if p8 else None
+                under = pl <= CRACK_UNDER * raw
+                pays7 = n7 is not None and n7 >= max(GRADE_MIN_NET, GRADE_MIN_SHARE * pl) and (n6 is None or n6 >= -GRADE_MAX_LOSS * pl)
+                if under or pays7:
+                    crack, crack_net = True, max(n7 or 0, raw * AU_RESALE - pl)
+                    gr = AU_GRADER.search(t).group(1).upper()
+                    sg = lambda v: ("+" if v >= 0 else "−") + f"A${abs(v):,.0f}"
+                    crack_why = (f"crack play ({gr} slab, valued as the raw card): A${pl:,.0f} landed{gst_of(pl, p)} vs raw NM ~A${raw:,}"
+                                 + (f" ({round((1 - pl / raw) * 100)}% under)" if pl < raw else "")
+                                 + (f"; cracked and sent to PSA: PSA 7 ~A${p7:,} = {sg(n7)}" if p7 else "")
+                                 + (f", PSA 8 ~A${p8:,} = {sg(n8)}" if p8 else "")
+                                 + (f", PSA 6 = {sg(n6)}" if n6 is not None else "")
+                                 + f" after A${GRADE_COST} grading and fees — {cv[0]['label']}. Check the photos: the slab grade isn't a PSA grade")
+                    cs = [CRACK_CAT] + [c for c in cs if c != CRACK_CAT]
         # grade play: Near Mint raw copy that pays after grading at the grade it's likely to get (PSA 8 for WotC/e-Card-era
         # and old Japanese cards, PSA 9 for later ones), without a big loss one grade lower
         gp, gp_why, gp_net = False, "", 0
@@ -1150,6 +1182,12 @@ def main():
             d["drops"] += bool(drop)
             d["hi"].append((0, -(at7 + floor), p, dict(hi_entry(i, x, t, p, pl, slab_why, auc),
                                                        cond=flag.replace("damage: ", "") or ("NM" if x.get("nm") == 1 else ""))))
+        if crack:
+            d = digest[CRACK_CAT]
+            d["total"] += 1
+            d["new"] += bool(new)
+            d["drops"] += bool(drop)
+            d["hi"].append((0, -crack_net, pl, hi_entry(i, x, t, p, pl, crack_why, auc)))
         if gp:
             d = digest[GRADE_CAT]
             d["total"] += 1
@@ -1238,7 +1276,7 @@ def main():
                 elif signal and vs_next is not None and vs_next <= 1.0 and ask_ok:
                     reason, pri, score = (f"{signal}; no sold value yet — A${pl:,.0f} landed{gst}, the cheapest live copy "
                                           f"({ask_txt})"), 3, vs_next
-        for c in ([c for c in cs if c not in (SLAB_CAT, GRADE_CAT)] or ["Other"]):
+        for c in ([c for c in cs if c not in (SLAB_CAT, GRADE_CAT, CRACK_CAT)] or ["Other"]):
             d = digest[c]
             d["total"] += 1
             d["new"] += bool(new)
@@ -1293,7 +1331,7 @@ def main():
         for h in kept:
             if h.get("more"):
                 h["why"] += f" (+{h['more']} more cop{'ies' if h['more'] > 1 else 'y'} also flagged)"
-        d["hi"] = kept[:15 if d["cat"] in (LOTS_CAT, BULK_CAT) else 12 if d["cat"] in (SLAB_CAT, GRADE_CAT) else 8]
+        d["hi"] = kept[:15 if d["cat"] in (LOTS_CAT, BULK_CAT) else 12 if d["cat"] in (SLAB_CAT, GRADE_CAT, CRACK_CAT) else 8]
     order = [c for c in cats if digest[c]["total"]] + (["Other"] if digest["Other"]["total"] else [])
     # gem buys: each target's cheapest live NM raw copies (one per seller), and the ranked list of those at or under max raw
     gem_live, gem_buys = {}, []

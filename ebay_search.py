@@ -24,7 +24,8 @@ REPRINT = re.compile(r"celebrations?|classic collection|25th|30th|anniversary|ev
 # "fake" is skipped when it reads "not fake" / "no fakes" (sellers often promise that); see not_fake() below.
 MODERN = re.compile(r"\b(20(1[89]|2\d))\b|sword|shield|scarlet|violet|\bsv\d|\bswsh|vmax|vstar|\bv max\b|pokemon 151|obsidian|paldea|paradox|evolving skies|fusion strike|brilliant stars|astral radiance|lost origin|silver tempest|crown zenith|hidden fates|shining fates|team up|unbroken bonds|unified minds|cosmic eclipse|mega evolution|prismatic|surging sparks|stellar crown|temporal forces|twilight masquerade|journey together|destined rivals|white flare|black bolt", re.I)
 JUNK = re.compile(r"\blot\b|bundle|binder|sealed|booster|pack\b|box\b|tin\b|sleeve|playmat|case only|empty|choose|pick your|you pick|mystery|repack|graded card guaranteed", re.I)
-GRADE = re.compile(r"\b(PSA|CGC|BGS|BECKETT|ACE|TAG|SGC)\s*-?\s*(10|9\.5|9)\b|gem ?mint|\bNM\b|near mint|mint", re.I)
+GRADE = re.compile(r"\b(PSA|CGC|BGS|BECKETT|ACE|TAG|SGC)\s*-?\s*(10|9\.5|9)\b|gem ?mint|\bNM\b|near mint|mint"
+                   r"|\b(CGA|OCE|TGA|GAG)\s*(gem\s*mint|mint|pristine)?\s*-?\s*\d", re.I)   # AU graders: crack plays
 # Second pass per search: raw cards the seller marked "Near Mint or Better" in eBay's Card Condition field,
 # so un-graded cards with plain titles (no "NM"/"PSA" words) are found too. Played/damaged copies stay out.
 NM_ASPECT = "categoryId:183454,Card Condition:{Near Mint or Better}"

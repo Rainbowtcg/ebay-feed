@@ -157,6 +157,12 @@ pokemon ("gem mnt","psa 1o","mint 1o","gem mnit") holo -"psa 9" @c=AU,NZ,JP,HK
 (kyuukon,fuudin,foodin,kairyu,kairyuu,rougela,kabigon) (holo,psa,"old back") pokemon @c=AU,NZ,JP,HK
 (blacky,eifie,hassam,nyula,happinas,bangiras) (holo,psa,"old back") pokemon @c=AU,NZ,JP,HK
 (bakphoon,bakuphoon,ordile,okutank,myuutsu,myuu) (holo,psa,"old back") pokemon @c=AU,NZ,JP,HK
+# ---------- Crack plays (AU graders) ----------
+# Australian-graded slabs (CGA, OCE, TGA, Game Addict) in the hunted eras: valued as the raw card inside, flagged when
+# priced 20%+ under raw NM or when cracking and sending to PSA pays at a PSA 7 (added 5 Dec 2026)
+pokemon (cga,oce,tga,gag) (holo,"1st edition",promo,"black star",reverse) @c=AU,NZ @nonm
+pokemon japanese (cga,oce,tga,gag) @c=AU,NZ @nonm
+pokemon ("card grading australia","tcg grading australia","game addict","oce grading") @c=AU @nonm
 # ---------- Trusted sellers ----------
 # Whole stock of the sellers in trusted_sellers.txt (Japan, 99.5%+ feedback); era-checked, no grade word needed.
 pokemon holo @trusted @c=JP,AU

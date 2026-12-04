@@ -136,7 +136,7 @@ class QueryMatcher:
 NUM = re.compile(r"\b(\d{1,3}a?)\s*/\s*(\d{2,3})\b|\b(\d{3})\s*/\s*([A-Z]{1,4})-?P\b|\b(SWSH|SM|XY|BW|DP|HGSS|SVP?)\s?(\d{1,3})\b", re.I)
 JPNUM = re.compile(r"(?:#|\bNo\.?\s?)0*(\d{1,3})\b", re.I)
 # small graders whose slabs aren't PSA/CGC/BGS/TAG/ACE/SGC: a "GMA 6 ... EX-NM" title is a graded card, not a raw NM one
-MINOR_GRADER = re.compile(r"\b(GMA|AGS|ICG|CCIC|CIC|PCA|MNT|HGA|KSA|BCCG|ARS|PGS|EGS|DSG|ZGS|PGA|CGA)\s*(?:gem\s*(?:mint|mt)|mint)?\s*-?\s*(10|9\.5|9|8\.5|8|7\.5|7|6|5|4|3|2|1)\b", re.I)
+MINOR_GRADER = re.compile(r"\b(GMA|AGS|ICG|CCIC|CIC|PCA|MNT|HGA|KSA|BCCG|ARS|PGS|EGS|DSG|ZGS|PGA|CGA|OCE|TGA|GAG)\s*(?:gem\s*(?:mint|mt)|mint)?\s*-?\s*(10|9\.5|9|8\.5|8|7\.5|7|6|5|4|3|2|1)\b", re.I)
 GRADE = re.compile(r"\b(PSA|CGC|BGS|BECKETT|ACE|TAG|SGC)\s*(?:gem\s*(?:mint|mt)|mint|nm-?mt|pristine|black label)?\s*-?\s*(10|9\.5|9|8\.5|8|7\.5|7|6|5|4|3|2|1)\b", re.I)
 
 # set names -> short code. English and Japanese set names; first match wins, so longer names come first.
