@@ -76,6 +76,14 @@ def card_of(title):
         num, tot = m.group(1), m.group(2)
     else:
         num, tot = (m.group(1) if m else None), None
+    # English Black Star promos: "Mewtwo Black Star Promo 12", "Charizard SM226 Black Star Promo". The number is
+    # unique within PriceCharting's promo pages, so match there by number (else "Promo 12" matches any Mewtwo #12)
+    promo = False
+    if not jp and "black star" in low:
+        if not num:
+            pm = re.search(r"\bblack star(?:\s+promo)?\s*#?\s*0*([a-z]{0,4}\d{1,3})\b", low)
+            num = pm.group(1) if pm else None
+        promo = bool(num) and not tot
     if not num and jp:  # old Japanese cards are numbered by Pokedex number, e.g. "Vaporeon 134 Holo Jungle"
         b = re.search(r"[a-z]\s+0*(\d{1,3})\b(?!\s*(of|st|nd|rd|th)\b)", low)
         num = b.group(1) if b else None
@@ -94,7 +102,7 @@ def card_of(title):
             ("psa", "cgc", "bgs", "japanese", "reverse", "1st", "ed", "edition", "gem", "mint", "pristine", "jpn", "jp", "holo")]
     return {"title": t, "grader": grader, "grade": grade, "jp": jp, "rev": rev, "first": first,
             "num": num, "tot": tot, "name": name, "query": " ".join(words),
-            "other": other.group(1) if other else None, "special": special}
+            "other": other.group(1) if other else None, "special": special, "promo": promo}
 
 
 # played raw copies: the PriceCharting raw price is a Near Mint price, so it's cut to a rough played-copy value
