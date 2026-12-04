@@ -163,6 +163,10 @@ pokemon ("gem mnt","psa 1o","mint 1o","gem mnit") holo -"psa 9" @c=AU,NZ,JP,HK
 pokemon (cga,oce,tga,gag) (holo,"1st edition",promo,"black star",reverse) @c=AU,NZ @nonm
 pokemon japanese (cga,oce,tga,gag) @c=AU,NZ @nonm
 pokemon ("card grading australia","tcg grading australia","game addict","oce grading") @c=AU @nonm
+# ---------- Cracked ice holos ----------
+# Pre-2018 cracked ice holos (theme decks, Let's Play / Battle Academy, promos); graded or Near Mint raw (added 5 Dec 2026)
+pokemon ("cracked ice","crackle holo","crkd ice","cracked-ice") holo @c=AU,NZ,JP,CN,HK
+pokemon ("cracked ice","crackle holo","cracked-ice") (psa,cgc,bgs,tag) @c=AU,NZ,JP,CN,HK @nonm
 # ---------- Trusted sellers ----------
 # Whole stock of the sellers in trusted_sellers.txt (Japan, 99.5%+ feedback); era-checked, no grade word needed.
 pokemon holo @trusted @c=JP,AU
