@@ -341,8 +341,9 @@ def line(r, full):
     if r.get("live"):
         lv = r["live"]
         s += f" · cheapest live [{lv['country']} A${lv['aud']:.0f}]({lv['url']}) ({lv['copies']} copies)"
-    if r.get("psa9_net") is not None:
-        s += f" · graded PSA 8 {r['psa8_net']:+.0f} / PSA 9 {r['psa9_net']:+.0f}"
+    g = [f"PSA {n} {r[k]:+.0f}" for n, k in ((8, "psa8_net"), (9, "psa9_net")) if r.get(k) is not None]
+    if g:
+        s += " · graded " + " / ".join(g)
     s += f" · [PC: {r['matched']}]({r['pc']})"
     L = r["links"]
     return s + f" · [AU]({L['au']}) [JP]({L['jp']}) [CN]({L['cn']}) [Sold]({L['sold']})"
