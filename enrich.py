@@ -1005,7 +1005,7 @@ def main():
                 gem_ok = (not auc and not flag and not x.get("var") and x.get("country") not in SKIP_CC | {"CN"}
                           and (x.get("nm") == 1 or bool(NMWORD.search(t))) and not OTHER_SLAB.search(t) and not SLAB.search(t)
                           and pl >= 0.4 * gem_rm and nm_ok)
-        if gem_pc and gem_ok:
+        if gem_pc and gem_ok and not REPRINT.search(t):   # Classic Collection etc. reuse old numbers (4/102)
             g_ = GEM[gem_pc]
             gv_ = safe_gv(g_.get("v"), g_.get("thin"))
             vint_ = bool(GEM_VINTAGE.search(g_.get("set", "").replace("pokemon-", "")))
