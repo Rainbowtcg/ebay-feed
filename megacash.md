@@ -126,14 +126,12 @@ US$1 = A$1.5189. Value = median of the last 90 days' sales at the card's grade (
 - **A$361** [Pokemon - Sandile 216/198 Scarlet & Violet Base PSA 10](https://megacash.com.au/products/pokemon-sandile-216-198-scarlet-violet-base-psa-10) · PSA 10 · value A$278 (+30%) · ⚠️THIN
 - …149 older, in megacash.json
 
-## Unpriced (check by hand): 205 (30 new)
+## Unpriced (check by hand): 202 (28 new)
 - **A$311** [Pokemon - Electabuzz 069/L-P (JPN)](https://megacash.com.au/products/pokemon-electabuzz-069-l-p-jpn) · raw · no PriceCharting card fit (top result /game/pokemon-japanese-promo/electabuzz-69l-p)
 - **A$4011** [Pokemon - Rockets Meowth 059/084 Rockets Gang Strikes Back PSA 10](https://megacash.com.au/products/pokemon-rocket-s-meowth-059-084-rocket-s-gang-strikes-back-psa-10) · PSA 10 · no PriceCharting card fit (top result /game/pokemon-japanese-rocket-gang-strikes-back/rocket%27s-meowth-59)
 - **A$1811** [Pokemon - Ivysaur 010/T Trainers Magazine Vol 17 JPN PSA 10](https://megacash.com.au/products/pokemon-ivysaur-010-t-trainers-magazine-vol-17-jpn-psa-10) · PSA 10 · no PriceCharting card fit (top result /game/pokemon-japanese-scarlet-&-violet-151/ivysaur-167)
 - **A$1511** [Pokemon - Mew 069/PCG-P Meiji Chocolate Promo JPN PSA 9](https://megacash.com.au/products/pokemon-mew-069-pcg-p-meiji-chocolate-promo-jpn-psa-9) · PSA 9 · no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-torchic-47pcg-p)
 - **A$1161** [Pokemon - Mimikyu Holo 009/SM-P Toys R Us Promo JPN PSA 9](https://megacash.com.au/products/pokemon-mimikyu-holo-009-sm-p-toys-r-us-promo-psa-9) · PSA 9 · no PriceCharting card fit (top result /game/pokemon-japanese-promo/mimikyu-289sm-p)
-- **A$961** [Pokemon - Charmander 165/BW-P Promo Gym Challenge JPN PSA 10](https://megacash.com.au/products/pokemon-charmander-165-bw-p-promo-gym-challenge-jpn-psa-10) · PSA 10 · no PriceCharting card fit (top result /game/pokemon-japanese-promo/rayquaza-144bw-p)
-- **A$911** [Pokemon - Zapdos 024/P McDonalds Promo JPN PSA 10](https://megacash.com.au/products/pokemon-zapdos-024-p-mcdonald-s-promo-jpn-psa-10) · PSA 10 · no PriceCharting card fit (top result /game/pokemon-japanese-challenge-from-the-darkness/rocket%27s-zapdos-145)
 - **A$711** [Pokemon - Treecko 037/PCG-P Yokohama Pokemon Centre Promo JPN PSA 9](https://megacash.com.au/products/pokemon-treecko-037-pcg-p-yokohama-pokemon-centre-promo-jpn-psa-9) · PSA 9 · no PriceCharting card fit (top result /game/pokemon-japanese-promo/treecko-yokohama-pokemon-center-37pcg-p)
 - **A$711** [Pokemon - Buneary Holo 115/DP-P Collection Challenge Exchange PSA 10](https://megacash.com.au/products/pokemon-buneary-holo-115-dp-p-collection-challenge-exchange-psa-10) · PSA 10 · no PriceCharting card fit (top result /game/pokemon-japanese-promo/darkrai-46dp-p)
 - **A$711** [Pokemon - Mewtwo Holo No Rarity Symbol PSA 1 JPN](https://megacash.com.au/products/pokemon-mewtwo-holo-no-rarity-symbol-psa-1-jpn) · PSA 1 · no PriceCharting card fit (top result /game/pokemon-japanese-expansion-pack/charizard-no-rarity-6)
@@ -157,4 +155,4 @@ US$1 = A$1.5189. Value = median of the last 90 days' sales at the card's grade (
 - **A$141** [Pokemon - Kingdra Ex SVP131 Black Star Promo](https://megacash.com.au/products/pokemon-kingdra-ex-svp131-black-star-promo) · raw · no PriceCharting card fit (top result /game/pokemon-promo/kingdra-ex-131)
 - **A$45** [Pokemon TCG - Snorlax - SWSH032 - Sword & Shield Promo](https://www.ebay.com.au/itm/840186422626) · raw · Mega Cash eBay (Best Offer) · no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-vmax-142)
 - **A$60** [Pokemon TCG Sun and Moon Charizard SM226 Black Star Promo Holo](https://www.ebay.com.au/itm/840186428787) · raw · Mega Cash eBay (Best Offer) · no PriceCharting card fit (top result /game/pokemon-promo/charizard-sm226)
-- …175 older, in megacash.json
+- …174 older, in megacash.json
