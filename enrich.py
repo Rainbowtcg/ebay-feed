@@ -1050,7 +1050,7 @@ def main():
         nm_ok = nm_card(x, t, flag)
         nm_raw_ok = bool(val and val[1] == "Raw" and not auc and not flag and not x.get("var") and x.get("country") not in SKIP_CC | {"CN"}
                          and (x.get("nm") == 1 or NMWORD.search(t)) and nm_ok
-                         and not OTHER_SLAB.search(t) and not sus and ratio is not None and ratio >= 0.4)
+                         and not OTHER_SLAB.search(t) and not AU_GRADER.search(t) and not sus and ratio is not None and ratio >= 0.4)
         gem = GEM.get(val[0].get("pc")) if val and val[0].get("pc") else None
         gem_pc = val[0]["pc"] if gem else None
         gem_ok = nm_raw_ok
@@ -1059,7 +1059,7 @@ def main():
             if gem_pc:
                 gem_rm = GEM[gem_pc].get("raw_market") or 0
                 gem_ok = (not auc and not flag and not x.get("var") and x.get("country") not in SKIP_CC | {"CN"}
-                          and (x.get("nm") == 1 or bool(NMWORD.search(t))) and not OTHER_SLAB.search(t) and not SLAB.search(t)
+                          and (x.get("nm") == 1 or bool(NMWORD.search(t))) and not OTHER_SLAB.search(t) and not SLAB.search(t) and not AU_GRADER.search(t)
                           and pl >= 0.4 * gem_rm and nm_ok)
         if gem_pc and gem_ok and not REPRINT.search(t):   # Classic Collection etc. reuse old numbers (4/102)
             g_ = GEM[gem_pc]
