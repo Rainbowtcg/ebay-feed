@@ -100,7 +100,7 @@ US$1 = A$1.5189. Value = median of the last 90 days' sales at the card's grade (
 - **A$267** [Pokemon - PSA 10 Guzma & Hala 229/236](https://megacash.com.au/products/pokemon-psa-10-guzma-hala-229-236) · PSA 10 · value A$273 (-2%) · ⚠️THIN · PriceCharting average, 2 sales/90d, last 2026-11-29 · import A$350 · [PC: Guzma & Hala #229   Pokemon Cosmic Eclipse](https://www.pricecharting.com/game/pokemon-cosmic-eclipse/guzma-&-hala-229) · [AU](https://www.ebay.com.au/sch/i.html?_nkw=guzma+hala+%28229%2F236%29+-reverse&LH_PrefLoc=1) [JP](https://www.ebay.com.au/sch/i.html?_nkw=guzma+hala+%28229%2F236%29+-reverse&LH_LocatedIn=1&_salic=104) [CN](https://www.ebay.com.au/sch/i.html?_nkw=guzma+hala+%28229%2F236%29+-reverse&LH_LocatedIn=1&_salic=45) [Sold](https://www.ebay.com.au/sch/i.html?_nkw=guzma+hala+%28229%2F236%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2)
 - **A$411** [Pokemon - Computer Search 71/102 1ST Edition PSA 9](https://megacash.com.au/products/pokemon-computer-search-71-102-1st-edition-psa-9) · PSA 9 · value A$417 (-1%) · ⚠️THIN · PriceCharting average, 1 sales/90d, last 2026-11-04 · import A$508 · [PC: Computer Search [1st Edition] #71   Pokemon Base Set](https://www.pricecharting.com/game/pokemon-base-set/computer-search-1st-edition-71) · [AU](https://www.ebay.com.au/sch/i.html?_nkw=computer+search+%2871%2F102%2C071%2F102%29+1st+-reverse&LH_PrefLoc=1) [JP](https://www.ebay.com.au/sch/i.html?_nkw=computer+search+%2871%2F102%2C071%2F102%29+1st+-reverse&LH_LocatedIn=1&_salic=104) [CN](https://www.ebay.com.au/sch/i.html?_nkw=computer+search+%2871%2F102%2C071%2F102%29+1st+-reverse&LH_LocatedIn=1&_salic=45) [Sold](https://www.ebay.com.au/sch/i.html?_nkw=computer+search+%2871%2F102%2C071%2F102%29+1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2)
 
-## Above US value, below import cost: 157 (13 new)
+## Above US value, below import cost: 158 (13 new)
 - **A$561** [Pokemon - Articuno Ex 016/070 B & W Plasma Gate 1ST Edition JPN PSA 10](https://megacash.com.au/products/pokemon-articuno-ex-016-070-b-w-plasma-gate-1st-edition-psa-10) · PSA 10 · value A$532 (+5%)
 - **A$711** [Pokemon - Snorlax Black Star Promo 49](https://megacash.com.au/products/pokemon-snorlax-black-star-promo-49) · raw · value A$665 (+7%)
 - **A$151** [Pokemon - Chansey 69/147 Rev Holo](https://megacash.com.au/products/pokemon-chansey-69-147-rev-holo) · raw · value A$129 (+17%)
@@ -114,7 +114,7 @@ US$1 = A$1.5189. Value = median of the last 90 days' sales at the card's grade (
 - **A$101** [Pokemon - Electabuzz Black Star Promo 46](https://megacash.com.au/products/pokemon-electabuzz-black-star-promo-46) · raw · value A$67 (+51%)
 - **A$141** [Pokemon - Mewtwo 10/102 Holo Base Set Unlimited PSA 1](https://megacash.com.au/products/pokemon-mewtwo-10-102-holo-base-set-unlimited-psa-1) · PSA 1 · value A$134 (+5%) · ⚠️THIN
 - **A$141** [Pokemon - Eevee Ex 224/187 PSA 10](https://megacash.com.au/products/pokemon-eevee-ex-224-187-psa-10) · PSA 10 · value A$109 (+29%) · ⚠️THIN
-- …144 older, in megacash.json
+- …145 older, in megacash.json
 
 ## Over (dearer than importing): 156 (7 new)
 - **A$191** [Pokemon - Articuno Black Star Promo 48](https://megacash.com.au/products/pokemon-articuno-black-star-promo-48) · raw · value A$141 (+35%)
