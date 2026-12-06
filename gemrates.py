@@ -286,8 +286,10 @@ def main():
 
     # 3. prices for those cards (stalest first, lowest gem rate first)
     card_cut = (today - timedelta(days=CARD_DAYS)).isoformat()
-    need = [c for c in cands if data["cards"].get(c[0], {}).get("day", "") < card_cut]
-    need.sort(key=lambda c: (data["cards"].get(c[0], {}).get("day", ""), not FOCUS.search(c[1]), c[3]))
+    # cards over MAX_GEM are never targets, so their pages aren't read; Japanese sets go first with the focus sets so the
+    # Japanese shop scan (Hareruya 2) gets max raw prices to judge its condition-A copies against (6 Dec 2026)
+    need = [c for c in cands if data["cards"].get(c[0], {}).get("day", "") < card_cut and c[3] <= MAX_GEM]
+    need.sort(key=lambda c: (data["cards"].get(c[0], {}).get("day", ""), not (FOCUS.search(c[1]) or "japanese" in c[1]), c[3]))
     for path, s, r, gem in need[:CARD_MAX]:
         try:
             _, page = get(BASE + path)

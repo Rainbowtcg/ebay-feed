@@ -50,6 +50,8 @@ def jp_keep(r):
 def jp_tidy(r):
     if not re.search(r"japan", r["title"], re.I):
         r["title"] = "Japanese Pokemon " + r["title"]
+    if not GRADED_RX.search(r["title"]):
+        r["nm"] = 1   # lower-condition copies were already dropped (jp_keep): what's left is condition A, i.e. Near Mint
     return r
 
 

@@ -236,6 +236,8 @@ def nm_card(x, t, flag):
 def stock_photos(x, shop_photos):
     """No real photos to judge: a shop known to use stock images, or an eBay listing with a single photo."""
     if x.get("shop"):
+        if RANKED_SHOP.search(str(x.get("seller") or "")) and x.get("nm") == 1:
+            return False   # Hareruya / Card Rush inspect and rank condition themselves: their condition A stands in for photos (6 Dec 2026)
         return shop_photos.get(str(x.get("seller") or "")) == "stock"
     return int(x.get("imgs") or 2) <= 1
 
