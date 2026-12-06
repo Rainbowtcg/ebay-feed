@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T01:20+00:00",
+ "generated": "2026-12-06T07:21+00:00",
  "usd_aud": 1.5193,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 0,
+ "lookups_this_run": 19,
  "cards": [
   {
    "title": "Pokemon - Electabuzz 069/L-P (JPN)",
@@ -3407,11 +3407,11 @@
    "matched": "Rayquaza #15   Pokemon Japanese Holon Phantom",
    "aud": {
     "raw": 273,
-    "g7": 761,
-    "g8": 1146,
-    "g9": 2203,
-    "g95": 2423,
-    "g10": 10956
+    "g7": 758,
+    "g8": 1090,
+    "g9": 1972,
+    "g95": 2170,
+    "g10": 10921
    },
    "basis": {
     "n90": 3,
@@ -3425,8 +3425,8 @@
    "gap": -0.15,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 496,
-   "psa9_net": 1502
+   "psa8_net": 453,
+   "psa9_net": 1413
   },
   {
    "title": "Pokemon - Rayquaza Promo 144/BW-P (JPN) Sealed",
@@ -6100,21 +6100,21 @@
    },
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-skyridge/starmie-reverse-holo-30?q=starmie+30+reverse+holo+skyridge",
+   "pc": "https://www.pricecharting.com/game/pokemon-skyridge/starmie-reverse-holo-30",
    "matched": "Starmie [Reverse Holo] #30   Pokemon Skyridge",
    "aud": {
     "raw": 162,
     "g7": 62,
     "g8": 242,
-    "g9": 490,
-    "g95": 576,
-    "g10": 588
+    "g9": 497,
+    "g95": 583,
+    "g10": 596
    },
    "basis": {
     "n90": 7,
     "last": "2026-11-16",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 106.93,
+    "pc_avg": 106.42,
     "grade": "raw (NM)"
    },
    "value": 188,
@@ -10104,18 +10104,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/elekid-reverse-holo-9",
    "matched": "Elekid [Reverse Holo] #9   Pokemon Aquapolis",
    "aud": {
-    "raw": 53,
+    "raw": 58,
     "g7": 106,
     "g8": 173,
-    "g9": 294,
-    "g95": 324,
-    "g10": 3812
+    "g9": 262,
+    "g95": 289,
+    "g10": 3864
    },
    "basis": {
     "n90": 5,
-    "last": "2026-11-25",
+    "last": "2026-12-04",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 35.17,
+    "pc_avg": 38.0,
     "grade": "raw (NM)"
    },
    "value": 58,
@@ -10305,18 +10305,18 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/wooper-reverse-holo-117?q=wooper+117+reverse+holo+aquapolis",
+   "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/wooper-reverse-holo-117",
    "matched": "Wooper [Reverse Holo] #117   Pokemon Aquapolis",
    "aud": {
     "raw": 456,
-    "g7": 1004,
-    "g8": 1114,
-    "g9": 3060,
-    "g95": 3365,
-    "g10": 3672
+    "g7": 693,
+    "g8": 866,
+    "g9": 3018,
+    "g95": 3320,
+    "g10": 3620
    },
    "basis": {
-    "n90": 13,
+    "n90": 14,
     "last": "2026-11-25",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 300.0,
@@ -10327,8 +10327,8 @@
    "gap": -0.11,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 242,
-   "psa9_net": 1765
+   "psa8_net": 261,
+   "psa9_net": 1732
   },
   {
    "title": "Pokemon PSA 10 Bulbasaur 133/132 Illustration Rare MEG Box Topper",
@@ -11447,25 +11447,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-machamp-10",
    "matched": "Dark Machamp #10   Pokemon Team Rocket",
    "aud": {
-    "raw": 54,
-    "g7": 123,
-    "g8": 153,
-    "g9": 284,
+    "raw": 61,
+    "g7": 99,
+    "g8": 152,
+    "g9": 285,
     "g95": 313,
-    "g10": 3480
+    "g10": 3472
    },
    "basis": {
-    "n90": 8,
-    "last": "2026-11-28",
+    "n90": 9,
+    "last": "2026-12-03",
     "basis": "90-day NM median",
-    "pc_avg": 35.53,
+    "pc_avg": 40.46,
     "grade": "raw (NM)"
    },
-   "value": 110,
-   "landed": 149,
-   "gap": 0.28,
+   "value": 100,
+   "landed": 138,
+   "gap": 0.41,
    "thin": false,
-   "signal": "OVER-US",
+   "signal": "OVER",
    "psa8_net": -112,
    "psa9_net": -41
   },
@@ -12465,26 +12465,26 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/cubone-reverse-holo-72?q=cubone+72+reverse+holo+aquapolis",
+   "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/cubone-reverse-holo-72",
    "matched": "Cubone [Reverse Holo] #72   Pokemon Aquapolis",
    "aud": {
-    "raw": 292,
+    "raw": 369,
     "g7": 570,
-    "g8": 570,
+    "g8": 695,
     "g9": 1367,
     "g95": 1504,
-    "g10": 5284
+    "g10": 5271
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-19",
+    "n90": 5,
+    "last": "2026-12-01",
     "basis": "90-day NM median",
-    "pc_avg": 192.04,
+    "pc_avg": 242.76,
     "grade": "raw (NM)"
    },
-   "value": 490,
-   "landed": 567,
-   "gap": 0.04,
+   "value": 465,
+   "landed": 539,
+   "gap": 0.1,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": 41,
@@ -15928,18 +15928,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/shining-charizard-107",
    "matched": "Shining Charizard #107   Pokemon Neo Destiny",
    "aud": {
-    "raw": 1763,
-    "g7": 4710,
-    "g8": 5394,
-    "g9": 8300,
-    "g95": 9129,
-    "g10": 36462
+    "raw": 2135,
+    "g7": 4558,
+    "g8": 5726,
+    "g9": 7370,
+    "g95": 8107,
+    "g10": 32379
    },
    "basis": {
-    "n90": 24,
-    "last": "2026-11-23",
+    "n90": 26,
+    "last": "2026-12-04",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 1160.61,
+    "pc_avg": 1405.31,
     "grade": "raw (NM)"
    },
    "value": 2584,
@@ -15947,8 +15947,8 @@
    "gap": -0.11,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 2208,
-   "psa9_net": 4737
+   "psa8_net": 2240,
+   "psa9_net": 4439
   },
   {
    "title": "Pokemon - Kangaskhan Holo 5/64 Jungle PSA 9",
@@ -16247,7 +16247,7 @@
     "aud": 69.86,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/800973663661",
-    "copies": 4
+    "copies": 3
    },
    "auction": false,
    "offers": false,
@@ -17873,30 +17873,30 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-japanese-cd-promo/venusaur-holo-3?q=cd+venusaur+japanese",
+   "pc": "https://www.pricecharting.com/game/pokemon-japanese-cd-promo/venusaur-holo-3",
    "matched": "Venusaur [Holo] #3   Pokemon Japanese CD Promo",
    "aud": {
-    "raw": 284,
+    "raw": 258,
     "g7": 369,
     "g8": 480,
     "g9": 608,
-    "g95": 748,
-    "g10": 1665
+    "g95": 747,
+    "g10": 1407
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-28",
+    "n90": 7,
+    "last": "2026-12-05",
     "basis": "90-day NM median",
-    "pc_avg": 186.86,
+    "pc_avg": 170.12,
     "grade": "raw (NM)"
    },
-   "value": 380,
-   "landed": 445,
-   "gap": -0.26,
+   "value": 425,
+   "landed": 495,
+   "gap": -0.34,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 16,
-   "psa9_net": 158
+   "psa9_net": 114
   },
   {
    "title": "Pokemon - Blastoise Holo Base Set Japanese",
@@ -20146,27 +20146,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/mr-mime-6",
    "matched": "Mr. Mime #6   Pokemon Jungle",
    "aud": {
-    "raw": 26,
-    "g7": 65,
-    "g8": 114,
-    "g9": 203,
-    "g95": 212,
+    "raw": 27,
+    "g7": 63,
+    "g8": 117,
+    "g9": 219,
+    "g95": 228,
     "g10": 4104
    },
    "basis": {
-    "n90": 11,
-    "last": "2026-11-27",
+    "n90": 13,
+    "last": "2026-12-06",
     "basis": "90-day NM median",
-    "pc_avg": 17.31,
+    "pc_avg": 17.64,
     "grade": "raw (NM)"
    },
    "value": 59,
-   "landed": 92,
+   "landed": 93,
    "gap": 0.03,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -62,
-   "psa9_net": 27
+   "psa9_net": 24
   },
   {
    "title": "Pokemon CGC 10 1ST Edition Otaria Seel 41/102 (French)",
@@ -20211,12 +20211,12 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-box-topper-4?q=venusaur+4+box+topper",
+   "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-box-topper-4",
    "matched": "Venusaur [Box Topper] #4   Pokemon Expedition",
    "aud": {
     "raw": 208,
     "g7": 298,
-    "g8": 532,
+    "g8": 475,
     "g9": 1260,
     "g95": 1386,
     "g10": 2696
@@ -22070,14 +22070,14 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-promo/rainbow-energy-wotc-league?q=rainbow+energy+league",
+   "pc": "https://www.pricecharting.com/game/pokemon-promo/rainbow-energy-wotc-league",
    "matched": "Rainbow Energy [WOTC League]   Pokemon Promo",
    "aud": {
     "raw": 24,
     "g8": 33,
     "g9": 57,
     "g95": 62,
-    "g10": 931
+    "g10": 934
    },
    "basis": {
     "n90": 10,
@@ -22653,8 +22653,26 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-perfect-order/meowth-ex-121)"
+   "pc": "https://www.pricecharting.com/game/pokemon-perfect-order/perfect-order-2-pack",
+   "matched": "Perfect Order 2 Pack   Pokemon Perfect Order",
+   "aud": {
+    "raw": 125,
+    "g8": 235
+   },
+   "basis": {
+    "n90": 3,
+    "last": "2026-12-06",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 82.39,
+    "grade": "raw (NM)"
+   },
+   "value": 211,
+   "landed": 260,
+   "gap": -0.29,
+   "thin": false,
+   "signal": "UNDER",
+   "psa8_net": -55,
+   "psa9_net": null
   },
   {
    "title": "Pokemon - Obsidian Flames ETB",
@@ -22745,8 +22763,26 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-perfect-order/meowth-ex-121)"
+   "pc": "https://www.pricecharting.com/game/pokemon-perfect-order/perfect-order-2-pack",
+   "matched": "Perfect Order 2 Pack   Pokemon Perfect Order",
+   "aud": {
+    "raw": 125,
+    "g8": 235
+   },
+   "basis": {
+    "n90": 3,
+    "last": "2026-12-06",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 82.39,
+    "grade": "raw (NM)"
+   },
+   "value": 211,
+   "landed": 260,
+   "gap": -0.34,
+   "thin": false,
+   "signal": "UNDER",
+   "psa8_net": -45,
+   "psa9_net": null
   },
   {
    "title": "Pokemon- Sword & Shield BATTLE STYLES booster box",
