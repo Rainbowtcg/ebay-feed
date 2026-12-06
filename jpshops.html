@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Japanese shops · Vintage Slab Finder</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --dim:#8b949e; --acc:#58a6ff; --red:#e60012; --gold:#d29922; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+         padding:env(safe-area-inset-top) 0 40px; }
+  header { padding:14px 14px 4px; }
+  h1 { font-size:20px; margin:0 0 2px; }
+  h2 { font-size:16px; margin:18px 14px 6px; }
+  .sub { color:var(--dim); font-size:13px; }
+  .sub a, a { color:var(--acc); }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:12px; margin:8px 10px; padding:10px 12px; }
+  .lab { color:var(--dim); font-size:12px; margin:8px 0 4px; text-transform:uppercase; letter-spacing:.04em; }
+  .row { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  .chip { border:1px solid var(--line); background:var(--bg); color:var(--text); border-radius:16px; padding:6px 11px; font-size:13px; }
+  .chip.on { background:var(--acc); border-color:var(--acc); color:#0d1117; font-weight:600; }
+  input[type=search] { width:100%; background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:9px 10px; font-size:16px; }
+  .go { display:block; text-align:center; text-decoration:none; font-weight:700; border-radius:10px; padding:11px; margin-top:8px; color:#fff; }
+  .go.h { background:var(--red); }
+  .go.c { background:#1f6feb; }
+  .go.off { opacity:.35; pointer-events:none; }
+  .q { color:var(--dim); font-size:12px; word-break:break-all; margin-top:4px; }
+  .note { color:var(--dim); font-size:12px; margin-top:6px; }
+  ul { list-style:none; margin:0; padding:0 10px; }
+  li { background:var(--card); border:1px solid var(--line); border-radius:10px; margin:6px 0; padding:9px 12px; }
+  .nm { font-weight:600; }
+  .jp { color:var(--dim); font-size:13px; }
+  .links { display:flex; gap:6px; flex-wrap:wrap; margin-top:6px; }
+  .links a { font-size:13px; border:1px solid var(--line); border-radius:14px; padding:4px 10px; text-decoration:none; }
+  .links a.h { border-color:var(--red); color:#ff8a8a; }
+  .links a.c { border-color:#1f6feb; }
+  .grp { color:var(--gold); font-size:12px; margin:12px 14px 0; text-transform:uppercase; letter-spacing:.04em; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🇯🇵 Japanese shops</h1>
+  <div class="sub">Quick searches for Hareruya 2 and Card Rush. <a href="index.html">← Finder</a> · ¥100 ≈ A$1 · prices include Japanese tax; add shipping and 10% GST</div>
+</header>
+
+<h2>Try filters</h2>
+<div class="box">
+  <div class="lab">Grade</div>
+  <div class="row" id="grades"></div>
+  <div class="lab">Era / set <span class="sub">(Hareruya; raw with no card typed opens the era's collection)</span></div>
+  <div class="row" id="eras"></div>
+  <div class="lab">Card <span class="sub">(name or number: English for Hareruya, Japanese or number for Card Rush)</span></div>
+  <input type="search" id="card" placeholder="e.g. Mew 013/PLAY  ·  ミュウ  ·  031/036" autocomplete="off">
+  <div class="lab">Hareruya options</div>
+  <div class="row">
+    <button class="chip on" id="cheap">Cheapest first</button>
+    <button class="chip on" id="stock">In stock only</button>
+  </div>
+  <a class="go h" id="goH" target="_blank" rel="noopener">Open Hareruya 2</a>
+  <div class="q" id="qH"></div>
+  <a class="go c" id="goC" target="_blank" rel="noopener">Open Card Rush</a>
+  <div class="q" id="qC"></div>
+  <div class="note">Hareruya raw: a title with no condition note (or 【Condition A】) is A = Near Mint; skip B/C/D. Card Rush raw: pick the plain title, skip 〔状態A-〕/〔状態B〕 and anything marked ※状態難. Card Rush can't sort or filter era from a link — use its page sort.</div>
+</div>
+
+<h2>Desirables (want list)</h2>
+<div class="sub" style="padding:0 14px">Each card: Card Rush raw / PSA 10 and Hareruya 2. Card Rush is the retail ceiling; Hareruya's condition A is the raw-play source.</div>
+<div id="des"></div>
+
+<script>
+const H = "https://www.hareruya2.com/en", C = "https://www.cardrush-pokemon.jp/product-list";
+const GRADES = [["Raw", "", ""], ["PSA 10", "PSA10", "PSA10鑑定済"], ["PSA 9", "PSA9", "PSA9鑑定済"],
+                ["BGS 10", "BGS10", "BGS10鑑定済"], ["CGC 10", "CGC10", "CGC10鑑定済"], ["TAG 10", "TAG10", ""]];
+// [label, Hareruya collection handle for raw browsing, token added to graded/card searches]
+const ERAS = [["Any", "", ""], ["Old back", "pmcg", "PMCG"], ["Neo", "neo", "neo"], ["VS / web / e", "e", ""],
+              ["PCG / ADV", "pcg", ""], ["DP / DPt", "dpt", ""], ["LEGEND", "legend", ""], ["BW", "bw", ""], ["XY", "xy", ""],
+              ["CP5 Dream Shine", "", "CP5"], ["CP6 20th", "", "CP6"], ["PLAY promos", "", "PLAY"], ["PCG-P", "", "PCG-P"],
+              ["ADV-P", "", "ADV-P"], ["DPt-P", "", "DPt-P"], ["L-P", "", "L-P"], ["BW-P", "", "BW-P"], ["XY-P", "", "XY-P"]];
+let g = 0, e = 0, cheap = true, stock = true;
+
+function chips(el, list, cur, set) {
+  el.innerHTML = "";
+  list.forEach((x, i) => {
+    const b = document.createElement("button");
+    b.className = "chip" + (i === cur ? " on" : ""); b.textContent = x[0];
+    b.onclick = () => { set(i); draw(); };
+    el.appendChild(b);
+  });
+}
+function hURL(q, coll) {
+  const p = new URLSearchParams();
+  if (cheap) p.set("sort_by", "price-ascending");
+  if (stock) p.set("filter.v.availability", "1");
+  if (coll) return `${H}/collections/${coll}?${p}`;
+  p.set("q", q); p.set("type", "product");
+  return `${H}/search?${p}`;
+}
+function cURL(q) { return `${C}?${new URLSearchParams({keyword: q})}`; }
+function draw() {
+  chips(document.getElementById("grades"), GRADES, g, i => g = i);
+  chips(document.getElementById("eras"), ERAS, e, i => e = i);
+  document.getElementById("cheap").className = "chip" + (cheap ? " on" : "");
+  document.getElementById("stock").className = "chip" + (stock ? " on" : "");
+  const card = document.getElementById("card").value.trim();
+  const [, hg, cg] = GRADES[g], [, coll, tok] = ERAS[e];
+  const hq = [hg, tok, card].filter(Boolean).join(" ");
+  const useColl = !hg && !card && coll;
+  const goH = document.getElementById("goH"), goC = document.getElementById("goC");
+  if (useColl || hq) {
+    goH.href = useColl ? hURL("", coll) : hURL(hq); goH.className = "go h";
+    document.getElementById("qH").textContent = useColl ? `collection: ${coll}` : `search: ${hq}`;
+  } else { goH.className = "go h off"; document.getElementById("qH").textContent = "pick a grade, era or card"; }
+  const cq = [cg, card].filter(Boolean).join(" ");
+  if (cq && !(g && !cg)) {
+    goC.href = cURL(cq); goC.className = "go c";
+    document.getElementById("qC").textContent = `search: ${cq}` + (tok ? " (era filter is Hareruya only)" : "");
+  } else { goC.className = "go c off"; document.getElementById("qC").textContent = g && !cg ? "Card Rush has no TAG slabs" : "type a card (Japanese name or number)"; }
+}
+document.getElementById("card").oninput = draw;
+document.getElementById("cheap").onclick = () => { cheap = !cheap; draw(); };
+document.getElementById("stock").onclick = () => { stock = !stock; draw(); };
+draw();
+
+// Desirables from the want list: [group, label, Japanese search (Card Rush), English search (Hareruya)]
+const DES = [
+  ["Mew", "___'s Mew 013/PLAY (Players Club)", "のミュウ 013/PLAY", "Mew 013/PLAY"],
+  ["Mew", "Ancient Mew 2019 (movie)", "ミュウ 古代文字2019", "Ancient Mew"],
+  ["Mew", "CP5 Dream Shine Mew 016/036", "ミュウ 016/036", "Mew 016/036"],
+  ["Mew", "CP5 Dream Shine Mew 017/036", "ミュウ 017/036", "Mew 017/036"],
+  ["Mew", "20th Anniversary Mew 051/087", "ミュウ 051/087", "Mew 051/087"],
+  ["Mew", "Best of XY Mew 044/171", "ミュウ 044/171", "Mew 044/171"],
+  ["Mew", "Mew 027/078", "ミュウ 027/078", "Mew 027/078"],
+  ["Mew", "e-series Mew 119/128", "ミュウ 119/128", "Mew 119/128"],
+  ["Mew", "Mew ex 014/025 (25th promo)", "ミュウex 014/025", "Mew 014/025"],
+  ["Promos", "Celebi 001/036 CP5", "セレビィ 001/036", "Celebi 001/036"],
+  ["Promos", "Pikachu 068/PCG-P (Meiji)", "ピカチュウ 068/PCG-P", "Pikachu 068/PCG-P"],
+  ["Promos", "Raichu 058/ADV-P (Meiji)", "ライチュウ 058/ADV-P", "Raichu 058/ADV-P"],
+  ["Promos", "Zapdos ex 011/PLAY", "サンダーex 011/PLAY", "Zapdos 011/PLAY"],
+  ["Promos", "Phanpy 009/L-P", "ゴマゾウ 009/L-P", "Phanpy 009/L-P"],
+  ["Promos", "Victini 234/BW-P", "ビクティニ 234/BW-P", "Victini 234/BW-P"],
+  ["Promos", "Umbreon 115/BW-P", "ブラッキー 115/BW-P", "Umbreon 115/BW-P"],
+  ["Promos", "Rayquaza 232/XY-P (cracked ice)", "レックウザ 232/XY-P", "Rayquaza 232/XY-P"],
+  ["Promos", "Greninja 209/XY-P (cracked ice)", "ゲッコウガ 209/XY-P", "Greninja 209/XY-P"],
+  ["Promos", "Cosmog 081/SM-P (Lillie)", "コスモッグ 081/SM-P", "Cosmog 081/SM-P"],
+  ["Promos", "Lillie's Clefairy 381/SM-P", "ピッピ 381/SM-P", "Clefairy 381/SM-P"],
+  ["Singles", "Charizard ex 012/052 (2004 starter)", "リザードンex 012/052", "Charizard 012/052"],
+  ["Singles", "Venusaur ex 004/052 (2004)", "フシギバナex 004/052", "Venusaur 004/052"],
+  ["Singles", "Pichu 031/070 (L1 SoulSilver)", "ピチュー 031/070", "Pichu 031/070"],
+  ["Singles", "Kingdra Prime 015/080 (L2)", "キングドラ 015/080", "Kingdra 015/080"],
+  ["Singles", "Poliwrath 068/106 (Golden Sky)", "ニョロボン 068/106", "Poliwrath 068/106"],
+  ["Singles", "Terrakion 064/059 UR (Cold Flare)", "テラキオン 064/059", "Terrakion 064/059"],
+  ["Singles", "Dragonite EX 100/096 SR (Rising Fist)", "カイリューEX 100/096", "Dragonite 100/096"],
+  ["Singles", "Magearna 031/036 CP5", "マギアナ 031/036", "Magearna 031/036"],
+];
+const box = document.getElementById("des");
+let last = "";
+for (const [grp, label, jq, eq] of DES) {
+  if (grp !== last) { const d = document.createElement("div"); d.className = "grp"; d.textContent = grp; box.appendChild(d);
+                      const u = document.createElement("ul"); u.id = "g-" + grp; box.appendChild(u); last = grp; }
+  const li = document.createElement("li");
+  li.innerHTML = `<div class="nm"></div><div class="jp"></div><div class="links">
+    <a class="c" target="_blank" rel="noopener" href="${cURL(jq)}">Card Rush raw</a>
+    <a class="c" target="_blank" rel="noopener" href="${cURL("PSA10鑑定済 " + jq)}">CR PSA 10</a>
+    <a class="h" target="_blank" rel="noopener" href="${hURL(eq)}">Hareruya</a>
+    <a class="h" target="_blank" rel="noopener" href="${hURL("PSA10 " + eq)}">H PSA 10</a></div>`;
+  li.querySelector(".nm").textContent = label; li.querySelector(".jp").textContent = jq;
+  document.getElementById("g-" + grp).appendChild(li);
+}
+</script>
+</body>
+</html>
