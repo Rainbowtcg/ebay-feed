@@ -938,6 +938,7 @@ def main():
     # 2. per-listing extras + categories
     X, digest = {}, {c: {"cat": c, "want": want_cat[c], "total": 0, "new": 0, "drops": 0, "relisted": 0, "under": 0, "hi": []} for c in cats}
     BULK = []       # modern SIR/SAR bundles, for bulk.html and the summary
+    JP_STOCK = []   # Hareruya 2 / Card Rush rows with their value check, for jpshops.html (6 Dec 2026)
     GEM_LIVE = {}   # gem-rate target path -> its live Near Mint raw copies (for gems.html "Buy now" and the summary)
     digest["Other"] = {"cat": "Not in a category", "want": False, "total": 0, "new": 0, "drops": 0, "relisted": 0, "under": 0, "hi": []}
     for i, x in cur.items():
@@ -966,6 +967,14 @@ def main():
         lowest = bool(k and not auc and seen_n.get(k, 0) >= 3 and p <= low.get(k, 0) + 0.01)
         ratio = round(pl / val[2], 3) if val else None
         sus = suspect.get(vkey(val)) if val else None
+        if x.get("shop") and RANKED_SHOP.search(str(x.get("seller") or "")):
+            # Hareruya 2 / Card Rush stock for jpshops.html: already condition A (raw) or graded, with its value check
+            g_ = GEM.get(val[0].get("pc")) if val and val[0].get("pc") else None
+            JP_STOCK.append({"t": t[:120], "pl": round(pl), "url": x.get("url") or "", "shop": x.get("seller") or "",
+                             "g": val[1] if val else ("Raw" if x.get("nm") == 1 else ""), "v": round(val[2]) if val else None,
+                             "r": ratio, "thin": bool(val and base_g(val[1]) in (val[0].get("thin") or [])),
+                             "sus": bool(sus), "max_raw": g_.get("max_raw") if g_ else None, "new": 1 if new else 0,
+                             "drop": 1 if drop else 0})
         hours = None
         if auc and x.get("ends"):
             try:
@@ -1376,6 +1385,8 @@ def main():
                "categories": [digest[c] for c in order], "suspect_values": sus_list,
                "gem_live": gem_live, "gem_buys": gem_buys, "bulk": bulk},
               open(P("digest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"day": today, "items": sorted(JP_STOCK, key=lambda r: (r["r"] is None, r["r"] or 9))},
+              open(P("jpstock.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     # values_refresh.py re-reads these cards' PriceCharting pages first on the next run
     json.dump({"day": today, "cards": sus_list}, open(P("values_suspect.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 

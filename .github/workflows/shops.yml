@@ -83,7 +83,7 @@ jobs:
         run: |
           git config user.name "ebay-feed-bot"
           git config user.email "ebay-feed-bot@users.noreply.github.com"
-          for f in listings.json stores.json feed.js feed-lite.js history.json digest.json digest.md megacash.json megacash.md mc_cache.json alerts_seen.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          for f in listings.json stores.json feed.js feed-lite.js history.json digest.json digest.md jpstock.json megacash.json megacash.md mc_cache.json alerts_seen.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet || git commit -m "Shop scan $(date -u +%F)"
           git stash -q || true; ok=0; for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && { ok=1; break; }; sleep 10; done; [ "$ok" = 1 ] || { echo "::error::Results were not saved (push failed)"; exit 1; }
       - name: Refresh the finder's copy

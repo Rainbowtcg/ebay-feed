@@ -47,7 +47,24 @@ def jp_keep(r):
     return price >= JP_MIN and not JP_LOW_RARITY.search(r["title"]) and not JP_LOW_COND.search(r["title"])
 
 
+# Hareruya set codes -> the set names the card values use, so its rows get a value check (6 Dec 2026).
+# Only codes whose set is certain; the rest stay as they are.
+JP_SET_CODES = [(r"L1-r", "HeartGold Collection"), (r"L1-l", "SoulSilver Collection"), (r"L2", "Reviving Legends"),
+                (r"L3", "Clash at the Summit"), (r"LL", "Lost Link"), (r"CP5", "Mythical & Legendary Dream Shine Collection"),
+                (r"CP6", "20th Anniversary"), (r"CP1", "Double Crisis"), (r"XY/171", "Best of XY"), (r"EBB", "EX Battle Boost"),
+                (r"XY2", "Wild Blaze"), (r"XY3", "Rising Fist"), (r"XY4", "Phantom Gate"), (r"XY6", "Emerald Break"),
+                (r"XY7", "Bandit Ring"), (r"XY8-b", "Blue Shock"), (r"XY8-r", "Red Flash"), (r"XY9", "Rage of the Broken Heavens"),
+                (r"XY10", "Awakening Psychic King"), (r"BW4", "Dark Rush"), (r"BW7", "Plasma Gale"), (r"BW9", "Megalo Cannon"),
+                (r"e1", "Expedition Expansion Pack"), (r"neo1", "Gold, Silver, New World"), (r"DPt1", "Galactic's Conquest"),
+                (r"DPt2", "Bonds to the End of Time"), (r"DPt3", "Beat of the Frontier"), (r"DPt4", "Advent of Arceus")]
+JP_SET_RX = [(re.compile(r"\[" + c + r"(?:-M)?\]"), n) for c, n in JP_SET_CODES]
+
+
 def jp_tidy(r):
+    for rx, name in JP_SET_RX:
+        if rx.search(r["title"]) and name.lower() not in r["title"].lower():
+            r["title"] += " " + name
+            break
     if not re.search(r"japan", r["title"], re.I):
         r["title"] = "Japanese Pokemon " + r["title"]
     if not GRADED_RX.search(r["title"]):

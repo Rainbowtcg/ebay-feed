@@ -63,6 +63,22 @@
   <div class="note">Hareruya raw: a title with no condition note (or 【Condition A】) is A = Near Mint; skip B/C/D. Card Rush raw: pick the plain title, skip 〔状態A-〕/〔状態B〕 and anything marked ※状態難. Card Rush can't sort or filter era from a link — use its page sort.</div>
 </div>
 
+<h2>Shop stock, condition-checked</h2>
+<div class="sub" style="padding:0 14px">Hareruya 2 rows from the daily shop scan: raw copies are condition A only (B/C/D dropped), plus PSA 10/9 and BGS/CGC/TAG 10 slabs. Landed A$ (¥ + A$30 post + GST) against the card's value where the feed has one.</div>
+<div class="box">
+  <input type="search" id="sq" placeholder="search stock: name, number, set code (e.g. CP5, 015/080, PSA 10)" autocomplete="off">
+  <div class="row" style="margin-top:8px">
+    <button class="chip" id="sUnder">Under value only</button>
+    <button class="chip" id="sValued">Valued only</button>
+    <button class="chip" id="sGraded">Graded only</button>
+    <select id="sMax"><option value="0">Any price</option><option value="50">≤ A$50</option><option value="100">≤ A$100</option>
+      <option value="250">≤ A$250</option><option value="500">≤ A$500</option><option value="1000">≤ A$1,000</option></select>
+    <select id="sSort"><option value="r">% of value</option><option value="p">Cheapest</option><option value="n">Newest first</option></select>
+  </div>
+  <div class="q" id="sCount"></div>
+</div>
+<ul id="stock"></ul>
+
 <h2>Desirables (want list)</h2>
 <div class="sub" style="padding:0 14px">Each card: Card Rush raw / PSA 10 and Hareruya 2. Card Rush is the retail ceiling; Hareruya's condition A is the raw-play source.</div>
 <div id="des"></div>
@@ -166,6 +182,35 @@ for (const [grp, label, jq, eq] of DES) {
   li.querySelector(".nm").textContent = label; li.querySelector(".jp").textContent = jq;
   document.getElementById("g-" + grp).appendChild(li);
 }
+// shop stock from jpstock.json (written by each feed / shop scan run)
+let STOCK = [], sUnder = false, sValued = false, sGraded = false;
+function sDraw() {
+  const q = document.getElementById("sq").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const mx = +document.getElementById("sMax").value, so = document.getElementById("sSort").value;
+  let rows = STOCK.filter(r => (!sUnder || (r.r && r.r < 1)) && (!sValued || r.v) && (!sGraded || /PSA|BGS|CGC|TAG/i.test(r.t))
+                          && (!mx || r.pl <= mx) && q.every(w => r.t.toLowerCase().includes(w)));
+  rows.sort(so === "p" ? (a, b) => a.pl - b.pl : so === "n" ? (a, b) => (b.new - a.new) || (a.pl - b.pl)
+                       : (a, b) => (a.r || 99) - (b.r || 99));
+  document.getElementById("sCount").textContent = `${rows.length} of ${STOCK.length} shown`;
+  const ul = document.getElementById("stock"); ul.innerHTML = "";
+  for (const r of rows.slice(0, 150)) {
+    const li = document.createElement("li");
+    const pct = r.r ? Math.round(r.r * 100) + "% of value" : "no value yet";
+    const col = r.r && r.r < 0.8 ? "#3fb950" : r.r && r.r < 1 ? "#d29922" : "#8b949e";
+    li.innerHTML = `<div class="nm"></div><div class="jp"><b>A$${r.pl.toLocaleString()}</b> · ${r.g || ""}`
+      + (r.v ? ` · value A$${r.v.toLocaleString()}` : "") + ` · <span style="color:${col}">${pct}</span>`
+      + (r.thin || r.sus ? " · ⚠️ thin value" : "") + (r.max_raw ? ` · gem max raw A$${r.max_raw}` : "") + (r.new ? " · new" : "") + (r.drop ? " · price drop" : "")
+      + `</div><div class="links"><a class="h" target="_blank" rel="noopener">Open</a></div>`;
+    li.querySelector(".nm").textContent = r.t.replace(/^Japanese Pokemon /, "");
+    li.querySelector("a").href = r.url;
+    ul.appendChild(li);
+  }
+}
+for (const [id, f] of [["sUnder", () => sUnder = !sUnder], ["sValued", () => sValued = !sValued], ["sGraded", () => sGraded = !sGraded]])
+  document.getElementById(id).onclick = () => { f(); document.getElementById(id).className = "chip" + ((id === "sUnder" ? sUnder : id === "sValued" ? sValued : sGraded) ? " on" : ""); sDraw(); };
+for (const id of ["sq", "sMax", "sSort"]) document.getElementById(id).oninput = sDraw;
+fetch("jpstock.json?" + Date.now()).then(r => r.json()).then(d => { STOCK = d.items || []; sDraw(); })
+  .catch(() => { document.getElementById("sCount").textContent = "Shop stock not built yet: it appears after the next shop scan."; });
 </script>
 </body>
 </html>
