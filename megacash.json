@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T07:21+00:00",
+ "generated": "2026-12-06T14:35+00:00",
  "usd_aud": 1.5193,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 19,
+ "lookups_this_run": 0,
  "cards": [
   {
    "title": "Pokemon - Electabuzz 069/L-P (JPN)",
@@ -17766,49 +17766,6 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-promo/kingdra-ex-131)"
-  },
-  {
-   "title": "Pokemon - PSA 8 - Magneton Holo - 9/102 Base Set",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-psa-8-magneton-holo-9-102-base-set",
-   "listed": "2026-09-17",
-   "price": 159.0,
-   "post": 12.0,
-   "cost": 171.0,
-   "grader": "PSA",
-   "grade": "8",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=magneton+%289%2F102%2C009%2F102%29+-1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=magneton+%289%2F102%2C009%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=magneton+%289%2F102%2C009%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=magneton+%289%2F102%2C009%2F102%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-base-set/magneton-9",
-   "matched": "Magneton #9   Pokemon Base Set",
-   "aud": {
-    "raw": 21,
-    "g7": 65,
-    "g8": 109,
-    "g9": 238,
-    "g95": 241,
-    "g10": 3342
-   },
-   "basis": {
-    "n90": 30,
-    "last": "2026-12-02",
-    "basis": "90-day median",
-    "pc_avg": 71.5,
-    "grade": "PSA 8"
-   },
-   "value": 108,
-   "landed": 168,
-   "gap": 0.58,
-   "thin": false,
-   "signal": "OVER"
   },
   {
    "title": "Pokemon - PSA 10 - Hilda - White Flare - 164/086",

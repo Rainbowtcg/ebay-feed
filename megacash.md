@@ -115,11 +115,11 @@ US$1 = A$1.5193. Value = median of the last 90 days' sales at the card's grade (
 - **A$141** [Pokemon - Eevee Ex 224/187 PSA 10](https://megacash.com.au/products/pokemon-eevee-ex-224-187-psa-10) · PSA 10 · value A$109 (+29%) · ⚠️THIN
 - …148 older, in megacash.json
 
-## Over (dearer than importing): 156 (3 new)
+## Over (dearer than importing): 155 (3 new)
 - **A$191** [Pokemon - Articuno Black Star Promo 48](https://megacash.com.au/products/pokemon-articuno-black-star-promo-48) · raw · value A$142 (+35%)
 - **A$211** [Pokemon - Squirtle 63/100 City Champions](https://megacash.com.au/products/pokemon-squirtle-63-100-city-champions) · raw · value A$147 (+44%)
 - **A$91** [Pokemon - Pikachu 124/165 Expedition](https://megacash.com.au/products/pokemon-pikachu-124-165-expedition) · raw · value A$46 (+98%)
-- …153 older, in megacash.json
+- …152 older, in megacash.json
 
 ## Unpriced (check by hand): 199 (1 new)
 - **A$311** [Pokemon - Electabuzz 069/L-P (JPN)](https://megacash.com.au/products/pokemon-electabuzz-069-l-p-jpn) · raw · no PriceCharting card fit (top result /game/pokemon-japanese-promo/electabuzz-69l-p)
