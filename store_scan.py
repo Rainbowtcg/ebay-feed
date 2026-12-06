@@ -53,6 +53,72 @@ def jp_tidy(r):
     return r
 
 
+# Graded slabs on a Japanese Shopify shop that keeps them out of its series collections (Hareruya 2): read the shop's
+# own search pages ("PSA10" / "PSA9", in stock, cheapest first) and keep vintage-to-XY cards only (added 6 Dec 2026).
+JP_MODERN_SET = re.compile(r"\[(S|SV|SM|M|SI)\d|\[(S|SV|SM|M)-?P\]|\[SVP?\]|\[SV\w*\]|\[S\d", re.I)
+GRADE_TITLE = re.compile(r"^[【\[]\s*PSA\s*(10|9)\s*[】\]]\s*(.+)$")
+
+
+def page_text(url):
+    req = urllib.request.Request(url, headers={**UA, "Accept": "text/html"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def jp_graded(shop, max_pages=20):
+    out, seen_t = [], set()
+    base = f"https://{shop['domain']}/search"
+    for g in ("10", "9"):
+        for page in range(1, max_pages + 1):
+            q = urllib.parse.urlencode({"q": f"PSA{g}", "type": "product", "sort_by": "price-ascending",
+                                        "filter.v.availability": "1", "page": page})
+            try:
+                h = page_text(f"{base}?{q}")
+            except Exception:
+                break
+            handles = list(dict.fromkeys(re.findall(r'href="(?:/en)?/products/([A-Za-z0-9_\-%]+)', h)))
+            t = re.sub(r"(?is)<(script|style|svg|noscript)\b.*?</\1>", " ", h)
+            t = html.unescape(re.sub(r"<[^>]+>", "\n", t))
+            lines = [x.strip() for x in t.split("\n") if x.strip()]
+            cards = []          # (title, yen) in page order
+            for i, ln in enumerate(lines):
+                m = GRADE_TITLE.match(ln)
+                if not m or m.group(1) != g:
+                    continue
+                if cards and cards[-1][0] == ln:
+                    continue    # the same title printed twice for one card (image alt + link text)
+                yen = None
+                for nxt in lines[i + 1:i + 12]:
+                    pm = re.search(r"[¥￥]\s*([\d,]+)", nxt)
+                    if pm:
+                        yen = float(pm.group(1).replace(",", ""))
+                        break
+                if yen:
+                    cards.append((ln, yen))
+            if not cards:
+                break
+            paired = len(handles) == len(cards)
+            new = 0
+            for k, (ln, yen) in enumerate(cards):
+                if ln in seen_t:
+                    continue
+                seen_t.add(ln); new += 1
+                if JP_MODERN_SET.search(ln):
+                    continue
+                name = GRADE_TITLE.match(ln).group(2)
+                if paired:
+                    url = f"https://{shop.get('link') or shop['domain']}/products/{handles[k]}"
+                    pid = f"g{handles[k]}"
+                else:   # couldn't match links to cards on this page: link a search for the card instead
+                    url = f"{base}?" + urllib.parse.urlencode({"q": ln})
+                    pid = "g" + re.sub(r"\W+", "-", ln)[:80]
+                out.append(item(shop, pid, f"PSA {g} {name}", yen, shop["currency"], True, url, ""))
+            if not new:
+                break
+            time.sleep(PAUSE)
+    return out
+
+
 AUTO_RX = re.compile(r"graded|slab|psa|cgc", re.I)
 POKE_RX = re.compile(r"pok[eé]mon", re.I)
 SEALED_Q = ["elite trainer box", "pokemon elite trainer box", "pokemon booster box", "japanese booster box"]
@@ -339,6 +405,8 @@ def main():
                     colls = []
         if "sealed-only" in colls:
             colls = []
+        graded_search = "graded-search" in colls
+        colls = [c for c in colls if c != "graded-search"]
         for c in colls:
             poke = c.startswith("poke:")     # mixed collection (all games' slabs): Pokemon rows only
             c = c[5:] if poke else c
@@ -360,6 +428,14 @@ def main():
                 if r["id"] in seen:
                     continue
                 seen.add(r["id"]); items.append(r); got += 1
+        if graded_search:
+            try:
+                for r in jp_graded(s):
+                    r = jp_tidy(r)
+                    if r["id"] not in seen:
+                        seen.add(r["id"]); items.append(r); got += 1
+            except Exception as e:
+                err = err or f"graded-search: {type(e).__name__} {str(e)[:100]}"
         # A listed collection that comes back empty has usually been renamed: look it up once.
         if got == 0 and s["platform"] == "shopify" and colls and "auto" not in s["collections"]:
             try:
