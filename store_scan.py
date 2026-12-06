@@ -54,9 +54,12 @@ def jp_tidy(r):
 
 
 # Graded slabs on a Japanese Shopify shop that keeps them out of its series collections (Hareruya 2): read the shop's
-# own search pages ("PSA10" / "PSA9", in stock, cheapest first) and keep vintage-to-XY cards only (added 6 Dec 2026).
+# own search pages (PSA 10/9, BGS/CGC/TAG 10, in stock, cheapest first) and keep vintage-to-XY cards only (added 6 Dec 2026).
 JP_MODERN_SET = re.compile(r"\[(S|SV|SM|M|SI)\d|\[(S|SV|SM|M)-?P\]|\[SVP?\]|\[SV\w*\]|\[S\d", re.I)
-GRADE_TITLE = re.compile(r"^[【\[]\s*PSA\s*(10|9)\s*[】\]]\s*(.+)$")
+# "[PSA10] ...", "【BGS10 BL】...", "[CGC10 Pristine] ..." -> grader, grade, label extras, card
+GRADE_TITLE = re.compile(r"^[【\[]\s*(PSA|BGS|CGC|TAG)\s*(10|9(?:\.5)?)\s*([^】\]]*)[】\]]\s*(.+)$", re.I)
+# searches: PSA 10 and 9, and 10s only from BGS (incl. Black Label), CGC (incl. Pristine) and TAG (6 Dec 2026)
+GRADED_SEARCHES = [("PSA10", "PSA", "10"), ("PSA9", "PSA", "9"), ("BGS10", "BGS", "10"), ("CGC10", "CGC", "10"), ("TAG10", "TAG", "10")]
 
 
 def page_text(url):
@@ -68,9 +71,9 @@ def page_text(url):
 def jp_graded(shop, max_pages=20):
     out, seen_t = [], set()
     base = f"https://{shop['domain']}/search"
-    for g in ("10", "9"):
+    for qword, grader, g in GRADED_SEARCHES:
         for page in range(1, max_pages + 1):
-            q = urllib.parse.urlencode({"q": f"PSA{g}", "type": "product", "sort_by": "price-ascending",
+            q = urllib.parse.urlencode({"q": qword, "type": "product", "sort_by": "price-ascending",
                                         "filter.v.availability": "1", "page": page})
             try:
                 h = page_text(f"{base}?{q}")
@@ -83,7 +86,7 @@ def jp_graded(shop, max_pages=20):
             cards = []          # (title, yen) in page order
             for i, ln in enumerate(lines):
                 m = GRADE_TITLE.match(ln)
-                if not m or m.group(1) != g:
+                if not m:
                     continue
                 if cards and cards[-1][0] == ln:
                     continue    # the same title printed twice for one card (image alt + link text)
@@ -100,19 +103,21 @@ def jp_graded(shop, max_pages=20):
             paired = len(handles) == len(cards)
             new = 0
             for k, (ln, yen) in enumerate(cards):
-                if ln in seen_t:
-                    continue
+                mm = GRADE_TITLE.match(ln)
+                if mm.group(1).upper() != grader or mm.group(2) != g or ln in seen_t:
+                    continue    # every graded card on the page still counts for matching links to cards
                 seen_t.add(ln); new += 1
                 if JP_MODERN_SET.search(ln):
                     continue
-                name = GRADE_TITLE.match(ln).group(2)
+                extra = re.sub(r"\bBL\b", "Black Label", mm.group(3).strip(), flags=re.I)
+                name = mm.group(4)
                 if paired:
                     url = f"https://{shop.get('link') or shop['domain']}/products/{handles[k]}"
                     pid = f"g{handles[k]}"
                 else:   # couldn't match links to cards on this page: link a search for the card instead
                     url = f"{base}?" + urllib.parse.urlencode({"q": ln})
                     pid = "g" + re.sub(r"\W+", "-", ln)[:80]
-                out.append(item(shop, pid, f"PSA {g} {name}", yen, shop["currency"], True, url, ""))
+                out.append(item(shop, pid, f"{grader} {g}{' ' + extra if extra else ''} {name}", yen, shop["currency"], True, url, ""))
             if not new:
                 break
             time.sleep(PAUSE)
