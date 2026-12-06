@@ -2,11 +2,11 @@
  "day": "2026-12-06",
  "generated": "2026-12-05T18:00+00:00",
  "totals": {
-  "listings": 73810,
-  "new": 1743,
+  "listings": 73613,
+  "new": 1745,
   "drops": 1227,
-  "relisted": 4501,
-  "valued": 8862
+  "relisted": 4496,
+  "valued": 8848
  },
  "first_day": false,
  "warnings": [],
@@ -14,7 +14,7 @@
   {
    "cat": "Grade plays",
    "want": true,
-   "total": 27,
+   "total": 26,
    "new": 0,
    "drops": 2,
    "relisted": 0,
@@ -134,19 +134,18 @@
      "ck": "50/XY-P|||raw?|JP|pikachu"
     },
     {
-     "id": "820418194463",
+     "id": "147625183811",
      "t": "Pikachu 068/PCG-P Japanese Pokemon Card Meiji Promo NM",
-     "p": 104.24,
-     "pl": 114.66,
+     "p": 170.39,
+     "pl": 187.43,
      "cc": "JP",
-     "seller": "hanacardsjp",
-     "url": "https://www.ebay.com.au/itm/820418194463",
-     "why": "grade play: A$115 landed raw incl. GST → PSA 7 ~A$340 · PSA 8 ~A$612 · PSA 9 ~A$612 · PSA 10 ~A$3,690; net after A$90 grading and fees: PSA 7 +A$62 · PSA 8 +A$275 · PSA 9 +A$275 · expected +A$147 — card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading (judged near PSA 7) (PSA 8, PSA 10 rest on few sales) — PriceCharting 2026-12-01. Check the photos: raw 'NM' is the seller's word (+1 more copy also flagged)",
+     "seller": "summer1125",
+     "url": "https://www.ebay.com.au/itm/147625183811",
+     "why": "grade play: A$187 landed raw incl. GST → PSA 7 ~A$340 · PSA 8 ~A$612 · PSA 9 ~A$612 · PSA 10 ~A$3,690; net after A$90 grading and fees: PSA 7 −A$11 · PSA 8 +A$202 · PSA 9 +A$202 · expected +A$138 — private seller (PSA 8, PSA 10 rest on few sales) — PriceCharting 2026-12-01. Check the photos: raw 'NM' is the seller's word",
      "auc": false,
      "shop": 0,
      "post?": 0,
-     "ck": "68/PCG-P|||Raw|JP|pikachu",
-     "more": 1
+     "ck": "68/PCG-P|||Raw|JP|pikachu"
     },
     {
      "id": "398419437952",
@@ -386,10 +385,10 @@
   {
    "cat": "EX era",
    "want": true,
-   "total": 1484,
+   "total": 1482,
    "new": 27,
    "drops": 44,
-   "relisted": 146,
+   "relisted": 145,
    "under": 0,
    "hi": []
   },
@@ -406,7 +405,7 @@
   {
    "cat": "DP & Platinum",
    "want": true,
-   "total": 1535,
+   "total": 1534,
    "new": 39,
    "drops": 37,
    "relisted": 151,
@@ -497,10 +496,10 @@
   {
    "cat": "XY Generations",
    "want": false,
-   "total": 366,
+   "total": 365,
    "new": 8,
    "drops": 2,
-   "relisted": 12,
+   "relisted": 11,
    "under": 3,
    "hi": [
     {
@@ -522,7 +521,7 @@
   {
    "cat": "Celebi / Prism Star / promos",
    "want": true,
-   "total": 2074,
+   "total": 2073,
    "new": 28,
    "drops": 60,
    "relisted": 141,
@@ -1127,10 +1126,10 @@
   {
    "cat": "XY Evolutions",
    "want": true,
-   "total": 204,
+   "total": 171,
    "new": 1,
    "drops": 0,
-   "relisted": 11,
+   "relisted": 10,
    "under": 0,
    "hi": []
   },
@@ -1228,7 +1227,7 @@
   {
    "cat": "Primes & chase cards",
    "want": true,
-   "total": 327,
+   "total": 326,
    "new": 6,
    "drops": 3,
    "relisted": 17,
@@ -1281,7 +1280,7 @@
   {
    "cat": "Under-watched",
    "want": true,
-   "total": 1040,
+   "total": 1039,
    "new": 20,
    "drops": 38,
    "relisted": 117,
@@ -1401,11 +1400,11 @@
   {
    "cat": "Promos: EX / DP / HGSS",
    "want": true,
-   "total": 1119,
+   "total": 1117,
    "new": 35,
    "drops": 57,
-   "relisted": 103,
-   "under": 16,
+   "relisted": 101,
+   "under": 15,
    "hi": [
     {
      "id": "377633773023",
@@ -1421,20 +1420,6 @@
      "post?": 1,
      "ck": "112/DP-P|||Raw|JP|pichu",
      "more": 2
-    },
-    {
-     "id": "820418194463",
-     "t": "Pikachu 068/PCG-P Japanese Pokemon Card Meiji Promo NM",
-     "p": 104.24,
-     "pl": 114.66,
-     "cc": "JP",
-     "seller": "hanacardsjp",
-     "url": "https://www.ebay.com.au/itm/820418194463",
-     "why": "A$115 landed incl. GST, 47% under A$216 value, A$194 at Australian resale (Raw, PriceCharting 2026-12-01)",
-     "auc": false,
-     "shop": 0,
-     "post?": 0,
-     "ck": "68/PCG-P|||Raw|JP|pikachu"
     },
     {
      "id": "287546176340",
@@ -1519,13 +1504,27 @@
      "shop": 0,
      "post?": 0,
      "ck": "84/PCG-P|||Raw|JP|pikachu"
+    },
+    {
+     "id": "820415942630",
+     "t": "Raichu 058/ADV-P Promo Pokemon TCG Card Meiji 2004 Japanese NM",
+     "p": 157.05,
+     "pl": 172.76,
+     "cc": "JP",
+     "seller": "blueshiba",
+     "url": "https://www.ebay.com.au/itm/820415942630",
+     "why": "A$173 landed incl. GST, 37% under A$273 value, A$246 at Australian resale (Raw, PriceCharting 2026-12-05)",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "58/ADV-P|||Raw|JP|raichu"
     }
    ]
   },
   {
    "cat": "Promos: BW & XY",
    "want": true,
-   "total": 1409,
+   "total": 1408,
    "new": 41,
    "drops": 32,
    "relisted": 115,
@@ -1638,7 +1637,7 @@
      "cc": "AU",
      "seller": "xris.payne",
      "url": "https://www.ebay.com.au/itm/800949536604",
-     "why": "A$86 landed, 27% under A$117 value, A$105 at Australian resale (Raw, TCGplayer market price 2026-12-05); next-cheapest other seller A$101, typical asking A$132 across 3 sellers",
+     "why": "A$86 landed, 27% under A$117 value, A$105 at Australian resale (Raw, TCGplayer market price 2026-12-05)",
      "auc": false,
      "shop": 0,
      "post?": 0,
@@ -1783,7 +1782,7 @@
   {
    "cat": "Mew",
    "want": true,
-   "total": 860,
+   "total": 859,
    "new": 20,
    "drops": 15,
    "relisted": 74,
@@ -1916,8 +1915,8 @@
   {
    "cat": "Sealed: ETBs & booster boxes",
    "want": false,
-   "total": 696,
-   "new": 29,
+   "total": 695,
+   "new": 30,
    "drops": 6,
    "relisted": 34,
    "under": 17,
@@ -1930,7 +1929,7 @@
      "cc": "AU",
      "seller": "Gameology",
      "url": "https://gameology.com.au/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$252 vs A$306 Booster box (36 packs) RRP (18% under) · shop listing, last checked 6 Dec 10:27am",
+     "why": "at or under RRP: A$252 vs A$306 Booster box (36 packs) RRP (18% under) · shop listing, last checked 6 Dec 12:19pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2000,7 +1999,7 @@
      "cc": "AU",
      "seller": "Pokeworld Australia",
      "url": "https://pwatcg.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 6 Dec 10:27am",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 6 Dec 12:19pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2014,7 +2013,7 @@
      "cc": "AU",
      "seller": "The Card Spot",
      "url": "https://thecardspot.com.au/products/30th-anniversary-booster-box-pokemon-tcg",
-     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 6 Dec 10:27am",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 6 Dec 12:19pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2028,7 +2027,7 @@
      "cc": "AU",
      "seller": "Good Games",
      "url": "https://goodgames.com.au/products/pokemon-tcg-perfect-order-booster-box",
-     "why": "at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 6 Dec 10:27am",
+     "why": "at or under RRP: A$285 vs A$306 Booster box (36 packs) RRP (7% under) · shop listing, last checked 6 Dec 12:19pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2481,7 +2480,7 @@
   {
    "cat": "Under-labelled",
    "want": false,
-   "total": 255,
+   "total": 252,
    "new": 8,
    "drops": 8,
    "relisted": 9,
@@ -2501,8 +2500,8 @@
   {
    "cat": "Not in a category",
    "want": false,
-   "total": 18612,
-   "new": 1,
+   "total": 18476,
+   "new": 2,
    "drops": 5,
    "relisted": 119,
    "under": 0,
@@ -2879,27 +2878,6 @@
     "rank": 2,
     "who_txt": "private seller · also lists graded 10s (likely grades their own)",
     "ok": 0
-   }
-  ],
-  "/game/pokemon-delta-species/drowzee-reverse-holo-67": [
-   {
-    "id": "287778168136",
-    "t": "2005 Pokemon EX Delta Species Drowzee Reverse Holo Stamped #67/113 VLP-NM",
-    "pl": 128,
-    "cc": "AU",
-    "seller": "dolla_bargains4u",
-    "url": "https://www.ebay.com.au/itm/287778168136",
-    "shop": 0,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 0,
-    "net7": -105,
-    "ev": 197,
-    "who": "private",
-    "rank": 1,
-    "who_txt": "private seller",
-    "ok": 1
    }
   ],
   "/game/pokemon-legend-maker/clamperl-reverse-holo-51": [
@@ -3421,25 +3399,6 @@
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop · also lists graded 10s (likely grades their own)",
-    "ok": 0
-   },
-   {
-    "id": "s-trollaustralia.com.au-7717356044544",
-    "t": "Charizard EX (12/106) [XY: Flashfire] [Near Mint Holofoil]",
-    "pl": 55,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/charizard-ex-12-106-xy-flashfire",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -121,
-    "ev": -110,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
     "ok": 0
    }
   ],
@@ -7167,90 +7126,6 @@
     "ok": 0
    }
   ],
-  "/game/pokemon-evolutions/pikachu-cracked-ice-holo-35": [
-   {
-    "id": "s-trollaustralia.com.au-7717502877952",
-    "t": "Pikachu (35/108) [XY: Evolutions] [Near Mint Non Holo]",
-    "pl": 15,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/pikachu-35-108-xy-evolutions",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -65,
-    "ev": -62,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-phantom-forces/gengar-ex-jumbo-34": [
-   {
-    "id": "s-trollaustralia.com.au-7717356339456",
-    "t": "Gengar EX (34/119) [XY: Phantom Forces] [Near Mint Holofoil]",
-    "pl": 173,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/gengar-ex-34-119-xy-phantom-forces",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -120,
-    "ev": -106,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-flashfire/kangaskhan-ex-103": [
-   {
-    "id": "s-trollaustralia.com.au-7717864702208",
-    "t": "Kangaskhan EX (103/106) [XY: Flashfire] [Near Mint Holofoil]",
-    "pl": 72,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/kangaskhan-ex-103-106-xy-flashfire",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -74,
-    "ev": -71,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-primal-clash/groudon-ex-85": [
-   {
-    "id": "s-trollaustralia.com.au-7717359878400",
-    "t": "Groudon EX (85/160) [XY: Primal Clash] [Near Mint Holofoil]",
-    "pl": 44,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/groudon-ex-85-160-xy-primal-clash",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -101,
-    "ev": -87,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
-    "ok": 0
-   }
-  ],
   "/game/pokemon-roaring-skies/m-rayquaza-ex-61": [
    {
     "id": "s-mayhemcollectables.com.au-15420621750586",
@@ -8016,40 +7891,6 @@
    },
    "net8": 258,
    "net9": 918
-  },
-  {
-   "id": "287778168136",
-   "t": "2005 Pokemon EX Delta Species Drowzee Reverse Holo Stamped #67/113 VLP-NM",
-   "pl": 128,
-   "cc": "AU",
-   "seller": "dolla_bargains4u",
-   "url": "https://www.ebay.com.au/itm/287778168136",
-   "shop": 0,
-   "new": 0,
-   "drop": 0,
-   "post?": 0,
-   "stock": 0,
-   "net7": -105,
-   "ev": 197,
-   "who": "private",
-   "rank": 1,
-   "who_txt": "private seller",
-   "ok": 1,
-   "pc": "/game/pokemon-delta-species/drowzee-reverse-holo-67",
-   "name": "Drowzee [Reverse Holo] #67   Pokemon Delta Species",
-   "set": "pokemon-delta-species",
-   "kind": "HUNT",
-   "max_raw": 723,
-   "room": 595,
-   "gem": 0.301,
-   "v": {
-    "Raw": 144,
-    "PSA 8": 395,
-    "PSA 9": 1446,
-    "PSA 10": 4222
-   },
-   "net8": 91,
-   "net9": 914
   },
   {
    "id": "267815005852",
