@@ -2,11 +2,11 @@
  "day": "2026-12-08",
  "generated": "2026-12-07T18:02+00:00",
  "totals": {
-  "listings": 74446,
-  "new": 2374,
-  "drops": 1016,
-  "relisted": 4614,
-  "valued": 9212
+  "listings": 74409,
+  "new": 2395,
+  "drops": 1015,
+  "relisted": 4597,
+  "valued": 9196
  },
  "first_day": false,
  "warnings": [],
@@ -369,10 +369,10 @@
   {
    "cat": "EX era",
    "want": true,
-   "total": 1518,
+   "total": 1517,
    "new": 41,
    "drops": 41,
-   "relisted": 141,
+   "relisted": 140,
    "under": 1,
    "hi": [
     {
@@ -404,10 +404,10 @@
   {
    "cat": "DP & Platinum",
    "want": true,
-   "total": 1538,
+   "total": 1537,
    "new": 45,
    "drops": 20,
-   "relisted": 152,
+   "relisted": 151,
    "under": 2,
    "hi": [
     {
@@ -533,10 +533,10 @@
   {
    "cat": "Celebi / Prism Star / promos",
    "want": true,
-   "total": 2078,
+   "total": 2077,
    "new": 49,
    "drops": 35,
-   "relisted": 149,
+   "relisted": 148,
    "under": 14,
    "hi": [
     {
@@ -658,10 +658,10 @@
   {
    "cat": "WotC classics",
    "want": false,
-   "total": 3206,
+   "total": 3203,
    "new": 92,
    "drops": 61,
-   "relisted": 233,
+   "relisted": 230,
    "under": 7,
    "hi": [
     {
@@ -781,10 +781,10 @@
   {
    "cat": "Japanese vintage",
    "want": false,
-   "total": 1928,
+   "total": 1927,
    "new": 59,
    "drops": 143,
-   "relisted": 142,
+   "relisted": 141,
    "under": 0,
    "hi": [
     {
@@ -1122,10 +1122,10 @@
   {
    "cat": "XY Evolutions",
    "want": true,
-   "total": 177,
+   "total": 194,
    "new": 3,
    "drops": 1,
-   "relisted": 4,
+   "relisted": 5,
    "under": 0,
    "hi": []
   },
@@ -1142,8 +1142,8 @@
   {
    "cat": "BW & XY era",
    "want": false,
-   "total": 623,
-   "new": 31,
+   "total": 624,
+   "new": 32,
    "drops": 11,
    "relisted": 35,
    "under": 2,
@@ -1223,7 +1223,7 @@
   {
    "cat": "Primes & chase cards",
    "want": true,
-   "total": 349,
+   "total": 347,
    "new": 7,
    "drops": 1,
    "relisted": 20,
@@ -1262,8 +1262,8 @@
   {
    "cat": "Under-watched",
    "want": true,
-   "total": 1027,
-   "new": 24,
+   "total": 1026,
+   "new": 23,
    "drops": 19,
    "relisted": 123,
    "under": 3,
@@ -1329,10 +1329,10 @@
   {
    "cat": "Promos: WotC & Japanese vintage",
    "want": true,
-   "total": 1133,
+   "total": 1122,
    "new": 19,
    "drops": 18,
-   "relisted": 73,
+   "relisted": 62,
    "under": 1,
    "hi": [
     {
@@ -1494,11 +1494,11 @@
   {
    "cat": "Promos: BW & XY",
    "want": true,
-   "total": 1426,
-   "new": 60,
+   "total": 1427,
+   "new": 61,
    "drops": 20,
-   "relisted": 121,
-   "under": 23,
+   "relisted": 120,
+   "under": 24,
    "hi": [
     {
      "id": "336816456945",
@@ -1586,6 +1586,20 @@
      "ck": "XY133|||raw?|EN|ash"
     },
     {
+     "id": "s-www.hareruya2.com/en-9063421182272",
+     "t": "Japanese Pokemon Fearow (PROMO){C}〈115/XY-P〉[XY-P]",
+     "p": 79.51,
+     "pl": 87.46,
+     "cc": "JP",
+     "seller": "Hareruya 2",
+     "url": "https://www.hareruya2.com/en/products/9063421182272",
+     "why": "A$87 landed incl. GST, 28% under A$122 value, A$110 at Australian resale (Raw, TCGplayer market price 2026-12-07) · shop listing, last checked 8 Dec 6:19pm",
+     "auc": false,
+     "shop": 1,
+     "post?": 0,
+     "ck": "115/XY-P|||raw?|JP|fearow"
+    },
+    {
      "id": "800949536604",
      "t": "Pokemon TCG Darkrai XY114 Black Star Promo Full Art Holo 2016 NM",
      "p": 85.5,
@@ -1593,35 +1607,21 @@
      "cc": "AU",
      "seller": "xris.payne",
      "url": "https://www.ebay.com.au/itm/800949536604",
-     "why": "A$86 landed, 27% under A$117 value, A$105 at Australian resale (Raw, TCGplayer market price 2026-12-07); next-cheapest other seller A$101, typical asking A$132 across 3 sellers",
+     "why": "A$86 landed, 27% under A$117 value, A$105 at Australian resale (Raw, TCGplayer market price 2026-12-07)",
      "auc": false,
      "shop": 0,
      "post?": 0,
      "ck": "XY114|||Raw|EN|darkrai"
-    },
-    {
-     "id": "960175874241",
-     "t": "Gyarados XY109 - Black Star Promo Holo - 2016 ",
-     "p": 74.9,
-     "pl": 74.9,
-     "cc": "AU",
-     "seller": "jazarox",
-     "url": "https://www.ebay.com.au/itm/960175874241",
-     "why": "A$75 landed, 25% under A$100 value, A$90 at Australian resale (Raw, TCGplayer market price 2026-12-07)",
-     "auc": false,
-     "shop": 0,
-     "post?": 0,
-     "ck": "XY109|||raw?|EN|gyarados"
     }
    ]
   },
   {
    "cat": "Promos: SM / SWSH / SV / Mega",
    "want": true,
-   "total": 3407,
+   "total": 3406,
    "new": 90,
    "drops": 26,
-   "relisted": 186,
+   "relisted": 185,
    "under": 41,
    "hi": [
     {
@@ -1885,11 +1885,11 @@
   {
    "cat": "Sealed: ETBs & booster boxes",
    "want": false,
-   "total": 706,
-   "new": 94,
+   "total": 683,
+   "new": 90,
    "drops": 10,
-   "relisted": 39,
-   "under": 15,
+   "relisted": 40,
+   "under": 14,
    "hi": [
     {
      "id": "137988053401",
@@ -1969,7 +1969,7 @@
      "cc": "AU",
      "seller": "Pokeworld Australia",
      "url": "https://pwatcg.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 8 Dec 5:02pm",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 8 Dec 6:19pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1983,7 +1983,7 @@
      "cc": "AU",
      "seller": "The Card Spot",
      "url": "https://thecardspot.com.au/products/30th-anniversary-booster-box-pokemon-tcg",
-     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 8 Dec 5:02pm",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 8 Dec 6:19pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1997,7 +1997,7 @@
      "cc": "AU",
      "seller": "Gameology",
      "url": "https://gameology.com.au/products/mega-evolution-pitch-black-booster-box-pokemon-tcg",
-     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 8 Dec 5:02pm",
+     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 8 Dec 6:19pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2450,7 +2450,7 @@
   {
    "cat": "Under-labelled",
    "want": false,
-   "total": 271,
+   "total": 273,
    "new": 10,
    "drops": 8,
    "relisted": 12,
@@ -2470,9 +2470,9 @@
   {
    "cat": "Not in a category",
    "want": false,
-   "total": 18961,
-   "new": 346,
-   "drops": 53,
+   "total": 18952,
+   "new": 372,
+   "drops": 52,
    "relisted": 121,
    "under": 1,
    "hi": [
@@ -2484,7 +2484,7 @@
      "cc": "JP",
      "seller": "Hareruya 2",
      "url": "https://www.hareruya2.com/en/products/9063437893952",
-     "why": "A$128 landed incl. GST, 44% under A$228 value, A$205 at Australian resale (Raw, TCGplayer market price 2026-12-07) · shop listing, last checked 8 Dec 5:02pm",
+     "why": "A$128 landed incl. GST, 44% under A$228 value, A$205 at Australian resale (Raw, TCGplayer market price 2026-12-07) · shop listing, last checked 8 Dec 6:19pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -7132,149 +7132,6 @@
     "ok": 0
    }
   ],
-  "/game/pokemon-evolutions/charizard-reverse-holo-11": [
-   {
-    "id": "s-mintcollectables.com.au-10664092991652-53852294381732",
-    "t": "Charizard 11/108 (XY - Evolutions)  - Reverse Holofoil [NM]",
-    "pl": 162,
-    "cc": "AU",
-    "seller": "Mint Collectables",
-    "url": "https://mintcollectables.com.au/products/charizard-11-108-xy-evolutions-reverse-holofoil-1?variant=53852294381732",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 0,
-    "net7": -152,
-    "ev": -118,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop · also lists graded 10s (likely grades their own)",
-    "ok": 0
-   },
-   {
-    "id": "s-pokemoncardsperth.com.au-15407728787552",
-    "t": "Pokemon TCG - Charizard Reverse Holo - #11/108 - Evolutions - NM",
-    "pl": 174,
-    "cc": "AU",
-    "seller": "Pokemon Cards Perth",
-    "url": "https://pokemoncardsperth.com.au/products/pokemon-tcg-charizard-reverse-holo-11-108-evolutions-nm",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 0,
-    "net7": -164,
-    "ev": -131,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop · also lists graded 10s (likely grades their own)",
-    "ok": 0
-   },
-   {
-    "id": "s-trollaustralia.com.au-7717277466880",
-    "t": "Charizard (11/108) [XY: Evolutions] [Near Mint Reverse Holofoil]",
-    "pl": 196,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/charizard-11-108-xy-evolutions",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -186,
-    "ev": -179,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-phantom-forces/gengar-ex-jumbo-34": [
-   {
-    "id": "s-trollaustralia.com.au-7717356339456",
-    "t": "Gengar EX (34/119) [XY: Phantom Forces] [Near Mint Holofoil]",
-    "pl": 174,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/gengar-ex-34-119-xy-phantom-forces",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -120,
-    "ev": -106,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-flashfire/charizard-ex-12": [
-   {
-    "id": "s-trollaustralia.com.au-7717356044544",
-    "t": "Charizard EX (12/106) [XY: Flashfire] [Near Mint Holofoil]",
-    "pl": 55,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/charizard-ex-12-106-xy-flashfire",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -121,
-    "ev": -110,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-flashfire/kangaskhan-ex-103": [
-   {
-    "id": "s-trollaustralia.com.au-7717864702208",
-    "t": "Kangaskhan EX (103/106) [XY: Flashfire] [Near Mint Holofoil]",
-    "pl": 72,
-    "cc": "AU",
-    "seller": "Troll Australia",
-    "url": "https://www.trollaustralia.com.au/products/kangaskhan-ex-103-106-xy-flashfire",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -74,
-    "ev": -71,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-legend-maker/machamp-reverse-holo-9": [
-   {
-    "id": "s-mayhemcollectables.com.au-15580864086330",
-    "t": "Machamp 9/92 (Legend Maker)  - Reverse Holofoil [NM]",
-    "pl": 180,
-    "cc": "AU",
-    "seller": "Mayhem Collectables",
-    "url": "https://mayhemcollectables.com.au/products/machamp-9-92-legend-maker-reverse-holofoil",
-    "shop": 1,
-    "new": 1,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -212,
-    "ev": -154,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   }
-  ],
   "/game/pokemon-team-rocket-returns/dark-pupitar-reverse-holo-40": [
    {
     "id": "s-mayhemcollectables.com.au-15580861301050",
@@ -7290,27 +7147,6 @@
     "stock": 1,
     "net7": -174,
     "ev": -162,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-crystal-guardians/wartortle-reverse-holo-42": [
-   {
-    "id": "s-mayhemcollectables.com.au-15580861661498",
-    "t": "Wartortle  42/100 (Crystal Guardians)  - Reverse Holofoil [NM]",
-    "pl": 145,
-    "cc": "AU",
-    "seller": "Mayhem Collectables",
-    "url": "https://mayhemcollectables.com.au/products/wartortle-42-100-crystal-guardians-reverse-holofoil",
-    "shop": 1,
-    "new": 1,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -185,
-    "ev": -94,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -7374,27 +7210,6 @@
     "stock": 1,
     "net7": -109,
     "ev": -81,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-unseen-forces/onix-reverse-holo-65": [
-   {
-    "id": "s-mayhemcollectables.com.au-15580862415162",
-    "t": "Onix 65/115 (EX Unseen Forces)  - Reverse Holofoil [NM]",
-    "pl": 80,
-    "cc": "AU",
-    "seller": "Mayhem Collectables",
-    "url": "https://mayhemcollectables.com.au/products/onix-65-115-ex-unseen-forces-reverse-holofoil",
-    "shop": 1,
-    "new": 1,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -112,
-    "ev": -97,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
@@ -8027,27 +7842,6 @@
     "ok": 0
    }
   ],
-  "/game/pokemon-aquapolis/horsea-84": [
-   {
-    "id": "s-mintcollectables.com.au-15791985983652",
-    "t": "Horsea  084/147 (Aquapolis) [NM]",
-    "pl": 28,
-    "cc": "AU",
-    "seller": "Mint Collectables",
-    "url": "https://mintcollectables.com.au/products/horsea-084-147-aquapolis",
-    "shop": 1,
-    "new": 1,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -91,
-    "ev": -94,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
-    "ok": 0
-   }
-  ],
   "/game/pokemon-evolutions/mewtwo-reverse-holo-51": [
    {
     "id": "s-mintcollectables.com.au-15791292121252",
@@ -8084,6 +7878,46 @@
     "stock": 0,
     "net7": -132,
     "ev": -97,
+    "who": "shop",
+    "rank": 3,
+    "who_txt": "card shop · also lists graded 10s (likely grades their own)",
+    "ok": 0
+   }
+  ],
+  "/game/pokemon-evolutions/charizard-reverse-holo-11": [
+   {
+    "id": "s-mintcollectables.com.au-10664092991652-53852294381732",
+    "t": "Charizard 11/108 (XY - Evolutions)  - Reverse Holofoil [NM]",
+    "pl": 162,
+    "cc": "AU",
+    "seller": "Mint Collectables",
+    "url": "https://mintcollectables.com.au/products/charizard-11-108-xy-evolutions-reverse-holofoil-1?variant=53852294381732",
+    "shop": 1,
+    "new": 0,
+    "drop": 0,
+    "post?": 0,
+    "stock": 0,
+    "net7": -152,
+    "ev": -118,
+    "who": "shop",
+    "rank": 3,
+    "who_txt": "card shop · also lists graded 10s (likely grades their own)",
+    "ok": 0
+   },
+   {
+    "id": "s-pokemoncardsperth.com.au-15407728787552",
+    "t": "Pokemon TCG - Charizard Reverse Holo - #11/108 - Evolutions - NM",
+    "pl": 174,
+    "cc": "AU",
+    "seller": "Pokemon Cards Perth",
+    "url": "https://pokemoncardsperth.com.au/products/pokemon-tcg-charizard-reverse-holo-11-108-evolutions-nm",
+    "shop": 1,
+    "new": 0,
+    "drop": 0,
+    "post?": 0,
+    "stock": 0,
+    "net7": -164,
+    "ev": -131,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop · also lists graded 10s (likely grades their own)",
