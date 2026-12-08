@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:33+00:00",
+ "generated": "2026-12-08T19:17+00:00",
  "usd_aud": 1.5187,
  "rate_source": "open.er-api.com",
  "lookups_this_run": 0,
@@ -21,7 +21,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%284%2F102%2C004%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%284%2F102%2C004%2F102%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 5350.0,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/237234513692",
+    "copies": 1
+   },
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
@@ -1295,7 +1300,7 @@
    "live": {
     "aud": 133.2,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/287700269624",
+    "url": "https://www.ebay.com.au/itm/287700269098",
     "copies": 3
    },
    "auction": false,
@@ -1705,7 +1710,7 @@
     "aud": 456.5,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/820444112760",
-    "copies": 28
+    "copies": 29
    },
    "auction": false,
    "offers": false,
@@ -1796,7 +1801,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28200%2F165%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 536.47,
+    "aud": 536.38,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/226688858069",
     "copies": 1
@@ -2976,7 +2981,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=kingdra+%28015%2F080%2C15%2F080%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 210.18,
+    "aud": 210.21,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/900149411779",
     "copies": 1
@@ -5261,7 +5266,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=scyther+%28106%2F147%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 434.39,
+    "aud": 434.45,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377576483047",
     "copies": 1
@@ -7522,9 +7527,9 @@
    "shop": "Mega Cash eBay",
    "url": "https://www.ebay.com.au/itm/188841036755",
    "listed": "2026-11-14",
-   "price": 240.0,
+   "price": 168.0,
    "post": 0.0,
-   "cost": 240.0,
+   "cost": 168.0,
    "grader": "PSA",
    "grade": "9",
    "jp": false,
@@ -7535,7 +7540,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+ex+%28202%2F165%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 240.0,
+    "aud": 168.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/188841036755",
     "copies": 1
@@ -7561,9 +7566,9 @@
    },
    "value": 114,
    "landed": 175,
-   "gap": 1.11,
+   "gap": 0.47,
    "thin": false,
-   "signal": "OVER"
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - Elekid King Of Hearts Gold Playing Cards PSA 10",
@@ -8539,7 +8544,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=delibird+%2849%2F144%2C049%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 242.25,
+    "aud": 242.29,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377471602085",
     "copies": 2
@@ -10770,7 +10775,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 470.85,
+    "aud": 469.12,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342694933",
     "copies": 2
@@ -12524,10 +12529,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%28123%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1964.75,
+    "aud": 1958.66,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
-    "copies": 3
+    "copies": 2
    },
    "auction": false,
    "offers": false,
@@ -12572,7 +12577,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+dragonite+ex+%28246%2F193%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 349.85,
+    "aud": 349.73,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/227137658682",
     "copies": 4
@@ -12858,7 +12863,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mew+lv+dpbp+dpbp182+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 805.77,
+    "aud": 806.52,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/407397053009",
     "copies": 3
@@ -15632,7 +15637,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=lugia+dpbp+dpbp299+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 324.12,
+    "aud": 324.16,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820438780679",
     "copies": 1
@@ -16952,10 +16957,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=hoopa+%28155%2Fxy-p%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 167.07,
+    "aud": 167.02,
     "country": "JP",
-    "url": "https://www.ebay.com.au/itm/198820774839",
-    "copies": 22
+    "url": "https://www.ebay.com.au/itm/357369834956",
+    "copies": 21
    },
    "auction": false,
    "offers": false,
@@ -17470,7 +17475,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28173%2F165%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 594.76,
+    "aud": 594.85,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/377712247992",
     "copies": 1
@@ -20267,10 +20272,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=center+lady+%28105%2F106%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 188.77,
+    "aud": 145.79,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/168483821638",
-    "copies": 1
+    "url": "https://www.ebay.com.au/itm/128240040061",
+    "copies": 2
    },
    "auction": false,
    "offers": false,
@@ -21576,29 +21581,6 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-temporal-forces/gastly-177)"
   },
   {
-   "title": "Pokemon - 30TH Celebrations ETB",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-30th-celebrations-etb",
-   "listed": "",
-   "price": 229.0,
-   "post": 0.0,
-   "cost": 229.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-30th-celebration/lugia-149)"
-  },
-  {
    "title": "Pokemon- Perfect Order ETB",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-perfect-order-etb-1",
@@ -21638,6 +21620,29 @@
    "signal": "UNDER",
    "psa8_net": -55,
    "psa9_net": null
+  },
+  {
+   "title": "Pokemon - 30TH Celebrations ETB",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-30th-celebrations-etb",
+   "listed": "",
+   "price": 229.0,
+   "post": 0.0,
+   "cost": 229.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-30th-celebration/lugia-149)"
   },
   {
    "title": "Pokemon- Perfect Order ETB",
