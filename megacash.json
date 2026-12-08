@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:19+00:00",
+ "generated": "2026-12-08T16:33+00:00",
  "usd_aud": 1.5187,
  "rate_source": "open.er-api.com",
  "lookups_this_run": 0,
@@ -16955,7 +16955,7 @@
     "aud": 167.07,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/198820774839",
-    "copies": 23
+    "copies": 22
    },
    "auction": false,
    "offers": false,
@@ -21790,46 +21790,6 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-140)"
   },
   {
-   "title": "Pokemon- Vivid Voltage Booster Box",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-vivid-voltage-booster-box",
-   "listed": "",
-   "price": 449.0,
-   "post": 0.0,
-   "cost": 449.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Vivid+Voltage+Booster+Box+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Vivid+Voltage+Booster+Box+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Vivid+Voltage+Booster+Box+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Vivid+Voltage+Booster+Box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-vivid-voltage/booster-box",
-   "matched": "Booster Box   Pokemon Vivid Voltage",
-   "aud": {
-    "raw": 473
-   },
-   "basis": {
-    "n90": 60,
-    "last": "2026-12-07",
-    "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 311.68,
-    "grade": "raw (NM)"
-   },
-   "value": 501,
-   "landed": 579,
-   "gap": -0.1,
-   "thin": false,
-   "signal": "FAIR",
-   "psa8_net": null,
-   "psa9_net": null
-  },
-  {
    "title": "Pokemon - Mega Evolutions Base Booster Box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-mega-evolutions-base-booster-box",
@@ -21977,6 +21937,46 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-chilling-reign/snorlax-224)"
+  },
+  {
+   "title": "Pokemon- Sword & Shield BASE booster box",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/sword-shield-base-booster-box-inc-acrylic-case",
+   "listed": "",
+   "price": 949.0,
+   "post": 0.0,
+   "cost": 949.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BASE+booster+box+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BASE+booster+box+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BASE+booster+box+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BASE+booster+box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-sword-&-shield/booster-box-base-set",
+   "matched": "Booster Box [Base Set]   Pokemon Sword & Shield",
+   "aud": {
+    "raw": 858
+   },
+   "basis": {
+    "n90": 20,
+    "last": "2026-11-18",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 565.0,
+    "grade": "raw (NM)"
+   },
+   "value": 911,
+   "landed": 1030,
+   "gap": 0.04,
+   "thin": false,
+   "signal": "OVER-US",
+   "psa8_net": null,
+   "psa9_net": null
   },
   {
    "title": "Pokemon - Ruler of the Black Flame Booster Box (JPN)",
