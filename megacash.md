@@ -104,9 +104,9 @@ US$1 = A$1.5211. Value = median of the last 90 days' sales at the card's grade (
 - **A$211** [Pokemon - Ancient Mew Promo](https://megacash.com.au/products/pokemon-ancient-mew-promo) · raw · value A$167 (+26%)
 - …157 older, in megacash.json
 
-## Over (dearer than importing): 144 (1 new)
+## Over (dearer than importing): 143 (1 new)
 - **A$4511** [Pokemon - Charizard 4/102 Holo Base Set PSA 9](https://megacash.com.au/products/pokemon-charizard-4-102-holo-base-set-psa-9) · PSA 9 · value A$3041 (+48%)
-- …143 older, in megacash.json
+- …142 older, in megacash.json
 
 ## Unpriced (check by hand): 177 (0 new)
 - …177 older, in megacash.json
