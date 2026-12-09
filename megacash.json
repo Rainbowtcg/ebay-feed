@@ -1,9 +1,57 @@
 {
- "generated": "2026-12-09T02:03+00:00",
+ "generated": "2026-12-09T07:17+00:00",
  "usd_aud": 1.5211,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 15,
+ "lookups_this_run": 1,
  "cards": [
+  {
+   "title": "Pokemon - PSA 10 M Charizard Ex 13/108 XY Evolutions",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-psa-10-m-charizard-ex-13-108-xy-evolutions-1",
+   "listed": "2026-12-09",
+   "price": 339.0,
+   "post": 12.0,
+   "cost": 351.0,
+   "grader": "PSA",
+   "grade": "10",
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2813%2F108%2C013%2F108%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2813%2F108%2C013%2F108%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2813%2F108%2C013%2F108%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2813%2F108%2C013%2F108%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": {
+    "aud": 508.49,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/336908206114",
+    "copies": 1
+   },
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-evolutions/m-charizard-ex-13",
+   "matched": "M Charizard EX #13   Pokemon Evolutions",
+   "aud": {
+    "raw": 51,
+    "g7": 49,
+    "g8": 62,
+    "g9": 77,
+    "g95": 141,
+    "g10": 302
+   },
+   "basis": {
+    "n90": 30,
+    "last": "2026-12-07",
+    "basis": "90-day median",
+    "pc_avg": 198.74,
+    "grade": "PSA 10"
+   },
+   "value": 304,
+   "landed": 384,
+   "gap": 0.15,
+   "thin": false,
+   "signal": "OVER-US"
+  },
   {
    "title": "Pokemon - Charizard 4/102 Holo Base Set PSA 9",
    "shop": "Mega Cash",
@@ -51,49 +99,6 @@
    "gap": 0.48,
    "thin": false,
    "signal": "OVER"
-  },
-  {
-   "title": "Pokemon - Typhlosion 17/111 Holo 1ST Edition Neo Genesis PSA 8",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-typhlosion-17-111-holo-1st-edition-neo-genesis-psa-8",
-   "listed": "2026-12-08",
-   "price": 2899.0,
-   "post": 12.0,
-   "cost": 2911.0,
-   "grader": "PSA",
-   "grade": "8",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=typhlosion+%2817%2F111%2C017%2F111%29+1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=typhlosion+%2817%2F111%2C017%2F111%29+1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=typhlosion+%2817%2F111%2C017%2F111%29+1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=typhlosion+%2817%2F111%2C017%2F111%29+1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-neo-genesis/typhlosion-1st-edition-17",
-   "matched": "Typhlosion [1st Edition] #17   Pokemon Neo Genesis",
-   "aud": {
-    "raw": 610,
-    "g7": 1913,
-    "g8": 5005,
-    "g9": 8470,
-    "g95": 16804,
-    "g10": 31251
-   },
-   "basis": {
-    "n90": 30,
-    "last": "2026-11-30",
-    "basis": "90-day median",
-    "pc_avg": 3290.15,
-    "grade": "PSA 8"
-   },
-   "value": 6921,
-   "landed": 7663,
-   "gap": -0.58,
-   "thin": false,
-   "signal": "UNDER"
   },
   {
    "title": "Pokemon - Ancient Mew Promo",
@@ -1144,51 +1149,6 @@
    "signal": "UNDER",
    "psa8_net": -34,
    "psa9_net": 178
-  },
-  {
-   "title": "Pokemon - Celebi Black Star Promo 50 Pokemon 4 Ever",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-celebi-black-star-promo-50-pokemon-4-ever",
-   "listed": "2026-12-04",
-   "price": 99.0,
-   "post": 12.0,
-   "cost": 111.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=celebi+50+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=celebi+50+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=celebi+50+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=celebi+50+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-promo/celebi-50",
-   "matched": "Celebi #50   Pokemon Promo",
-   "aud": {
-    "raw": 112,
-    "g7": 103,
-    "g8": 271,
-    "g9": 459,
-    "g95": 505,
-    "g10": 1337
-   },
-   "basis": {
-    "n90": 20,
-    "last": "2026-12-04",
-    "basis": "90-day NM median",
-    "pc_avg": 73.93,
-    "grade": "raw (NM)"
-   },
-   "value": 186,
-   "landed": 232,
-   "gap": -0.4,
-   "thin": false,
-   "signal": "UNDER",
-   "psa8_net": 12,
-   "psa9_net": 67
   },
   {
    "title": "Pokemon - Electabuzz Black Star Promo 46",
@@ -3240,50 +3200,6 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-japanese-promo/rayquaza-144bw-p)"
-  },
-  {
-   "title": "Pokemon - Charizard (MP) - XY Evolution - 11/108",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-charizard-mp-xy-evolution-11-108",
-   "listed": "2026-11-24",
-   "price": 89.0,
-   "post": 12.0,
-   "cost": 101.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+mp+xy+%2811%2F108%2C011%2F108%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+mp+xy+%2811%2F108%2C011%2F108%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+mp+xy+%2811%2F108%2C011%2F108%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+mp+xy+%2811%2F108%2C011%2F108%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-evolutions/charizard-11",
-   "matched": "Charizard #11   Pokemon Evolutions",
-   "aud": {
-    "raw": 94,
-    "g7": 151,
-    "g8": 183,
-    "g9": 308,
-    "g95": 608,
-    "g10": 13381
-   },
-   "basis": {
-    "n90": 13,
-    "last": "2026-12-08",
-    "basis": "90-day NM median",
-    "pc_avg": 61.59,
-    "grade": "raw (NM)",
-    "estimate": "MP copy: valued at 55% of the Near Mint price"
-   },
-   "value": 80,
-   "landed": 115,
-   "gap": 0.26,
-   "thin": false,
-   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - Pikachu 56/236 Unified Minds PSA 10",
@@ -12395,29 +12311,6 @@
    "signal": "FAIR"
   },
   {
-   "title": "Pokemon - PSA 10 Starmie 045/088 Split Earth",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-psa-10-starmie-045-088-split-earth",
-   "listed": "2026-10-31",
-   "price": 2149.0,
-   "post": 12.0,
-   "cost": 2161.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=starmie+%28045%2F088%2C45%2F088%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=starmie+%28045%2F088%2C45%2F088%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=starmie+%28045%2F088%2C45%2F088%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=starmie+%28045%2F088%2C45%2F088%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-split-earth/starmie-45)"
-  },
-  {
    "title": "Pokemon - PSA 10 JP Pidgeot 123/128 Expedition 1st Edition",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-psa-10-jp-pidgeot-123-128-expedition-1st-edition",
@@ -12664,49 +12557,6 @@
    "gap": 0.05,
    "thin": false,
    "signal": "OVER-US"
-  },
-  {
-   "title": "Pokemon - PSA 7 Charizard LV.76 103/100 Stormfront",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-psa-7-charizard-lv-76-103-100-stormfront",
-   "listed": "2026-10-29",
-   "price": 1499.0,
-   "post": 12.0,
-   "cost": 1511.0,
-   "grader": "PSA",
-   "grade": "7",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+lv+%28103%2F100%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+lv+%28103%2F100%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+lv+%28103%2F100%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+lv+%28103%2F100%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-stormfront/charizard-103",
-   "matched": "Charizard #103   Pokemon Stormfront",
-   "aud": {
-    "raw": 601,
-    "g7": 1609,
-    "g8": 2510,
-    "g9": 6347,
-    "g95": 6982,
-    "g10": 19013
-   },
-   "basis": {
-    "n90": 21,
-    "last": "2026-11-30",
-    "basis": "90-day median",
-    "pc_avg": 1057.98,
-    "grade": "PSA 7"
-   },
-   "value": 2017,
-   "landed": 2268,
-   "gap": -0.25,
-   "thin": false,
-   "signal": "UNDER"
   },
   {
    "title": "Pokemon - PSA 10 Pikachu ex 238/191 Surging Sparks",
@@ -18940,9 +18790,9 @@
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-sm247-black-star-reshiram-charizard-gx-psa-10",
    "listed": "2026-08-03",
-   "price": 650.0,
+   "price": 799.0,
    "post": 12.0,
-   "cost": 662.0,
+   "cost": 811.0,
    "grader": "PSA",
    "grade": "10",
    "jp": false,
@@ -18974,9 +18824,9 @@
    },
    "value": 837,
    "landed": 970,
-   "gap": -0.21,
+   "gap": -0.03,
    "thin": false,
-   "signal": "UNDER"
+   "signal": "FAIR"
   },
   {
    "title": "Pokemon - PSA 10 Aegislash - Paradox Rift - 210/182",
@@ -20798,9 +20648,9 @@
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-pikachu-master-ball-reverse-holo-025-165-psa-10",
    "listed": "2026-05-28",
-   "price": 999.0,
+   "price": 599.0,
    "post": 12.0,
-   "cost": 1011.0,
+   "cost": 611.0,
    "grader": "PSA",
    "grade": "10",
    "jp": false,
@@ -21615,29 +21465,6 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-mega-evolution/mega-gardevoir-ex-178)"
   },
   {
-   "title": "Pokemon-Stellar Crown Booster Box Scarlet & Violet",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-tcg-scarlet-violet-stellar-crown-booster-box",
-   "listed": "",
-   "price": 499.0,
-   "post": 0.0,
-   "cost": 499.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-scarlet-&-violet-151/booster-box)"
-  },
-  {
    "title": "Pokemon- Scarlet & Violet Base booster box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-scarlet-violet-base-booster-box",
@@ -21676,6 +21503,29 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
+  },
+  {
+   "title": "Pokemon-Stellar Crown Booster Box Scarlet & Violet",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-tcg-scarlet-violet-stellar-crown-booster-box",
+   "listed": "",
+   "price": 499.0,
+   "post": 0.0,
+   "cost": 499.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-scarlet-&-violet-151/booster-box)"
   },
   {
    "title": "Pokemon- Sword & Shield BATTLE STYLES booster box",
