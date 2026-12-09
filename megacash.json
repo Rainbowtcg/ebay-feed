@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-09T07:17+00:00",
+ "generated": "2026-12-09T07:56+00:00",
  "usd_aud": 1.5211,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 1,
+ "lookups_this_run": 193,
  "cards": [
   {
    "title": "Pokemon - PSA 10 M Charizard Ex 13/108 XY Evolutions",
@@ -80,23 +80,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
    "matched": "Charizard #4   Pokemon Base Set",
    "aud": {
-    "raw": 537,
-    "g7": 1098,
-    "g8": 1715,
-    "g9": 3742,
+    "raw": 500,
+    "g7": 1090,
+    "g8": 1726,
+    "g9": 3442,
     "g95": 9887,
-    "g10": 49588
+    "g10": 49857
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 2460.35,
+    "pc_avg": 2263.16,
     "grade": "PSA 9"
    },
-   "value": 3041,
-   "landed": 3394,
-   "gap": 0.48,
+   "value": 3795,
+   "landed": 4224,
+   "gap": 0.19,
    "thin": false,
    "signal": "OVER"
   },
@@ -858,18 +858,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/nidoqueen-reverse-holo-22",
    "matched": "Nidoqueen [Reverse Holo] #22   Pokemon Skyridge",
    "aud": {
-    "raw": 100,
-    "g7": 242,
-    "g8": 247,
-    "g9": 492,
-    "g95": 542,
+    "raw": 106,
+    "g7": 167,
+    "g8": 209,
+    "g9": 490,
+    "g95": 538,
     "g10": 2206
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 65.89,
+    "pc_avg": 69.99,
     "grade": "raw (NM)"
    },
    "value": 181,
@@ -1128,18 +1128,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/blastoise-37",
    "matched": "Blastoise #37   Pokemon Expedition",
    "aud": {
-    "raw": 152,
+    "raw": 145,
     "g7": 134,
-    "g8": 206,
+    "g8": 205,
     "g9": 498,
     "g95": 548,
     "g10": 1339
    },
    "basis": {
     "n90": 6,
-    "last": "2026-11-28",
+    "last": "2026-12-06",
     "basis": "90-day NM median",
-    "pc_avg": 100.0,
+    "pc_avg": 95.47,
     "grade": "raw (NM)"
    },
    "value": 186,
@@ -1147,7 +1147,7 @@
    "gap": -0.3,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -34,
+   "psa8_net": -61,
    "psa9_net": 178
   },
   {
@@ -2162,27 +2162,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-steam-siege/gardevoir-ex-116",
    "matched": "Gardevoir EX #116   Pokemon Steam Siege",
    "aud": {
-    "raw": 112,
-    "g7": 139,
-    "g8": 204,
-    "g9": 385,
-    "g95": 1019,
-    "g10": 2737
+    "raw": 119,
+    "g7": 127,
+    "g8": 224,
+    "g9": 369,
+    "g95": 1018,
+    "g10": 2653
    },
    "basis": {
-    "n90": 19,
-    "last": "2026-12-01",
+    "n90": 20,
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 73.94,
+    "pc_avg": 78.34,
     "grade": "raw (NM)"
    },
-   "value": 166,
-   "landed": 210,
-   "gap": -0.09,
+   "value": 167,
+   "landed": 211,
+   "gap": -0.1,
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -65,
-   "psa9_net": 98
+   "psa9_net": 73
   },
   {
    "title": "Pokemon - Kingdra Ex SVP131 Black Star Promo",
@@ -2470,22 +2470,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/bulbasaur-166",
    "matched": "Bulbasaur #166   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
-    "raw": 27,
+    "raw": 26,
     "g7": 27,
     "g8": 31,
-    "g9": 59,
-    "g95": 65,
-    "g10": 102
+    "g9": 54,
+    "g95": 59,
+    "g10": 100
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 67.0,
+    "pc_avg": 65.87,
     "grade": "PSA 10"
    },
    "value": 100,
-   "landed": 159,
+   "landed": 160,
    "gap": 0.11,
    "thin": false,
    "signal": "OVER-US"
@@ -2601,30 +2601,30 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-ascended-heroes/team-rocket%27s-mewtwo-ex-281?q=team+rocket%27s+mewtwo+ex+281+ascended+heroes",
+   "pc": "https://www.pricecharting.com/game/pokemon-ascended-heroes/team-rocket%27s-mewtwo-ex-281",
    "matched": "Team Rocket's Mewtwo Ex #281   Pokemon Ascended Heroes",
    "aud": {
-    "raw": 253,
-    "g7": 211,
-    "g8": 265,
-    "g9": 292,
-    "g95": 302,
-    "g10": 593
+    "raw": 269,
+    "g7": 205,
+    "g8": 257,
+    "g9": 283,
+    "g95": 318,
+    "g10": 599
    },
    "basis": {
-    "n90": 46,
-    "last": "2026-11-30",
+    "n90": 47,
+    "last": "2026-12-06",
     "basis": "90-day NM median",
-    "pc_avg": 166.47,
+    "pc_avg": 176.63,
     "grade": "raw (NM)"
    },
-   "value": 263,
-   "landed": 317,
-   "gap": 0.11,
+   "value": 265,
+   "landed": 319,
+   "gap": 0.1,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -159,
-   "psa9_net": -188
+   "psa8_net": -161,
+   "psa9_net": -191
   },
   {
    "title": "Pokemon - Pikachu 115/114 Black & White Base",
@@ -3460,18 +3460,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/poliwhirl-176",
    "matched": "Poliwhirl #176   Pokemon Scarlet & Violet 151",
    "aud": {
-    "raw": 51,
+    "raw": 50,
     "g7": 46,
-    "g8": 53,
-    "g9": 76,
+    "g8": 52,
+    "g9": 77,
     "g95": 89,
-    "g10": 358
+    "g10": 373
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 50.1,
+    "pc_avg": 50.6,
     "grade": "PSA 9"
    },
    "value": 76,
@@ -3505,14 +3505,14 @@
    "aud": {
     "raw": 152,
     "g7": 103,
-    "g8": 263,
-    "g9": 989,
-    "g95": 1088,
-    "g10": 5287
+    "g8": 269,
+    "g9": 937,
+    "g95": 1031,
+    "g10": 5296
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-27",
+    "last": "2026-12-07",
     "basis": "90-day NM median",
     "pc_avg": 100.0,
     "grade": "raw (NM)"
@@ -3522,8 +3522,8 @@
    "gap": 1.0,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -295,
-   "psa9_net": 214
+   "psa8_net": -290,
+   "psa9_net": 202
   },
   {
    "title": "Pokemon - Golbat 60/144 Rev Holo Skyridge",
@@ -3548,18 +3548,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/golbat-reverse-holo-60",
    "matched": "Golbat [Reverse Holo] #60   Pokemon Skyridge",
    "aud": {
-    "raw": 312,
+    "raw": 332,
     "g7": 308,
-    "g8": 535,
+    "g8": 531,
     "g9": 815,
     "g95": 897,
-    "g10": 1122
+    "g10": 1114
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-30",
     "basis": "90-day NM median",
-    "pc_avg": 204.96,
+    "pc_avg": 218.43,
     "grade": "raw (NM)"
    },
    "value": 365,
@@ -3567,7 +3567,7 @@
    "gap": 0.04,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -52,
+   "psa8_net": -55,
    "psa9_net": 375
   },
   {
@@ -3593,7 +3593,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/typhlosion-reverse-holo-65",
    "matched": "Typhlosion [Reverse Holo] #65   Pokemon Expedition",
    "aud": {
-    "raw": 96,
+    "raw": 101,
     "g7": 183,
     "g8": 190,
     "g9": 539,
@@ -3601,10 +3601,10 @@
     "g10": 4715
    },
    "basis": {
-    "n90": 8,
-    "last": "2026-11-28",
+    "n90": 9,
+    "last": "2026-11-30",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 62.93,
+    "pc_avg": 66.43,
     "grade": "raw (NM)"
    },
    "value": 116,
@@ -3638,18 +3638,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/ninetales-reverse-holo-25",
    "matched": "Ninetales [Reverse Holo] #25   Pokemon Aquapolis",
    "aud": {
-    "raw": 127,
+    "raw": 134,
     "g7": 232,
-    "g8": 284,
-    "g9": 313,
-    "g95": 345,
+    "g8": 323,
+    "g9": 356,
+    "g95": 373,
     "g10": 381
    },
    "basis": {
     "n90": 7,
     "last": "2026-11-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 83.51,
+    "pc_avg": 87.98,
     "grade": "raw (NM)"
    },
    "value": 150,
@@ -3657,8 +3657,8 @@
    "gap": 1.07,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -163,
-   "psa9_net": -156
+   "psa8_net": -148,
+   "psa9_net": -122
   },
   {
    "title": "Pokemon - Vulpix 116/147 Rev Holo Aquapolis",
@@ -3684,11 +3684,11 @@
    "matched": "Vulpix [Reverse Holo] #116   Pokemon Aquapolis",
    "aud": {
     "raw": 152,
-    "g7": 245,
-    "g8": 337,
-    "g9": 372,
-    "g95": 409,
-    "g10": 629
+    "g7": 244,
+    "g8": 289,
+    "g9": 367,
+    "g95": 405,
+    "g10": 7149
    },
    "basis": {
     "n90": 8,
@@ -3702,8 +3702,8 @@
    "gap": 0.64,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -127,
-   "psa9_net": -100
+   "psa8_net": -154,
+   "psa9_net": -103
   },
   {
    "title": "Pokemon- Venusaur 67/165 Rev Holo Expedition",
@@ -3728,27 +3728,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-67",
    "matched": "Venusaur [Reverse Holo] #67   Pokemon Expedition",
    "aud": {
-    "raw": 153,
+    "raw": 135,
     "g7": 198,
     "g8": 343,
-    "g9": 910,
-    "g95": 1001,
-    "g10": 7934
+    "g9": 837,
+    "g95": 920,
+    "g10": 7218
    },
    "basis": {
-    "n90": 7,
+    "n90": 8,
     "last": "2026-11-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 100.78,
+    "pc_avg": 88.99,
     "grade": "raw (NM)"
    },
-   "value": 228,
-   "landed": 278,
-   "gap": 0.28,
+   "value": 243,
+   "landed": 295,
+   "gap": 0.2,
    "thin": false,
-   "signal": "OVER",
+   "signal": "OVER-US",
    "psa8_net": -92,
-   "psa9_net": 436
+   "psa9_net": 355
   },
   {
    "title": "Pokemon - Venusaur 68/165 Rev Holo Expedition",
@@ -3773,27 +3773,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-68",
    "matched": "Venusaur [Reverse Holo] #68   Pokemon Expedition",
    "aud": {
-    "raw": 91,
+    "raw": 99,
     "g7": 177,
-    "g8": 268,
-    "g9": 799,
-    "g95": 879,
-    "g10": 6825
+    "g8": 257,
+    "g9": 932,
+    "g95": 1025,
+    "g10": 6511
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-22",
+    "n90": 12,
+    "last": "2026-12-08",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 59.63,
+    "pc_avg": 65.0,
     "grade": "raw (NM)"
    },
-   "value": 137,
-   "landed": 178,
-   "gap": 1.05,
+   "value": 152,
+   "landed": 195,
+   "gap": 0.85,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -103,
-   "psa9_net": 201
+   "psa8_net": -133,
+   "psa9_net": 225
   },
   {
    "title": "Pokemon - Arcanine 2/147 Aquapolis",
@@ -3818,18 +3818,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/arcanine-2",
    "matched": "Arcanine #2   Pokemon Aquapolis",
    "aud": {
-    "raw": 179,
+    "raw": 177,
     "g7": 139,
     "g8": 291,
-    "g9": 339,
-    "g95": 373,
-    "g10": 469
+    "g9": 315,
+    "g95": 347,
+    "g10": 504
    },
    "basis": {
     "n90": 7,
-    "last": "2026-11-25",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 117.63,
+    "pc_avg": 116.29,
     "grade": "raw (NM)"
    },
    "value": 190,
@@ -3838,7 +3838,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -123,
-   "psa9_net": -80
+   "psa9_net": -83
   },
   {
    "title": "Pokemon - Cyndaquil 104/165 Rev Holo Expedition",
@@ -3863,18 +3863,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/cyndaquil-reverse-holo-104",
    "matched": "Cyndaquil [Reverse Holo] #104   Pokemon Expedition",
    "aud": {
-    "raw": 127,
+    "raw": 122,
     "g7": 164,
-    "g8": 170,
-    "g9": 682,
-    "g95": 750,
-    "g10": 6943
+    "g8": 325,
+    "g9": 690,
+    "g95": 759,
+    "g10": 6785
    },
    "basis": {
-    "n90": 13,
-    "last": "2026-11-29",
+    "n90": 15,
+    "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 83.81,
+    "pc_avg": 79.98,
     "grade": "raw (NM)"
    },
    "value": 167,
@@ -3882,8 +3882,8 @@
    "gap": 0.56,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -218,
-   "psa9_net": 183
+   "psa8_net": -96,
+   "psa9_net": 189
   },
   {
    "title": "Pokemon- Venusaur 30/165 Rev Holo Expedition",
@@ -3908,23 +3908,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-30",
    "matched": "Venusaur [Reverse Holo] #30   Pokemon Expedition",
    "aud": {
-    "raw": 130,
-    "g7": 145,
+    "raw": 147,
+    "g7": 167,
     "g8": 318,
-    "g9": 807,
-    "g95": 887,
+    "g9": 823,
+    "g95": 905,
     "g10": 9685
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-27",
+    "n90": 5,
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 85.6,
+    "pc_avg": 96.44,
     "grade": "raw (NM)"
    },
-   "value": 159,
-   "landed": 202,
-   "gap": 0.58,
+   "value": 151,
+   "landed": 193,
+   "gap": 0.66,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -65,
@@ -3954,11 +3954,11 @@
    "matched": "Vulpix [Reverse Holo] #116   Pokemon Aquapolis",
    "aud": {
     "raw": 152,
-    "g7": 245,
-    "g8": 337,
-    "g9": 372,
-    "g95": 409,
-    "g10": 629
+    "g7": 244,
+    "g8": 289,
+    "g9": 367,
+    "g95": 405,
+    "g10": 7149
    },
    "basis": {
     "n90": 8,
@@ -3972,8 +3972,8 @@
    "gap": 0.37,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -77,
-   "psa9_net": -50
+   "psa8_net": -104,
+   "psa9_net": -53
   },
   {
    "title": "Pokemon - Magneton 20/144 Rev Holo Skyridge",
@@ -4003,8 +4003,8 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/magneton-reverse-holo-20",
    "matched": "Magneton [Reverse Holo] #20   Pokemon Skyridge",
    "aud": {
-    "raw": 79,
-    "g7": 60,
+    "raw": 80,
+    "g7": 61,
     "g8": 75,
     "g9": 456,
     "g95": 500,
@@ -4014,7 +4014,7 @@
     "n90": 4,
     "last": "2026-11-11",
     "basis": "90-day NM median",
-    "pc_avg": 52.05,
+    "pc_avg": 52.29,
     "grade": "raw (NM)"
    },
    "value": 99,
@@ -4022,7 +4022,7 @@
    "gap": 1.43,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -273,
+   "psa8_net": -272,
    "psa9_net": 26
   },
   {
@@ -4048,22 +4048,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/onix-reverse-holo-98",
    "matched": "Onix [Reverse Holo] #98   Pokemon Aquapolis",
    "aud": {
-    "raw": 151,
+    "raw": 174,
     "g7": 76,
     "g8": 418,
     "g9": 461,
-    "g95": 601,
+    "g95": 618,
     "g10": 7377
    },
    "basis": {
-    "n90": 3,
-    "last": "2026-11-23",
+    "n90": 4,
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 99.08,
+    "pc_avg": 114.69,
     "grade": "raw (NM)"
    },
    "value": 303,
-   "landed": 360,
+   "landed": 361,
    "gap": -0.2,
    "thin": false,
    "signal": "UNDER",
@@ -4093,26 +4093,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/vulpix-reverse-holo-136",
    "matched": "Vulpix [Reverse Holo] #136   Pokemon Expedition",
    "aud": {
-    "raw": 103,
-    "g7": 123,
-    "g8": 153,
-    "g9": 608,
-    "g95": 668,
+    "raw": 123,
+    "g7": 122,
+    "g8": 152,
+    "g9": 602,
+    "g95": 662,
     "g10": 5492
    },
    "basis": {
-    "n90": 15,
+    "n90": 16,
     "last": "2026-11-29",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 68.0,
+    "pc_avg": 80.99,
     "grade": "raw (NM)"
    },
-   "value": 183,
-   "landed": 228,
-   "gap": 0.32,
+   "value": 198,
+   "landed": 245,
+   "gap": 0.22,
    "thin": false,
-   "signal": "OVER",
-   "psa8_net": -211,
+   "signal": "OVER-US",
+   "psa8_net": -212,
    "psa9_net": 265
   },
   {
@@ -4138,18 +4138,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/cyndaquil-reverse-holo-104",
    "matched": "Cyndaquil [Reverse Holo] #104   Pokemon Expedition",
    "aud": {
-    "raw": 127,
+    "raw": 122,
     "g7": 164,
-    "g8": 170,
-    "g9": 682,
-    "g95": 750,
-    "g10": 6943
+    "g8": 325,
+    "g9": 690,
+    "g95": 759,
+    "g10": 6785
    },
    "basis": {
-    "n90": 13,
-    "last": "2026-11-29",
+    "n90": 15,
+    "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 83.81,
+    "pc_avg": 79.98,
     "grade": "raw (NM)"
    },
    "value": 167,
@@ -4157,8 +4157,8 @@
    "gap": 0.44,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -198,
-   "psa9_net": 203
+   "psa8_net": -76,
+   "psa9_net": 209
   },
   {
    "title": "Pokemon- Venusaur 67/165 Rev Holo Expedition",
@@ -4183,27 +4183,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-67",
    "matched": "Venusaur [Reverse Holo] #67   Pokemon Expedition",
    "aud": {
-    "raw": 153,
+    "raw": 135,
     "g7": 198,
     "g8": 343,
-    "g9": 910,
-    "g95": 1001,
-    "g10": 7934
+    "g9": 837,
+    "g95": 920,
+    "g10": 7218
    },
    "basis": {
-    "n90": 7,
+    "n90": 8,
     "last": "2026-11-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 100.78,
+    "pc_avg": 88.99,
     "grade": "raw (NM)"
    },
-   "value": 228,
-   "landed": 278,
-   "gap": 0.01,
+   "value": 243,
+   "landed": 295,
+   "gap": -0.05,
    "thin": false,
-   "signal": "OVER-US",
+   "signal": "FAIR",
    "psa8_net": -32,
-   "psa9_net": 496
+   "psa9_net": 415
   },
   {
    "title": "Pokemon- Venonat 112/144 Rev Holo Skyridge",
@@ -4233,20 +4233,20 @@
     "g8": 380,
     "g9": 437,
     "g95": 481,
-    "g10": 1232
+    "g10": 1226
    },
    "basis": {
-    "n90": 2,
-    "last": "2026-11-15",
-    "basis": "PriceCharting average (mixed condition)",
-    "thin": true,
+    "n90": 3,
+    "last": "2026-12-04",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 105.16,
     "grade": "raw (NM)"
    },
-   "value": 160,
-   "landed": 204,
-   "gap": 0.32,
-   "thin": true,
-   "signal": "OVER",
+   "value": 189,
+   "landed": 236,
+   "gap": 0.12,
+   "thin": false,
+   "signal": "OVER-US",
    "psa8_net": -3,
    "psa9_net": 62
   },
@@ -4281,8 +4281,8 @@
     "raw": 76,
     "g7": 86,
     "g8": 169,
-    "g9": 340,
-    "g95": 374,
+    "g9": 342,
+    "g95": 376,
     "g10": 2347
    },
    "basis": {
@@ -4323,18 +4323,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/rapidash-reverse-holo-31",
    "matched": "Rapidash [Reverse Holo] #31   Pokemon Aquapolis",
    "aud": {
-    "raw": 91,
+    "raw": 72,
     "g7": 102,
-    "g8": 171,
-    "g9": 247,
-    "g95": 272,
-    "g10": 4178
+    "g8": 161,
+    "g9": 225,
+    "g95": 248,
+    "g10": 3132
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-09",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 60.04,
+    "pc_avg": 47.5,
     "grade": "raw (NM)"
    },
    "value": 135,
@@ -4342,8 +4342,8 @@
    "gap": 0.56,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -167,
-   "psa9_net": -107
+   "psa8_net": -175,
+   "psa9_net": -125
   },
   {
    "title": "Pokemon - Cyndaquil 104/165 Rev Holo Expedition",
@@ -4368,18 +4368,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/cyndaquil-reverse-holo-104",
    "matched": "Cyndaquil [Reverse Holo] #104   Pokemon Expedition",
    "aud": {
-    "raw": 127,
+    "raw": 122,
     "g7": 164,
-    "g8": 170,
-    "g9": 682,
-    "g95": 750,
-    "g10": 6943
+    "g8": 325,
+    "g9": 690,
+    "g95": 759,
+    "g10": 6785
    },
    "basis": {
-    "n90": 13,
-    "last": "2026-11-29",
+    "n90": 15,
+    "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 83.81,
+    "pc_avg": 79.98,
     "grade": "raw (NM)"
    },
    "value": 167,
@@ -4387,8 +4387,8 @@
    "gap": 0.26,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -168,
-   "psa9_net": 233
+   "psa8_net": -46,
+   "psa9_net": 239
   },
   {
    "title": "Pokemon - Nidoran 81/144 Rev Holo Skyridge",
@@ -4413,18 +4413,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/nidoran-reverse-holo-81",
    "matched": "Nidoran [Reverse Holo] #81   Pokemon Skyridge",
    "aud": {
-    "raw": 56,
+    "raw": 77,
     "g7": 134,
     "g8": 228,
-    "g9": 557,
-    "g95": 613,
-    "g10": 2359
+    "g9": 577,
+    "g95": 636,
+    "g10": 2489
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-29",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 36.77,
+    "pc_avg": 50.73,
     "grade": "raw (NM)"
    },
    "value": 113,
@@ -4526,26 +4526,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/ponyta-reverse-holo-102",
    "matched": "Ponyta [Reverse Holo] #102   Pokemon Aquapolis",
    "aud": {
-    "raw": 56,
+    "raw": 71,
     "g7": 55,
-    "g8": 138,
-    "g9": 411,
-    "g95": 452,
-    "g10": 622
+    "g8": 137,
+    "g9": 418,
+    "g95": 461,
+    "g10": 621
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-30",
+    "n90": 7,
+    "last": "2026-12-05",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 36.54,
+    "pc_avg": 46.36,
     "grade": "raw (NM)"
    },
-   "value": 61,
-   "landed": 94,
-   "gap": 2.3,
+   "value": 76,
+   "landed": 111,
+   "gap": 1.64,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -183,
+   "psa8_net": -184,
    "psa9_net": 37
   },
   {
@@ -4571,23 +4571,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-30",
    "matched": "Venusaur [Reverse Holo] #30   Pokemon Expedition",
    "aud": {
-    "raw": 130,
-    "g7": 145,
+    "raw": 147,
+    "g7": 167,
     "g8": 318,
-    "g9": 807,
-    "g95": 887,
+    "g9": 823,
+    "g95": 905,
     "g10": 9685
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-27",
+    "n90": 5,
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 85.6,
+    "pc_avg": 96.44,
     "grade": "raw (NM)"
    },
-   "value": 159,
-   "landed": 202,
-   "gap": 0.2,
+   "value": 151,
+   "landed": 193,
+   "gap": 0.26,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -5,
@@ -4616,7 +4616,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/tangela-reverse-holo-112",
    "matched": "Tangela [Reverse Holo] #112   Pokemon Aquapolis",
    "aud": {
-    "raw": 135,
+    "raw": 123,
     "g7": 122,
     "g8": 152,
     "g9": 380,
@@ -4624,10 +4624,10 @@
     "g10": 3203
    },
    "basis": {
-    "n90": 7,
-    "last": "2026-11-27",
+    "n90": 9,
+    "last": "2026-12-03",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 88.54,
+    "pc_avg": 81.14,
     "grade": "raw (NM)"
    },
    "value": 152,
@@ -4661,18 +4661,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/nidoqueen-reverse-holo-22",
    "matched": "Nidoqueen [Reverse Holo] #22   Pokemon Skyridge",
    "aud": {
-    "raw": 100,
-    "g7": 242,
-    "g8": 247,
-    "g9": 492,
-    "g95": 542,
+    "raw": 106,
+    "g7": 167,
+    "g8": 209,
+    "g9": 490,
+    "g95": 538,
     "g10": 2206
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 65.89,
+    "pc_avg": 69.99,
     "grade": "raw (NM)"
    },
    "value": 181,
@@ -4738,7 +4738,7 @@
     "g7": 53,
     "g8": 209,
     "g9": 368,
-    "g95": 405,
+    "g95": 495,
     "g10": 882
    },
    "basis": {
@@ -4749,11 +4749,11 @@
     "grade": "raw (NM)"
    },
    "value": 122,
-   "landed": 162,
+   "landed": 161,
    "gap": 0.4,
    "thin": true,
    "signal": "OVER",
-   "psa8_net": -85,
+   "psa8_net": -97,
    "psa9_net": 17
   },
   {
@@ -4824,18 +4824,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/victreebel-reverse-holo-42",
    "matched": "Victreebel [Reverse Holo] #42   Pokemon Aquapolis",
    "aud": {
-    "raw": 43,
+    "raw": 42,
     "g7": 30,
-    "g8": 152,
+    "g8": 132,
     "g9": 175,
     "g95": 193,
     "g10": 2592
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-20",
+    "n90": 5,
+    "last": "2026-12-02",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 28.36,
+    "pc_avg": 27.78,
     "grade": "raw (NM)"
    },
    "value": 54,
@@ -4874,7 +4874,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/meganium-reverse-holo-53",
    "matched": "Meganium [Reverse Holo] #53   Pokemon Expedition",
    "aud": {
-    "raw": 65,
+    "raw": 67,
     "g7": 93,
     "g8": 117,
     "g9": 324,
@@ -4882,10 +4882,10 @@
     "g10": 2320
    },
    "basis": {
-    "n90": 8,
-    "last": "2026-11-27",
+    "n90": 9,
+    "last": "2026-11-30",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 42.51,
+    "pc_avg": 44.09,
     "grade": "raw (NM)"
    },
    "value": 80,
@@ -4919,18 +4919,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/victreebel-reverse-holo-42",
    "matched": "Victreebel [Reverse Holo] #42   Pokemon Aquapolis",
    "aud": {
-    "raw": 43,
+    "raw": 42,
     "g7": 30,
-    "g8": 152,
+    "g8": 132,
     "g9": 175,
     "g95": 193,
     "g10": 2592
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-20",
+    "n90": 5,
+    "last": "2026-12-02",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 28.36,
+    "pc_avg": 27.78,
     "grade": "raw (NM)"
    },
    "value": 54,
@@ -5009,18 +5009,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/zubat-reverse-holo-117",
    "matched": "Zubat [Reverse Holo] #117   Pokemon Skyridge",
    "aud": {
-    "raw": 85,
+    "raw": 91,
     "g7": 131,
-    "g8": 214,
+    "g8": 213,
     "g9": 456,
     "g95": 502,
     "g10": 1522
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-22",
+    "n90": 6,
+    "last": "2026-12-08",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 55.68,
+    "pc_avg": 59.56,
     "grade": "raw (NM)"
    },
    "value": 114,
@@ -5099,25 +5099,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/ariados-h3",
    "matched": "Ariados #H3   Pokemon Aquapolis",
    "aud": {
-    "raw": 98,
+    "raw": 103,
     "g7": 192,
-    "g8": 287,
+    "g8": 266,
     "g9": 532,
     "g95": 584,
-    "g10": 3229
+    "g10": 2416
    },
    "basis": {
-    "n90": 3,
-    "last": "2026-11-07",
+    "n90": 4,
+    "last": "2026-11-29",
     "basis": "90-day NM median",
-    "pc_avg": 64.13,
+    "pc_avg": 67.62,
     "grade": "raw (NM)"
    },
-   "value": 204,
-   "landed": 251,
-   "gap": -0.21,
+   "value": 181,
+   "landed": 226,
+   "gap": -0.11,
    "thin": false,
-   "signal": "UNDER",
+   "signal": "FAIR",
    "psa8_net": 29,
    "psa9_net": 228
   },
@@ -5149,18 +5149,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/scyther-reverse-holo-106",
    "matched": "Scyther [Reverse Holo] #106   Pokemon Aquapolis",
    "aud": {
-    "raw": 189,
+    "raw": 188,
     "g7": 53,
     "g8": 319,
     "g9": 409,
-    "g95": 432,
+    "g95": 429,
     "g10": 2282
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-27",
+    "last": "2026-12-08",
     "basis": "90-day NM median",
-    "pc_avg": 124.5,
+    "pc_avg": 123.87,
     "grade": "raw (NM)"
    },
    "value": 350,
@@ -5194,9 +5194,9 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/cyndaquil-reverse-holo-105",
    "matched": "Cyndaquil [Reverse Holo] #105   Pokemon Expedition",
    "aud": {
-    "raw": 83,
+    "raw": 110,
     "g7": 153,
-    "g8": 327,
+    "g8": 273,
     "g9": 849,
     "g95": 934,
     "g10": 1863
@@ -5205,7 +5205,7 @@
     "n90": 3,
     "last": "2026-11-30",
     "basis": "90-day NM median",
-    "pc_avg": 54.7,
+    "pc_avg": 72.26,
     "grade": "raw (NM)"
    },
    "value": 191,
@@ -5213,7 +5213,7 @@
    "gap": -0.16,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -13,
+   "psa8_net": 11,
    "psa9_net": 368
   },
   {
@@ -5262,27 +5262,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-primal-clash/wailord-ex-147",
    "matched": "Wailord EX #147   Pokemon Primal Clash",
    "aud": {
-    "raw": 66,
-    "g7": 81,
-    "g8": 152,
-    "g9": 400,
-    "g95": 440,
-    "g10": 831
+    "raw": 61,
+    "g7": 87,
+    "g8": 171,
+    "g9": 475,
+    "g95": 522,
+    "g10": 828
    },
    "basis": {
-    "n90": 11,
-    "last": "2026-11-27",
+    "n90": 12,
+    "last": "2026-12-05",
     "basis": "90-day NM median",
-    "pc_avg": 43.35,
+    "pc_avg": 39.97,
     "grade": "raw (NM)"
    },
-   "value": 79,
-   "landed": 115,
-   "gap": 0.1,
+   "value": 82,
+   "landed": 118,
+   "gap": 0.06,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -46,
-   "psa9_net": 136
+   "psa9_net": 195
   },
   {
    "title": "Pokemon - Umbreon Ex SVP176 Black Star Promo",
@@ -5360,19 +5360,19 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70?q=team+rockets+zapdos+070+eb+games",
+   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70",
    "matched": "Team Rocket's Zapdos [EB Games] #70   Pokemon Destined Rivals",
    "aud": {
-    "raw": 81,
+    "raw": 67,
     "g9": 71,
     "g95": 79,
     "g10": 196
    },
    "basis": {
-    "n90": 7,
-    "last": "2026-11-05",
+    "n90": 8,
+    "last": "2026-12-02",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 53.01,
+    "pc_avg": 43.83,
     "grade": "raw (NM)"
    },
    "value": 110,
@@ -5406,18 +5406,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/golduck-reverse-holo-50b",
    "matched": "Golduck [Reverse Holo] #50b   Pokemon Aquapolis",
    "aud": {
-    "raw": 82,
+    "raw": 89,
     "g7": 59,
     "g8": 74,
     "g9": 304,
     "g95": 335,
-    "g10": 2167
+    "g10": 2795
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-25",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 53.94,
+    "pc_avg": 58.37,
     "grade": "raw (NM)"
    },
    "value": 106,
@@ -5474,18 +5474,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/wartortle-reverse-holo-92",
    "matched": "Wartortle [Reverse Holo] #92   Pokemon Expedition",
    "aud": {
-    "raw": 115,
+    "raw": 122,
     "g7": 123,
     "g8": 397,
-    "g9": 1021,
-    "g95": 1123,
-    "g10": 3879
+    "g9": 882,
+    "g95": 970,
+    "g10": 4685
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-08",
+    "n90": 11,
+    "last": "2026-12-08",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 75.91,
+    "pc_avg": 79.99,
     "grade": "raw (NM)"
    },
    "value": 228,
@@ -5494,7 +5494,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -10,
-   "psa9_net": 490
+   "psa9_net": 478
   },
   {
    "title": "Pokemon - Omastar 23/144 Rev Holo Skyridge",
@@ -5570,25 +5570,25 @@
    "matched": "Wobbuffet [Reverse Holo] #45   Pokemon Skyridge",
    "aud": {
     "raw": 104,
-    "g7": 194,
-    "g8": 405,
-    "g9": 433,
-    "g95": 476,
+    "g7": 228,
+    "g8": 404,
+    "g9": 471,
+    "g95": 499,
     "g10": 510
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-19",
+    "n90": 5,
+    "last": "2026-12-07",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 68.3,
     "grade": "raw (NM)"
    },
-   "value": 106,
-   "landed": 145,
-   "gap": 1.75,
+   "value": 194,
+   "landed": 241,
+   "gap": 0.5,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -64,
+   "psa8_net": -65,
    "psa9_net": 18
   },
   {
@@ -5620,25 +5620,25 @@
    "matched": "Wobbuffet [Reverse Holo] #45   Pokemon Skyridge",
    "aud": {
     "raw": 104,
-    "g7": 194,
-    "g8": 405,
-    "g9": 433,
-    "g95": 476,
+    "g7": 228,
+    "g8": 404,
+    "g9": 471,
+    "g95": 499,
     "g10": 510
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-19",
+    "n90": 5,
+    "last": "2026-12-07",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 68.3,
     "grade": "raw (NM)"
    },
-   "value": 106,
-   "landed": 145,
-   "gap": 1.75,
+   "value": 194,
+   "landed": 241,
+   "gap": 0.5,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -64,
+   "psa8_net": -65,
    "psa9_net": 18
   },
   {
@@ -5664,7 +5664,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/misdreavus-reverse-holo-39",
    "matched": "Misdreavus [Reverse Holo] #39   Pokemon Skyridge",
    "aud": {
-    "raw": 144,
+    "raw": 182,
     "g7": 151,
     "g8": 270,
     "g9": 456,
@@ -5678,9 +5678,9 @@
     "thin": true,
     "grade": "raw (NM)"
    },
-   "value": 144,
-   "landed": 186,
-   "gap": 0.81,
+   "value": 182,
+   "landed": 228,
+   "gap": 0.43,
    "thin": true,
    "signal": "OVER",
    "psa8_net": -140,
@@ -5712,9 +5712,9 @@
     "raw": 167,
     "g7": 164,
     "g8": 503,
-    "g9": 866,
-    "g95": 952,
-    "g10": 1711
+    "g9": 861,
+    "g95": 948,
+    "g10": 1692
    },
    "basis": {
     "n90": 4,
@@ -5729,7 +5729,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 190,
-   "psa9_net": 327
+   "psa9_net": 323
   },
   {
    "title": "Pokemon - Tentacruel 38/147 Rev Holo Aquapolis",
@@ -5854,7 +5854,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/lanturn-reverse-holo-20",
    "matched": "Lanturn [Reverse Holo] #20   Pokemon Aquapolis",
    "aud": {
-    "raw": 52,
+    "raw": 48,
     "g7": 79,
     "g8": 99,
     "g9": 228,
@@ -5865,7 +5865,7 @@
     "n90": 5,
     "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 34.2,
+    "pc_avg": 31.7,
     "grade": "raw (NM)"
    },
    "value": 90,
@@ -5904,18 +5904,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/kadabra-reverse-holo-84",
    "matched": "Kadabra [Reverse Holo] #84   Pokemon Expedition",
    "aud": {
-    "raw": 118,
+    "raw": 110,
     "g7": 183,
     "g8": 266,
-    "g9": 752,
-    "g95": 827,
-    "g10": 904
+    "g9": 746,
+    "g95": 820,
+    "g10": 894
    },
    "basis": {
     "n90": 11,
     "last": "2026-11-28",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 77.36,
+    "pc_avg": 72.41,
     "grade": "raw (NM)"
    },
    "value": 129,
@@ -5954,18 +5954,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/kadabra-reverse-holo-84",
    "matched": "Kadabra [Reverse Holo] #84   Pokemon Expedition",
    "aud": {
-    "raw": 118,
+    "raw": 110,
     "g7": 183,
     "g8": 266,
-    "g9": 752,
-    "g95": 827,
-    "g10": 904
+    "g9": 746,
+    "g95": 820,
+    "g10": 894
    },
    "basis": {
     "n90": 11,
     "last": "2026-11-28",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 77.36,
+    "pc_avg": 72.41,
     "grade": "raw (NM)"
    },
    "value": 129,
@@ -5999,9 +5999,9 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/aerodactyl-1",
    "matched": "Aerodactyl #1   Pokemon Skyridge",
    "aud": {
-    "raw": 68,
+    "raw": 66,
     "g7": 45,
-    "g8": 160,
+    "g8": 127,
     "g9": 229,
     "g95": 251,
     "g10": 806
@@ -6010,7 +6010,7 @@
     "n90": 8,
     "last": "2026-11-27",
     "basis": "90-day NM median",
-    "pc_avg": 44.8,
+    "pc_avg": 43.6,
     "grade": "raw (NM)"
    },
    "value": 133,
@@ -6045,15 +6045,15 @@
    "matched": "Cloyster [Reverse Holo] #8   Pokemon Expedition",
    "aud": {
     "raw": 91,
-    "g7": 91,
-    "g8": 113,
+    "g7": 93,
+    "g8": 115,
     "g9": 345,
     "g95": 379,
     "g10": 822
    },
    "basis": {
-    "n90": 8,
-    "last": "2026-11-30",
+    "n90": 9,
+    "last": "2026-12-01",
     "basis": "90-day NM median",
     "pc_avg": 60.0,
     "grade": "raw (NM)"
@@ -6063,7 +6063,7 @@
    "gap": 0.31,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -153,
+   "psa8_net": -151,
    "psa9_net": 43
   },
   {
@@ -6089,7 +6089,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/misdreavus-reverse-holo-39",
    "matched": "Misdreavus [Reverse Holo] #39   Pokemon Skyridge",
    "aud": {
-    "raw": 144,
+    "raw": 182,
     "g7": 151,
     "g8": 270,
     "g9": 456,
@@ -6103,11 +6103,11 @@
     "thin": true,
     "grade": "raw (NM)"
    },
-   "value": 144,
-   "landed": 186,
-   "gap": -0.02,
+   "value": 182,
+   "landed": 228,
+   "gap": -0.23,
    "thin": true,
-   "signal": "FAIR",
+   "signal": "UNDER",
    "psa8_net": -20,
    "psa9_net": 126
   },
@@ -6134,25 +6134,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-revelation/crobat-double-holo-error-4",
    "matched": "Crobat [Double Holo Error] #4   Pokemon Neo Revelation",
    "aud": {
-    "raw": 102,
-    "g7": 197,
-    "g8": 289,
+    "raw": 113,
+    "g7": 274,
+    "g8": 304,
     "g9": 632,
     "g95": 695
    },
    "basis": {
-    "n90": 6,
-    "last": "2026-10-31",
+    "n90": 7,
+    "last": "2026-11-28",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 67.31,
+    "pc_avg": 74.04,
     "grade": "raw (NM)"
    },
-   "value": 137,
-   "landed": 178,
-   "gap": -0.26,
+   "value": 128,
+   "landed": 168,
+   "gap": -0.21,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 35,
+   "psa8_net": 47,
    "psa9_net": 304
   },
   {
@@ -6178,18 +6178,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-jungle/scyther-no-symbol-10",
    "matched": "Scyther [No Symbol] #10   Pokemon Jungle",
    "aud": {
-    "raw": 61,
-    "g7": 145,
-    "g8": 190,
-    "g9": 482,
-    "g95": 529,
+    "raw": 57,
+    "g7": 133,
+    "g8": 203,
+    "g9": 470,
+    "g95": 517,
     "g10": 3080
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-28",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 39.85,
+    "pc_avg": 37.42,
     "grade": "raw (NM)"
    },
    "value": 140,
@@ -6197,7 +6197,7 @@
    "gap": -0.35,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -32,
+   "psa8_net": -22,
    "psa9_net": 199
   },
   {
@@ -6223,18 +6223,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/wooper-reverse-holo-66",
    "matched": "Wooper [Reverse Holo] #66   Pokemon Aquapolis",
    "aud": {
-    "raw": 332,
+    "raw": 331,
     "g7": 112,
-    "g8": 651,
+    "g8": 616,
     "g9": 890,
     "g95": 980,
-    "g10": 26380
+    "g10": 24586
    },
    "basis": {
     "n90": 10,
     "last": "2026-11-26",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 217.98,
+    "pc_avg": 217.78,
     "grade": "raw (NM)"
    },
    "value": 494,
@@ -6242,7 +6242,7 @@
    "gap": -0.17,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 46,
+   "psa8_net": -19,
    "psa9_net": 270
   },
   {
@@ -6268,18 +6268,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/articuno-4",
    "matched": "Articuno #4   Pokemon Skyridge",
    "aud": {
-    "raw": 99,
+    "raw": 106,
     "g7": 81,
     "g8": 101,
-    "g9": 456,
-    "g95": 502,
+    "g9": 253,
+    "g95": 278,
     "g10": 2750
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-28",
     "basis": "90-day NM median",
-    "pc_avg": 65.0,
+    "pc_avg": 70.0,
     "grade": "raw (NM)"
    },
    "value": 170,
@@ -6288,7 +6288,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -202,
-   "psa9_net": 76
+   "psa9_net": -83
   },
   {
    "title": "Pokemon - Blastoise 37/165 Expedition",
@@ -6313,18 +6313,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/blastoise-37",
    "matched": "Blastoise #37   Pokemon Expedition",
    "aud": {
-    "raw": 152,
+    "raw": 145,
     "g7": 134,
-    "g8": 206,
+    "g8": 205,
     "g9": 498,
     "g95": 548,
     "g10": 1339
    },
    "basis": {
     "n90": 6,
-    "last": "2026-11-28",
+    "last": "2026-12-06",
     "basis": "90-day NM median",
-    "pc_avg": 100.0,
+    "pc_avg": 95.47,
     "grade": "raw (NM)"
    },
    "value": 186,
@@ -6332,7 +6332,7 @@
    "gap": 0.01,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -90,
+   "psa8_net": -117,
    "psa9_net": 122
   },
   {
@@ -6358,18 +6358,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/feraligatr-reverse-holo-47",
    "matched": "Feraligatr [Reverse Holo] #47   Pokemon Expedition",
    "aud": {
-    "raw": 137,
+    "raw": 150,
     "g7": 76,
     "g8": 455,
-    "g9": 1032,
-    "g95": 1135,
+    "g9": 1021,
+    "g95": 1123,
     "g10": 4562
    },
    "basis": {
-    "n90": 7,
+    "n90": 8,
     "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 90.0,
+    "pc_avg": 98.77,
     "grade": "raw (NM)"
    },
    "value": 221,
@@ -6403,18 +6403,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/poliwag-reverse-holo-125",
    "matched": "Poliwag [Reverse Holo] #125   Pokemon Expedition",
    "aud": {
-    "raw": 84,
+    "raw": 95,
     "g7": 37,
-    "g8": 114,
-    "g9": 592,
-    "g95": 651,
-    "g10": 1692
+    "g8": 152,
+    "g9": 514,
+    "g95": 566,
+    "g10": 1674
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-17",
+    "last": "2026-12-03",
     "basis": "90-day NM median",
-    "pc_avg": 55.53,
+    "pc_avg": 62.49,
     "grade": "raw (NM)"
    },
    "value": 84,
@@ -6422,8 +6422,8 @@
    "gap": 0.68,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -142,
-   "psa9_net": 232
+   "psa8_net": -112,
+   "psa9_net": 172
   },
   {
    "title": "Pokemon - Espeon 11/147 Aquapolis",
@@ -6448,18 +6448,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/espeon-11",
    "matched": "Espeon #11   Pokemon Aquapolis",
    "aud": {
-    "raw": 165,
+    "raw": 160,
     "g7": 88,
     "g8": 320,
     "g9": 407,
     "g95": 449,
-    "g10": 1683
+    "g10": 1707
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-29",
+    "n90": 7,
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 108.5,
+    "pc_avg": 105.0,
     "grade": "raw (NM)"
    },
    "value": 228,
@@ -6493,18 +6493,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-pokepark-forest/raikou-5",
    "matched": "Raikou #5   Pokemon Japanese PokePark Forest",
    "aud": {
-    "raw": 62,
+    "raw": 55,
     "g7": 114,
     "g8": 232,
     "g9": 256,
     "g95": 281,
-    "g10": 951
+    "g10": 913
    },
    "basis": {
     "n90": 4,
-    "last": "2026-11-30",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 41.0,
+    "pc_avg": 36.0,
     "grade": "raw (NM)"
    },
    "value": 102,
@@ -6672,18 +6672,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-legendary-treasures/charizard-reverse-holo-19",
    "matched": "Charizard [Reverse Holo] #19   Pokemon Legendary Treasures",
    "aud": {
-    "raw": 88,
+    "raw": 87,
     "g7": 248,
     "g8": 500,
     "g9": 1606,
     "g95": 1766,
-    "g10": 3591
+    "g10": 3487
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-30",
     "basis": "90-day NM median",
-    "pc_avg": 57.7,
+    "pc_avg": 57.2,
     "grade": "raw (NM)"
    },
    "value": 152,
@@ -6740,27 +6740,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-evolutions/charizard-11",
    "matched": "Charizard #11   Pokemon Evolutions",
    "aud": {
-    "raw": 100,
-    "g7": 152,
-    "g8": 187,
-    "g9": 306,
-    "g95": 796,
-    "g10": 13679
+    "raw": 94,
+    "g7": 151,
+    "g8": 183,
+    "g9": 308,
+    "g95": 608,
+    "g10": 13381
    },
    "basis": {
     "n90": 14,
-    "last": "2026-12-01",
+    "last": "2026-12-09",
     "basis": "90-day NM median",
-    "pc_avg": 66.07,
+    "pc_avg": 61.59,
     "grade": "raw (NM)"
    },
-   "value": 150,
-   "landed": 193,
-   "gap": 0.4,
+   "value": 145,
+   "landed": 187,
+   "gap": 0.45,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -157,
-   "psa9_net": -60
+   "psa9_net": -53
   },
   {
    "title": "PSA 10 - 2001 WOTC - Pokemon TCG League Promo - Neo Discovery",
@@ -7372,18 +7372,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/zapdos-ex-202",
    "matched": "Zapdos ex #202   Pokemon Scarlet & Violet 151",
    "aud": {
-    "raw": 97,
-    "g7": 81,
-    "g8": 100,
-    "g9": 119,
-    "g95": 139,
-    "g10": 479
+    "raw": 98,
+    "g7": 75,
+    "g8": 93,
+    "g9": 114,
+    "g95": 140,
+    "g10": 475
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 78.0,
+    "pc_avg": 75.0,
     "grade": "PSA 9"
    },
    "value": 114,
@@ -7438,23 +7438,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-inferno-x/oricorio-ex-111",
    "matched": "Oricorio Ex #111   Pokemon Japanese Inferno X",
    "aud": {
-    "raw": 34,
+    "raw": 36,
     "g7": 23,
     "g8": 29,
     "g9": 38,
-    "g95": 65,
-    "g10": 112
+    "g95": 62,
+    "g10": 106
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-07",
     "basis": "90-day median",
-    "pc_avg": 73.49,
+    "pc_avg": 70.0,
     "grade": "PSA 10"
    },
-   "value": 106,
-   "landed": 167,
-   "gap": 0.14,
+   "value": 104,
+   "landed": 164,
+   "gap": 0.16,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -8010,18 +8010,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/meowth-reverse-holo-78",
    "matched": "Meowth [Reverse Holo] #78   Pokemon Skyridge",
    "aud": {
-    "raw": 490,
-    "g7": 638,
-    "g8": 878,
-    "g9": 1141,
-    "g95": 1255,
-    "g10": 16545
+    "raw": 475,
+    "g7": 636,
+    "g8": 902,
+    "g9": 1787,
+    "g95": 1967,
+    "g10": 15998
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-25",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 322.02,
+    "pc_avg": 312.11,
     "grade": "raw (NM)"
    },
    "value": 601,
@@ -8030,7 +8030,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": 55,
-   "psa9_net": 162
+   "psa9_net": 668
   },
   {
    "title": "Pokemon - Tyranitar 29/165 Rev Holo Expedition",
@@ -8055,23 +8055,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/tyranitar-reverse-holo-29",
    "matched": "Tyranitar [Reverse Holo] #29   Pokemon Expedition",
    "aud": {
-    "raw": 255,
+    "raw": 285,
     "g7": 170,
-    "g8": 581,
+    "g8": 606,
     "g9": 1121,
     "g95": 1206,
     "g10": 8060
    },
    "basis": {
-    "n90": 3,
-    "last": "2026-11-21",
+    "n90": 4,
+    "last": "2026-12-06",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 167.39,
+    "pc_avg": 187.12,
     "grade": "raw (NM)"
    },
-   "value": 370,
-   "landed": 434,
-   "gap": 0.3,
+   "value": 312,
+   "landed": 371,
+   "gap": 0.54,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -5,
@@ -8123,18 +8123,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/raikou-reverse-holo-28",
    "matched": "Raikou [Reverse Holo] #28   Pokemon Skyridge",
    "aud": {
-    "raw": 262,
+    "raw": 264,
     "g7": 110,
     "g8": 136,
-    "g9": 959,
-    "g95": 1056,
-    "g10": 3991
+    "g9": 685,
+    "g95": 753,
+    "g10": 3907
    },
    "basis": {
     "n90": 4,
     "last": "2026-11-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 172.03,
+    "pc_avg": 173.23,
     "grade": "raw (NM)"
    },
    "value": 267,
@@ -8143,7 +8143,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -394,
-   "psa9_net": 779
+   "psa9_net": 305
   },
   {
    "title": "Pokemon- Golduck 50A/147 Rev Holo Aquapolis",
@@ -8168,18 +8168,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/golduck-reverse-holo-50a",
    "matched": "Golduck [Reverse Holo] #50a   Pokemon Aquapolis",
    "aud": {
-    "raw": 76,
+    "raw": 73,
     "g7": 71,
-    "g8": 218,
-    "g9": 555,
-    "g95": 610,
+    "g8": 270,
+    "g9": 539,
+    "g95": 593,
     "g10": 913
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-26",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 49.99,
+    "pc_avg": 47.85,
     "grade": "raw (NM)"
    },
    "value": 76,
@@ -8188,7 +8188,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -240,
-   "psa9_net": -17
+   "psa9_net": -29
   },
   {
    "title": "Pokemon- Golduck 50B/147 Rev Holo Aquapolis",
@@ -8213,18 +8213,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/golduck-reverse-holo-50b",
    "matched": "Golduck [Reverse Holo] #50b   Pokemon Aquapolis",
    "aud": {
-    "raw": 82,
+    "raw": 89,
     "g7": 59,
     "g8": 74,
     "g9": 304,
     "g95": 335,
-    "g10": 2167
+    "g10": 2795
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-25",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 53.94,
+    "pc_avg": 58.37,
     "grade": "raw (NM)"
    },
    "value": 106,
@@ -8281,23 +8281,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/tyranitar-66",
    "matched": "Tyranitar #66   Pokemon Expedition",
    "aud": {
-    "raw": 68,
+    "raw": 74,
     "g7": 137,
     "g8": 235,
     "g9": 309,
     "g95": 339,
-    "g10": 1484
+    "g10": 1471
    },
    "basis": {
-    "n90": 6,
-    "last": "2026-11-29",
+    "n90": 7,
+    "last": "2026-12-08",
     "basis": "90-day NM median",
-    "pc_avg": 45.0,
+    "pc_avg": 48.51,
     "grade": "raw (NM)"
    },
-   "value": 198,
-   "landed": 245,
-   "gap": 0.57,
+   "value": 183,
+   "landed": 228,
+   "gap": 0.7,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -198,
@@ -8326,18 +8326,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/furret-reverse-holo-48",
    "matched": "Furret [Reverse Holo] #48   Pokemon Aquapolis",
    "aud": {
-    "raw": 150,
+    "raw": 145,
     "g7": 491,
-    "g8": 520,
-    "g9": 572,
-    "g95": 602,
-    "g10": 615
+    "g8": 504,
+    "g9": 555,
+    "g95": 611,
+    "g10": 666
    },
    "basis": {
-    "n90": 9,
-    "last": "2026-11-27",
+    "n90": 11,
+    "last": "2026-12-02",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 98.73,
+    "pc_avg": 95.26,
     "grade": "raw (NM)"
    },
    "value": 183,
@@ -8346,7 +8346,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": 193,
-   "psa9_net": 47
+   "psa9_net": 34
   },
   {
    "title": "Pokemon - Delibird 49/144 Rev Holo Skyridge",
@@ -8378,10 +8378,10 @@
    "aud": {
     "raw": 140,
     "g7": 76,
-    "g8": 346,
-    "g9": 380,
-    "g95": 418,
-    "g10": 4562
+    "g8": 331,
+    "g9": 364,
+    "g95": 400,
+    "g10": 4587
    },
    "basis": {
     "n90": 5,
@@ -8396,7 +8396,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -123,
-   "psa9_net": -103
+   "psa9_net": -116
   },
   {
    "title": "Pokemon - Raichu 61/165 Rev Holo Expedition",
@@ -8421,18 +8421,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/raichu-reverse-holo-61",
    "matched": "Raichu [Reverse Holo] #61   Pokemon Expedition",
    "aud": {
-    "raw": 121,
+    "raw": 115,
     "g7": 297,
-    "g8": 341,
+    "g8": 339,
     "g9": 1110,
     "g95": 1221,
     "g10": 6465
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-30",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 79.5,
+    "pc_avg": 75.35,
     "grade": "raw (NM)"
    },
    "value": 183,
@@ -8471,18 +8471,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/persian-reverse-holo-42",
    "matched": "Persian [Reverse Holo] #42   Pokemon Skyridge",
    "aud": {
-    "raw": 62,
+    "raw": 70,
     "g7": 202,
     "g8": 317,
-    "g9": 429,
-    "g95": 502,
+    "g9": 425,
+    "g95": 460,
     "g10": 651
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-27",
     "basis": "90-day NM median",
-    "pc_avg": 40.6,
+    "pc_avg": 46.0,
     "grade": "raw (NM)"
    },
    "value": 130,
@@ -8516,18 +8516,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/umbreon-41",
    "matched": "Umbreon #41   Pokemon Aquapolis",
    "aud": {
-    "raw": 190,
-    "g7": 358,
-    "g8": 570,
+    "raw": 183,
+    "g7": 361,
+    "g8": 506,
     "g9": 989,
     "g95": 1088,
     "g10": 3232
    },
    "basis": {
     "n90": 11,
-    "last": "2026-11-29",
+    "last": "2026-12-02",
     "basis": "90-day NM median",
-    "pc_avg": 125.22,
+    "pc_avg": 120.55,
     "grade": "raw (NM)"
    },
    "value": 411,
@@ -8535,7 +8535,7 @@
    "gap": -0.29,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 66,
+   "psa8_net": 62,
    "psa9_net": 393
   },
   {
@@ -8561,18 +8561,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/tyranitar-40",
    "matched": "Tyranitar #40   Pokemon Aquapolis",
    "aud": {
-    "raw": 96,
+    "raw": 114,
     "g7": 221,
     "g8": 276,
-    "g9": 586,
-    "g95": 645,
-    "g10": 1160
+    "g9": 491,
+    "g95": 540,
+    "g10": 1144
    },
    "basis": {
     "n90": 7,
-    "last": "2026-11-27",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 63.29,
+    "pc_avg": 75.0,
     "grade": "raw (NM)"
    },
    "value": 228,
@@ -8581,7 +8581,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -165,
-   "psa9_net": 39
+   "psa9_net": 6
   },
   {
    "title": "Pokemon- Murkrow 79/144 Rev Holo Skyridge",
@@ -8611,18 +8611,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/murkrow-reverse-holo-79",
    "matched": "Murkrow [Reverse Holo] #79   Pokemon Skyridge",
    "aud": {
-    "raw": 169,
-    "g7": 104,
-    "g8": 361,
-    "g9": 403,
-    "g95": 444,
+    "raw": 168,
+    "g7": 103,
+    "g8": 308,
+    "g9": 392,
+    "g95": 430,
     "g10": 1944
    },
    "basis": {
     "n90": 8,
     "last": "2026-11-16",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 110.92,
+    "pc_avg": 110.59,
     "grade": "raw (NM)"
    },
    "value": 228,
@@ -8631,7 +8631,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -130,
-   "psa9_net": -55
+   "psa9_net": -64
   },
   {
    "title": "Pokemon - Pichu 22/165 Rev Holo Expedition",
@@ -8656,18 +8656,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/pichu-reverse-holo-22",
    "matched": "Pichu [Reverse Holo] #22   Pokemon Expedition",
    "aud": {
-    "raw": 106,
+    "raw": 137,
     "g7": 55,
-    "g8": 698,
-    "g9": 993,
-    "g95": 1092,
-    "g10": 1612
+    "g8": 688,
+    "g9": 1046,
+    "g95": 1150,
+    "g10": 9156
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-21",
     "basis": "90-day NM median",
-    "pc_avg": 70.0,
+    "pc_avg": 89.99,
     "grade": "raw (NM)"
    },
    "value": 341,
@@ -8676,7 +8676,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": 181,
-   "psa9_net": 407
+   "psa9_net": 448
   },
   {
    "title": "Pokemon- Cyndaquil 104/165 Rev Holo Expedition",
@@ -8701,18 +8701,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/cyndaquil-reverse-holo-104",
    "matched": "Cyndaquil [Reverse Holo] #104   Pokemon Expedition",
    "aud": {
-    "raw": 127,
+    "raw": 122,
     "g7": 164,
-    "g8": 170,
-    "g9": 682,
-    "g95": 750,
-    "g10": 6943
+    "g8": 325,
+    "g9": 690,
+    "g95": 759,
+    "g10": 6785
    },
    "basis": {
-    "n90": 13,
-    "last": "2026-11-29",
+    "n90": 15,
+    "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 83.81,
+    "pc_avg": 79.98,
     "grade": "raw (NM)"
    },
    "value": 167,
@@ -8720,8 +8720,8 @@
    "gap": 0.56,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -218,
-   "psa9_net": 183
+   "psa8_net": -96,
+   "psa9_net": 189
   },
   {
    "title": "Pokemon- Persian 42/144 Rev Holo Skyridge",
@@ -8751,18 +8751,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/persian-reverse-holo-42",
    "matched": "Persian [Reverse Holo] #42   Pokemon Skyridge",
    "aud": {
-    "raw": 62,
+    "raw": 70,
     "g7": 202,
     "g8": 317,
-    "g9": 429,
-    "g95": 502,
+    "g9": 425,
+    "g95": 460,
     "g10": 651
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-27",
     "basis": "90-day NM median",
-    "pc_avg": 40.6,
+    "pc_avg": 46.0,
     "grade": "raw (NM)"
    },
    "value": 130,
@@ -8797,9 +8797,9 @@
    "matched": "Ursaring [Reverse Holo] #110   Pokemon Skyridge",
    "aud": {
     "raw": 220,
-    "g7": 205,
-    "g8": 393,
-    "g9": 1352,
+    "g7": 204,
+    "g8": 423,
+    "g9": 1207,
     "g95": 1521,
     "g10": 6675
    },
@@ -8815,8 +8815,8 @@
    "gap": -0.31,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -43,
-   "psa9_net": 769
+   "psa8_net": -17,
+   "psa9_net": 738
   },
   {
    "title": "Pokemon - Clefable 7/165 Holo Expedition",
@@ -8865,22 +8865,22 @@
    "matched": "Seel [Reverse Holo] #95   Pokemon Skyridge",
    "aud": {
     "raw": 106,
-    "g7": 242,
-    "g8": 324,
+    "g7": 244,
+    "g8": 303,
     "g9": 406,
     "g95": 551,
     "g10": 3477
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-12",
+    "n90": 6,
+    "last": "2026-12-08",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 69.99,
     "grade": "raw (NM)"
    },
-   "value": 106,
-   "landed": 145,
-   "gap": 1.46,
+   "value": 108,
+   "landed": 146,
+   "gap": 1.42,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -97,
@@ -8909,18 +8909,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/dragonair-reverse-holo-75",
    "matched": "Dragonair [Reverse Holo] #75   Pokemon Expedition",
    "aud": {
-    "raw": 123,
+    "raw": 116,
     "g7": 106,
-    "g8": 236,
-    "g9": 785,
-    "g95": 864,
-    "g10": 943
+    "g8": 237,
+    "g9": 789,
+    "g95": 867,
+    "g10": 946
    },
    "basis": {
     "n90": 4,
-    "last": "2026-11-27",
+    "last": "2026-12-01",
     "basis": "90-day NM median",
-    "pc_avg": 80.54,
+    "pc_avg": 76.51,
     "grade": "raw (NM)"
    },
    "value": 209,
@@ -8928,7 +8928,7 @@
    "gap": 0.15,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -146,
+   "psa8_net": -145,
    "psa9_net": 288
   },
   {
@@ -8954,18 +8954,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/dragonair-reverse-holo-75",
    "matched": "Dragonair [Reverse Holo] #75   Pokemon Expedition",
    "aud": {
-    "raw": 123,
+    "raw": 116,
     "g7": 106,
-    "g8": 236,
-    "g9": 785,
-    "g95": 864,
-    "g10": 943
+    "g8": 237,
+    "g9": 789,
+    "g95": 867,
+    "g10": 946
    },
    "basis": {
     "n90": 4,
-    "last": "2026-11-27",
+    "last": "2026-12-01",
     "basis": "90-day NM median",
-    "pc_avg": 80.54,
+    "pc_avg": 76.51,
     "grade": "raw (NM)"
    },
    "value": 209,
@@ -8973,7 +8973,7 @@
    "gap": 0.11,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -136,
+   "psa8_net": -135,
    "psa9_net": 298
   },
   {
@@ -8999,18 +8999,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/dratini-reverse-holo-107",
    "matched": "Dratini [Reverse Holo] #107   Pokemon Expedition",
    "aud": {
-    "raw": 78,
-    "g7": 131,
-    "g8": 164,
+    "raw": 76,
+    "g7": 151,
+    "g8": 188,
     "g9": 458,
     "g95": 503,
-    "g10": 3456
+    "g10": 2936
    },
    "basis": {
-    "n90": 12,
-    "last": "2026-11-30",
+    "n90": 13,
+    "last": "2026-12-06",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 51.0,
+    "pc_avg": 50.0,
     "grade": "raw (NM)"
    },
    "value": 111,
@@ -9018,7 +9018,7 @@
    "gap": 1.08,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -193,
+   "psa8_net": -174,
    "psa9_net": 37
   },
   {
@@ -9044,9 +9044,9 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/meowth-reverse-holo-121",
    "matched": "Meowth [Reverse Holo] #121   Pokemon Expedition",
    "aud": {
-    "raw": 68,
+    "raw": 77,
     "g7": 112,
-    "g8": 358,
+    "g8": 422,
     "g9": 837,
     "g95": 920,
     "g10": 4944
@@ -9055,7 +9055,7 @@
     "n90": 19,
     "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 45.0,
+    "pc_avg": 50.5,
     "grade": "raw (NM)"
    },
    "value": 85,
@@ -9089,18 +9089,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/tyranitar-40",
    "matched": "Tyranitar #40   Pokemon Aquapolis",
    "aud": {
-    "raw": 96,
+    "raw": 114,
     "g7": 221,
     "g8": 276,
-    "g9": 586,
-    "g95": 645,
-    "g10": 1160
+    "g9": 491,
+    "g95": 540,
+    "g10": 1144
    },
    "basis": {
     "n90": 7,
-    "last": "2026-11-27",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 63.29,
+    "pc_avg": 75.0,
     "grade": "raw (NM)"
    },
    "value": 228,
@@ -9109,7 +9109,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -105,
-   "psa9_net": 99
+   "psa9_net": 66
   },
   {
    "title": "Pokemon - Politoed 25/144 Rev Holo Skyridge",
@@ -9134,18 +9134,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/politoed-reverse-holo-25",
    "matched": "Politoed [Reverse Holo] #25   Pokemon Skyridge",
    "aud": {
-    "raw": 114,
+    "raw": 121,
     "g7": 49,
     "g8": 297,
-    "g9": 880,
-    "g95": 967,
-    "g10": 2794
+    "g9": 882,
+    "g95": 970,
+    "g10": 2469
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-08",
     "basis": "90-day NM median",
-    "pc_avg": 74.99,
+    "pc_avg": 79.26,
     "grade": "raw (NM)"
    },
    "value": 191,
@@ -9184,18 +9184,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/kangaskhan-reverse-holo-88",
    "matched": "Kangaskhan [Reverse Holo] #88   Pokemon Aquapolis",
    "aud": {
-    "raw": 82,
+    "raw": 84,
     "g7": 232,
     "g8": 380,
-    "g9": 443,
-    "g95": 488,
-    "g10": 2107
+    "g9": 437,
+    "g95": 481,
+    "g10": 2826
    },
    "basis": {
-    "n90": 9,
-    "last": "2026-11-29",
+    "n90": 11,
+    "last": "2026-12-04",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 54.0,
+    "pc_avg": 55.5,
     "grade": "raw (NM)"
    },
    "value": 186,
@@ -9204,7 +9204,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -3,
-   "psa9_net": 46
+   "psa9_net": 41
   },
   {
    "title": "Pokemon - Seel 95/144 Rev Holo Skyridge",
@@ -9230,22 +9230,22 @@
    "matched": "Seel [Reverse Holo] #95   Pokemon Skyridge",
    "aud": {
     "raw": 106,
-    "g7": 242,
-    "g8": 324,
+    "g7": 244,
+    "g8": 303,
     "g9": 406,
     "g95": 551,
     "g10": 3477
    },
    "basis": {
-    "n90": 5,
-    "last": "2026-11-12",
+    "n90": 6,
+    "last": "2026-12-08",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 69.99,
     "grade": "raw (NM)"
    },
-   "value": 106,
-   "landed": 145,
-   "gap": 0.99,
+   "value": 108,
+   "landed": 146,
+   "gap": 0.95,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -47,
@@ -9276,23 +9276,23 @@
    "aud": {
     "raw": 136,
     "g7": 157,
-    "g8": 380,
+    "g8": 378,
     "g9": 456,
     "g95": 502,
     "g10": 608
    },
    "basis": {
-    "n90": 2,
-    "last": "2026-11-27",
-    "basis": "PriceCharting average (mixed condition)",
-    "thin": true,
+    "n90": 3,
+    "last": "2026-12-02",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 89.2,
     "grade": "raw (NM)"
    },
-   "value": 136,
-   "landed": 177,
-   "gap": 0.55,
-   "thin": true,
-   "signal": "OVER",
+   "value": 167,
+   "landed": 212,
+   "gap": 0.26,
+   "thin": false,
+   "signal": "OVER-US",
    "psa8_net": -3,
    "psa9_net": 59
   },
@@ -9321,16 +9321,16 @@
    "aud": {
     "raw": 84,
     "g7": 266,
-    "g8": 405,
+    "g8": 413,
     "g9": 723,
     "g95": 796,
-    "g10": 1119
+    "g10": 1098
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-09",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 55.19,
+    "pc_avg": 55.0,
     "grade": "raw (NM)"
    },
    "value": 131,
@@ -9338,7 +9338,7 @@
    "gap": 0.61,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 21,
+   "psa8_net": 27,
    "psa9_net": 239
   },
   {
@@ -9364,18 +9364,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/wigglytuff-reverse-holo-34",
    "matched": "Wigglytuff [Reverse Holo] #34   Pokemon Skyridge",
    "aud": {
-    "raw": 165,
-    "g7": 93,
-    "g8": 116,
+    "raw": 166,
+    "g7": 138,
+    "g8": 233,
     "g9": 607,
     "g95": 668,
-    "g10": 2112
+    "g10": 2111
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-28",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 108.71,
+    "pc_avg": 109.04,
     "grade": "raw (NM)"
    },
    "value": 281,
@@ -9383,7 +9383,7 @@
    "gap": -0.28,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -200,
+   "psa8_net": 7,
    "psa9_net": 235
   },
   {
@@ -9411,8 +9411,8 @@
    "aud": {
     "raw": 113,
     "g8": 282,
-    "g9": 421,
-    "g95": 462,
+    "g9": 380,
+    "g95": 418,
     "g10": 2241
    },
    "basis": {
@@ -9428,7 +9428,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -70,
-   "psa9_net": 77
+   "psa9_net": 29
   },
   {
    "title": "Pokemon- Kingdra 19/147 Rev Holo Aquapolis",
@@ -9453,18 +9453,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/kingdra-reverse-holo-19",
    "matched": "Kingdra [Reverse Holo] #19   Pokemon Aquapolis",
    "aud": {
-    "raw": 80,
-    "g7": 158,
-    "g8": 198,
+    "raw": 75,
+    "g7": 154,
+    "g8": 192,
     "g9": 456,
-    "g95": 516,
+    "g95": 487,
     "g10": 1369
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-29",
     "basis": "90-day NM median",
-    "pc_avg": 52.5,
+    "pc_avg": 49.5,
     "grade": "raw (NM)"
    },
    "value": 120,
@@ -9472,7 +9472,7 @@
    "gap": 0.59,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -126,
+   "psa8_net": -131,
    "psa9_net": 136
   },
   {
@@ -9503,7 +9503,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/lanturn-reverse-holo-20",
    "matched": "Lanturn [Reverse Holo] #20   Pokemon Aquapolis",
    "aud": {
-    "raw": 52,
+    "raw": 48,
     "g7": 79,
     "g8": 99,
     "g9": 228,
@@ -9514,7 +9514,7 @@
     "n90": 5,
     "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 34.2,
+    "pc_avg": 31.7,
     "grade": "raw (NM)"
    },
    "value": 90,
@@ -9549,7 +9549,7 @@
    "matched": "Horsea [Reverse Holo] #84   Pokemon Aquapolis",
    "aud": {
     "raw": 95,
-    "g7": 106,
+    "g7": 107,
     "g8": 266,
     "g9": 455,
     "g95": 500,
@@ -9559,7 +9559,7 @@
     "n90": 9,
     "last": "2026-11-15",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 62.58,
+    "pc_avg": 62.36,
     "grade": "raw (NM)"
    },
    "value": 114,
@@ -9601,8 +9601,8 @@
     "g10": 684
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-29",
+    "n90": 11,
+    "last": "2026-12-04",
     "basis": "90-day NM median",
     "pc_avg": 71.63,
     "grade": "raw (NM)"
@@ -9729,18 +9729,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/magikarp-118",
    "matched": "Magikarp #118   Pokemon Expedition",
    "aud": {
-    "raw": 55,
+    "raw": 39,
     "g7": 60,
-    "g8": 144,
-    "g9": 280,
-    "g95": 309,
+    "g8": 117,
+    "g9": 275,
+    "g95": 303,
     "g10": 1694
    },
    "basis": {
-    "n90": 14,
-    "last": "2026-12-01",
+    "n90": 19,
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 35.99,
+    "pc_avg": 25.95,
     "grade": "raw (NM)"
    },
    "value": 60,
@@ -9748,7 +9748,7 @@
    "gap": 1.18,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -91,
+   "psa8_net": -108,
    "psa9_net": -11
   },
   {
@@ -9797,23 +9797,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-next-destinies/chandelure-101",
    "matched": "Chandelure #101   Pokemon Next Destinies",
    "aud": {
-    "raw": 352,
-    "g7": 287,
-    "g8": 359,
-    "g9": 1718,
-    "g95": 1889,
+    "raw": 382,
+    "g7": 289,
+    "g8": 361,
+    "g9": 1687,
+    "g95": 1856,
     "g10": 2132
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-27",
+    "n90": 5,
+    "last": "2026-12-02",
     "basis": "90-day NM median",
-    "pc_avg": 231.36,
+    "pc_avg": 251.44,
     "grade": "raw (NM)"
    },
-   "value": 437,
-   "landed": 508,
-   "gap": -0.4,
+   "value": 441,
+   "landed": 513,
+   "gap": -0.41,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -53,
@@ -9887,22 +9887,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-mega-evolution/bulbasaur-133",
    "matched": "Bulbasaur #133   Pokemon Mega Evolution",
    "aud": {
-    "raw": 24,
+    "raw": 22,
     "g7": 23,
     "g8": 24,
-    "g9": 37,
-    "g95": 39,
-    "g10": 138
+    "g9": 36,
+    "g95": 40,
+    "g10": 142
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 91.0,
+    "pc_avg": 93.5,
     "grade": "PSA 10"
    },
    "value": 138,
-   "landed": 202,
+   "landed": 201,
    "gap": 5.24,
    "thin": false,
    "signal": "OVER"
@@ -9930,23 +9930,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-triplet-beat/magikarp-80",
    "matched": "Magikarp #80   Pokemon Japanese Triplet Beat",
    "aud": {
-    "raw": 139,
-    "g7": 124,
-    "g8": 189,
-    "g9": 208,
-    "g95": 210,
-    "g10": 290
+    "raw": 147,
+    "g7": 119,
+    "g8": 176,
+    "g9": 195,
+    "g95": 207,
+    "g10": 267
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 190.77,
+    "pc_avg": 175.33,
     "grade": "PSA 10"
    },
-   "value": 262,
-   "landed": 337,
-   "gap": 0.38,
+   "value": 267,
+   "landed": 343,
+   "gap": 0.35,
    "thin": false,
    "signal": "OVER"
   },
@@ -9974,22 +9974,22 @@
    "matched": "Dark Gyarados [Prerelease] #8   Pokemon Team Rocket",
    "aud": {
     "raw": 52,
-    "g7": 85,
-    "g8": 122,
-    "g9": 259,
-    "g95": 284,
+    "g7": 82,
+    "g8": 125,
+    "g9": 238,
+    "g95": 262,
     "g10": 2868
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-25",
+    "last": "2026-12-04",
     "basis": "90-day median",
-    "pc_avg": 170.0,
+    "pc_avg": 156.18,
     "grade": "PSA 9"
    },
-   "value": 259,
-   "landed": 334,
-   "gap": 0.01,
+   "value": 245,
+   "landed": 319,
+   "gap": 0.07,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -10016,7 +10016,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/shuckle-reverse-holo-96",
    "matched": "Shuckle [Reverse Holo] #96   Pokemon Skyridge",
    "aud": {
-    "raw": 383,
+    "raw": 384,
     "g7": 141,
     "g8": 570,
     "g9": 1222,
@@ -10027,7 +10027,7 @@
     "n90": 3,
     "last": "2026-11-24",
     "basis": "90-day NM median",
-    "pc_avg": 251.49,
+    "pc_avg": 252.24,
     "grade": "raw (NM)"
    },
    "value": 443,
@@ -10035,8 +10035,8 @@
    "gap": 0.04,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -76,
-   "psa9_net": 410
+   "psa8_net": -101,
+   "psa9_net": 406
   },
   {
    "title": "Pokemon- Suicune 37/147 Rev Holo Aquapolis",
@@ -10106,18 +10106,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/dugtrio-reverse-holo-52",
    "matched": "Dugtrio [Reverse Holo] #52   Pokemon Skyridge",
    "aud": {
-    "raw": 193,
+    "raw": 228,
     "g7": 43,
     "g8": 403,
     "g9": 444,
     "g95": 488,
-    "g10": 2118
+    "g10": 1555
    },
    "basis": {
     "n90": 5,
-    "last": "2026-11-27",
+    "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 126.94,
+    "pc_avg": 150.0,
     "grade": "raw (NM)"
    },
    "value": 289,
@@ -10126,7 +10126,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -105,
-   "psa9_net": -88
+   "psa9_net": -99
   },
   {
    "title": "Pokemon - Grimer 79/147 Rev Holo Aquapolis",
@@ -10151,27 +10151,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/grimer-reverse-holo-79",
    "matched": "Grimer [Reverse Holo] #79   Pokemon Aquapolis",
    "aud": {
-    "raw": 116,
+    "raw": 119,
     "g7": 61,
-    "g8": 399,
-    "g9": 747,
-    "g95": 821,
+    "g8": 370,
+    "g9": 519,
+    "g95": 570,
     "g10": 1095
    },
    "basis": {
     "n90": 1,
-    "last": "2026-11-25",
+    "last": "2026-12-05",
     "basis": "PriceCharting average (mixed condition)",
     "thin": true,
     "grade": "raw (NM)"
    },
-   "value": 116,
-   "landed": 155,
-   "gap": 1.68,
+   "value": 119,
+   "landed": 158,
+   "gap": 1.61,
    "thin": true,
    "signal": "OVER",
-   "psa8_net": -20,
-   "psa9_net": 314
+   "psa8_net": -65,
+   "psa9_net": 134
   },
   {
    "title": "Pokemon - Marowak 54/147 Rev Holo Aquapolis",
@@ -10196,18 +10196,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/marowak-reverse-holo-54",
    "matched": "Marowak [Reverse Holo] #54   Pokemon Aquapolis",
    "aud": {
-    "raw": 111,
+    "raw": 80,
     "g7": 178,
     "g8": 222,
-    "g9": 547,
-    "g95": 601,
+    "g9": 544,
+    "g95": 599,
     "g10": 22816
    },
    "basis": {
     "n90": 7,
     "last": "2026-11-30",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 73.09,
+    "pc_avg": 52.5,
     "grade": "raw (NM)"
    },
    "value": 183,
@@ -10216,7 +10216,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -227,
-   "psa9_net": 27
+   "psa9_net": 25
   },
   {
    "title": "Pokemon- Primeape 29/147 Rev Holo Aquapolis",
@@ -10242,11 +10242,11 @@
    "matched": "Primeape [Reverse Holo] #29   Pokemon Aquapolis",
    "aud": {
     "raw": 152,
-    "g7": 130,
-    "g8": 133,
+    "g7": 135,
+    "g8": 259,
     "g9": 526,
     "g95": 578,
-    "g10": 579
+    "g10": 578
    },
    "basis": {
     "n90": 3,
@@ -10260,7 +10260,7 @@
    "gap": -0.11,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -257,
+   "psa8_net": -128,
    "psa9_net": -5
   },
   {
@@ -10286,26 +10286,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/scyther-reverse-holo-57",
    "matched": "Scyther [Reverse Holo] #57   Pokemon Aquapolis",
    "aud": {
-    "raw": 119,
+    "raw": 114,
     "g7": 79,
-    "g8": 268,
+    "g8": 262,
     "g9": 607,
     "g95": 668,
     "g10": 7800
    },
    "basis": {
-    "n90": 6,
-    "last": "2026-11-23",
+    "n90": 7,
+    "last": "2026-12-04",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 78.0,
+    "pc_avg": 75.0,
     "grade": "raw (NM)"
    },
-   "value": 213,
-   "landed": 262,
-   "gap": 0.08,
+   "value": 183,
+   "landed": 228,
+   "gap": 0.26,
    "thin": false,
-   "signal": "OVER-US",
-   "psa8_net": -111,
+   "signal": "OVER",
+   "psa8_net": -116,
    "psa9_net": 154
   },
   {
@@ -10331,26 +10331,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/vulpix-reverse-holo-136",
    "matched": "Vulpix [Reverse Holo] #136   Pokemon Expedition",
    "aud": {
-    "raw": 103,
-    "g7": 123,
-    "g8": 153,
-    "g9": 608,
-    "g95": 668,
+    "raw": 123,
+    "g7": 122,
+    "g8": 152,
+    "g9": 602,
+    "g95": 662,
     "g10": 5492
    },
    "basis": {
-    "n90": 15,
+    "n90": 16,
     "last": "2026-11-29",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 68.0,
+    "pc_avg": 80.99,
     "grade": "raw (NM)"
    },
-   "value": 183,
-   "landed": 228,
-   "gap": 0.26,
+   "value": 198,
+   "landed": 245,
+   "gap": 0.17,
    "thin": false,
-   "signal": "OVER",
-   "psa8_net": -201,
+   "signal": "OVER-US",
+   "psa8_net": -202,
    "psa9_net": 275
   },
   {
@@ -10376,8 +10376,8 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/scizor-reverse-holo-32",
    "matched": "Scizor [Reverse Holo] #32   Pokemon Aquapolis",
    "aud": {
-    "raw": 136,
-    "g7": 228,
+    "raw": 139,
+    "g7": 226,
     "g8": 303,
     "g9": 736,
     "g95": 809,
@@ -10387,7 +10387,7 @@
     "n90": 5,
     "last": "2026-11-25",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 89.72,
+    "pc_avg": 91.18,
     "grade": "raw (NM)"
    },
    "value": 170,
@@ -10559,23 +10559,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-genesis/bellossom-1st-edition-3",
    "matched": "Bellossom [1st Edition] #3   Pokemon Neo Genesis",
    "aud": {
-    "raw": 118,
+    "raw": 96,
     "g7": 121,
-    "g8": 247,
-    "g9": 403,
+    "g8": 213,
+    "g9": 392,
     "g95": 642,
-    "g10": 6845
+    "g10": 3384
    },
    "basis": {
-    "n90": 23,
-    "last": "2026-11-28",
+    "n90": 25,
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 162.68,
+    "pc_avg": 140.0,
     "grade": "PSA 8"
    },
-   "value": 230,
-   "landed": 302,
-   "gap": 0.35,
+   "value": 228,
+   "landed": 300,
+   "gap": 0.36,
    "thin": false,
    "signal": "OVER"
   },
@@ -10610,15 +10610,15 @@
     "raw": 76,
     "g7": 100,
     "g8": 125,
-    "g9": 282,
-    "g95": 310,
-    "g10": 1281
+    "g9": 283,
+    "g95": 312,
+    "g10": 1309
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-01",
     "basis": "90-day median",
-    "pc_avg": 185.15,
+    "pc_avg": 186.26,
     "grade": "PSA 9"
    },
    "value": 251,
@@ -10650,18 +10650,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/zapdos-ex-202",
    "matched": "Zapdos ex #202   Pokemon Scarlet & Violet 151",
    "aud": {
-    "raw": 97,
-    "g7": 81,
-    "g8": 100,
-    "g9": 119,
-    "g95": 139,
-    "g10": 479
+    "raw": 98,
+    "g7": 75,
+    "g8": 93,
+    "g9": 114,
+    "g95": 140,
+    "g10": 475
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 78.0,
+    "pc_avg": 75.0,
     "grade": "PSA 9"
    },
    "value": 114,
@@ -10693,12 +10693,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-hidden-fates/moltres-&-zapdos-&-articuno-gx-66",
    "matched": "Moltres & Zapdos & Articuno GX #66   Pokemon Hidden Fates",
    "aud": {
-    "raw": 62,
+    "raw": 55,
     "g7": 45,
-    "g8": 53,
-    "g9": 71,
+    "g8": 60,
+    "g9": 70,
     "g95": 118,
-    "g10": 230
+    "g10": 243
    },
    "basis": {
     "grade": "ACE 10",
@@ -10706,9 +10706,9 @@
     "n90": null,
     "thin": true
    },
-   "value": 135,
-   "landed": 198,
-   "gap": -0.18,
+   "value": 133,
+   "landed": 196,
+   "gap": -0.17,
    "thin": true,
    "signal": "FAIR"
   },
@@ -10872,23 +10872,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/nidoqueen-h21",
    "matched": "Nidoqueen #H21   Pokemon Skyridge",
    "aud": {
-    "raw": 238,
+    "raw": 251,
     "g7": 532,
-    "g8": 681,
-    "g9": 824,
+    "g8": 683,
+    "g9": 858,
     "g95": 1076,
-    "g10": 6449
+    "g10": 5507
    },
    "basis": {
-    "n90": 6,
-    "last": "2026-11-25",
+    "n90": 7,
+    "last": "2026-12-06",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 156.79,
+    "pc_avg": 165.0,
     "grade": "raw (NM)"
    },
-   "value": 448,
-   "landed": 520,
-   "gap": 0.21,
+   "value": 418,
+   "landed": 488,
+   "gap": 0.29,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -59,
@@ -10915,7 +10915,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-expedition/gengar-reverse-holo-13)"
+   "why": "no PriceCharting card fit (top result /game/pokemon-delta-reign/jolteon-reverse-holo-32)"
   },
   {
    "title": "Pokemon- Poliwrath H24/H32 Skyridge",
@@ -10940,18 +10940,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/poliwrath-h24",
    "matched": "Poliwrath #H24   Pokemon Skyridge",
    "aud": {
-    "raw": 566,
+    "raw": 561,
     "g7": 1196,
     "g8": 1521,
-    "g9": 2168,
-    "g95": 2385,
+    "g9": 1991,
+    "g95": 2190,
     "g10": 10734
    },
    "basis": {
     "n90": 4,
-    "last": "2026-11-16",
+    "last": "2026-12-07",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 372.03,
+    "pc_avg": 368.84,
     "grade": "raw (NM)"
    },
    "value": 1025,
@@ -10960,7 +10960,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 1027,
-   "psa9_net": 1340
+   "psa9_net": 1325
   },
   {
    "title": "Pokemon - Slowking 34/147 Rev Holo Aquapolis",
@@ -11008,18 +11008,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/azumarill-h4",
    "matched": "Azumarill #H4   Pokemon Aquapolis",
    "aud": {
-    "raw": 191,
+    "raw": 170,
     "g7": 388,
-    "g8": 552,
-    "g9": 1234,
-    "g95": 1357,
-    "g10": 16352
+    "g8": 776,
+    "g9": 1113,
+    "g95": 1224,
+    "g10": 11219
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-30",
+    "last": "2026-12-03",
     "basis": "90-day NM median",
-    "pc_avg": 125.25,
+    "pc_avg": 111.85,
     "grade": "raw (NM)"
    },
    "value": 345,
@@ -11027,8 +11027,8 @@
    "gap": -0.01,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 2,
-   "psa9_net": 647
+   "psa8_net": 248,
+   "psa9_net": 535
   },
   {
    "title": "Pokemon - Dark Scizor 9/105 Holo Neo Destiny",
@@ -11053,23 +11053,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/dark-scizor-9",
    "matched": "Dark Scizor #9   Pokemon Neo Destiny",
    "aud": {
-    "raw": 115,
-    "g7": 348,
-    "g8": 436,
-    "g9": 795,
-    "g95": 875,
-    "g10": 9372
+    "raw": 168,
+    "g7": 442,
+    "g8": 445,
+    "g9": 776,
+    "g95": 853,
+    "g10": 8264
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-29",
+    "n90": 5,
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 75.77,
+    "pc_avg": 110.44,
     "grade": "raw (NM)"
    },
-   "value": 327,
-   "landed": 387,
-   "gap": 0.04,
+   "value": 319,
+   "landed": 379,
+   "gap": 0.07,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": 22,
@@ -11098,26 +11098,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/dark-feraligatr-5",
    "matched": "Dark Feraligatr #5   Pokemon Neo Destiny",
    "aud": {
-    "raw": 127,
-    "g7": 247,
-    "g8": 388,
+    "raw": 131,
+    "g7": 223,
+    "g8": 381,
     "g9": 619,
     "g95": 681,
     "g10": 6083
    },
    "basis": {
     "n90": 7,
-    "last": "2026-11-30",
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 83.75,
+    "pc_avg": 85.92,
     "grade": "raw (NM)"
    },
-   "value": 252,
-   "landed": 305,
-   "gap": 0.35,
+   "value": 228,
+   "landed": 278,
+   "gap": 0.5,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -75,
+   "psa8_net": -89,
    "psa9_net": 99
   },
   {
@@ -11143,18 +11143,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/feraligatr-reverse-holo-12",
    "matched": "Feraligatr [Reverse Holo] #12   Pokemon Expedition",
    "aud": {
-    "raw": 162,
-    "g7": 252,
+    "raw": 150,
+    "g7": 256,
     "g8": 461,
-    "g9": 1081,
-    "g95": 1190,
-    "g10": 1297
+    "g9": 1064,
+    "g95": 1170,
+    "g10": 1276
    },
    "basis": {
     "n90": 13,
     "last": "2026-11-30",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 106.5,
+    "pc_avg": 98.3,
     "grade": "raw (NM)"
    },
    "value": 228,
@@ -11163,7 +11163,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -60,
-   "psa9_net": 426
+   "psa9_net": 412
   },
   {
    "title": "Pokemon- Totodile 135/165 Rev Holo Expedition",
@@ -11188,18 +11188,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/totodile-reverse-holo-135",
    "matched": "Totodile [Reverse Holo] #135   Pokemon Expedition",
    "aud": {
-    "raw": 164,
+    "raw": 169,
     "g7": 328,
-    "g8": 535,
-    "g9": 1226,
-    "g95": 1348,
-    "g10": 5433
+    "g8": 533,
+    "g9": 1133,
+    "g95": 1246,
+    "g10": 4904
    },
    "basis": {
     "n90": 4,
     "last": "2026-11-29",
     "basis": "90-day NM median",
-    "pc_avg": 107.98,
+    "pc_avg": 111.37,
     "grade": "raw (NM)"
    },
    "value": 346,
@@ -11233,27 +11233,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/dark-houndoom-7",
    "matched": "Dark Houndoom #7   Pokemon Neo Destiny",
    "aud": {
-    "raw": 167,
+    "raw": 152,
     "g7": 338,
-    "g8": 487,
-    "g9": 836,
-    "g95": 919,
-    "g10": 6084
+    "g8": 380,
+    "g9": 996,
+    "g95": 1095,
+    "g10": 5461
    },
    "basis": {
     "n90": 4,
-    "last": "2026-11-30",
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 109.99,
+    "pc_avg": 100.0,
     "grade": "raw (NM)"
    },
-   "value": 434,
-   "landed": 504,
-   "gap": -0.28,
+   "value": 421,
+   "landed": 491,
+   "gap": -0.26,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -29,
-   "psa9_net": 195
+   "psa8_net": -44,
+   "psa9_net": 312
   },
   {
    "title": "Pokemon- Venusaur 18/110 Holo Legendary Collection",
@@ -11301,18 +11301,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/wartortle-reverse-holo-92",
    "matched": "Wartortle [Reverse Holo] #92   Pokemon Expedition",
    "aud": {
-    "raw": 115,
+    "raw": 122,
     "g7": 123,
     "g8": 397,
-    "g9": 1021,
-    "g95": 1123,
-    "g10": 3879
+    "g9": 882,
+    "g95": 970,
+    "g10": 4685
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-08",
+    "n90": 11,
+    "last": "2026-12-08",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 75.91,
+    "pc_avg": 79.99,
     "grade": "raw (NM)"
    },
    "value": 228,
@@ -11321,7 +11321,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -10,
-   "psa9_net": 490
+   "psa9_net": 478
   },
   {
    "title": "Pokemon - Typhlosion 28/165 Rev Holo Expedition",
@@ -11391,18 +11391,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/pichu-reverse-holo-22",
    "matched": "Pichu [Reverse Holo] #22   Pokemon Expedition",
    "aud": {
-    "raw": 106,
+    "raw": 137,
     "g7": 55,
-    "g8": 698,
-    "g9": 993,
-    "g95": 1092,
-    "g10": 1612
+    "g8": 688,
+    "g9": 1046,
+    "g95": 1150,
+    "g10": 9156
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-21",
     "basis": "90-day NM median",
-    "pc_avg": 70.0,
+    "pc_avg": 89.99,
     "grade": "raw (NM)"
    },
    "value": 341,
@@ -11411,7 +11411,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": 181,
-   "psa9_net": 407
+   "psa9_net": 448
   },
   {
    "title": "Pokemon- Entei 10/147 Rev Holo Aquapolis",
@@ -11436,18 +11436,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/entei-reverse-holo-10",
    "matched": "Entei [Reverse Holo] #10   Pokemon Aquapolis",
    "aud": {
-    "raw": 109,
+    "raw": 116,
     "g7": 91,
-    "g8": 417,
+    "g8": 510,
     "g9": 607,
     "g95": 668,
     "g10": 11256
    },
    "basis": {
-    "n90": 6,
-    "last": "2026-11-09",
+    "n90": 7,
+    "last": "2026-11-19",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 71.94,
+    "pc_avg": 75.97,
     "grade": "raw (NM)"
    },
    "value": 152,
@@ -11455,7 +11455,7 @@
    "gap": 0.72,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -18,
+   "psa8_net": 22,
    "psa9_net": 124
   },
   {
@@ -11481,18 +11481,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/marill-reverse-holo-53",
    "matched": "Marill [Reverse Holo] #53   Pokemon Aquapolis",
    "aud": {
-    "raw": 107,
+    "raw": 100,
     "g7": 141,
     "g8": 302,
     "g9": 341,
     "g95": 376,
-    "g10": 3670
+    "g10": 3644
    },
    "basis": {
-    "n90": 9,
-    "last": "2026-11-09",
+    "n90": 11,
+    "last": "2026-12-06",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 70.53,
+    "pc_avg": 65.71,
     "grade": "raw (NM)"
    },
    "value": 183,
@@ -11526,27 +11526,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-67",
    "matched": "Venusaur [Reverse Holo] #67   Pokemon Expedition",
    "aud": {
-    "raw": 153,
+    "raw": 135,
     "g7": 198,
     "g8": 343,
-    "g9": 910,
-    "g95": 1001,
-    "g10": 7934
+    "g9": 837,
+    "g95": 920,
+    "g10": 7218
    },
    "basis": {
-    "n90": 7,
+    "n90": 8,
     "last": "2026-11-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 100.78,
+    "pc_avg": 88.99,
     "grade": "raw (NM)"
    },
-   "value": 228,
-   "landed": 278,
-   "gap": 0.01,
+   "value": 243,
+   "landed": 295,
+   "gap": -0.05,
    "thin": false,
-   "signal": "OVER-US",
+   "signal": "FAIR",
    "psa8_net": -32,
-   "psa9_net": 496
+   "psa9_net": 415
   },
   {
    "title": "Pokemon- Octillery H20/H32 Holo Aquapolis",
@@ -11571,18 +11571,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/octillery-h20",
    "matched": "Octillery #H20   Pokemon Aquapolis",
    "aud": {
-    "raw": 129,
+    "raw": 110,
     "g7": 223,
     "g8": 331,
-    "g9": 745,
-    "g95": 1167,
-    "g10": 6010
+    "g9": 685,
+    "g95": 1112,
+    "g10": 6694
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-26",
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 85.0,
+    "pc_avg": 72.0,
     "grade": "raw (NM)"
    },
    "value": 183,
@@ -11639,27 +11639,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-68",
    "matched": "Venusaur [Reverse Holo] #68   Pokemon Expedition",
    "aud": {
-    "raw": 91,
+    "raw": 99,
     "g7": 177,
-    "g8": 268,
-    "g9": 799,
-    "g95": 879,
-    "g10": 6825
+    "g8": 257,
+    "g9": 932,
+    "g95": 1025,
+    "g10": 6511
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-22",
+    "n90": 12,
+    "last": "2026-12-08",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 59.63,
+    "pc_avg": 65.0,
     "grade": "raw (NM)"
    },
-   "value": 137,
-   "landed": 178,
-   "gap": 0.54,
+   "value": 152,
+   "landed": 195,
+   "gap": 0.39,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -33,
-   "psa9_net": 271
+   "psa8_net": -63,
+   "psa9_net": 295
   },
   {
    "title": "Pokemon - Dark Vaporeon 9/110 Holo Legendary Collection",
@@ -11757,18 +11757,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/zapdos-reverse-holo-44",
    "matched": "Zapdos [Reverse Holo] #44   Pokemon Aquapolis",
    "aud": {
-    "raw": 249,
-    "g7": 403,
-    "g8": 434,
+    "raw": 234,
+    "g7": 310,
+    "g8": 388,
     "g9": 783,
     "g95": 862,
-    "g10": 24192
+    "g10": 23814
    },
    "basis": {
     "n90": 6,
     "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 163.63,
+    "pc_avg": 154.01,
     "grade": "raw (NM)"
    },
    "value": 418,
@@ -11776,7 +11776,7 @@
    "gap": 0.22,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -134,
+   "psa8_net": -262,
    "psa9_net": 12
   },
   {
@@ -11845,7 +11845,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-legendary-collection/pikachu-reverse-holo-86)"
+   "why": "no PriceCharting card fit (top result /game/pokemon-celebrations/pikachu-birthday-24)"
   },
   {
    "title": "Pokemon - Crobat Prime 84/95 HGSS Unleashed",
@@ -11893,27 +11893,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-ancient-origins/primal-groudon-ex-97",
    "matched": "Primal Groudon ex #97   Pokemon Ancient Origins",
    "aud": {
-    "raw": 316,
-    "g7": 540,
-    "g8": 684,
-    "g9": 1175,
+    "raw": 270,
+    "g7": 507,
+    "g8": 610,
+    "g9": 1146,
     "g95": 1939,
-    "g10": 8103
+    "g10": 7758
    },
    "basis": {
-    "n90": 12,
-    "last": "2026-11-29",
+    "n90": 11,
+    "last": "2026-12-06",
     "basis": "90-day NM median",
-    "pc_avg": 207.68,
+    "pc_avg": 177.27,
     "grade": "raw (NM)"
    },
-   "value": 496,
-   "landed": 573,
-   "gap": 0.03,
+   "value": 506,
+   "landed": 585,
+   "gap": 0.01,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -32,
-   "psa9_net": 477
+   "psa8_net": -86,
+   "psa9_net": 471
   },
   {
    "title": "Pokemon - Virizion 103/101 Plasma Blast",
@@ -12082,27 +12082,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-promo/gyarados-xy109",
    "matched": "Gyarados #XY109   Pokemon Promo",
    "aud": {
-    "raw": 99,
-    "g7": 201,
+    "raw": 82,
+    "g7": 200,
     "g8": 354,
-    "g9": 1637,
-    "g95": 1801,
-    "g10": 7644
+    "g9": 1632,
+    "g95": 1795,
+    "g10": 7615
    },
    "basis": {
-    "n90": 7,
-    "last": "2026-12-01",
+    "n90": 8,
+    "last": "2026-12-06",
     "basis": "90-day NM median",
-    "pc_avg": 64.94,
+    "pc_avg": 53.8,
     "grade": "raw (NM)"
    },
-   "value": 99,
-   "landed": 136,
-   "gap": 0.42,
+   "value": 105,
+   "landed": 143,
+   "gap": 0.34,
    "thin": false,
-   "signal": "OVER",
+   "signal": "OVER-US",
    "psa8_net": 7,
-   "psa9_net": 959
+   "psa9_net": 974
   },
   {
    "title": "Pokemon - Xerneas Ex 146/146 XY Base Set",
@@ -12178,27 +12178,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-steam-siege/gardevoir-ex-116",
    "matched": "Gardevoir EX #116   Pokemon Steam Siege",
    "aud": {
-    "raw": 112,
-    "g7": 139,
-    "g8": 204,
-    "g9": 385,
-    "g95": 1019,
-    "g10": 2737
+    "raw": 119,
+    "g7": 127,
+    "g8": 224,
+    "g9": 369,
+    "g95": 1018,
+    "g10": 2653
    },
    "basis": {
-    "n90": 19,
-    "last": "2026-12-01",
+    "n90": 20,
+    "last": "2026-12-07",
     "basis": "90-day NM median",
-    "pc_avg": 73.94,
+    "pc_avg": 78.34,
     "grade": "raw (NM)"
    },
-   "value": 166,
-   "landed": 210,
-   "gap": -0.27,
+   "value": 167,
+   "landed": 211,
+   "gap": -0.28,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -35,
-   "psa9_net": 128
+   "psa9_net": 103
   },
   {
    "title": "Pokemon- Shaymin EX RC21/RC25 Radiant Collection",
@@ -12246,8 +12246,8 @@
    "pc": "https://www.pricecharting.com/game/pokemon-holon-phantoms/mewtwo-gold-star-103",
    "matched": "Mewtwo [Gold Star] #103   Pokemon Holon Phantoms",
    "aud": {
-    "raw": 4535,
-    "g7": 9887,
+    "raw": 4549,
+    "g7": 10739,
     "g8": 16417,
     "g9": 22269,
     "g95": 24921,
@@ -12257,7 +12257,7 @@
     "n90": 13,
     "last": "2026-11-28",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 2981.37,
+    "pc_avg": 2990.68,
     "grade": "raw (NM)",
     "estimate": "HP copy: valued at 35% of the Near Mint price"
    },
@@ -12342,11 +12342,11 @@
     "g7": 137,
     "g8": 342,
     "g9": 414,
-    "g95": 456,
+    "g95": 455,
     "g10": 1293
    },
    "basis": {
-    "n90": 5,
+    "n90": 7,
     "last": "2026-11-16",
     "basis": "90-day median",
     "pc_avg": 850.0,
@@ -12386,23 +12386,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-mega-dream-ex/mega-dragonite-ex-246",
    "matched": "Mega Dragonite ex #246   Pokemon Japanese Mega Dream ex",
    "aud": {
-    "raw": 192,
+    "raw": 191,
     "g7": 165,
-    "g8": 202,
-    "g9": 222,
-    "g95": 245,
-    "g10": 297
+    "g8": 203,
+    "g9": 224,
+    "g95": 228,
+    "g10": 280
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-09",
     "basis": "90-day median",
-    "pc_avg": 195.0,
+    "pc_avg": 183.92,
     "grade": "PSA 10"
    },
-   "value": 297,
-   "landed": 376,
-   "gap": 0.38,
+   "value": 280,
+   "landed": 357,
+   "gap": 0.47,
    "thin": false,
    "signal": "OVER"
   },
@@ -12453,7 +12453,7 @@
    "matched": "Seismitoad #109   Pokemon Japanese Black Bolt",
    "aud": {
     "raw": 101,
-    "g7": 80,
+    "g7": 79,
     "g8": 209,
     "g9": 230,
     "g95": 253,
@@ -12461,7 +12461,7 @@
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-05",
     "basis": "90-day median",
     "pc_avg": 181.0,
     "grade": "PSA 10"
@@ -12495,18 +12495,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/zapdos-ex-202",
    "matched": "Zapdos ex #202   Pokemon Scarlet & Violet 151",
    "aud": {
-    "raw": 97,
-    "g7": 81,
-    "g8": 100,
-    "g9": 119,
-    "g95": 139,
-    "g10": 479
+    "raw": 98,
+    "g7": 75,
+    "g8": 93,
+    "g9": 114,
+    "g95": 140,
+    "g10": 475
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 78.0,
+    "pc_avg": 75.0,
     "grade": "PSA 9"
    },
    "value": 114,
@@ -12538,23 +12538,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-evolving-skies/rayquaza-vmax-218",
    "matched": "Rayquaza VMAX #218   Pokemon Evolving Skies",
    "aud": {
-    "raw": 1339,
-    "g7": 1227,
-    "g8": 1284,
-    "g9": 1445,
+    "raw": 1272,
+    "g7": 1226,
+    "g8": 1279,
+    "g9": 1380,
     "g95": 1977,
-    "g10": 2584
+    "g10": 2434
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-30",
+    "last": "2026-12-07",
     "basis": "90-day median",
-    "pc_avg": 950.0,
+    "pc_avg": 907.12,
     "grade": "PSA 9"
    },
-   "value": 1441,
-   "landed": 1635,
-   "gap": 0.05,
+   "value": 1392,
+   "landed": 1580,
+   "gap": 0.09,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -12581,23 +12581,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-surging-sparks/pikachu-ex-238",
    "matched": "Pikachu ex #238   Pokemon Surging Sparks",
    "aud": {
-    "raw": 311,
-    "g7": 288,
-    "g8": 294,
+    "raw": 304,
+    "g7": 293,
+    "g8": 295,
     "g9": 304,
-    "g95": 586,
-    "g10": 992
+    "g95": 526,
+    "g10": 989
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-30",
+    "last": "2026-12-07",
     "basis": "90-day median",
-    "pc_avg": 652.0,
+    "pc_avg": 650.0,
     "grade": "PSA 10"
    },
-   "value": 989,
-   "landed": 1137,
-   "gap": 0.17,
+   "value": 981,
+   "landed": 1129,
+   "gap": 0.18,
    "thin": false,
    "signal": "OVER"
   },
@@ -12652,10 +12652,10 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-mysterious-mountains/magneton-38",
    "matched": "Magneton #38   Pokemon Japanese Mysterious Mountains",
    "aud": {
-    "raw": 143,
+    "raw": 158,
     "g7": 64,
     "g8": 308,
-    "g9": 375,
+    "g9": 374,
     "g95": 412,
     "g10": 1369
    },
@@ -12695,7 +12695,7 @@
     "g7": 137,
     "g8": 342,
     "g9": 414,
-    "g95": 456,
+    "g95": 455,
     "g10": 1293
    },
    "basis": {
@@ -12734,24 +12734,24 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-revelation/ho-oh-double-holo-error-7",
    "matched": "Ho-Oh [Double Holo Error] #7   Pokemon Neo Revelation",
    "aud": {
-    "raw": 518,
-    "g7": 1227,
-    "g8": 1497,
-    "g9": 5337,
-    "g95": 5871,
+    "raw": 516,
+    "g7": 1225,
+    "g8": 1496,
+    "g9": 4944,
+    "g95": 5438,
     "g10": 8214
    },
    "basis": {
-    "n90": 2,
-    "last": "2026-10-13",
-    "basis": "PriceCharting average",
-    "thin": true,
+    "n90": 3,
+    "last": "2026-12-07",
+    "basis": "90-day median",
+    "pc_avg": 983.19,
     "grade": "PSA 8"
    },
-   "value": 1497,
-   "landed": 1696,
-   "gap": -0.53,
-   "thin": true,
+   "value": 2117,
+   "landed": 2378,
+   "gap": -0.67,
+   "thin": false,
    "signal": "UNDER"
   },
   {
@@ -12782,13 +12782,13 @@
     "g8": 91,
     "g9": 158,
     "g95": 204,
-    "g10": 1454
+    "g10": 1497
    },
    "basis": {
     "n90": 8,
     "last": "2026-11-23",
     "basis": "90-day median",
-    "pc_avg": 32.13,
+    "pc_avg": 32.27,
     "grade": "PSA 7"
    },
    "value": 49,
@@ -12843,18 +12843,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/tyranitar-reverse-holo-40",
    "matched": "Tyranitar [Reverse Holo] #40   Pokemon Aquapolis",
    "aud": {
-    "raw": 185,
-    "g7": 751,
+    "raw": 183,
+    "g7": 705,
     "g8": 772,
-    "g9": 1046,
-    "g95": 1150,
+    "g9": 1042,
+    "g95": 1147,
     "g10": 12321
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-24",
     "basis": "90-day NM median",
-    "pc_avg": 121.72,
+    "pc_avg": 120.55,
     "grade": "raw (NM)"
    },
    "value": 867,
@@ -12888,18 +12888,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-legendary-collection/moltres-reverse-holo-30",
    "matched": "Moltres [Reverse Holo] #30   Pokemon Legendary Collection",
    "aud": {
-    "raw": 360,
-    "g7": 1159,
-    "g8": 1448,
-    "g9": 4381,
-    "g95": 4819,
+    "raw": 318,
+    "g7": 1059,
+    "g8": 1323,
+    "g9": 3130,
+    "g95": 3442,
     "g10": 51109
    },
    "basis": {
-    "n90": 21,
-    "last": "2026-11-28",
+    "n90": 20,
+    "last": "2026-12-06",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 236.98,
+    "pc_avg": 209.36,
     "grade": "raw (NM)"
    },
    "value": 532,
@@ -12907,7 +12907,7 @@
    "gap": 0.05,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 613,
+   "psa8_net": 539,
    "psa9_net": 1750
   },
   {
@@ -12933,26 +12933,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/dewgong-h6",
    "matched": "Dewgong #H6   Pokemon Skyridge",
    "aud": {
-    "raw": 444,
+    "raw": 381,
     "g7": 532,
-    "g8": 830,
-    "g9": 920,
-    "g95": 1013,
-    "g10": 6465
+    "g8": 814,
+    "g9": 944,
+    "g95": 1039,
+    "g10": 6468
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-11-29",
+    "n90": 5,
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 292.16,
+    "pc_avg": 250.29,
     "grade": "raw (NM)"
    },
-   "value": 667,
-   "landed": 762,
-   "gap": -0.23,
+   "value": 684,
+   "landed": 780,
+   "gap": -0.25,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 168,
+   "psa8_net": 141,
    "psa9_net": 335
   },
   {
@@ -12978,26 +12978,26 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/suicune-h25",
    "matched": "Suicune #H25   Pokemon Aquapolis",
    "aud": {
-    "raw": 468,
+    "raw": 451,
     "g7": 893,
-    "g8": 2282,
+    "g8": 1844,
     "g9": 3879,
     "g95": 4267,
-    "g10": 18686
+    "g10": 18557
    },
    "basis": {
-    "n90": 14,
-    "last": "2026-11-28",
+    "n90": 15,
+    "last": "2026-12-03",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 308.0,
+    "pc_avg": 296.17,
     "grade": "raw (NM)"
    },
-   "value": 637,
-   "landed": 729,
-   "gap": -0.2,
+   "value": 578,
+   "landed": 663,
+   "gap": -0.12,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 946,
+   "psa8_net": 783,
    "psa9_net": 2436
   },
   {
@@ -13023,25 +13023,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/raichu-reverse-holo-27",
    "matched": "Raichu [Reverse Holo] #27   Pokemon Skyridge",
    "aud": {
-    "raw": 351,
+    "raw": 355,
     "g7": 408,
     "g8": 587,
-    "g9": 997,
-    "g95": 1097,
-    "g10": 3987
+    "g9": 1007,
+    "g95": 1107,
+    "g10": 3587
    },
    "basis": {
-    "n90": 3,
-    "last": "2026-11-24",
+    "n90": 4,
+    "last": "2026-12-08",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 230.87,
+    "pc_avg": 233.7,
     "grade": "raw (NM)"
    },
-   "value": 687,
-   "landed": 783,
-   "gap": -0.26,
+   "value": 510,
+   "landed": 588,
+   "gap": 0.0,
    "thin": false,
-   "signal": "UNDER",
+   "signal": "OVER-US",
    "psa8_net": -65,
    "psa9_net": 188
   },
@@ -13068,18 +13068,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/piloswine-h22",
    "matched": "Piloswine #H22   Pokemon Skyridge",
    "aud": {
-    "raw": 363,
+    "raw": 357,
     "g7": 319,
     "g8": 624,
     "g9": 969,
     "g95": 1066,
-    "g10": 4020
+    "g10": 4055
    },
    "basis": {
     "n90": 6,
     "last": "2026-11-29",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 238.55,
+    "pc_avg": 235.0,
     "grade": "raw (NM)"
    },
    "value": 513,
@@ -13121,17 +13121,17 @@
     "g10": 2776
    },
    "basis": {
-    "n90": 10,
-    "last": "2026-11-26",
+    "n90": 12,
+    "last": "2026-12-06",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 200.0,
     "grade": "raw (NM)"
    },
-   "value": 532,
-   "landed": 613,
-   "gap": -0.13,
+   "value": 456,
+   "landed": 529,
+   "gap": 0.01,
    "thin": false,
-   "signal": "FAIR",
+   "signal": "OVER-US",
    "psa8_net": 640,
    "psa9_net": 759
   },
@@ -13160,14 +13160,14 @@
    "aud": {
     "raw": 152,
     "g7": 103,
-    "g8": 263,
-    "g9": 989,
-    "g95": 1088,
-    "g10": 5287
+    "g8": 269,
+    "g9": 937,
+    "g95": 1031,
+    "g10": 5296
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-27",
+    "last": "2026-12-07",
     "basis": "90-day NM median",
     "pc_avg": 100.0,
     "grade": "raw (NM)"
@@ -13177,8 +13177,8 @@
    "gap": 1.0,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -295,
-   "psa9_net": 214
+   "psa8_net": -290,
+   "psa9_net": 202
   },
   {
    "title": "Pokemon - Tentacruel H26/H32 Holo Aquapolis",
@@ -13203,18 +13203,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/tentacruel-h26",
    "matched": "Tentacruel #H26   Pokemon Aquapolis",
    "aud": {
-    "raw": 140,
+    "raw": 137,
     "g7": 361,
-    "g8": 540,
+    "g8": 472,
     "g9": 912,
     "g95": 1004,
     "g10": 8908
    },
    "basis": {
     "n90": 5,
-    "last": "2026-11-29",
+    "last": "2026-12-06",
     "basis": "90-day NM median",
-    "pc_avg": 92.28,
+    "pc_avg": 90.0,
     "grade": "raw (NM)"
    },
    "value": 373,
@@ -13222,7 +13222,7 @@
    "gap": 0.1,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 53,
+   "psa8_net": 47,
    "psa9_net": 260
   },
   {
@@ -13293,18 +13293,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/dark-tyranitar-11",
    "matched": "Dark Tyranitar #11   Pokemon Neo Destiny",
    "aud": {
-    "raw": 308,
-    "g7": 515,
-    "g8": 610,
-    "g9": 1673,
-    "g95": 1841,
-    "g10": 12245
+    "raw": 263,
+    "g7": 464,
+    "g8": 559,
+    "g9": 1318,
+    "g95": 1450,
+    "g10": 14146
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-26",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 202.5,
+    "pc_avg": 173.13,
     "grade": "raw (NM)"
    },
    "value": 380,
@@ -13312,8 +13312,8 @@
    "gap": 0.08,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 5,
-   "psa9_net": 1193
+   "psa8_net": -19,
+   "psa9_net": 809
   },
   {
    "title": "Pokemon - Magby 17/165 Holo Expedition",
@@ -13361,23 +13361,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/pichu-reverse-holo-58",
    "matched": "Pichu [Reverse Holo] #58   Pokemon Expedition",
    "aud": {
-    "raw": 123,
-    "g7": 193,
+    "raw": 162,
+    "g7": 197,
     "g8": 203,
     "g9": 1156,
     "g95": 1711,
     "g10": 9583
    },
    "basis": {
-    "n90": 13,
-    "last": "2026-11-30",
+    "n90": 14,
+    "last": "2026-12-03",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 81.0,
+    "pc_avg": 106.75,
     "grade": "raw (NM)"
    },
-   "value": 151,
-   "landed": 193,
-   "gap": 1.06,
+   "value": 152,
+   "landed": 195,
+   "gap": 1.05,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -242,
@@ -13406,18 +13406,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/pokemon-park-reverse-holo-131",
    "matched": "Pokemon Park [Reverse Holo] #131   Pokemon Aquapolis",
    "aud": {
-    "raw": 114,
-    "g7": 107,
+    "raw": 131,
+    "g7": 127,
     "g8": 149,
     "g9": 913,
     "g95": 1004,
-    "g10": 3252
+    "g10": 3862
    },
    "basis": {
     "n90": 6,
-    "last": "2026-11-27",
+    "last": "2026-12-04",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 74.82,
+    "pc_avg": 86.2,
     "grade": "raw (NM)"
    },
    "value": 304,
@@ -13479,13 +13479,13 @@
     "g8": 266,
     "g9": 759,
     "g95": 835,
-    "g10": 3075
+    "g10": 3038
    },
    "basis": {
     "n90": 8,
     "last": "2026-11-23",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 47.66,
+    "pc_avg": 47.6,
     "grade": "raw (NM)"
    },
    "value": 144,
@@ -13519,9 +13519,9 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/arcanine-h2",
    "matched": "Arcanine #H2   Pokemon Aquapolis",
    "aud": {
-    "raw": 443,
+    "raw": 490,
     "g7": 1293,
-    "g8": 2130,
+    "g8": 2072,
     "g9": 3123,
     "g95": 3435,
     "g10": 41775
@@ -13562,23 +13562,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/poliwhirl-176",
    "matched": "Poliwhirl #176   Pokemon Scarlet & Violet 151",
    "aud": {
-    "raw": 51,
+    "raw": 50,
     "g7": 46,
-    "g8": 53,
-    "g9": 76,
+    "g8": 52,
+    "g9": 77,
     "g95": 89,
-    "g10": 358
+    "g10": 373
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 235.4,
+    "pc_avg": 245.15,
     "grade": "PSA 10"
    },
-   "value": 380,
-   "landed": 468,
-   "gap": 0.16,
+   "value": 367,
+   "landed": 453,
+   "gap": 0.2,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -13605,12 +13605,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-eevee-heroes/umbreon-v-85",
    "matched": "Umbreon V #85   Pokemon Japanese Eevee Heroes",
    "aud": {
-    "raw": 303,
+    "raw": 368,
     "g7": 186,
     "g8": 241,
-    "g9": 319,
+    "g9": 300,
     "g95": 504,
-    "g10": 746
+    "g10": 760
    },
    "basis": {
     "n90": 2,
@@ -13672,23 +13672,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-charizard-1st-edition-4",
    "matched": "Dark Charizard [1st Edition] #4   Pokemon Team Rocket",
    "aud": {
-    "raw": 1062,
-    "g7": 1164,
-    "g8": 1616,
-    "g9": 3461,
-    "g95": 3738,
+    "raw": 913,
+    "g7": 1308,
+    "g8": 1646,
+    "g9": 3594,
+    "g95": 3773,
     "g10": 33172
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-09",
     "basis": "90-day median",
-    "pc_avg": 1062.5,
+    "pc_avg": 1081.9,
     "grade": "PSA 8"
    },
-   "value": 1616,
-   "landed": 1827,
-   "gap": 0.06,
+   "value": 1595,
+   "landed": 1804,
+   "gap": 0.07,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -13715,12 +13715,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-legendary-collection/psyduck-88",
    "matched": "Psyduck #88   Pokemon Legendary Collection",
    "aud": {
-    "raw": 13,
+    "raw": 14,
     "g7": 10,
     "g8": 49,
-    "g9": 3507,
-    "g95": 3858,
-    "g10": 4207
+    "g9": 228,
+    "g95": 251,
+    "g10": 1295
    },
    "basis": {
     "n90": 1,
@@ -13729,11 +13729,11 @@
     "thin": true,
     "grade": "PSA 10"
    },
-   "value": 4207,
-   "landed": 4678,
-   "gap": -0.52,
+   "value": 1295,
+   "landed": 1474,
+   "gap": 0.55,
    "thin": true,
-   "signal": "UNDER"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon- Slowking Holo 14/111 PSA 8- 1st Edition",
@@ -13758,23 +13758,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-genesis/slowking-1st-edition-14",
    "matched": "Slowking [1st Edition] #14   Pokemon Neo Genesis",
    "aud": {
-    "raw": 315,
-    "g7": 559,
-    "g8": 1154,
-    "g9": 2876,
+    "raw": 276,
+    "g7": 645,
+    "g8": 972,
+    "g9": 2472,
     "g95": 6300,
     "g10": 80238
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-06",
     "basis": "90-day median",
-    "pc_avg": 758.72,
+    "pc_avg": 639.21,
     "grade": "PSA 8"
    },
-   "value": 1371,
-   "landed": 1557,
-   "gap": -0.26,
+   "value": 1311,
+   "landed": 1491,
+   "gap": -0.23,
    "thin": false,
    "signal": "UNDER"
   },
@@ -13829,18 +13829,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-legendary-collection/charizard-reverse-holo-3",
    "matched": "Charizard [Reverse Holo] #3   Pokemon Legendary Collection",
    "aud": {
-    "raw": 3268,
-    "g7": 11161,
-    "g8": 15128,
+    "raw": 2780,
+    "g7": 10068,
+    "g8": 15167,
     "g9": 27684,
-    "g95": 92084,
-    "g10": 494300
+    "g95": 90819,
+    "g10": 705182
    },
    "basis": {
     "n90": 24,
     "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 2148.28,
+    "pc_avg": 1827.88,
     "grade": "raw (NM)"
    },
    "value": 5248,
@@ -13848,8 +13848,8 @@
    "gap": -0.14,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 13443,
-   "psa9_net": 17850
+   "psa8_net": 13086,
+   "psa9_net": 17076
   },
   {
    "title": "Pokemon - Pikachu 84/144 Rev Holo Skyridge",
@@ -13874,18 +13874,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/pikachu-reverse-holo-84",
    "matched": "Pikachu [Reverse Holo] #84   Pokemon Skyridge",
    "aud": {
-    "raw": 777,
+    "raw": 869,
     "g7": 1521,
     "g8": 1681,
     "g9": 5249,
     "g95": 5774,
-    "g10": 16835
+    "g10": 16747
    },
    "basis": {
     "n90": 8,
-    "last": "2026-11-22",
+    "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 510.51,
+    "pc_avg": 571.43,
     "grade": "raw (NM)"
    },
    "value": 982,
@@ -13919,23 +13919,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/eevee-reverse-holo-54",
    "matched": "Eevee [Reverse Holo] #54   Pokemon Skyridge",
    "aud": {
-    "raw": 347,
+    "raw": 314,
     "g7": 808,
-    "g8": 1247,
-    "g9": 1293,
+    "g8": 1250,
+    "g9": 1284,
     "g95": 2282,
-    "g10": 8531
+    "g10": 8367
    },
    "basis": {
     "n90": 1,
-    "last": "2026-11-18",
+    "last": "2026-12-05",
     "basis": "PriceCharting average (mixed condition)",
     "thin": true,
     "grade": "raw (NM)"
    },
-   "value": 347,
-   "landed": 410,
-   "gap": 2.49,
+   "value": 314,
+   "landed": 373,
+   "gap": 2.86,
    "thin": true,
    "signal": "OVER",
    "psa8_net": -156,
@@ -13964,27 +13964,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/ho-oh-reverse-holo-149",
    "matched": "Ho-Oh [Reverse Holo] #149   Pokemon Skyridge",
    "aud": {
-    "raw": 683,
-    "g7": 1490,
+    "raw": 813,
+    "g7": 1834,
     "g8": 2149,
-    "g9": 2707,
-    "g95": 2978,
+    "g9": 2364,
+    "g95": 2600,
     "g10": 22815
    },
    "basis": {
-    "n90": 7,
-    "last": "2026-11-28",
+    "n90": 8,
+    "last": "2026-12-06",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 449.01,
+    "pc_avg": 534.27,
     "grade": "raw (NM)"
    },
-   "value": 681,
-   "landed": 777,
-   "gap": 0.63,
+   "value": 958,
+   "landed": 1082,
+   "gap": 0.16,
    "thin": false,
    "signal": "OVER",
    "psa8_net": 586,
-   "psa9_net": 1315
+   "psa9_net": 1040
   },
   {
    "title": "Pokemon - Pikachu 84/144 Rev Holo Skyridge",
@@ -14009,18 +14009,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/pikachu-reverse-holo-84",
    "matched": "Pikachu [Reverse Holo] #84   Pokemon Skyridge",
    "aud": {
-    "raw": 777,
+    "raw": 869,
     "g7": 1521,
     "g8": 1681,
     "g9": 5249,
     "g95": 5774,
-    "g10": 16835
+    "g10": 16747
    },
    "basis": {
     "n90": 8,
-    "last": "2026-11-22",
+    "last": "2026-12-01",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 510.51,
+    "pc_avg": 571.43,
     "grade": "raw (NM)"
    },
    "value": 982,
@@ -14054,18 +14054,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/cubone-reverse-holo-103",
    "matched": "Cubone [Reverse Holo] #103   Pokemon Expedition",
    "aud": {
-    "raw": 380,
-    "g7": 765,
-    "g8": 1641,
-    "g9": 1959,
-    "g95": 2155,
+    "raw": 329,
+    "g7": 807,
+    "g8": 1703,
+    "g9": 1940,
+    "g95": 2134,
     "g10": 8214
    },
    "basis": {
     "n90": 4,
-    "last": "2026-11-29",
+    "last": "2026-12-02",
     "basis": "90-day NM median",
-    "pc_avg": 249.82,
+    "pc_avg": 216.53,
     "grade": "raw (NM)"
    },
    "value": 680,
@@ -14101,10 +14101,10 @@
    "aud": {
     "raw": 511,
     "g7": 2087,
-    "g8": 3232,
-    "g9": 4472,
-    "g95": 4919,
-    "g10": 64140
+    "g8": 3004,
+    "g9": 4183,
+    "g95": 4601,
+    "g10": 64131
    },
    "basis": {
     "n90": 15,
@@ -14118,8 +14118,8 @@
    "gap": 0.88,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 1331,
-   "psa9_net": 2879
+   "psa8_net": 1301,
+   "psa9_net": 2825
   },
   {
    "title": "Pokemon- Umbreon 13/75 Holo Neo Discovery",
@@ -14144,27 +14144,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-discovery/umbreon-13",
    "matched": "Umbreon #13   Pokemon Neo Discovery",
    "aud": {
-    "raw": 491,
-    "g7": 1046,
-    "g8": 1751,
-    "g9": 2853,
+    "raw": 518,
+    "g7": 1013,
+    "g8": 1597,
+    "g9": 2487,
     "g95": 9279,
     "g10": 28133
    },
    "basis": {
-    "n90": 15,
-    "last": "2026-11-29",
+    "n90": 13,
+    "last": "2026-12-07",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 322.5,
+    "pc_avg": 340.25,
     "grade": "raw (NM)"
    },
-   "value": 723,
-   "landed": 822,
-   "gap": 0.12,
+   "value": 795,
+   "landed": 902,
+   "gap": 0.02,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 603,
-   "psa9_net": 2077
+   "psa8_net": 394,
+   "psa9_net": 1886
   },
   {
    "title": "Pokemon - Shining Celebi 106/105 Neo Destiny",
@@ -14369,18 +14369,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/tyranitar-reverse-holo-40",
    "matched": "Tyranitar [Reverse Holo] #40   Pokemon Aquapolis",
    "aud": {
-    "raw": 185,
-    "g7": 751,
+    "raw": 183,
+    "g7": 705,
     "g8": 772,
-    "g9": 1046,
-    "g95": 1150,
+    "g9": 1042,
+    "g95": 1147,
     "g10": 12321
    },
    "basis": {
     "n90": 5,
     "last": "2026-11-24",
     "basis": "90-day NM median",
-    "pc_avg": 121.72,
+    "pc_avg": 120.55,
     "grade": "raw (NM)"
    },
    "value": 867,
@@ -14459,18 +14459,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
    "matched": "Charizard #4   Pokemon Base Set",
    "aud": {
-    "raw": 537,
-    "g7": 1098,
-    "g8": 1715,
-    "g9": 3742,
+    "raw": 500,
+    "g7": 1090,
+    "g8": 1726,
+    "g9": 3442,
     "g95": 9887,
-    "g10": 49588
+    "g10": 49857
    },
    "basis": {
     "n90": 5,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day NM median",
-    "pc_avg": 353.12,
+    "pc_avg": 328.4,
     "grade": "raw (NM)"
    },
    "value": 989,
@@ -14478,8 +14478,8 @@
    "gap": -0.38,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 624,
-   "psa9_net": 1680
+   "psa8_net": 722,
+   "psa9_net": 2271
   },
   {
    "title": "Pokemon - Arcanine 2/147 Rev Holo Aquapolis",
@@ -14819,18 +14819,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/raichu-reverse-holo-61",
    "matched": "Raichu [Reverse Holo] #61   Pokemon Expedition",
    "aud": {
-    "raw": 121,
+    "raw": 115,
     "g7": 297,
-    "g8": 341,
+    "g8": 339,
     "g9": 1110,
     "g95": 1221,
     "g10": 6465
    },
    "basis": {
     "n90": 3,
-    "last": "2026-11-30",
+    "last": "2026-12-04",
     "basis": "90-day NM median",
-    "pc_avg": 79.5,
+    "pc_avg": 75.35,
     "grade": "raw (NM)"
    },
    "value": 183,
@@ -14982,18 +14982,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/kangaskhan-reverse-holo-88",
    "matched": "Kangaskhan [Reverse Holo] #88   Pokemon Aquapolis",
    "aud": {
-    "raw": 82,
+    "raw": 84,
     "g7": 232,
     "g8": 380,
-    "g9": 443,
-    "g95": 488,
-    "g10": 2107
+    "g9": 437,
+    "g95": 481,
+    "g10": 2826
    },
    "basis": {
-    "n90": 9,
-    "last": "2026-11-29",
+    "n90": 11,
+    "last": "2026-12-04",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 54.0,
+    "pc_avg": 55.5,
     "grade": "raw (NM)"
    },
    "value": 186,
@@ -15002,7 +15002,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -23,
-   "psa9_net": 26
+   "psa9_net": 21
   },
   {
    "title": "Pokemon - Kadabra 84/165 Rev Holo Expedition",
@@ -15032,18 +15032,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/kadabra-reverse-holo-84",
    "matched": "Kadabra [Reverse Holo] #84   Pokemon Expedition",
    "aud": {
-    "raw": 118,
+    "raw": 110,
     "g7": 183,
     "g8": 266,
-    "g9": 752,
-    "g95": 827,
-    "g10": 904
+    "g9": 746,
+    "g95": 820,
+    "g10": 894
    },
    "basis": {
     "n90": 11,
     "last": "2026-11-28",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 77.36,
+    "pc_avg": 72.41,
     "grade": "raw (NM)"
    },
    "value": 129,
@@ -15930,22 +15930,22 @@
    "matched": "Charmander #46   Pokemon Base Set",
    "aud": {
     "raw": 4,
-    "g7": 47,
-    "g8": 56,
-    "g9": 84,
-    "g95": 91,
+    "g7": 46,
+    "g8": 53,
+    "g9": 79,
+    "g95": 87,
     "g10": 472
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-23",
+    "last": "2026-12-09",
     "basis": "90-day median",
     "pc_avg": 310.0,
     "grade": "PSA 10"
    },
-   "value": 532,
-   "landed": 635,
-   "gap": -0.08,
+   "value": 529,
+   "landed": 631,
+   "gap": -0.07,
    "thin": false,
    "signal": "FAIR"
   },
@@ -15977,23 +15977,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-evolutions/charizard-11",
    "matched": "Charizard #11   Pokemon Evolutions",
    "aud": {
-    "raw": 100,
-    "g7": 152,
-    "g8": 187,
-    "g9": 306,
-    "g95": 796,
-    "g10": 13679
+    "raw": 94,
+    "g7": 151,
+    "g8": 183,
+    "g9": 308,
+    "g95": 608,
+    "g10": 13381
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-30",
+    "last": "2026-12-07",
     "basis": "90-day median",
-    "pc_avg": 201.25,
+    "pc_avg": 202.61,
     "grade": "PSA 9"
    },
-   "value": 306,
-   "landed": 386,
-   "gap": 0.11,
+   "value": 316,
+   "landed": 397,
+   "gap": 0.08,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16106,23 +16106,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
    "matched": "Charizard #4   Pokemon Base Set",
    "aud": {
-    "raw": 537,
-    "g7": 1098,
-    "g8": 1715,
-    "g9": 3742,
+    "raw": 500,
+    "g7": 1090,
+    "g8": 1726,
+    "g9": 3442,
     "g95": 9887,
-    "g10": 49588
+    "g10": 49857
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 722.04,
+    "pc_avg": 716.81,
     "grade": "CGC 7",
     "estimate": "CGC valued at 80% of the PSA/BGS price (no CGC 7 column)"
    },
-   "value": 882,
-   "landed": 1020,
+   "value": 879,
+   "landed": 1017,
    "gap": 0.26,
    "thin": false,
    "signal": "OVER"
@@ -16480,25 +16480,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/zapdos-ex-202",
    "matched": "Zapdos ex #202   Pokemon Scarlet & Violet 151",
    "aud": {
-    "raw": 97,
-    "g7": 81,
-    "g8": 100,
-    "g9": 119,
-    "g95": 139,
-    "g10": 479
+    "raw": 98,
+    "g7": 75,
+    "g8": 93,
+    "g9": 114,
+    "g95": 140,
+    "g10": 475
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-30",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 65.89,
+    "pc_avg": 61.36,
     "grade": "PSA 8"
    },
-   "value": 103,
-   "landed": 163,
-   "gap": 0.56,
+   "value": 100,
+   "landed": 159,
+   "gap": 0.61,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - PSA 10 Azumarill Holo 025/070 1ST Edition Soulsilver Collection",
@@ -16632,23 +16632,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charmander-168",
    "matched": "Charmander #168   Pokemon Scarlet & Violet 151",
    "aud": {
-    "raw": 120,
+    "raw": 114,
     "g7": 97,
-    "g8": 101,
-    "g9": 129,
+    "g8": 108,
+    "g9": 128,
     "g95": 137,
-    "g10": 789
+    "g10": 786
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-30",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 85.09,
+    "pc_avg": 84.25,
     "grade": "PSA 9"
    },
-   "value": 138,
-   "landed": 202,
-   "gap": 0.38,
+   "value": 136,
+   "landed": 199,
+   "gap": 0.4,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17144,8 +17144,28 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "page had no prices"
+   "pc": "https://www.pricecharting.com/game/pokemon-mega-evolution/lillie%27s-determination-184?q=lillie%27s+determination+184+mega+evolutions+base",
+   "matched": "Lillie's Determination #184   Pokemon Mega Evolution",
+   "aud": {
+    "raw": 63,
+    "g7": 44,
+    "g8": 55,
+    "g9": 60,
+    "g95": 130,
+    "g10": 167
+   },
+   "basis": {
+    "n90": 30,
+    "last": "2026-12-08",
+    "basis": "90-day median",
+    "pc_avg": 39.49,
+    "grade": "PSA 9"
+   },
+   "value": 63,
+   "landed": 119,
+   "gap": 0.6,
+   "thin": false,
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - PSA 8 JP Espeon Vmax 189/S-P Eevee Heroes Eevee's Set",
@@ -17598,22 +17618,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/bulbasaur-166",
    "matched": "Bulbasaur #166   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
-    "raw": 27,
+    "raw": 26,
     "g7": 27,
     "g8": 31,
-    "g9": 59,
-    "g95": 65,
-    "g10": 102
+    "g9": 54,
+    "g95": 59,
+    "g10": 100
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 67.0,
+    "pc_avg": 65.87,
     "grade": "PSA 10"
    },
    "value": 100,
-   "landed": 159,
+   "landed": 160,
    "gap": 0.12,
    "thin": false,
    "signal": "OVER-US"
@@ -18477,10 +18497,10 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70?q=team+rockets+zapdos+070+eb+games",
+   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70",
    "matched": "Team Rocket's Zapdos [EB Games] #70   Pokemon Destined Rivals",
    "aud": {
-    "raw": 81,
+    "raw": 67,
     "g9": 71,
     "g95": 79,
     "g10": 196
@@ -18518,19 +18538,19 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70?q=team+rockets+zapdos+070+eb+games",
+   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70",
    "matched": "Team Rocket's Zapdos [EB Games] #70   Pokemon Destined Rivals",
    "aud": {
-    "raw": 81,
+    "raw": 67,
     "g9": 71,
     "g95": 79,
     "g10": 196
    },
    "basis": {
-    "n90": 7,
-    "last": "2026-11-05",
+    "n90": 8,
+    "last": "2026-12-02",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 53.01,
+    "pc_avg": 43.83,
     "grade": "raw (NM)"
    },
    "value": 110,
@@ -18607,23 +18627,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-mega-evolution/mega-lucario-ex-179",
    "matched": "Mega Lucario Ex #179   Pokemon Mega Evolution",
    "aud": {
-    "raw": 227,
+    "raw": 217,
     "g7": 176,
-    "g8": 205,
-    "g9": 225,
-    "g95": 298,
-    "g10": 407
+    "g8": 198,
+    "g9": 203,
+    "g95": 299,
+    "g10": 412
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 267.79,
+    "pc_avg": 270.93,
     "grade": "PSA 10"
    },
-   "value": 404,
-   "landed": 494,
-   "gap": 0.34,
+   "value": 410,
+   "landed": 500,
+   "gap": 0.32,
    "thin": false,
    "signal": "OVER"
   },
@@ -20103,10 +20123,10 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70?q=team+rockets+zapdos+070+eb+games",
+   "pc": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-zapdos-eb-games-70",
    "matched": "Team Rocket's Zapdos [EB Games] #70   Pokemon Destined Rivals",
    "aud": {
-    "raw": 81,
+    "raw": 67,
     "g9": 71,
     "g95": 79,
     "g10": 196
