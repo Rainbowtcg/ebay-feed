@@ -20,6 +20,13 @@ SET_SKIP = NOISE | set("psa cgc bgs tag ace ccic cic ags gem mint pristine japan
 MAIN = {"used": "raw", "cib": "g7", "new": "g8", "graded": "g9", "box-only": "g95", "manual-only": "g10"}
 FULL_LABELS = {"ungraded": "raw", "grade 4": "g4", "grade 5": "g5", "grade 6": "g6", "grade 7": "g7", "grade 8": "g8", "grade 9": "g9", "grade 9.5": "g95", "psa 10": "g10"}
 RECENT_DAYS, MIN_SALES = 90, 3
+# slug piece of a PriceCharting variant page -> words the shop/eBay title must contain to use it
+VARIANTS = {"error": ["error"], "misprint": ["misprint"], "double-holo": ["double"], "no-symbol": ["symbol"],
+            "staff": ["staff"], "prerelease": ["prerelease"], "w-stamp": ["stamp"], "stamped": ["stamp"],
+            "master-ball": ["master"], "poke-ball": ["poke", "ball"], "eb-games": ["eb"], "gamestop": ["gamestop"],
+            "pokemon-center": ["center"], "box-topper": ["topper"], "gold-border": ["gold", "border"],
+            "red-cheeks": ["red", "cheeks"], "general-mills": ["general", "mills"], "city-championships": ["championships"],
+            "pokemon-day": ["day"], "wotc-league": ["league"], "jumbo": ["jumbo"], "cosmos": ["cosmos"]}
 JUNK = re.compile(r"\b(lot|bundle|proxy|custom|reprint|replica|orica|fake|damaged|creased|digital|code card|empty)\b", re.I)
 # raw sales: PriceCharting's "ungraded" list mixes every condition, so for a NM raw price drop played copies and
 # prefer listings that say NM. Card names like "Gengar EX" are why plain "EX" isn't treated as Excellent.
@@ -115,6 +122,10 @@ def score(path, c):
         return 0
     if c.get("sl") is not None and not c["jp"] and c.get("sl") != ("shadowless" in slug):
         return 0
+    words = set(re.findall(r"[a-z0-9]+", " ".join([c.get("query") or ""] + list(c.get("name") or [])).lower()))
+    hit = [v for v in VARIANTS if v in slug]  # PriceCharting variant pages (error, stamped, staff ...) only when
+    if hit and not any(all(any(x.startswith(w) for x in words) for w in VARIANTS[v]) for v in hit):  # the title names one of them
+        return 0
     bonus = 0.0
     if "1st-edition" in slug or "first-edition" in slug:
         if not c["first"]:
@@ -140,7 +151,7 @@ def score(path, c):
 
 def find_card(c, ref=None):
     """(url, html) of the card's PriceCharting page. ref: a known /game/ path to try first."""
-    if ref and ref.startswith("/game/"):
+    if ref and ref.startswith("/game/") and score(ref, c):
         try:
             final, page = get(BASE + ref)
             if 'id="price_data"' in page or "used_price" in page:
