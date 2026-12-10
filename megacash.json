@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T07:05+00:00",
+ "generated": "2026-12-10T19:08+00:00",
  "usd_aud": 1.5162,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 4,
+ "lookups_this_run": 26,
  "cards": [
   {
    "title": "Pokemon - Mewtwo & Mew GX 052/173 Tag Team GX All Stars PSA 10",
@@ -22,7 +22,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mewtwo+mew+gx+%28052%2F173%2C52%2F173%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 264.21,
+    "aud": 256.59,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/397199853296",
     "copies": 1
@@ -1549,7 +1549,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-promo/pokepark%27s-torchic-47pcg-p)"
+   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-promo/rayquaza-41pcg-p)"
   },
   {
    "title": "Pokemon - Mimikyu Holo 009/SM-P Toys R Us Promo JPN PSA 9",
@@ -1671,20 +1671,20 @@
     "g8": 58,
     "g9": 59,
     "g95": 65,
-    "g10": 531
+    "g10": 455
    },
    "basis": {
-    "n90": 2,
-    "last": "2026-10-04",
-    "basis": "PriceCharting average",
-    "thin": true,
+    "n90": 3,
+    "last": "2026-12-04",
+    "basis": "90-day median",
+    "pc_avg": 300.0,
     "grade": "PSA 10"
    },
-   "value": 531,
-   "landed": 633,
-   "gap": 0.06,
-   "thin": true,
-   "signal": "OVER-US"
+   "value": 455,
+   "landed": 550,
+   "gap": 0.23,
+   "thin": false,
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - LT .Surge Electabuzz Kuchiba City Deck JPN PSA 10",
@@ -1818,7 +1818,7 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet/sandile-216?q=sandile+216+scarlet+%26+violet+base",
+   "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet/sandile-216",
    "matched": "Sandile #216   Pokemon Scarlet & Violet",
    "aud": {
     "raw": 9,
@@ -1826,7 +1826,7 @@
     "g8": 18,
     "g9": 28,
     "g95": 42,
-    "g10": 277
+    "g10": 278
    },
    "basis": {
     "n90": 0,
@@ -1835,8 +1835,8 @@
     "thin": true,
     "grade": "PSA 10"
    },
-   "value": 277,
-   "landed": 354,
+   "value": 278,
+   "landed": 356,
    "gap": 0.3,
    "thin": true,
    "signal": "OVER"
@@ -1859,9 +1859,9 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28208%2Fs-p%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 521.77,
+    "aud": 531.1,
     "country": "JP",
-    "url": "https://www.ebay.com.au/itm/227061314197",
+    "url": "https://www.ebay.com.au/itm/204851565315",
     "copies": 31
    },
    "auction": false,
@@ -1915,25 +1915,25 @@
    "pc": "https://www.pricecharting.com/game/pokemon-twilight-masquerade/greninja-ex-214",
    "matched": "Greninja ex #214   Pokemon Twilight Masquerade",
    "aud": {
-    "raw": 326,
-    "g7": 268,
-    "g8": 336,
-    "g9": 345,
-    "g95": 531,
-    "g10": 855
+    "raw": 331,
+    "g7": 273,
+    "g8": 342,
+    "g9": 376,
+    "g95": 469,
+    "g10": 848
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-02",
+    "last": "2026-12-07",
     "basis": "90-day median",
-    "pc_avg": 227.25,
+    "pc_avg": 248.0,
     "grade": "PSA 9"
    },
-   "value": 349,
-   "landed": 434,
-   "gap": -0.02,
+   "value": 338,
+   "landed": 422,
+   "gap": 0.01,
    "thin": false,
-   "signal": "FAIR"
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - Venusaur Ex 200/165 S&V 151 PSA 10 JPN",
@@ -1953,7 +1953,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28200%2F165%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 536.62,
+    "aud": 534.5,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/226688858069",
     "copies": 1
@@ -2049,26 +2049,26 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-fossil/psyduck-1st-edition-53?q=psyduck+53+1st+edition+fossil",
+   "pc": "https://www.pricecharting.com/game/pokemon-fossil/psyduck-1st-edition-53",
    "matched": "Psyduck [1st Edition] #53   Pokemon Fossil",
    "aud": {
-    "raw": 14,
-    "g7": 55,
-    "g8": 60,
-    "g9": 103,
-    "g95": 178,
+    "raw": 17,
+    "g7": 54,
+    "g8": 55,
+    "g9": 88,
+    "g95": 155,
     "g10": 1668
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-01",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 67.72,
+    "pc_avg": 58.0,
     "grade": "PSA 9"
    },
-   "value": 91,
-   "landed": 150,
-   "gap": 1.54,
+   "value": 76,
+   "landed": 133,
+   "gap": 2.04,
    "thin": false,
    "signal": "OVER"
   },
@@ -2848,24 +2848,24 @@
    "pc": "https://www.pricecharting.com/game/pokemon-evolutions/m-blastoise-ex-102",
    "matched": "M Blastoise EX #102   Pokemon Evolutions",
    "aud": {
-    "raw": 89,
-    "g7": 72,
-    "g8": 88,
-    "g9": 130,
-    "g95": 190,
-    "g10": 607
+    "raw": 77,
+    "g7": 74,
+    "g8": 84,
+    "g9": 136,
+    "g95": 197,
+    "g10": 542
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-30",
+    "last": "2026-12-09",
     "basis": "90-day median",
-    "pc_avg": 85.5,
+    "pc_avg": 89.5,
     "grade": "CGC 9",
     "estimate": "CGC valued at 80% of the PSA/BGS price (no CGC 9 column)"
    },
-   "value": 109,
-   "landed": 169,
-   "gap": 0.7,
+   "value": 107,
+   "landed": 168,
+   "gap": 0.73,
    "thin": false,
    "signal": "OVER"
   },
@@ -2887,7 +2887,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=kingdra+%28015%2F080%2C15%2F080%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 210.36,
+    "aud": 209.61,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/900149411779",
     "copies": 1
@@ -3183,7 +3183,7 @@
     "aud": 398.77,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/336831592577",
-    "copies": 13
+    "copies": 12
    },
    "auction": false,
    "offers": false,
@@ -5128,7 +5128,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=scyther+%28106%2F147%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 434.78,
+    "aud": 433.2,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377576483047",
     "copies": 1
@@ -5291,9 +5291,9 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=umbreon+ex+svp176+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 47.0,
+    "aud": 55.55,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/227651066153",
+    "url": "https://www.ebay.com.au/itm/920238402798",
     "copies": 1
    },
    "auction": false,
@@ -5319,9 +5319,9 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=espeon+ex+svp175+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 41.84,
+    "aud": 53.7,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/800840118806",
+    "url": "https://www.ebay.com.au/itm/920238434815",
     "copies": 1
    },
    "auction": false,
@@ -6120,29 +6120,8 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-neo-revelation/crobat-double-holo-error-4",
-   "matched": "Crobat [Double Holo Error] #4   Pokemon Neo Revelation",
-   "aud": {
-    "raw": 112,
-    "g7": 273,
-    "g8": 303,
-    "g9": 630,
-    "g95": 693
-   },
-   "basis": {
-    "n90": 7,
-    "last": "2026-11-28",
-    "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 74.04,
-    "grade": "raw (NM)"
-   },
-   "value": 127,
-   "landed": 168,
-   "gap": -0.2,
-   "thin": false,
-   "signal": "UNDER",
-   "psa8_net": 46,
-   "psa9_net": 302
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-neo-revelation/crobat-double-holo-error-4)"
   },
   {
    "title": "Pokemon - Scyther 10/64 Jungle No Symbol Error",
@@ -8355,7 +8334,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=delibird+%2849%2F144%2C049%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 242.47,
+    "aud": 241.59,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377471602085",
     "copies": 2
@@ -8450,10 +8429,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=persian+%2842%2F144%2C042%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 208.0,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/128154926857",
-    "copies": 2
+    "aud": 316.57,
+    "country": "SG",
+    "url": "https://www.ebay.com.au/itm/377516329008",
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -8730,10 +8709,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=persian+%2842%2F144%2C042%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 208.0,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/128154926857",
-    "copies": 2
+    "aud": 316.57,
+    "country": "SG",
+    "url": "https://www.ebay.com.au/itm/377516329008",
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -10563,7 +10542,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 467.98,
+    "aud": 469.64,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342694933",
     "copies": 2
@@ -12249,7 +12228,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%28123%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1951.15,
+    "aud": 1958.86,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
     "copies": 2
@@ -12297,7 +12276,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+dragonite+ex+%28246%2F193%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 349.83,
+    "aud": 348.39,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/227137658682",
     "copies": 4
@@ -12540,7 +12519,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mew+lv+dpbp+dpbp182+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 808.31,
+    "aud": 807.41,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/407397053009",
     "copies": 3
@@ -12652,28 +12631,8 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-neo-revelation/ho-oh-double-holo-error-7",
-   "matched": "Ho-Oh [Double Holo Error] #7   Pokemon Neo Revelation",
-   "aud": {
-    "raw": 515,
-    "g7": 1221,
-    "g8": 1491,
-    "g9": 4928,
-    "g95": 5420,
-    "g10": 8187
-   },
-   "basis": {
-    "n90": 3,
-    "last": "2026-12-07",
-    "basis": "90-day median",
-    "pc_avg": 983.19,
-    "grade": "PSA 8"
-   },
-   "value": 2110,
-   "landed": 2371,
-   "gap": -0.67,
-   "thin": false,
-   "signal": "UNDER"
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-neo-revelation/ho-oh-double-holo-error-7)"
   },
   {
    "title": "Pokemon - Aerodactyl #142 Holo Fossil PSA 7 (JPN)",
@@ -13717,7 +13676,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=ditto+charmander+%28012%2F086%2C12%2F086%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 314.0,
+    "aud": 324.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/407389691355",
     "copies": 2
@@ -15314,7 +15273,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=lugia+dpbp+dpbp299+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 324.42,
+    "aud": 323.23,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820438780679",
     "copies": 1
@@ -15493,10 +15452,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=haunter+fossil+no+93+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 147.15,
-    "country": "JP",
-    "url": "https://www.ebay.com.au/itm/801020484302",
-    "copies": 2
+    "aud": 159.7,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/168767032947",
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -16637,7 +16596,7 @@
     "aud": 200.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/820452881489",
-    "copies": 22
+    "copies": 21
    },
    "auction": false,
    "offers": false,
@@ -16662,7 +16621,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=magneton+82+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 157.86,
+    "aud": 154.72,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
     "copies": 11
@@ -17172,7 +17131,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28173%2F165%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 595.3,
+    "aud": 593.14,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/377712247992",
     "copies": 1
@@ -17243,7 +17202,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=magneton+82+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 157.86,
+    "aud": 154.72,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
     "copies": 11
@@ -21638,6 +21597,129 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
+  },
+  {
+   "title": "2019 Pokemon JPN S&M Remix Bout #016 Blastoise Piplup GX Tag Team PSA 10",
+   "shop": "Mega Cash eBay",
+   "url": "https://www.ebay.com.au/itm/840207403126",
+   "listed": "",
+   "price": 200.0,
+   "post": 0.0,
+   "cost": 200.0,
+   "grader": "PSA",
+   "grade": "10",
+   "jp": true,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=remix+bout+16+japanese&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=remix+bout+16+japanese&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=remix+bout+16+japanese&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=remix+bout+16+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": {
+    "aud": 200.0,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/840207403126",
+    "copies": 1
+   },
+   "auction": false,
+   "offers": true,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-cosmic-eclipse/blastoise-&-piplup-gx-215)"
+  },
+  {
+   "title": "Arceus XY83 Black Star Promos - Pokemon TCG XY Promos 2015",
+   "shop": "Mega Cash eBay",
+   "url": "https://www.ebay.com.au/itm/840207279924",
+   "listed": "",
+   "price": 40.0,
+   "post": 0.0,
+   "cost": 40.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=arceus+xy83+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=arceus+xy83+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=arceus+xy83+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=arceus+xy83+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": true,
+   "pc": "https://www.pricecharting.com/game/pokemon-promo/arceus-xy83",
+   "matched": "Arceus #XY83   Pokemon Promo",
+   "aud": {
+    "raw": 55,
+    "g7": 117,
+    "g8": 147,
+    "g9": 2271,
+    "g95": 2499,
+    "g10": 3090
+   },
+   "basis": {
+    "n90": 13,
+    "last": "2026-12-09",
+    "basis": "90-day NM median",
+    "pc_avg": 36.31,
+    "grade": "raw (NM)"
+   },
+   "value": 119,
+   "landed": 159,
+   "gap": -0.66,
+   "thin": false,
+   "signal": "UNDER",
+   "psa8_net": -15,
+   "psa9_net": 1769
+  },
+  {
+   "title": "Pokemon TCG - M Charizard EX - 69 / 106 - XY Flashfire",
+   "shop": "Mega Cash eBay",
+   "url": "https://www.ebay.com.au/itm/840207280128",
+   "listed": "",
+   "price": 170.0,
+   "post": 0.0,
+   "cost": 170.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2869%2F106%2C069%2F106%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2869%2F106%2C069%2F106%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2869%2F106%2C069%2F106%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2869%2F106%2C069%2F106%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": {
+    "aud": 429.7,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/147657686231",
+    "copies": 1
+   },
+   "auction": false,
+   "offers": true,
+   "pc": "https://www.pricecharting.com/game/pokemon-flashfire/m-charizard-ex-69",
+   "matched": "M Charizard EX #69   Pokemon Flashfire",
+   "aud": {
+    "raw": 216,
+    "g7": 274,
+    "g8": 357,
+    "g9": 537,
+    "g95": 1050,
+    "g10": 2576
+   },
+   "basis": {
+    "n90": 9,
+    "last": "2026-12-08",
+    "basis": "90-day NM median",
+    "pc_avg": 142.17,
+    "grade": "raw (NM)"
+   },
+   "value": 364,
+   "landed": 428,
+   "gap": -0.53,
+   "thin": false,
+   "signal": "UNDER",
+   "psa8_net": 37,
+   "psa9_net": 215
   }
  ]
 }
