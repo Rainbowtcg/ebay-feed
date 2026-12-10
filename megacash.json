@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10T01:21+00:00",
+ "generated": "2026-12-10T07:05+00:00",
  "usd_aud": 1.5162,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 8,
+ "lookups_this_run": 4,
  "cards": [
   {
    "title": "Pokemon - Mewtwo & Mew GX 052/173 Tag Team GX All Stars PSA 10",
@@ -31,54 +31,6 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-promo/mewtwo-&-mew-gx-sm191)"
-  },
-  {
-   "title": "Pokemon - Mega Gengar Ex 230/193 Mega Dream JPN PSA 10",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-mega-gengar-ex-230-193-mega-dream-jpn-psa-10",
-   "listed": "2026-12-10",
-   "price": 109.0,
-   "post": 12.0,
-   "cost": 121.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": true,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gengar+ex+%28230%2F193%29+japanese&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gengar+ex+%28230%2F193%29+japanese&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gengar+ex+%28230%2F193%29+japanese&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gengar+ex+%28230%2F193%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 220.0,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/227464388055",
-    "copies": 1
-   },
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-japanese-mega-dream-ex/mega-gengar-ex-230?q=mega+gengar+ex+230+mega+dream+japanese",
-   "matched": "Mega Gengar ex #230   Pokemon Japanese Mega Dream ex",
-   "aud": {
-    "raw": 26,
-    "g7": 23,
-    "g8": 29,
-    "g9": 34,
-    "g95": 44,
-    "g10": 76
-   },
-   "basis": {
-    "n90": 30,
-    "last": "2026-12-09",
-    "basis": "90-day median",
-    "pc_avg": 50.0,
-    "grade": "PSA 10"
-   },
-   "value": 70,
-   "landed": 126,
-   "gap": 0.73,
-   "thin": false,
-   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - Houndoom 066/064 JPN PSA 10",
@@ -830,18 +782,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-ancient-origins/gyarados-21",
    "matched": "Gyarados #21   Pokemon Ancient Origins",
    "aud": {
-    "raw": 64,
+    "raw": 67,
     "g7": 159,
-    "g8": 325,
-    "g9": 696,
-    "g95": 766,
+    "g8": 311,
+    "g9": 667,
+    "g95": 734,
     "g10": 5324
    },
    "basis": {
-    "n90": 29,
-    "last": "2026-12-01",
+    "n90": 34,
+    "last": "2026-12-09",
     "basis": "90-day NM median",
-    "pc_avg": 42.09,
+    "pc_avg": 44.35,
     "grade": "raw (NM)"
    },
    "value": 99,
@@ -850,7 +802,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": 74,
-   "psa9_net": 429
+   "psa9_net": 401
   },
   {
    "title": "Pokemon - Eevee Ex 224/187 (JPN) PSA 10",
@@ -1121,51 +1073,6 @@
    "psa9_net": 1120
   },
   {
-   "title": "Pokemon - Dark Persian Black Star Promo 17 With Swirl",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-dark-persian-black-star-promo-17-with-swirl",
-   "listed": "2026-12-04",
-   "price": 169.0,
-   "post": 12.0,
-   "cost": 181.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=dark+persian+17+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=dark+persian+17+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=dark+persian+17+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=dark+persian+17+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-promo/dark-persian-17",
-   "matched": "Dark Persian #17   Pokemon Promo",
-   "aud": {
-    "raw": 150,
-    "g7": 230,
-    "g8": 399,
-    "g9": 1068,
-    "g95": 1175,
-    "g10": 23304
-   },
-   "basis": {
-    "n90": 17,
-    "last": "2026-12-01",
-    "basis": "90-day NM median",
-    "pc_avg": 98.94,
-    "grade": "raw (NM)"
-   },
-   "value": 200,
-   "landed": 247,
-   "gap": -0.09,
-   "thin": false,
-   "signal": "FAIR",
-   "psa8_net": 19,
-   "psa9_net": 400
-  },
-  {
    "title": "Pokemon - Nidoqueen 22/144 Rev Holo Skyridge",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-nidoqueen-22-144-rev-holo-skyridge-1",
@@ -1389,51 +1296,6 @@
    "signal": "FAIR",
    "psa8_net": 19,
    "psa9_net": 373
-  },
-  {
-   "title": "Pokemon - Feraligatr 46/165 Rev Holo Expedition",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-feraligatr-46-165-rev-holo-expedition",
-   "listed": "2026-12-04",
-   "price": 119.0,
-   "post": 12.0,
-   "cost": 131.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=feraligatr+%2846%2F165%2C046%2F165%29+%28reverse%2Crev%29&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=feraligatr+%2846%2F165%2C046%2F165%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=feraligatr+%2846%2F165%2C046%2F165%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=feraligatr+%2846%2F165%2C046%2F165%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-expedition/feraligatr-reverse-holo-46?q=feraligatr+46+reverse+holo+expedition",
-   "matched": "Feraligatr [Reverse Holo] #46   Pokemon Expedition",
-   "aud": {
-    "raw": 95,
-    "g7": 167,
-    "g8": 223,
-    "g9": 528,
-    "g95": 581,
-    "g10": 634
-   },
-   "basis": {
-    "n90": 5,
-    "last": "2026-12-01",
-    "basis": "90-day NM median",
-    "pc_avg": 62.72,
-    "grade": "raw (NM)"
-   },
-   "value": 202,
-   "landed": 250,
-   "gap": -0.35,
-   "thin": false,
-   "signal": "UNDER",
-   "psa8_net": 13,
-   "psa9_net": 193
   },
   {
    "title": "Pokemon - Blastoise 37/165 Expedition",
@@ -1916,12 +1778,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-unleashed/entei-&-raikou-legend-91",
    "matched": "Entei & Raikou [Legend] #91   Pokemon Unleashed",
    "aud": {
-    "raw": 181,
+    "raw": 184,
     "g7": 279,
     "g8": 379,
     "g9": 707,
     "g95": 778,
-    "g10": 1054
+    "g10": 889
    },
    "basis": {
     "n90": 8,
@@ -2101,23 +1963,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/venusaur-ex-200",
    "matched": "Venusaur EX #200   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
-    "raw": 153,
+    "raw": 151,
     "g7": 101,
-    "g8": 155,
-    "g9": 171,
-    "g95": 188,
-    "g10": 253
+    "g8": 152,
+    "g9": 167,
+    "g95": 183,
+    "g10": 270
    },
    "basis": {
     "n90": 30,
-    "last": "2026-11-29",
+    "last": "2026-12-08",
     "basis": "90-day median",
-    "pc_avg": 166.95,
+    "pc_avg": 178.0,
     "grade": "PSA 10"
    },
-   "value": 252,
-   "landed": 327,
-   "gap": 0.23,
+   "value": 244,
+   "landed": 318,
+   "gap": 0.27,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -2326,48 +2188,6 @@
    "why": "playing cards card: not on PriceCharting's English/Japanese lists"
   },
   {
-   "title": "Pokemon - Mewtwo 10/102 Holo Base Set Unlimited PSA 1",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-mewtwo-10-102-holo-base-set-unlimited-psa-1",
-   "listed": "2026-12-03",
-   "price": 129.0,
-   "post": 12.0,
-   "cost": 141.0,
-   "grader": "PSA",
-   "grade": "1",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=mewtwo+%2810%2F102%2C010%2F102%29+-1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=mewtwo+%2810%2F102%2C010%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=mewtwo+%2810%2F102%2C010%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mewtwo+%2810%2F102%2C010%2F102%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-base-set/mewtwo-10",
-   "matched": "Mewtwo #10   Pokemon Base Set",
-   "aud": {
-    "raw": 31,
-    "g7": 166,
-    "g8": 261,
-    "g9": 602,
-    "g95": 663,
-    "g10": 7247
-   },
-   "basis": {
-    "grade": "PSA 1",
-    "basis": "PriceCharting full price list",
-    "n90": null,
-    "thin": true
-   },
-   "value": 134,
-   "landed": 197,
-   "gap": 0.05,
-   "thin": true,
-   "signal": "OVER-US"
-  },
-  {
    "title": "Pokemon - Gligar Jack Of Hearts Gold Playing Card #207 PSA 10",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-gligar-jack-of-hearts-gold-playing-card-207-psa-10",
@@ -2389,29 +2209,6 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-japanese-gold-silver-new-world/gligar-207)"
-  },
-  {
-   "title": "Pokemon - Metapod 6 OF Hearts Gold Playing Cards #011 PSA 10",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-metapod-6-of-hearts-gold-playing-cards-011-psa-10",
-   "listed": "2026-12-03",
-   "price": 69.0,
-   "post": 12.0,
-   "cost": 81.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=metapod+11+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=metapod+11+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=metapod+11+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=metapod+11+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "playing cards card: not on PriceCharting's English/Japanese lists"
   },
   {
    "title": "Pokemon - Graveler 3 Of Clubs Gold Playing cards #075 PSA 9",
@@ -2605,54 +2402,6 @@
    "psa9_net": -83
   },
   {
-   "title": "Pokemon - Dark Charizard 4/82 Holo Rocket PSA 8",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-dark-charizard-4-82-holo-rocket-psa-8",
-   "listed": "2026-11-30",
-   "price": 849.0,
-   "post": 12.0,
-   "cost": 861.0,
-   "grader": "PSA",
-   "grade": "8",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=dark+charizard+%284%2F82%2C004%2F82%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=dark+charizard+%284%2F82%2C004%2F82%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=dark+charizard+%284%2F82%2C004%2F82%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=dark+charizard+%284%2F82%2C004%2F82%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 959.49,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/287767112159",
-    "copies": 1
-   },
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-charizard-4",
-   "matched": "Dark Charizard #4   Pokemon Team Rocket",
-   "aud": {
-    "raw": 290,
-    "g7": 462,
-    "g8": 727,
-    "g9": 1291,
-    "g95": 2482,
-    "g10": 21921
-   },
-   "basis": {
-    "n90": 30,
-    "last": "2026-12-05",
-    "basis": "90-day median",
-    "pc_avg": 479.2,
-    "grade": "PSA 8"
-   },
-   "value": 735,
-   "landed": 858,
-   "gap": 0.17,
-   "thin": false,
-   "signal": "OVER"
-  },
-  {
    "title": "Pokemon - Espeon Holo Japanese Neo 2 PSA 8",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-espeon-holo-japanese-neo-2-psa-8",
@@ -2693,45 +2442,6 @@
    "gap": 17.93,
    "thin": true,
    "signal": "OVER"
-  },
-  {
-   "title": "Pokemon - Charizard 40/165 Rev Holo Expedition PSA 6",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-charizard-40-165-rev-holo-expedition-psa-6",
-   "listed": "2026-11-30",
-   "price": 499.0,
-   "post": 12.0,
-   "cost": 511.0,
-   "grader": "PSA",
-   "grade": "6",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%2840%2F165%2C040%2F165%29+%28reverse%2Crev%29&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%2840%2F165%2C040%2F165%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%2840%2F165%2C040%2F165%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%2840%2F165%2C040%2F165%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-expedition/charizard-reverse-holo-40",
-   "matched": "Charizard [Reverse Holo] #40   Pokemon Expedition",
-   "aud": {
-    "raw": 289,
-    "g7": 529,
-    "g8": 807,
-    "g9": 2920,
-    "g95": 3213,
-    "g10": 9047
-   },
-   "basis": {
-    "grade": "PSA 6",
-    "basis": "PriceCharting full price list",
-    "n90": null,
-    "thin": true
-   },
-   "signal": "UNPRICED",
-   "why": "no PriceCharting value at PSA 6"
   },
   {
    "title": "Pokemon - Snorlax Holo 11/64 Jungle PSA 6",
@@ -2995,52 +2705,6 @@
    "signal": "OVER-US",
    "psa8_net": 15,
    "psa9_net": 505
-  },
-  {
-   "title": "Pokemon - XY Evolutions Blister Pack Venusaur Art",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-xy-evolutions-blister-pack-charizard-art-copy",
-   "listed": "2026-11-30",
-   "price": 149.0,
-   "post": 12.0,
-   "cost": 161.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=XY+Evolutions+Blister+Pack+Venusaur+Art+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=XY+Evolutions+Blister+Pack+Venusaur+Art+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=XY+Evolutions+Blister+Pack+Venusaur+Art+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=XY+Evolutions+Blister+Pack+Venusaur+Art+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-evolutions/m-venusaur-ex-100)"
-  },
-  {
-   "title": "Pokemon - XY Evolutions Blister Pack Charizard Art",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-xy-evolutions-blister-pack-charizard-art",
-   "listed": "2026-11-30",
-   "price": 149.0,
-   "post": 12.0,
-   "cost": 161.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=XY+Evolutions+Blister+Pack+Charizard+Art+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=XY+Evolutions+Blister+Pack+Charizard+Art+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=XY+Evolutions+Blister+Pack+Charizard+Art+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=XY+Evolutions+Blister+Pack+Charizard+Art+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-evolutions/charizard-11)"
   },
   {
    "title": "Pokemon - Gastly 57/144 Rev Holo Skyridge",
@@ -11917,51 +11581,6 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-expedition/kingler-reverse-holo-15)"
-  },
-  {
-   "title": "Pokemon- Venusaur 68/165 Rev Holo Expedition",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-venusaur-68-165-rev-holo-expedition",
-   "listed": "2026-11-06",
-   "price": 199.0,
-   "post": 12.0,
-   "cost": 211.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+%2868%2F165%2C068%2F165%29+%28reverse%2Crev%29&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+%2868%2F165%2C068%2F165%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+%2868%2F165%2C068%2F165%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+%2868%2F165%2C068%2F165%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-68",
-   "matched": "Venusaur [Reverse Holo] #68   Pokemon Expedition",
-   "aud": {
-    "raw": 99,
-    "g7": 176,
-    "g8": 256,
-    "g9": 929,
-    "g95": 1022,
-    "g10": 6490
-   },
-   "basis": {
-    "n90": 12,
-    "last": "2026-12-08",
-    "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 65.0,
-    "grade": "raw (NM)"
-   },
-   "value": 152,
-   "landed": 194,
-   "gap": 0.39,
-   "thin": false,
-   "signal": "OVER",
-   "psa8_net": -64,
-   "psa9_net": 293
   },
   {
    "title": "Pokemon - Dark Vaporeon 9/110 Holo Legendary Collection",
@@ -21918,6 +21537,29 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-mega-evolution/booster-box)"
   },
   {
+   "title": "Pokemon - Pitch Black Booster Box- Limit 1 per person - Black Friday sale",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-pitch-black-booster-box-1",
+   "listed": "",
+   "price": 289.0,
+   "post": 0.0,
+   "cost": 289.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-pitch-black/booster-box)"
+  },
+  {
    "title": "Pokemon Chaos Rising Booster Box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-chaos-rising-booster-box",
@@ -21958,29 +21600,6 @@
    "psa9_net": null
   },
   {
-   "title": "Pokemon- Silver Tempest Booster Box Sword & Shield",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-silver-tempest-booster-box-sword-shield",
-   "listed": "",
-   "price": 749.0,
-   "post": 0.0,
-   "cost": 749.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Silver+Tempest+Booster+Box+Sword+%26+Shield+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Silver+Tempest+Booster+Box+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Silver+Tempest+Booster+Box+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Silver+Tempest+Booster+Box+Sword+%26+Shield+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-silver-tempest/booster-box)"
-  },
-  {
    "title": "Pokemon - Ruler of the Black Flame Booster Box (JPN)",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-ruler-of-the-black-flame-booster-box-jpn",
@@ -22019,29 +21638,6 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
-  },
-  {
-   "title": "Pokemon - Pitch Black Booster Box- Limit 1 per person - Black Friday sale",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-pitch-black-booster-box-1",
-   "listed": "",
-   "price": 289.0,
-   "post": 0.0,
-   "cost": 289.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-pitch-black/booster-box)"
   }
  ]
 }
