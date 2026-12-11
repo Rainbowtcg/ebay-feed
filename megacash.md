@@ -104,7 +104,7 @@ US$1 = A$1.5314. Value = median of the last 90 days' sales at the card's grade (
 ## Above US value, below import cost: 164 (6 new)
 - **A$111** [Pokemon - Bulbasaur 95/165 Expedition](https://megacash.com.au/products/pokemon-bulbasaur-95-165-expedition) · raw · value A$106 (+5%)
 - **A$211** [Pokemon - Houndoom 12/144 Skyridge](https://megacash.com.au/products/pokemon-houndoom-12-144-skyridge) · raw · value A$199 (+6%)
-- **A$101** [Pokemon - Charmander 98/165 Expedition](https://megacash.com.au/products/pokemon-charmander-98-165-expedition) · raw · value A$93 (+9%)
+- **A$101** [Pokemon - Charmander 98/165 Expedition](https://megacash.com.au/products/pokemon-charmander-98-165-expedition) · raw · value A$94 (+7%)
 - **A$81** [Pokemon - Chandelure 069/067 Battle Region JPN PSA 10](https://megacash.com.au/products/pokemon-chandelure-069-067-battle-region-jpn-psa-10) · PSA 10 · value A$69 (+17%)
 - **A$111** [Pokemon - Houndoom 066/064 JPN PSA 10](https://megacash.com.au/products/pokemon-houndoom-066-064-jpn-psa-10) · PSA 10 · value A$69 (+61%)
 - **A$161** [Pokemon - Iron Leaves Ex 213/162 Temporal Forces PSA 10](https://megacash.com.au/products/pokemon-iron-leaves-ex-213-162-temporal-forces-psa-10) · PSA 10 · value A$142 (+13%) · ⚠️THIN

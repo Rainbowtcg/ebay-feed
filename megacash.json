@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:22+00:00",
+ "generated": "2026-12-11T08:05+00:00",
  "usd_aud": 1.5314,
  "rate_source": "open.er-api.com",
  "lookups_this_run": 34,
@@ -604,15 +604,15 @@
     "g10": 1531
    },
    "basis": {
-    "n90": 15,
-    "last": "2026-12-10",
+    "n90": 14,
+    "last": "2026-12-11",
     "basis": "90-day NM median",
     "pc_avg": 43.0,
     "grade": "raw (NM)"
    },
-   "value": 93,
-   "landed": 130,
-   "gap": 0.09,
+   "value": 94,
+   "landed": 131,
+   "gap": 0.07,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -11,
