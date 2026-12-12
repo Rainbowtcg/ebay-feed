@@ -2,11 +2,11 @@
  "day": "2026-12-12",
  "generated": "2026-12-11T18:02+00:00",
  "totals": {
-  "listings": 54746,
-  "new": 1680,
+  "listings": 54510,
+  "new": 1679,
   "drops": 641,
-  "relisted": 4817,
-  "valued": 11766
+  "relisted": 4593,
+  "valued": 11733
  },
  "first_day": false,
  "warnings": [],
@@ -261,10 +261,10 @@
   {
    "cat": "e-Card era",
    "want": false,
-   "total": 1120,
+   "total": 1119,
    "new": 50,
    "drops": 9,
-   "relisted": 92,
+   "relisted": 91,
    "under": 9,
    "hi": [
     {
@@ -384,10 +384,10 @@
   {
    "cat": "EX era",
    "want": true,
-   "total": 1474,
+   "total": 1471,
    "new": 40,
    "drops": 14,
-   "relisted": 137,
+   "relisted": 134,
    "under": 3,
    "hi": [
     {
@@ -475,10 +475,10 @@
   {
    "cat": "DP & Platinum",
    "want": true,
-   "total": 1519,
+   "total": 1517,
    "new": 39,
    "drops": 12,
-   "relisted": 152,
+   "relisted": 150,
    "under": 5,
    "hi": [
     {
@@ -781,10 +781,10 @@
   {
    "cat": "Japanese vintage",
    "want": false,
-   "total": 1980,
+   "total": 1979,
    "new": 49,
    "drops": 31,
-   "relisted": 165,
+   "relisted": 164,
    "under": 1,
    "hi": [
     {
@@ -1026,10 +1026,10 @@
   {
    "cat": "Want list: other",
    "want": true,
-   "total": 315,
+   "total": 314,
    "new": 6,
    "drops": 2,
-   "relisted": 20,
+   "relisted": 19,
    "under": 3,
    "hi": [
     {
@@ -1072,10 +1072,10 @@
   {
    "cat": "BW & XY era",
    "want": false,
-   "total": 678,
+   "total": 677,
    "new": 21,
    "drops": 8,
-   "relisted": 42,
+   "relisted": 41,
    "under": 2,
    "hi": [
     {
@@ -1247,10 +1247,10 @@
   {
    "cat": "Promos: WotC & Japanese vintage",
    "want": true,
-   "total": 1182,
+   "total": 1170,
    "new": 32,
    "drops": 8,
-   "relisted": 90,
+   "relisted": 78,
    "under": 2,
    "hi": [
     {
@@ -1272,10 +1272,10 @@
   {
    "cat": "Promos: EX / DP / HGSS",
    "want": true,
-   "total": 1033,
+   "total": 1026,
    "new": 24,
    "drops": 25,
-   "relisted": 105,
+   "relisted": 98,
    "under": 19,
    "hi": [
     {
@@ -1398,10 +1398,10 @@
   {
    "cat": "Promos: BW & XY",
    "want": true,
-   "total": 1338,
+   "total": 1319,
    "new": 38,
    "drops": 12,
-   "relisted": 133,
+   "relisted": 114,
    "under": 25,
    "hi": [
     {
@@ -1523,10 +1523,10 @@
   {
    "cat": "Promos: SM / SWSH / SV / Mega",
    "want": true,
-   "total": 3430,
+   "total": 3414,
    "new": 102,
    "drops": 21,
-   "relisted": 192,
+   "relisted": 178,
    "under": 40,
    "hi": [
     {
@@ -1648,7 +1648,7 @@
   {
    "cat": "Movie & event promos",
    "want": true,
-   "total": 457,
+   "total": 456,
    "new": 4,
    "drops": 1,
    "relisted": 51,
@@ -1673,10 +1673,10 @@
   {
    "cat": "Mew",
    "want": true,
-   "total": 854,
+   "total": 851,
    "new": 18,
    "drops": 12,
-   "relisted": 81,
+   "relisted": 79,
    "under": 1,
    "hi": [
     {
@@ -1740,10 +1740,10 @@
   {
    "cat": "Southern Islands",
    "want": true,
-   "total": 306,
+   "total": 305,
    "new": 6,
    "drops": 2,
-   "relisted": 26,
+   "relisted": 25,
    "under": 0,
    "hi": []
   },
@@ -1809,10 +1809,10 @@
   {
    "cat": "BW / Plasma-era secret rares",
    "want": true,
-   "total": 348,
+   "total": 344,
    "new": 6,
    "drops": 4,
-   "relisted": 21,
+   "relisted": 17,
    "under": 1,
    "hi": [
     {
@@ -1957,7 +1957,7 @@
   {
    "cat": "Binders & lots",
    "want": false,
-   "total": 231,
+   "total": 230,
    "new": 109,
    "drops": 3,
    "relisted": 0,
@@ -2178,7 +2178,7 @@
   {
    "cat": "Modern SIR/SAR & IR/AR bulk",
    "want": false,
-   "total": 572,
+   "total": 571,
    "new": 27,
    "drops": 4,
    "relisted": 1,
@@ -8383,32 +8383,6 @@
    "post?": 0,
    "vs": 0.45,
    "score": 0.476,
-   "best": 0
-  },
-  {
-   "id": "407426691161",
-   "t": "Clefairy AR 086/080 Perfect Order Munikis Nihil Zero M3 Pokemon Japanese X10",
-   "pl": 21.93,
-   "n": 10,
-   "each": 2.19,
-   "filler": 0,
-   "lang": "JP",
-   "tier": "IR/AR",
-   "chase": [],
-   "lp": 0,
-   "cc": "JP",
-   "seller": "jpnpokecards",
-   "url": "https://www.ebay.com.au/itm/407426691161",
-   "auc": 1,
-   "bids": 0,
-   "ends_h": 17.7,
-   "new": 0,
-   "drop": 0,
-   "first": "2026-12-12",
-   "graded": 0,
-   "post?": 0,
-   "vs": 0.42,
-   "score": 0.483,
    "best": 0
   },
   {
