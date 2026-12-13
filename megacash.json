@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-13T01:22+00:00",
+ "generated": "2026-12-13T06:22+00:00",
  "usd_aud": 1.5338,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 21,
+ "lookups_this_run": 0,
  "cards": [
   {
    "title": "Pokemon - Mankey 92/147 Rev Holo Aquapolis",
@@ -21590,6 +21590,46 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-140)"
+  },
+  {
+   "title": "Pokemon- Scarlet & Violet Base Booster Box",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-scarlet-violet-base-booster-box-1",
+   "listed": "",
+   "price": 449.0,
+   "post": 0.0,
+   "cost": 449.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet/base-set-booster-box",
+   "matched": "Base Set Booster Box   Pokemon Scarlet & Violet",
+   "aud": {
+    "raw": 445
+   },
+   "basis": {
+    "n90": 60,
+    "last": "2026-12-12",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 290.0,
+    "grade": "raw (NM)"
+   },
+   "value": 457,
+   "landed": 530,
+   "gap": -0.02,
+   "thin": false,
+   "signal": "FAIR",
+   "psa8_net": null,
+   "psa9_net": null
   },
   {
    "title": "Pokemon - Pitch Black Booster Box- Limit 1 per person - Black Friday sale",
