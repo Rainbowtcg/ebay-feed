@@ -1,71 +1,46 @@
-# Card value refresh 2026-12-13
-56 cards refreshed at US$1 = A$1.5338; 1541 still due.
+# Card value refresh 2026-12-14
+82 cards refreshed at US$1 = A$1.5328; 1618 still due.
 
 ## Big jumps not written (check the match)
-- Japanese Promo Pikachu #48/DP-P   Pokemon Japanese Promo Raw: was A$532, PriceCharting now A$123 — kept the old value; check the match [Happy Pikachu [Prism] #48   Pokemon Japanese Meiji Promo](https://www.pricecharting.com/game/pokemon-japanese-meiji-promo/happy-pikachu-prism-48)
+- Japanese Hail Blizzard Kyurem-EX 053/052 PSA 9: was A$123, PriceCharting now A$376 — kept the old value; check the match [Kyurem EX #53   Pokemon Japanese Hail Blizzard](https://www.pricecharting.com/game/pokemon-japanese-hail-blizzard/kyurem-ex-53)
+- Japanese Megalo Cannon Virizion 084/076 1st Ed Raw: was A$44, PriceCharting now A$143 — kept the old value; check the match [Virizion [1st Edition] #84   Pokemon Japanese Megalo Cannon](https://www.pricecharting.com/game/pokemon-japanese-megalo-cannon/virizion-1st-edition-84)
 
 ## Not found on PriceCharting
-- Japanese Promo Butler's Kirlia #39/ADV-P   Pokemon Japanese Promo: The read operation timed out
-- Japanese Promo Croagunk #32/DP-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/croagunk-32dp-p)
-- Japanese Promo Dragonite V #292/S-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/dragonite-v-292s-p)
-- Gym Heroes Lt. Surge's Fearow 7/132: The read operation timed out
-- Gym Heroes Misty's Tentacruel 10/132: HTTP Error 500: Internal Server Error
-- Gym Heroes Rocket's Moltres 12/132: HTTP Error 500: Internal Server Error
-- Gym Heroes Rocket's Scyther 13/132: HTTP Error 500: Internal Server Error
-- Gym Challenge Brock's Ninetales 3/132: HTTP Error 500: Internal Server Error
-- Gym Challenge Giovanni's Machamp 6/132: HTTP Error 500: Internal Server Error
-- Gym Challenge Giovanni's Nidoking 7/132: HTTP Error 500: Internal Server Error
-- Gym Challenge Koga's Beedrill 9/132: HTTP Error 500: Internal Server Error
-- Gym Challenge Koga's Ditto 10/132: HTTP Error 500: Internal Server Error
-- Gym Challenge Rocket's Zapdos 15/132: HTTP Error 500: Internal Server Error
-- Gym Challenge Sabrina's Alakazam 16/132: HTTP Error 500: Internal Server Error
-- Skyridge Ho-Oh 149/144 (crystal): no PriceCharting card fit (top result /game/pokemon-destined-rivals/ethan%27s-ho-oh-ex-230)
-- Japanese XY Promo Celebi 142/XY-P (Bandit Ring): no PriceCharting card fit (top result /game/pokemon-japanese-promo/celebi-v-175s-p)
-- Japanese PCG Offense and Defense of the Furthest Ends Mew Gold Star 015/068: no PriceCharting card fit (top result /game/pokemon-japanese-offense-and-defense-of-the-furthest-ends/charizard-gold-star-52)
-- Japanese PCG Holon Research Tower Rayquaza δ 043/086 1st Edition: no PriceCharting card fit (top result /game/pokemon-japanese-promo/rayquaza-41pcg-p)
-- Japanese PCG Holon Research Tower Metagross δ 040/086 1st Edition: no PriceCharting card fit (top result /game/pokemon-japanese-holon-research/metagross-gold-star-1st-edition-75)
-- Japanese PCG Holon Research Tower Mewtwo δ 019/086 1st Edition: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mewtwo-meiji-chocolate-107pcg-p)
-- Japanese PCG-era PokéPark Forest Pokepark's Munchlax 008/009: no PriceCharting card fit (top result /game/pokemon-japanese-promo/rayquaza-41pcg-p)
-- Japanese Game Boy Promo Dragonite No.149 (old back): HTTP Error 500: Internal Server Error
-- Triumphant Gengar Prime 94/102: no PriceCharting card fit (top result /game/pokemon-30th-celebration/gengar-94)
-- Undaunted Umbreon Prime 86/90: HTTP Error 503: Service Unavailable
-- Triumphant Mew Prime 97/102: HTTP Error 503: Service Unavailable
-- Japanese Promo Pikachu VMAX #123/S-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-vmax-123s-p)
-- Japanese Promo Torterra LV.X #76/DP-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/torterra-lvx-76dp-p)
-- Japanese Promo Lillie [School Festa 2017] #148/SM-P   Pokemon Japanese Promo: The read operation timed out
-- Japanese Promo Zangoose #56/L-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/zangoose-56l-p)
-- Japanese Promo Treecko [Mcdonalds] #3/ADV-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/treecko-mcdonalds-3adv-p)
-- Japanese Promo Latios #146/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/latios-146xy-p)
-- Japanese Promo Heatran LV.X #92/DP-P   Pokemon Japanese Promo: HTTP Error 500: Internal Server Error
-- Japanese Promo Pokemon Center Lady #69/S-P   Pokemon Japanese Promo: HTTP Error 500: Internal Server Error
-- Japanese Challenge From The Darkness Magikarp #210/BW-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-challenge-from-the-darkness/sabrina%27s-gengar-94)
-- Japanese Promo Latias #61/PCG-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/latias-61pcg-p)
-- Japanese Promo Charmeleon #53/ADV-P   Pokemon Japanese Promo: HTTP Error 500: Internal Server Error
-- Japanese Promo Plusle #9/PCG-P   Pokemon Japanese Promo: HTTP Error 500: Internal Server Error
-- Japanese Tag All Stars Ditto Prism Star #108   Pokemon Japanese Tag All Stars 108/173: HTTP Error 500: Internal Server Error
-- Japanese Gx Ultra Shiny Lunala Prism Star #47   Pokemon Japanese GX Ultra Shiny 47/150: HTTP Error 500: Internal Server Error
-- Japanese Promo Jirachi #129/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/jirachi-129xy-p)
-- Japanese Promo Gengar Spirit Link [V-Jump Logo] #55/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/gengar-spirit-link-v-jump-logo-55xy-p)
-- Japanese Promo M Rayquaza EX [Pokemon Center] #272/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/m-rayquaza-ex-pokemon-center-272xy-p)
-- Japanese Promo Noivern #9/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/noivern-9xy-p)
-- Japanese Promo Lucario #106/BW-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/lucario-106bw-p)
-- Japanese Meiji Promo Jigglypuff #61/ADV-P   Pokemon Japanese Meiji Promo: no PriceCharting card fit (top result /game/pokemon-japanese-meiji-promo/jigglypuff-61adv-p)
-- Japanese Promo Shining Ultra Beast Campaign Pikachu #207/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/shining-ultra-beast-campaign-pikachu-207sm-p)
-- Japanese Promo Pikachu #8/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-8sm-p)
-- Japanese Promo Meltan #284/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/meltan-284sm-p)
-- Japanese Meiji Promo Jigglypuff #61/ADV-P   Pokemon Japanese Meiji Promo: no PriceCharting card fit (top result /game/pokemon-japanese-meiji-promo/jigglypuff-61adv-p)
-- Japanese Promo Olivia #53/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/olivia-53sm-p)
-- Japanese Gym Tyranitar #287/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/psyduck-gym-262sv-p)
-- Japanese Promo Red Gyarados [Holo] #4/L-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/red-gyarados-holo-4l-p)
-- Japanese Promo Chimchar #73/DP-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/chimchar-73dp-p)
-- Japanese Promo Hisuian Typhlosion #308/S-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/hisuian-typhlosion-308s-p)
-- Japanese Promo Lucario [Sunday Campaign] #15/DPT-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/lucario-sunday-campaign-15dpt-p)
-- Japanese Promo Sylveon #91/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/sylveon-91xy-p)
-- Japanese Meiji Promo Carnivine #36/DP-P   Pokemon Japanese Meiji Promo: no PriceCharting card fit (top result /game/pokemon-japanese-meiji-promo/carnivine-36dp-p)
-- Japanese Promo Blaziken EX #127/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/blaziken-ex-127xy-p)
-- Japanese Promo Celebration Fanfare 2022 #306/S-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/celebration-fanfare-2022-306s-p)
-- Japanese Promo Eevee #245/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/eevee-245sm-p)
-- Japanese Promo Grotle #52/DP-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/grotle-52dp-p)
-- Japanese Promo Professor Sycamore #246/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/professor-sycamore-246xy-p)
-- Japanese Promo Ninetales EX #193/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/ninetales-ex-193xy-p)
-- Japanese Promo Kyogre #177/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/kyogre-177xy-p)
+- Japanese Promo Butler's Kirlia #39/ADV-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/butler%27s-kirlia-39adv-p)
+- Japanese Expedition Alakazam [1st Edition] #116   Pokemon Japanese Expedition Expansion Pack No.64: no PriceCharting card fit (top result /game/pokemon-japanese-expedition-expansion-pack/gengar-1st-edition-117)
+- Japanese Promo Larvitar #241/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/larvitar-241xy-p)
+- Japanese Promo Kyogre Ex #11/ADV-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/kyogre-ex-11adv-p)
+- Japanese Promo Pikachu GX #393/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-gx-393sm-p)
+- Japanese Promo Eevee #295/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/eevee-295sm-p)
+- Japanese Promo Charmander #112/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/charmander-112s-p)
+- Japanese Gym Forina's Absol #40/ADV-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/psyduck-gym-262sv-p)
+- Japanese Promo M Mawile EX #186/XY-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/m-mawile-ex-186xy-p)
+- Japanese Promo Espeon GX [League Yokohama] #124/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/espeon-gx-league-yokohama-124sm-p)
+- Japanese Promo Lugia V #324/S-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/lugia-v-324s-p)
+- Japanese Promo Lillie #397/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/lillie-397sm-p)
+- Japanese Promo Mewtwo #405/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/mewtwo-405sm-p)
+- Japanese Promo Pikachu #276/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/pikachu-276sm-p)
+- Japanese Promo Psyduck #167/BW-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/psyduck-167bw-p)
+- Japanese Promo Samiya's Chatot #143/PCG-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/samiya%27s-chatot-143pcg-p)
+- Promo Pikachu #379/S-P   Pokemon Promo: no PriceCharting card fit (top result /game/pokemon-promo/pikachu-379s-p)
+- Japanese Promo Victini #109/BW-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/victini-109bw-p)
+- Japanese Promo Dialga #33/DP-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/dialga-33dp-p)
+- Japanese Promo Litten #259/SM-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/litten-259sm-p)
+- Japanese Promo Absol #302/S-P   Pokemon Japanese Promo: no PriceCharting card fit (top result /game/pokemon-japanese-promo/absol-302s-p)
+- Promo Pikachu V #377/S-P   Pokemon Promo: no PriceCharting card fit (top result /game/pokemon-promo/pikachu-v-377s-p)
+- Promo Fanfare Perayaan #374/S-P   Pokemon Promo: no PriceCharting card fit (top result /game/pokemon-promo/fanfare-perayaan-374s-p)
+- Undaunted Espeon Prime 81/90: no PriceCharting card fit (top result /game/pokemon-undaunted/umbreon-86)
+- Unleashed Tyranitar Prime 88/95: no PriceCharting card fit (top result /game/pokemon-battle-styles/tyranitar-v-155)
+- Undaunted Houndoom Prime 82/90: no PriceCharting card fit (top result /game/pokemon-destined-rivals/team-rocket%27s-houndoom-191)
+- Undaunted Raichu Prime 83/90: no PriceCharting card fit (top result /game/pokemon-undaunted/umbreon-86)
+- Triumphant Absol Prime 91/102: no PriceCharting card fit (top result /game/pokemon-triumphant/gengar-94)
+- Triumphant Celebi Prime 92/102: no PriceCharting card fit (top result /game/pokemon-triumphant/gengar-94)
+- Undaunted Slowking Prime 85/90: no PriceCharting card fit (top result /game/pokemon-undaunted/umbreon-86)
+- HeartGold SoulSilver Feraligatr Prime 108/123: no PriceCharting card fit (top result /game/pokemon-heartgold-&-soulsilver/gyarados-123)
+- Unleashed Steelix Prime 87/95: no PriceCharting card fit (top result /game/pokemon-delta-reign/steelix-52)
+- Undaunted Scizor Prime 84/90: no PriceCharting card fit (top result /game/pokemon-undaunted/umbreon-86)
+- Unleashed Kingdra Prime 85/95: no PriceCharting card fit (top result /game/pokemon-promo/kingdra-ex-131)
+- HeartGold SoulSilver Meganium Prime 109/123: no PriceCharting card fit (top result /game/pokemon-heartgold-&-soulsilver/gyarados-123)
+- Japanese L1 SoulSilver Collection Typhlosion Prime 017/070 1st Edition: no PriceCharting card fit (top result /game/pokemon-neo-genesis/typhlosion-1st-edition-17)
+- Japanese Dragon Blade Ho-Oh-EX 051/050: no PriceCharting card fit (top result /game/pokemon-japanese-dragon-blade/ho-oh-ex-51)
+- Japanese Dragon Blade Ho-Oh-EX 051/050 1st Ed: no PriceCharting card fit (top result /game/pokemon-japanese-dragon-blade/ho-oh-ex-1st-edition-51)

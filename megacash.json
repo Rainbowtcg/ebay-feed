@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-14T07:23+00:00",
+ "generated": "2026-12-14T19:21+00:00",
  "usd_aud": 1.5328,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 14,
+ "lookups_this_run": 11,
  "cards": [
   {
    "title": "Pokemon - Espeon 066/SV-P PSA 10",
@@ -195,10 +195,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=entei+244+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1007.48,
+    "aud": 992.3,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/377647858453",
-    "copies": 20
+    "copies": 15
    },
    "auction": false,
    "offers": false,
@@ -2573,38 +2573,15 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=kingdra+ex+svp131+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 149.1,
+    "aud": 161.84,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/206621358337",
-    "copies": 2
+    "url": "https://www.ebay.com.au/itm/801030300183",
+    "copies": 1
    },
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-promo/kingdra-ex-131)"
-  },
-  {
-   "title": "Pokemon TCG - Snorlax - SWSH032 - Sword & Shield Promo",
-   "shop": "Mega Cash eBay",
-   "url": "https://www.ebay.com.au/itm/840186422626",
-   "listed": "2026-12-03",
-   "price": 45.0,
-   "post": 0.0,
-   "cost": 45.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+swsh032+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+swsh032+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+swsh032+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+swsh032+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": true,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-vmax-142)"
   },
   {
    "title": "Pokemon - Lanturn 031/P PSA 10",
@@ -2779,18 +2756,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/charmander-1st-edition-46",
    "matched": "Charmander [1st Edition] #46   Pokemon Base Set",
    "aud": {
-    "raw": 191,
-    "g7": 243,
-    "g8": 424,
-    "g9": 752,
-    "g95": 826,
-    "g10": 4598
+    "raw": 175,
+    "g7": 216,
+    "g8": 367,
+    "g9": 652,
+    "g95": 662,
+    "g10": 4675
    },
    "basis": {
     "n90": 5,
-    "last": "2026-12-07",
+    "last": "2026-12-13",
     "basis": "90-day NM median",
-    "pc_avg": 124.56,
+    "pc_avg": 113.88,
     "grade": "raw (NM)"
    },
    "value": 353,
@@ -2799,7 +2776,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -59,
-   "psa9_net": 214
+   "psa9_net": 188
   },
   {
    "title": "Pokemon- Team Rocket's Mewtwo EX 281/217- Ascended Heroes",
@@ -2869,18 +2846,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-black-&-white/pikachu-115",
    "matched": "Pikachu #115   Pokemon Black & White",
    "aud": {
-    "raw": 126,
-    "g7": 238,
+    "raw": 145,
+    "g7": 272,
     "g8": 461,
-    "g9": 853,
-    "g95": 938,
-    "g10": 9160
+    "g9": 843,
+    "g95": 927,
+    "g10": 9180
    },
    "basis": {
     "n90": 4,
-    "last": "2026-12-06",
+    "last": "2026-12-11",
     "basis": "90-day NM median",
-    "pc_avg": 82.31,
+    "pc_avg": 94.46,
     "grade": "raw (NM)"
    },
    "value": 215,
@@ -2889,7 +2866,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": 19,
-   "psa9_net": 514
+   "psa9_net": 499
   },
   {
    "title": "Pokemon - Gastly 57/144 Rev Holo Skyridge",
@@ -3320,7 +3297,7 @@
     "aud": 398.77,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/336831592577",
-    "copies": 12
+    "copies": 13
    },
    "auction": false,
    "offers": false,
@@ -3393,22 +3370,22 @@
    "pc": "https://www.pricecharting.com/game/pokemon-promo/pikachu-general-mills-2017-sm86",
    "matched": "Pikachu [General Mills 2017] #SM86   Pokemon Promo",
    "aud": {
-    "raw": 59,
+    "raw": 70,
     "g8": 310,
-    "g9": 1605,
-    "g95": 1766,
+    "g9": 1608,
+    "g95": 1769,
     "g10": 2759
    },
    "basis": {
-    "n90": 3,
-    "last": "2026-11-30",
+    "n90": 4,
+    "last": "2026-12-10",
     "basis": "90-day median",
     "pc_avg": 202.5,
     "grade": "PSA 8"
    },
-   "value": 310,
-   "landed": 391,
-   "gap": 0.97,
+   "value": 462,
+   "landed": 557,
+   "gap": 0.32,
    "thin": false,
    "signal": "OVER"
   },
@@ -3435,9 +3412,9 @@
    "pc": "https://www.pricecharting.com/game/pokemon-power-keepers/metagross-ex-95",
    "matched": "Metagross EX #95   Pokemon Power Keepers",
    "aud": {
-    "raw": 125,
-    "g7": 268,
-    "g8": 479,
+    "raw": 115,
+    "g7": 231,
+    "g8": 492,
     "g9": 1181,
     "g95": 1298,
     "g10": 8430
@@ -3500,23 +3477,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-discovery/tyranitar-31",
    "matched": "Tyranitar #31   Pokemon Neo Discovery",
    "aud": {
-    "raw": 28,
+    "raw": 27,
     "g7": 77,
-    "g8": 109,
+    "g8": 93,
     "g9": 164,
     "g95": 172,
     "g10": 1701
    },
    "basis": {
-    "n90": 7,
-    "last": "2026-11-11",
+    "n90": 8,
+    "last": "2026-12-11",
     "basis": "90-day median",
-    "pc_avg": 71.0,
+    "pc_avg": 60.5,
     "grade": "PSA 8"
    },
-   "value": 123,
-   "landed": 184,
-   "gap": 0.39,
+   "value": 116,
+   "landed": 177,
+   "gap": 0.47,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -3543,12 +3520,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/squirtle-shadowless-63",
    "matched": "Squirtle [Shadowless] #63   Pokemon Base Set",
    "aud": {
-    "raw": 17,
+    "raw": 18,
     "g7": 80,
     "g8": 108,
-    "g9": 215,
-    "g95": 236,
-    "g10": 1234
+    "g9": 204,
+    "g95": 224,
+    "g10": 1360
    },
    "basis": {
     "n90": 24,
@@ -10319,7 +10296,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 475.02,
+    "aud": 472.84,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342694933",
     "copies": 2
@@ -11948,7 +11925,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%28123%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1975.03,
+    "aud": 1973.05,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
     "copies": 2
@@ -13262,7 +13239,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=slowking+%2814%2F111%2C014%2F111%29+1st+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=slowking+%2814%2F111%2C014%2F111%29+1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 16.45,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/960296590002",
+    "copies": 1
+   },
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-neo-genesis/slowking-1st-edition-14",
@@ -13333,7 +13315,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%283%2F110%2C003%2F110%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%283%2F110%2C003%2F110%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 4586.7,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/860232331809",
+    "copies": 1
+   },
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-legendary-collection/charizard-reverse-holo-3",
@@ -15137,49 +15124,6 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-destined-rivals/team-rocket%27s-mewtwo-ex-81)"
   },
   {
-   "title": "Pokemon - Kangaskhan 21/64 1 ST Edition Jungle PSA 10",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-kangaskhan-21-64-1-st-edition-jungle-psa-10",
-   "listed": "2026-10-14",
-   "price": 829.0,
-   "post": 12.0,
-   "cost": 841.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=kangaskhan+%2821%2F64%2C021%2F64%29+-1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=kangaskhan+%2821%2F64%2C021%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=kangaskhan+%2821%2F64%2C021%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=kangaskhan+%2821%2F64%2C021%2F64%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-jungle/kangaskhan-21",
-   "matched": "Kangaskhan #21   Pokemon Jungle",
-   "aud": {
-    "raw": 6,
-    "g7": 27,
-    "g8": 46,
-    "g9": 51,
-    "g95": 55,
-    "g10": 359
-   },
-   "basis": {
-    "n90": 4,
-    "last": "2026-10-04",
-    "basis": "90-day median",
-    "pc_avg": 234.28,
-    "grade": "PSA 10"
-   },
-   "value": 391,
-   "landed": 479,
-   "gap": 1.15,
-   "thin": false,
-   "signal": "OVER"
-  },
-  {
    "title": "Pokemon - Computer Search 71/102 1ST Edition PSA 9",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-computer-search-71-102-1st-edition-psa-9",
@@ -16092,10 +16036,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=hoopa+%28155%2Fxy-p%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 0.09,
+    "aud": 7.67,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820473849698",
-    "copies": 18
+    "copies": 20
    },
    "auction": false,
    "offers": false,
@@ -16123,7 +16067,7 @@
     "aud": 154.72,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
-    "copies": 11
+    "copies": 10
    },
    "auction": false,
    "offers": false,
@@ -16699,7 +16643,7 @@
     "aud": 154.72,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
-    "copies": 11
+    "copies": 10
    },
    "auction": false,
    "offers": false,
@@ -20383,29 +20327,6 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-destined-rivals/team-rocket%27s-mewtwo-ex-213)"
   },
   {
-   "title": "Pokemon- Ascended Heroes ETB Mega Evolutions",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/ascended-heroes-elite-trainer-box",
-   "listed": "",
-   "price": 269.0,
-   "post": 0.0,
-   "cost": 269.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-ascended-heroes/mega-gengar-ex-284)"
-  },
-  {
    "title": "Pokemon - Shining Fates ETB",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-shining-fates-etb-with-acrylic",
@@ -20444,6 +20365,29 @@
    "signal": "UNDER",
    "psa8_net": null,
    "psa9_net": null
+  },
+  {
+   "title": "Pokemon- Ascended Heroes ETB Mega Evolutions",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/ascended-heroes-elite-trainer-box",
+   "listed": "",
+   "price": 269.0,
+   "post": 0.0,
+   "cost": 269.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Ascended+Heroes+ETB+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-ascended-heroes/mega-gengar-ex-284)"
   },
   {
    "title": "Pokemon - Destined Rivals ETB",
@@ -20665,13 +20609,13 @@
    "pc": "https://www.pricecharting.com/game/pokemon-perfect-order/elite-trainer-box-pokemon-center",
    "matched": "Elite Trainer Box [Pokemon Center]   Pokemon Perfect Order",
    "aud": {
-    "raw": 156
+    "raw": 146
    },
    "basis": {
     "n90": 60,
-    "last": "2026-12-07",
+    "last": "2026-12-14",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 102.09,
+    "pc_avg": 95.0,
     "grade": "raw (NM)"
    },
    "value": 175,
@@ -20728,13 +20672,13 @@
    "pc": "https://www.pricecharting.com/game/pokemon-chilling-reign/booster-box",
    "matched": "Booster Box   Pokemon Chilling Reign",
    "aud": {
-    "raw": 687
+    "raw": 659
    },
    "basis": {
     "n90": 60,
-    "last": "2026-12-07",
+    "last": "2026-12-14",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 447.99,
+    "pc_avg": 430.0,
     "grade": "raw (NM)"
    },
    "value": 717,
@@ -20744,29 +20688,6 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
-  },
-  {
-   "title": "Pokemon- Phantasmal Flames Booster Box- Mega Evolutions",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/phantasmal-flames-booster-box",
-   "listed": "",
-   "price": 549.0,
-   "post": 0.0,
-   "cost": 549.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-phantasmal-flames/mega-charizard-x-ex-125)"
   },
   {
    "title": "Pokemon- Scarlet & Violet Base booster box",
@@ -20809,6 +20730,29 @@
    "psa9_net": null
   },
   {
+   "title": "Pokemon- Phantasmal Flames Booster Box- Mega Evolutions",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/phantasmal-flames-booster-box",
+   "listed": "",
+   "price": 549.0,
+   "post": 0.0,
+   "cost": 549.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-phantasmal-flames/mega-charizard-x-ex-125)"
+  },
+  {
    "title": "Pokemon - Mega Evolutions Base Booster Box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-mega-evolutions-base-booster-box",
@@ -20830,29 +20774,6 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-mega-evolution/booster-box)"
-  },
-  {
-   "title": "Pokemon- Sword & Shield BATTLE STYLES booster box",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-sword-shield-battle-styles-booster-box",
-   "listed": "",
-   "price": 499.0,
-   "post": 0.0,
-   "cost": 499.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BATTLE+STYLES+booster+box+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BATTLE+STYLES+booster+box+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BATTLE+STYLES+booster+box+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BATTLE+STYLES+booster+box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-140)"
   },
   {
    "title": "Pokemon - Mega Evolutions Base Booster Box",
@@ -20899,6 +20820,69 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-pitch-black/booster-box)"
+  },
+  {
+   "title": "Pokemon- Sword & Shield BATTLE STYLES booster box",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-sword-shield-battle-styles-booster-box",
+   "listed": "",
+   "price": 499.0,
+   "post": 0.0,
+   "cost": 499.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BATTLE+STYLES+booster+box+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BATTLE+STYLES+booster+box+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BATTLE+STYLES+booster+box+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Sword+%26+Shield+BATTLE+STYLES+booster+box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-140)"
+  },
+  {
+   "title": "Pokemon- Scarlet & Violet Base Booster Box",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-scarlet-violet-base-booster-box-1",
+   "listed": "",
+   "price": 449.0,
+   "post": 0.0,
+   "cost": 449.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet/base-set-booster-box",
+   "matched": "Base Set Booster Box   Pokemon Scarlet & Violet",
+   "aud": {
+    "raw": 445
+   },
+   "basis": {
+    "n90": 60,
+    "last": "2026-12-12",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 290.0,
+    "grade": "raw (NM)"
+   },
+   "value": 457,
+   "landed": 530,
+   "gap": -0.02,
+   "thin": false,
+   "signal": "FAIR",
+   "psa8_net": null,
+   "psa9_net": null
   },
   {
    "title": "Pokemon - Ruler of the Black Flame Booster Box (JPN)",
