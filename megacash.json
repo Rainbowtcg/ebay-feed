@@ -1,9 +1,52 @@
 {
- "generated": "2026-12-15T01:25+00:00",
+ "generated": "2026-12-15T07:24+00:00",
  "usd_aud": 1.5473,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 3,
+ "lookups_this_run": 2,
  "cards": [
+  {
+   "title": "Pokemon - Charizard Holo 4/102 Base Unlimited - BGS 8",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-charizard-holo-4-102-base-unlimited-bgs-8",
+   "listed": "2026-12-15",
+   "price": 1199.0,
+   "post": 12.0,
+   "cost": 1211.0,
+   "grader": "BGS",
+   "grade": "8",
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%284%2F102%2C004%2F102%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%284%2F102%2C004%2F102%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%284%2F102%2C004%2F102%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+%284%2F102%2C004%2F102%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
+   "matched": "Charizard #4   Pokemon Base Set",
+   "aud": {
+    "raw": 508,
+    "g7": 1109,
+    "g8": 1756,
+    "g9": 3502,
+    "g95": 10057,
+    "g10": 50715
+   },
+   "basis": {
+    "n90": 29,
+    "last": "2026-12-08",
+    "basis": "90-day median",
+    "pc_avg": 1134.64,
+    "grade": "BGS 8"
+   },
+   "value": 1849,
+   "landed": 2083,
+   "gap": -0.35,
+   "thin": false,
+   "signal": "UNDER"
+  },
   {
    "title": "Pokemon - PSA 9 JP Jolteon 003/T Trainers Magazine Vol.14",
    "shop": "Mega Cash",
@@ -7492,52 +7535,6 @@
    "why": "playing cards card: not on PriceCharting's English/Japanese lists"
   },
   {
-   "title": "Pokemon - Donphan King Of Spades Gold Playing Cards PSA 10",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-donphan-king-of-spades-gold-playing-cards-psa-10",
-   "listed": "2026-11-12",
-   "price": 89.0,
-   "post": 12.0,
-   "cost": 101.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Donphan+King+Of+Spades+Gold+Playing+Cards+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Donphan+King+Of+Spades+Gold+Playing+Cards+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Donphan+King+Of+Spades+Gold+Playing+Cards+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Donphan+King+Of+Spades+Gold+Playing+Cards+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "playing cards card: not on PriceCharting's English/Japanese lists"
-  },
-  {
-   "title": "Pokemon - Spinarak Jack Of Diamonds Gold Playing Cards PSA 10",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-spinarak-jack-of-diamonds-gold-playing-cards-psa-10",
-   "listed": "2026-11-12",
-   "price": 79.0,
-   "post": 12.0,
-   "cost": 91.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Spinarak+Jack+Of+Diamonds+Gold+Playing+Cards+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Spinarak+Jack+Of+Diamonds+Gold+Playing+Cards+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Spinarak+Jack+Of+Diamonds+Gold+Playing+Cards+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Spinarak+Jack+Of+Diamonds+Gold+Playing+Cards+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "playing cards card: not on PriceCharting's English/Japanese lists"
-  },
-  {
    "title": "Pokemon - Poliwag 4 Of Diamonds Gold Playing Cards PSA 9",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-poliwag-4-of-diamonds-gold-playing-cards-psa-9",
@@ -7852,29 +7849,6 @@
     "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Skiploom+4+Of+Clubs+Gold+Playing+Cards+-reverse&LH_LocatedIn=1&_salic=104",
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Skiploom+4+Of+Clubs+Gold+Playing+Cards+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Skiploom+4+Of+Clubs+Gold+Playing+Cards+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "playing cards card: not on PriceCharting's English/Japanese lists"
-  },
-  {
-   "title": "Pokemon - Electabuzz 5 Of Clubs Gold Playing Cards PSA 10",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-electabuzz-5-of-clubs-gold-playing-cards-psa-10",
-   "listed": "2026-11-11",
-   "price": 99.0,
-   "post": 12.0,
-   "cost": 111.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Electabuzz+5+Of+Clubs+Gold+Playing+Cards+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Electabuzz+5+Of+Clubs+Gold+Playing+Cards+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Electabuzz+5+Of+Clubs+Gold+Playing+Cards+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Electabuzz+5+Of+Clubs+Gold+Playing+Cards+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,
@@ -12371,29 +12345,6 @@
    "gap": 1.02,
    "thin": false,
    "signal": "OVER-US"
-  },
-  {
-   "title": "Pokemon - Alakazam 1/165 Holo Expedition",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-alakazam-1-165-holo-expedition",
-   "listed": "2026-10-26",
-   "price": 599.0,
-   "post": 12.0,
-   "cost": 611.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=alakazam+%281%2F165%2C001%2F165%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=alakazam+%281%2F165%2C001%2F165%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=alakazam+%281%2F165%2C001%2F165%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=alakazam+%281%2F165%2C001%2F165%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-expedition/alakazam-reverse-holo-1)"
   },
   {
    "title": "Pokemon - Tyranitar 40/147 Rev Holo Aquapolis",
@@ -19287,52 +19238,6 @@
    "why": "german card: not on PriceCharting's English/Japanese lists"
   },
   {
-   "title": "Pokemon - PSA 10 Gengar Ex 010/049 JPN Build Power Style",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-psa-10-gengar-ex-010-049-jpn-build-power-style",
-   "listed": "2026-06-26",
-   "price": 499.0,
-   "post": 12.0,
-   "cost": 511.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": true,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+ex+%28010%2F049%2C10%2F049%29+japanese&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+ex+%28010%2F049%2C10%2F049%29+japanese&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+ex+%28010%2F049%2C10%2F049%29+japanese&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+ex+%28010%2F049%2C10%2F049%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 749.1,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/407175394710",
-    "copies": 1
-   },
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-japanese-m-master-deck-build-box/gengar-ex-10",
-   "matched": "Gengar EX #10   Pokemon Japanese M Master Deck Build Box",
-   "aud": {
-    "raw": 88,
-    "g9": 313,
-    "g95": 345,
-    "g10": 727
-   },
-   "basis": {
-    "n90": 3,
-    "last": "2026-10-22",
-    "basis": "90-day median",
-    "pc_avg": 469.83,
-    "grade": "PSA 10"
-   },
-   "value": 619,
-   "landed": 730,
-   "gap": -0.17,
-   "thin": false,
-   "signal": "FAIR"
-  },
-  {
    "title": "Pokemon- Glumanda ( Charmander) 46/102 PSA 9 - 1st Edition (German)",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-glumanda-charmander-46-102-psa-9-1st-edition-german-1",
@@ -20627,6 +20532,46 @@
    "psa9_net": null
   },
   {
+   "title": "Pokemon - Pitch Black Booster Box",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-pitch-black-booster-box-1",
+   "listed": "",
+   "price": 289.0,
+   "post": 0.0,
+   "cost": 289.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-pitch-black/booster-box",
+   "matched": "Booster Box   Pokemon Pitch Black",
+   "aud": {
+    "raw": 273
+   },
+   "basis": {
+    "n90": 48,
+    "last": "2026-12-14",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 176.23,
+    "grade": "raw (NM)"
+   },
+   "value": 286,
+   "landed": 342,
+   "gap": 0.01,
+   "thin": false,
+   "signal": "OVER-US",
+   "psa8_net": null,
+   "psa9_net": null
+  },
+  {
    "title": "Pokemon-Stellar Crown Booster Box Scarlet & Violet",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-tcg-scarlet-violet-stellar-crown-booster-box",
@@ -20690,29 +20635,6 @@
    "psa9_net": null
   },
   {
-   "title": "Pokemon- Phantasmal Flames Booster Box- Mega Evolutions",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/phantasmal-flames-booster-box",
-   "listed": "",
-   "price": 549.0,
-   "post": 0.0,
-   "cost": 549.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-phantasmal-flames/mega-charizard-x-ex-125)"
-  },
-  {
    "title": "Pokemon- Scarlet & Violet Base booster box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-scarlet-violet-base-booster-box",
@@ -20751,6 +20673,29 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
+  },
+  {
+   "title": "Pokemon- Phantasmal Flames Booster Box- Mega Evolutions",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/phantasmal-flames-booster-box",
+   "listed": "",
+   "price": 549.0,
+   "post": 0.0,
+   "cost": 549.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-phantasmal-flames/mega-charizard-x-ex-125)"
   },
   {
    "title": "Pokemon - Mega Evolutions Base Booster Box",
@@ -20799,29 +20744,6 @@
    "why": "no PriceCharting card fit (top result /game/pokemon-sword-&-shield/snorlax-140)"
   },
   {
-   "title": "Pokemon - Pitch Black Booster Box- Limit 1 per person - Black Friday sale",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-pitch-black-booster-box-1",
-   "listed": "",
-   "price": 289.0,
-   "post": 0.0,
-   "cost": 289.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Pitch+Booster+Box+Limit+1+per+person+Friday+sale+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-pitch-black/booster-box)"
-  },
-  {
    "title": "Pokemon - Mega Evolutions Base Booster Box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-mega-evolutions-base-booster-box-1",
@@ -20843,6 +20765,46 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-mega-evolution/booster-box)"
+  },
+  {
+   "title": "Pokemon- Scarlet & Violet Base Booster Box",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-scarlet-violet-base-booster-box-1",
+   "listed": "",
+   "price": 449.0,
+   "post": 0.0,
+   "cost": 449.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Scarlet+%26+Violet+Base+Booster+Box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet/base-set-booster-box",
+   "matched": "Base Set Booster Box   Pokemon Scarlet & Violet",
+   "aud": {
+    "raw": 449
+   },
+   "basis": {
+    "n90": 60,
+    "last": "2026-12-12",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 290.0,
+    "grade": "raw (NM)"
+   },
+   "value": 461,
+   "landed": 535,
+   "gap": -0.03,
+   "thin": false,
+   "signal": "FAIR",
+   "psa8_net": null,
+   "psa9_net": null
   },
   {
    "title": "Pokemon - Ruler of the Black Flame Booster Box (JPN)",
@@ -20879,6 +20841,46 @@
    "value": 219,
    "landed": 269,
    "gap": -0.14,
+   "thin": false,
+   "signal": "FAIR",
+   "psa8_net": null,
+   "psa9_net": null
+  },
+  {
+   "title": "Pokemon - Japanese Miracle Twin Booster Box",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-japanese-miracle-twin-booster-box",
+   "listed": "",
+   "price": 1199.0,
+   "post": 0.0,
+   "cost": 1199.0,
+   "grader": null,
+   "grade": null,
+   "jp": true,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Japanese+Miracle+Twin+Booster+Box+japanese&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Japanese+Miracle+Twin+Booster+Box+japanese&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Japanese+Miracle+Twin+Booster+Box+japanese&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Japanese+Miracle+Twin+Booster+Box+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-japanese-miracle-twins/booster-box",
+   "matched": "Booster Box   Pokemon Japanese Miracle Twins",
+   "aud": {
+    "raw": 1300
+   },
+   "basis": {
+    "n90": 11,
+    "last": "2026-12-09",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 840.0,
+    "grade": "raw (NM)"
+   },
+   "value": 1474,
+   "landed": 1649,
+   "gap": -0.19,
    "thin": false,
    "signal": "FAIR",
    "psa8_net": null,
