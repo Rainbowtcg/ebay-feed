@@ -1,6 +1,6 @@
 {
  "note": "Card values in A$ by grade. tg: rows come from the Slab Finder's TG benchmarks; others from PriceCharting (US$ x 1.4232). Edit or add entries freely: num = card number as printed (leading zeros dropped, or No.151 for old Japanese), words = name words that must all be in the title, keys = set words (any one must be in the title; empty = number is enough), first = 1st Edition only, rev = reverse/mirror only. slab = played-copy grading targets: low = typical low-grade (lowg) sale A$, mid = PSA 7 sale A$; the feed lists raw copies where grading clears fees.",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "cards": [
   {
    "id": "tg:Fossil 1st Edition Hypno 8/62",
@@ -158,7 +158,7 @@
     "PSA 10": 9901
    },
    "src": "Finder benchmark (PriceCharting/pokemon-stormfront/raichu-lv-x-99)",
-   "checked": "2026-12-11"
+   "checked": "2026-12-15"
   },
   {
    "id": "tg:Expedition Dugtrio 10/165",
@@ -1102,7 +1102,7 @@
     "PSA 8": 801
    },
    "src": "Finder benchmark (PriceCharting/pokemon-legendary-collection/gengar-11)",
-   "checked": "2026-12-11"
+   "checked": "2026-12-15"
   },
   {
    "id": "tg:Legendary Collection Gengar 11/110 (reverse)",
@@ -1259,7 +1259,7 @@
     "PSA 8": 501
    },
    "src": "Finder benchmark (PriceCharting/pokemon-unseen-forces/ho-oh-reverse-holo-27)",
-   "checked": "2026-12-11"
+   "checked": "2026-12-15"
   },
   {
    "id": "tg:Supreme Victors Charizard G 20/147 (holo)",
@@ -1281,7 +1281,7 @@
     "PSA 9": 335
    },
    "src": "Finder benchmark (PriceCharting/pokemon-supreme-victors/charizard-g-20)",
-   "checked": "2026-12-11"
+   "checked": "2026-12-15"
   },
   {
    "id": "tg:Plasma Blast Virizion EX 96/101",
@@ -2753,7 +2753,7 @@
     "PSA 10": 2846
    },
    "src": "Finder benchmark (PriceCharting/https://www.pricecharting.com/console/pokemon-japanese-awakening-legends)",
-   "checked": "2026-12-11"
+   "checked": "2026-12-15"
   },
   {
    "id": "tg:Japanese Neo Revelation Houndoom No.229",
@@ -4801,8 +4801,8 @@
     "Raw": 114,
     "PSA 9": 684
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-11",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
+   "checked": "2026-12-15",
    "pc": "/search-products",
    "thin": []
   },
@@ -4825,8 +4825,8 @@
     "Raw": 37,
     "PSA 9": 197
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-11",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
+   "checked": "2026-12-15",
    "pc": "/search-products",
    "thin": []
   },
@@ -4849,8 +4849,8 @@
     "Raw": 50,
     "PSA 9": 217
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-11",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
+   "checked": "2026-12-15",
    "pc": "/search-products",
    "thin": []
   },
@@ -4873,8 +4873,8 @@
     "Raw": 136,
     "PSA 9": 349
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-11",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
+   "checked": "2026-12-15",
    "pc": "/search-products",
    "thin": []
   },
@@ -4897,8 +4897,8 @@
     "Raw": 30,
     "PSA 9": 173
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-11",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
+   "checked": "2026-12-15",
    "pc": "/search-products",
    "thin": []
   },
@@ -4922,8 +4922,8 @@
     "Raw": 52,
     "PSA 9": 184
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-11",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
+   "checked": "2026-12-15",
    "pc": "/search-products",
    "thin": []
   },
@@ -19873,13 +19873,13 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 63,
-    "PSA 9": 210,
-    "PSA 10": 507
+    "Raw": 70,
+    "PSA 9": 215,
+    "PSA 10": 518
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-ultra-sun/darkrai-prism-star-31",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -19899,14 +19899,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 21,
-    "PSA 8": 45,
-    "PSA 9": 105,
-    "PSA 10": 337
+    "Raw": 22,
+    "PSA 8": 46,
+    "PSA 9": 107,
+    "PSA 10": 317
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-clash-at-the-summit/nidoking-1st-edition-41",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9"
@@ -19929,12 +19929,12 @@
    "rev": false,
    "g": {
     "Raw": 13,
-    "PSA 9": 111,
-    "PSA 10": 493
+    "PSA 9": 113,
+    "PSA 10": 503
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-arceus-lvx-deck/arceus-holo-1st-edition-5",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9"
@@ -19958,16 +19958,17 @@
    "rev": false,
    "g": {
     "Raw": 12,
-    "PSA 8": 53,
-    "PSA 9": 62,
-    "PSA 10": 263
+    "PSA 8": 54,
+    "PSA 9": 63,
+    "PSA 10": 268
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-arceus-lvx-deck/haunter-1st-edition-5",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
+    "PSA 9",
     "PSA 10"
    ],
    "auto": 1
@@ -20026,14 +20027,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 30,
-    "PSA 8": 31,
-    "PSA 9": 49,
-    "PSA 10": 129
+    "Raw": 31,
+    "PSA 8": 32,
+    "PSA 9": 54,
+    "PSA 10": 132
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-scarlet-&-violet-151/mew-ex-195",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -20089,14 +20090,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 77,
-    "PSA 8": 152,
-    "PSA 9": 234,
-    "PSA 10": 1353
+    "Raw": 79,
+    "PSA 8": 155,
+    "PSA 9": 238,
+    "PSA 10": 1393
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-reviving-legends/steelix-1st-edition-47",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [],
    "auto": 1
   },
@@ -20117,13 +20118,13 @@
    "rev": false,
    "g": {
     "Raw": 32,
-    "PSA 8": 114,
-    "PSA 9": 147,
-    "PSA 10": 892
+    "PSA 8": 116,
+    "PSA 9": 161,
+    "PSA 10": 910
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-collection-pack/eevee-11",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -20215,14 +20216,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 3,
-    "PSA 8": 18,
+    "Raw": 2,
+    "PSA 8": 19,
     "PSA 9": 20,
-    "PSA 10": 174
+    "PSA 10": 175
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-lucario-starter/lucario-v-4",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9",
@@ -20249,12 +20250,12 @@
    "rev": false,
    "g": {
     "Raw": 22,
-    "PSA 9": 213,
-    "PSA 10": 723
+    "PSA 9": 216,
+    "PSA 10": 730
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-dragon-storm/victini-prism-star-4",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9"
    ],
@@ -20278,11 +20279,11 @@
    "g": {
     "Raw": 21,
     "PSA 9": 16,
-    "PSA 10": 766
+    "PSA 10": 774
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-ex-battle-boost/riolu-reverse-holo-63",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9",
@@ -20381,12 +20382,12 @@
    "rev": false,
    "g": {
     "Raw": 46,
-    "PSA 9": 100,
-    "PSA 10": 605
+    "PSA 9": 101,
+    "PSA 10": 612
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-tag-all-stars/ditto-prism-star-108",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -20410,12 +20411,12 @@
    "rev": false,
    "g": {
     "Raw": 8,
-    "PSA 9": 55,
-    "PSA 10": 224
+    "PSA 9": 62,
+    "PSA 10": 226
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-arceus-lvx-deck/gastly-1st-edition-4",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -20517,11 +20518,11 @@
    "g": {
     "Raw": 11,
     "PSA 9": 29,
-    "PSA 10": 153
+    "PSA 10": 155
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-gx-ultra-shiny/shaymin-prism-star-6",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9"
    ],
@@ -20544,13 +20545,13 @@
    "rev": false,
    "g": {
     "Raw": 29,
-    "PSA 8": 52,
-    "PSA 9": 147,
-    "PSA 10": 318
+    "PSA 8": 53,
+    "PSA 9": 149,
+    "PSA 10": 321
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-advent-of-arceus/tangrowth-lvx-4",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -20835,12 +20836,12 @@
    "rev": false,
    "g": {
     "Raw": 8,
-    "PSA 9": 65,
-    "PSA 10": 718
+    "PSA 9": 66,
+    "PSA 10": 725
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-bonds-to-the-end-of-time/hippowdon-lvx-1st-edition-56",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9",
@@ -20865,14 +20866,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 66,
+    "Raw": 67,
     "PSA 8": 54,
-    "PSA 9": 165,
-    "PSA 10": 766
+    "PSA 9": 167,
+    "PSA 10": 774
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-bandit-ring/sceptile-ex-82",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -20900,13 +20901,13 @@
     "Raw": 21,
     "PSA 4": 14,
     "PSA 5": 17,
-    "PSA 8": 16,
-    "PSA 9": 71,
-    "PSA 10": 257
+    "PSA 8": 17,
+    "PSA 9": 72,
+    "PSA 10": 260
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-heartgold-collection/octillery-29",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -21124,13 +21125,13 @@
    "g": {
     "Raw": 17,
     "PSA 4": 9,
-    "PSA 5": 11,
-    "PSA 9": 226,
-    "PSA 10": 235
+    "PSA 5": 12,
+    "PSA 9": 229,
+    "PSA 10": 237
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-rising-fist/dragonite-ex-69",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 4",
@@ -21154,12 +21155,12 @@
    "rev": false,
    "g": {
     "Raw": 10,
-    "PSA 9": 33,
-    "PSA 10": 163
+    "PSA 9": 34,
+    "PSA 10": 197
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-bandit-ring/porygon-z-1st-edition-67",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9",
@@ -21294,11 +21295,11 @@
     "Raw": 5,
     "PSA 8": 15,
     "PSA 9": 17,
-    "PSA 10": 111
+    "PSA 10": 112
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-miracle-twins/celebi-3",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9"
@@ -21578,13 +21579,13 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 49,
-    "PSA 9": 61,
-    "PSA 10": 459
+    "Raw": 50,
+    "PSA 9": 62,
+    "PSA 10": 464
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-ultra-force/arceus-prism-star-37",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9"
    ],
@@ -21682,12 +21683,12 @@
    "rev": false,
    "g": {
     "Raw": 3,
-    "PSA 9": 21,
+    "PSA 9": 22,
     "PSA 10": 45
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-jet-black-spirit/celebi-v-3",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -21781,14 +21782,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 5,
+    "Raw": 6,
     "PSA 8": 31,
     "PSA 9": 46,
-    "PSA 10": 329
+    "PSA 10": 333
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-dragon-storm/lance-prism-star-50",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -22040,14 +22041,14 @@
    "sl": false,
    "rev": true,
    "g": {
-    "Raw": 139,
-    "PSA 8": 383,
-    "PSA 9": 888,
-    "PSA 10": 4074
+    "Raw": 140,
+    "PSA 8": 387,
+    "PSA 9": 897,
+    "PSA 10": 4116
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-reviving-legends/umbreon-reverse-holo-37",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -22111,12 +22112,12 @@
    "sl": false,
    "rev": true,
    "g": {
-    "Raw": 96,
-    "PSA 10": 1087
+    "Raw": 97,
+    "PSA 10": 1099
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-ex-battle-boost/victini-reverse-holo-15",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -22138,12 +22139,12 @@
    "sl": false,
    "rev": false,
    "g": {
-    "PSA 9": 191,
-    "PSA 10": 1187
+    "PSA 9": 193,
+    "PSA 10": 1199
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-megalo-cannon/rare-candy-86",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -22272,7 +22273,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/mew-343s-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -22301,7 +22302,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/mew-343s-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -22644,7 +22645,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/charizard-v-hr-contest-103s-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -23025,7 +23026,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/cosmog-lillie-&-cosmog-special-box-81sm-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9",
@@ -23336,7 +23337,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/mew-342sm-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9"
@@ -23400,7 +23401,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/cosmog-lillie-&-cosmog-special-box-81sm-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9",
@@ -23432,7 +23433,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/mega-salamence-257xy-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -23459,7 +23460,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/mew-343s-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -23489,7 +23490,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/blastoise-ex-234xy-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -23926,12 +23927,12 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 441,
-    "PSA 10": 1768
+    "Raw": 446,
+    "PSA 10": 1787
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-best-of-xy/mega-lucario-ex-176",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -24104,7 +24105,7 @@
    },
    "src": "PriceCharting 2026-12-08 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/phanpy-9l-p",
-   "checked": "2026-12-11",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -25370,11 +25371,11 @@
    "g": {
     "Raw": 53,
     "PSA 9": 67,
-    "PSA 10": 1150
+    "PSA 10": 1160
    },
-   "src": "PriceCharting 2026-12-14 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-thunderclap-spark/ditto-prism-star-43",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9"
    ],
@@ -26105,7 +26106,7 @@
    },
    "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/pikachu-meiji-chocolate-68pcg-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -30512,7 +30513,7 @@
    },
    "src": "PriceCharting 2026-12-09 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-promo/butler%27s-kirlia-39adv-p",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 10"
    ],
@@ -46696,7 +46697,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/mega-aerodactyl-ex-183xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9"
    ],
@@ -46721,7 +46722,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/eevee-371sm-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -46780,7 +46781,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/victini-v-243s-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -46807,7 +46808,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/detective-pikachu-339sm-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -46870,7 +46871,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/happiny-43dp-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 9"
@@ -47215,14 +47216,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 1516,
-    "PSA 8": 579,
-    "PSA 9": 1674,
-    "PSA 10": 14362
+    "Raw": 1547,
+    "PSA 8": 591,
+    "PSA 9": 1708,
+    "PSA 10": 14656
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-arceus/raichu-prerelease-staff-27",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -48010,7 +48011,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-promo/snorlax-corocoro-ichiban-156s-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -48184,9 +48185,9 @@
     "PSA 9": 26,
     "PSA 10": 86
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-aura-seeker/sceptile-ex-91",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -48212,7 +48213,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/serperior-198bw-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9",
@@ -48274,7 +48275,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/malamar-130xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 10"
    ],
@@ -48334,7 +48335,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/eevee-245sm-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -48361,7 +48362,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/luxray-break-181xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -48464,7 +48465,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/pikachu-64xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9",
@@ -48528,7 +48529,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/eevee-holo-326sm-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -48558,7 +48559,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/eevee-213bw-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -48585,7 +48586,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/lightning-energy-cosmos-holo-25dpt-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw"
    ],
@@ -48646,7 +48647,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/sobble-146s-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9"
@@ -48710,7 +48711,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/reshiram-110bw-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9",
@@ -48771,7 +48772,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/mandibuzz-break-217xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw"
    ],
@@ -48791,13 +48792,13 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 36,
-    "PSA 9": 90,
-    "PSA 10": 449
+    "Raw": 37,
+    "PSA 9": 81,
+    "PSA 10": 298
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-tag-all-stars/darkrai-prism-star-77",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -48827,7 +48828,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/reshiram-51bw-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -48858,7 +48859,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/gliscor-108dp-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -48886,7 +48887,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/zoroark-24bw-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [],
    "auto": 1
   },
@@ -48909,7 +48910,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/croagunk-32dp-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw"
    ],
@@ -48936,7 +48937,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/multi-energy-42adv-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -49000,7 +49001,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/lugia-v-324s-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -49026,7 +49027,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/peaceful-park-316s-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw"
    ],
@@ -49087,11 +49088,11 @@
    "rev": false,
    "g": {
     "Raw": 6,
-    "PSA 10": 38
+    "PSA 10": 43
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-tag-all-stars/diancie-prism-star-70",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 10"
    ],
@@ -49117,7 +49118,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/bianca-98bw-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -49146,7 +49147,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/greninja-339s-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9"
@@ -49172,7 +49173,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/rowlet-204sm-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9",
@@ -49273,7 +49274,7 @@
    },
    "src": "PriceCharting 2026-12-06 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/dragonite-vstar-293s-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -49332,11 +49333,11 @@
    "g": {
     "Raw": 11,
     "PSA 9": 29,
-    "PSA 10": 152
+    "PSA 10": 155
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-gx-ultra-shiny/shaymin-prism-star-6",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 9"
    ],
@@ -49359,13 +49360,14 @@
    "sl": false,
    "rev": true,
    "g": {
-    "Raw": 4,
-    "PSA 9": 6
+    "Raw": 3,
+    "PSA 9": 7
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-battle-region/rhydon-reverse-holo-38",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
+    "Raw",
     "PSA 9"
    ],
    "auto": 1
@@ -49388,11 +49390,11 @@
    "rev": true,
    "g": {
     "Raw": 5,
-    "PSA 10": 116
+    "PSA 10": 118
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-shiny-treasure-ex/lucario-reverse-holo-105",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 10"
    ],
@@ -61751,18 +61753,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 2452,
-    "PSA 4": 52,
-    "PSA 5": 61,
-    "PSA 6": 118,
-    "PSA 7": 182,
-    "PSA 8": 245,
-    "PSA 9": 668,
-    "PSA 10": 2145
+    "Raw": 2476,
+    "PSA 4": 53,
+    "PSA 5": 62,
+    "PSA 6": 119,
+    "PSA 7": 184,
+    "PSA 8": 248,
+    "PSA 9": 674,
+    "PSA 10": 2165
    },
-   "src": "PriceCharting 2026-12-14 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-expedition-expansion-pack/typhlosion-1st-edition-106",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -62301,18 +62303,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 544,
-    "PSA 4": 288,
-    "PSA 5": 339,
-    "PSA 6": 394,
-    "PSA 7": 540,
-    "PSA 8": 766,
-    "PSA 9": 1380,
-    "PSA 10": 9963
+    "Raw": 549,
+    "PSA 4": 291,
+    "PSA 5": 343,
+    "PSA 6": 398,
+    "PSA 7": 549,
+    "PSA 8": 773,
+    "PSA 9": 1393,
+    "PSA 10": 10057
    },
-   "src": "PriceCharting 2026-12-14 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-crossing-the-ruins/umbreon-197",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -62410,12 +62412,12 @@
    "rev": false,
    "g": {
     "Raw": 12,
-    "PSA 9": 42,
-    "PSA 10": 197
+    "PSA 9": 43,
+    "PSA 10": 201
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-double-crisis/team-magma%27s-poochyena-1st-edition-17",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9"
@@ -62435,14 +62437,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 180,
-    "PSA 8": 155,
-    "PSA 9": 314,
-    "PSA 10": 2123
+    "Raw": 183,
+    "PSA 8": 159,
+    "PSA 9": 320,
+    "PSA 10": 2166
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-bonds-to-the-end-of-time/alakazam-lvx-1st-edition-42",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -62545,7 +62547,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/pikachu-64xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -62614,7 +62616,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/skyla-164xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -62641,16 +62643,15 @@
    "rev": false,
    "g": {
     "Raw": 3,
-    "PSA 9": 98,
+    "PSA 9": 100,
     "PSA 10": 99
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-dark-order/tapu-koko-prism-star-14",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
-    "PSA 9",
-    "PSA 10"
+    "PSA 9"
    ],
    "auto": 1,
    "alias": 1
@@ -62712,7 +62713,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-meiji-promo/murkrow-15pcg-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9"
@@ -62811,7 +62812,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/noctowl-break-216xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw"
    ],
@@ -62837,7 +62838,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/arcanine-illustration-contest-2022-338s-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9"
@@ -62863,7 +62864,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/zorua-116bw-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9",
@@ -62893,7 +62894,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/xerneas-movie-commemoration-51xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -62921,7 +62922,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/palkia-30dp-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9",
@@ -62950,7 +62951,7 @@
    },
    "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-promo/beheeyem-break-189xy-p",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 10"
@@ -63048,13 +63049,13 @@
    "rev": false,
    "g": {
     "Raw": 3,
-    "PSA 8": 36,
-    "PSA 9": 39,
-    "PSA 10": 78
+    "PSA 8": 37,
+    "PSA 9": 40,
+    "PSA 10": 76
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-breakthrough/cubone-77",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9",
@@ -63076,14 +63077,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 63,
-    "PSA 8": 77,
+    "Raw": 60,
+    "PSA 8": 79,
     "PSA 9": 92,
-    "PSA 10": 349
+    "PSA 10": 342
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-30th-celebration/sylveon-ex-153",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [],
    "auto": 1
   },
@@ -64165,14 +64166,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 379,
-    "PSA 8": 183,
-    "PSA 9": 298,
-    "PSA 10": 1061
+    "Raw": 387,
+    "PSA 8": 187,
+    "PSA 9": 304,
+    "PSA 10": 993
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-web/slowpoke-1st-edition-12",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -64302,14 +64303,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 143,
-    "PSA 8": 272,
-    "PSA 9": 360,
-    "PSA 10": 988
+    "Raw": 147,
+    "PSA 8": 277,
+    "PSA 9": 367,
+    "PSA 10": 1008
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-wild-blaze/mega-charizard-ex-1st-edition-55",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -64406,14 +64407,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 33,
-    "PSA 8": 47,
-    "PSA 9": 75,
-    "PSA 10": 322
+    "Raw": 36,
+    "PSA 8": 48,
+    "PSA 9": 77,
+    "PSA 10": 329
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-the-town-on-no-map/tyrogue-1st-edition-55",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8",
     "PSA 9"
@@ -64582,15 +64583,17 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 136,
-    "PSA 9": 202,
-    "PSA 10": 724
+    "Raw": 139,
+    "PSA 9": 206,
+    "PSA 10": 739,
+    "PSA 8": 141
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-web/dark-ivysaur-1st-edition-17",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
-    "Raw"
+    "Raw",
+    "PSA 8"
    ],
    "auto": 1
   },
@@ -64907,17 +64910,16 @@
    "g": {
     "Raw": 32,
     "PSA 8": 34,
-    "PSA 9": 92,
-    "PSA 10": 1197
+    "PSA 9": 94,
+    "PSA 10": 1934
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-flight-of-legends/marowak-63",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
-    "PSA 9",
-    "PSA 10"
+    "PSA 9"
    ],
    "auto": 1
   },
@@ -65410,20 +65412,19 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 186,
-    "PSA 4": 94,
-    "PSA 5": 152,
-    "PSA 9": 385,
-    "PSA 10": 1616
+    "Raw": 190,
+    "PSA 4": 96,
+    "PSA 5": 155,
+    "PSA 9": 433,
+    "PSA 10": 1649
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-red-flash/mewtwo-ex-62",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 4",
-    "PSA 5",
-    "PSA 9"
+    "PSA 5"
    ],
    "auto": 1
   },
@@ -65846,14 +65847,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 379,
-    "PSA 8": 183,
-    "PSA 9": 298,
-    "PSA 10": 1061
+    "Raw": 387,
+    "PSA 8": 187,
+    "PSA 9": 304,
+    "PSA 10": 993
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-web/slowpoke-1st-edition-12",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 8"
    ],
@@ -65913,18 +65914,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 107,
+    "Raw": 108,
     "PSA 4": 46,
     "PSA 5": 54,
-    "PSA 6": 104,
-    "PSA 7": 130,
-    "PSA 8": 215,
-    "PSA 9": 379,
-    "PSA 10": 2533
+    "PSA 6": 105,
+    "PSA 7": 132,
+    "PSA 8": 217,
+    "PSA 9": 387,
+    "PSA 10": 2477
    },
-   "src": "PriceCharting 2026-12-14 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-awakening-legends/suicune-245",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -66024,13 +66025,13 @@
    "rev": false,
    "g": {
     "Raw": 26,
-    "PSA 8": 96,
-    "PSA 9": 182,
-    "PSA 10": 1020
+    "PSA 8": 98,
+    "PSA 9": 184,
+    "PSA 10": 1041
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-flight-of-legends/marowak-1st-edition-63",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -66091,14 +66092,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 125,
-    "PSA 8": 168,
-    "PSA 9": 391,
-    "PSA 10": 779
+    "Raw": 128,
+    "PSA 8": 171,
+    "PSA 9": 365,
+    "PSA 10": 789
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-awakening-psychic-king/umbreon-ex-1st-edition-42",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -66194,16 +66195,17 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 103,
-    "PSA 9": 149,
-    "PSA 10": 400
+    "Raw": 81,
+    "PSA 9": 193,
+    "PSA 10": 340,
+    "PSA 8": 176
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-web/dark-weezing-1st-edition-21",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
-    "PSA 9",
-    "PSA 10"
+    "PSA 8",
+    "PSA 9"
    ],
    "auto": 1
   },
@@ -66223,16 +66225,16 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 76,
+    "Raw": 77,
     "PSA 4": 12,
     "PSA 5": 15,
-    "PSA 8": 102,
-    "PSA 9": 121,
-    "PSA 10": 546
+    "PSA 8": 104,
+    "PSA 9": 124,
+    "PSA 10": 557
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-vs/erika%27s-bellossom-59",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -66435,16 +66437,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 96,
-    "PSA 8": 81,
-    "PSA 9": 379,
-    "PSA 10": 680
+    "Raw": 113,
+    "PSA 8": 83,
+    "PSA 9": 387,
+    "PSA 10": 673,
+    "PSA 4": 80
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-phantom-gate/mega-gengar-ex-1st-edition-34",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
+    "PSA 4",
     "PSA 8",
     "PSA 9"
    ],
@@ -66978,12 +66982,12 @@
    "rev": false,
    "g": {
     "Raw": 10,
-    "PSA 9": 41,
-    "PSA 10": 427
+    "PSA 9": 50,
+    "PSA 10": 435
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-bonds-to-the-end-of-time/raichu-gl-1st-edition-27",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 9"
@@ -67831,14 +67835,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 455,
-    "PSA 8": 566,
-    "PSA 9": 1046,
-    "PSA 10": 2845
+    "Raw": 464,
+    "PSA 8": 578,
+    "PSA 9": 1068,
+    "PSA 10": 2904
    },
-   "src": "PriceCharting 2026-12-10 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-web/moltres-1st-edition-43",
-   "checked": "2026-12-10",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 8",
@@ -74413,18 +74417,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 136,
-    "PSA 4": 69,
+    "Raw": 137,
+    "PSA 4": 70,
     "PSA 5": 81,
-    "PSA 6": 87,
-    "PSA 7": 115,
-    "PSA 8": 184,
-    "PSA 9": 314,
-    "PSA 10": 1448
+    "PSA 6": 88,
+    "PSA 7": 116,
+    "PSA 8": 186,
+    "PSA 9": 317,
+    "PSA 10": 1462
    },
-   "src": "PriceCharting 2026-12-14 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-awakening-legends/entei-244",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -78264,18 +78268,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 410,
-    "PSA 4": 314,
-    "PSA 5": 371,
-    "PSA 6": 618,
-    "PSA 7": 766,
-    "PSA 8": 908,
-    "PSA 9": 2148,
-    "PSA 10": 12952
+    "Raw": 414,
+    "PSA 4": 317,
+    "PSA 5": 374,
+    "PSA 6": 624,
+    "PSA 7": 774,
+    "PSA 8": 916,
+    "PSA 9": 2170,
+    "PSA 10": 13075
    },
-   "src": "PriceCharting 2026-12-14 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-advent-of-arceus/gengar-lvx-1st-edition-43",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "thin": [
     "Raw",
     "PSA 4",
@@ -78737,7 +78741,7 @@
    },
    "src": "PriceCharting 2026-12-13 (90-day sales median where 3+ sales; auto-added from a live listing)",
    "pc": "/game/pokemon-japanese-expedition-expansion-pack/alakazam-1st-edition-116",
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -85482,10 +85486,4158 @@
    ],
    "auto": 1,
    "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-promo/mimikyu-9sm-p",
+   "label": "Japanese Promo Mimikyu #9/SM-P   Pokemon Japanese Promo",
+   "lang": "JP",
+   "num": "9/SM-P",
+   "words": [
+    "mimikyu"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 387,
+    "PSA 9": 1222,
+    "PSA 10": 2319
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-promo/mimikyu-9sm-p",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-neo-premium-file/entei-244",
+   "label": "Japanese Premium File Entei #244   Pokemon Japanese Neo Premium File No.244 (promo)",
+   "lang": "JP",
+   "num": "No.244",
+   "words": [
+    "entei"
+   ],
+   "keys": [
+    "premium file"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 54,
+    "PSA 4": 19,
+    "PSA 5": 22,
+    "PSA 6": 28,
+    "PSA 7": 34,
+    "PSA 8": 62,
+    "PSA 9": 77,
+    "PSA 10": 636
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-neo-premium-file/entei-244",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-soulsilver-collection/xatu-43:JP|43/70|xatu||||collection soulsilver",
+   "label": "Japanese Soulsilver Collection Xatu #43   Pokemon Japanese SoulSilver Collection 43/70",
+   "lang": "JP",
+   "num": "43/70",
+   "words": [
+    "xatu"
+   ],
+   "keys": [
+    "soulsilver collection",
+    "soul silver collection"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 15,
+    "PSA 4": 12,
+    "PSA 8": 44,
+    "PSA 9": 82,
+    "PSA 10": 271
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-soulsilver-collection/xatu-43",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-legendary-heartbeat/celebi-9:JP|No.9|celebi||||heartbeat legendary shield sword",
+   "label": "Japanese Legendary Heartbeat Celebi #9   Pokemon Japanese Legendary Heartbeat No.9",
+   "lang": "JP",
+   "num": "No.9",
+   "words": [
+    "celebi"
+   ],
+   "keys": [
+    "heartbeat",
+    "legendary"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 36,
+    "PSA 4": 11,
+    "PSA 5": 12,
+    "PSA 6": 15,
+    "PSA 7": 18,
+    "PSA 8": 38,
+    "PSA 9": 45,
+    "PSA 10": 104
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-legendary-heartbeat/celebi-9",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-tag-bolt/celebi-&-venusaur-gx-1:JP|No.1|celebi venusaur gx||||bolt moon sun",
+   "label": "Japanese Tag Bolt Celebi & Venusaur GX #1   Pokemon Japanese Tag Bolt No.1",
+   "lang": "JP",
+   "num": "No.1",
+   "words": [
+    "celebi",
+    "venusaur",
+    "gx"
+   ],
+   "keys": [
+    "bolt"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 25,
+    "PSA 4": 15,
+    "PSA 5": 19,
+    "PSA 6": 24,
+    "PSA 7": 35,
+    "PSA 8": 35,
+    "PSA 9": 46,
+    "PSA 10": 132
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-tag-bolt/celebi-&-venusaur-gx-1",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-promo/rayquaza-qualification-prize-94pcg-p",
+   "label": "Japanese Promo Rayquaza [Qualification Prize] #94/PCG-P   Pokemon Japanese Promo",
+   "lang": "JP",
+   "num": "94/PCG-P",
+   "words": [
+    "rayquaza"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 685,
+    "PSA 4": 419,
+    "PSA 5": 494,
+    "PSA 6": 617,
+    "PSA 7": 772,
+    "PSA 8": 965,
+    "PSA 9": 2187,
+    "PSA 10": 10057
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-promo/rayquaza-qualification-prize-94pcg-p",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-arceus-lvx-deck/gastly-1st-edition-4:JP|No.4|gastly|1st|||arceus deck dpt",
+   "label": "Japanese Arceus Lvx Deck Gastly [1st Edition] #4   Pokemon Japanese Arceus LV.X Deck No.4",
+   "lang": "JP",
+   "num": "No.4",
+   "words": [
+    "gastly"
+   ],
+   "keys": [
+    "arceus",
+    "deck"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 8,
+    "PSA 9": 62,
+    "PSA 10": 226
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-arceus-lvx-deck/gastly-1st-edition-4",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-heartgold-collection/shuckle-11:JP|11/70|shuckle||||heartgold legend",
+   "label": "Japanese Heartgold Collection Shuckle #11   Pokemon Japanese HeartGold Collection 11/70",
+   "lang": "JP",
+   "num": "11/70",
+   "words": [
+    "shuckle"
+   ],
+   "keys": [
+    "heartgold"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 33,
+    "PSA 4": 22,
+    "PSA 5": 25,
+    "PSA 6": 31,
+    "PSA 7": 38,
+    "PSA 8": 67,
+    "PSA 9": 139,
+    "PSA 10": 381
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-heartgold-collection/shuckle-11",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-30th-celebration/shining-celebi-141:JP|141/103|shining celebi||||",
+   "label": "Japanese 30Th Celebration Shining Celebi #141   Pokemon Japanese 30th Celebration 141/103",
+   "lang": "JP",
+   "num": "141/103",
+   "words": [
+    "shining",
+    "celebi"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 26,
+    "PSA 8": 15,
+    "PSA 9": 34,
+    "PSA 10": 391
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-30th-celebration/shining-celebi-141",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 8",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-soulsilver-collection/ninetales-13:JP|13/70|ninetales||||collection lower soulsilver",
+   "label": "Japanese Soulsilver Collection Ninetales #13   Pokemon Japanese SoulSilver Collection 13/70",
+   "lang": "JP",
+   "num": "13/70",
+   "words": [
+    "ninetales"
+   ],
+   "keys": [
+    "soulsilver collection",
+    "soul silver collection"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 62,
+    "PSA 4": 11,
+    "PSA 5": 12,
+    "PSA 6": 15,
+    "PSA 8": 66,
+    "PSA 9": 152,
+    "PSA 10": 628
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-soulsilver-collection/ninetales-13",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-terastal-festival/jirachi-108",
+   "label": "Japanese Terastal Festival Jirachi #108   Pokemon Japanese Terastal Festival 108/187",
+   "lang": "JP",
+   "num": "108/187",
+   "words": [
+    "jirachi"
+   ],
+   "keys": [
+    "fest",
+    "terastal"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 2,
+    "PSA 9": 34,
+    "PSA 10": 101
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-terastal-festival/jirachi-108",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-sky-splitting-charisma/latias-prism-star-66:JP|No.66|latias||||charisma moon sky splitting",
+   "label": "Japanese Sky Splitting Charisma Latias Prism Star #66   Pokemon Japanese Sky-Splitting Charisma No.66",
+   "lang": "JP",
+   "num": "No.66",
+   "words": [
+    "latias"
+   ],
+   "keys": [
+    "charisma",
+    "sky",
+    "splitting"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 31,
+    "PSA 9": 155,
+    "PSA 10": 588
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-sky-splitting-charisma/latias-prism-star-66",
+   "checked": "2026-12-15",
+   "thin": [],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-promo/fearow-115xy-p",
+   "label": "Japanese Gym Fearow #115/XY-P   Pokemon Japanese Promo",
+   "lang": "JP",
+   "num": "115/XY-P",
+   "words": [
+    "fearow"
+   ],
+   "keys": [
+    "gym"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 171,
+    "PSA 9": 108,
+    "PSA 10": 653
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-promo/fearow-115xy-p",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-promo/snorlax-gx-1sm-p",
+   "label": "Japanese Promo Snorlax GX #1/SM-P   Pokemon Japanese Promo",
+   "lang": "JP",
+   "num": "1/SM-P",
+   "words": [
+    "snorlax",
+    "gx"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 14,
+    "PSA 4": 2,
+    "PSA 5": 2,
+    "PSA 6": 40,
+    "PSA 8": 40,
+    "PSA 9": 52,
+    "PSA 10": 137
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-promo/snorlax-gx-1sm-p",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:EN:/game/pokemon-fossil/lapras-1st-edition-10:EN|10/62|lapras|1st|||",
+   "label": "Fossil Lapras [1st Edition] #10   Pokemon Fossil 10/62",
+   "lang": "EN",
+   "num": "10/62",
+   "words": [
+    "lapras"
+   ],
+   "keys": [],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 325,
+    "PSA 4": 92,
+    "PSA 5": 123,
+    "PSA 6": 166,
+    "PSA 7": 279,
+    "PSA 8": 361,
+    "PSA 9": 1207,
+    "PSA 10": 22591
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-fossil/lapras-1st-edition-10",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:EN:/game/pokemon-southern-islands/wartortle-15",
+   "label": "Southern Islands Wartortle #15   Pokemon Southern Islands 15/18 (promo)",
+   "lang": "EN",
+   "num": "15/18",
+   "words": [
+    "wartortle",
+    "southern",
+    "islands"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 155,
+    "PSA 4": 31,
+    "PSA 5": 65,
+    "PSA 6": 81,
+    "PSA 7": 184,
+    "PSA 8": 232,
+    "PSA 9": 433,
+    "PSA 10": 1489
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-southern-islands/wartortle-15",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:EN:/game/pokemon-flashfire/charizard-ex-100:EN|100/106|charizard ex||||",
+   "label": "Flashfire Charizard EX #100   Pokemon Flashfire 100/106",
+   "lang": "EN",
+   "num": "100/106",
+   "words": [
+    "charizard",
+    "ex"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 495,
+    "PSA 4": 155,
+    "PSA 5": 228,
+    "PSA 6": 338,
+    "PSA 7": 453,
+    "PSA 8": 759,
+    "PSA 9": 2340,
+    "PSA 10": 46419
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-flashfire/charizard-ex-100",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vmax-climax/blaziken-vmax-20",
+   "label": "Japanese Vmax Climax Blaziken VMAX #20   Pokemon Japanese VMAX Climax 20/100",
+   "lang": "JP",
+   "num": "20/100",
+   "words": [
+    "blaziken",
+    "fb"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 4,
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 12,
+    "PSA 7": 15,
+    "PSA 8": 19,
+    "PSA 9": 21,
+    "PSA 10": 72
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vmax-climax/blaziken-vmax-20",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-mega-dream-ex/mega-lucario-ex-228:JP|228/193|mega lucario ex||||",
+   "label": "Japanese Mega Dream Ex Mega Lucario ex #228   Pokemon Japanese Mega Dream ex 228/193",
+   "lang": "JP",
+   "num": "228/193",
+   "words": [
+    "mega",
+    "lucario",
+    "ex"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 10,
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 12,
+    "PSA 7": 15,
+    "PSA 8": 15,
+    "PSA 9": 26,
+    "PSA 10": 56
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-mega-dream-ex/mega-lucario-ex-228",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-the-town-on-no-map/electrode-1st-edition-36",
+   "label": "Japanese Town On No Map Electrode [1st Edition] #36   Pokemon Japanese The Town on No Map No.36",
+   "lang": "JP",
+   "num": "No.36",
+   "words": [
+    "electrode"
+   ],
+   "keys": [
+    "town on no map"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 139,
+    "PSA 4": 31,
+    "PSA 5": 37,
+    "PSA 6": 46,
+    "PSA 7": 106,
+    "PSA 8": 314,
+    "PSA 9": 337,
+    "PSA 10": 944
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-the-town-on-no-map/electrode-1st-edition-36",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-the-town-on-no-map/hypno-1st-edition-42",
+   "label": "Japanese Town On No Map Hypno [1st Edition] #42   Pokemon Japanese The Town on No Map No.42",
+   "lang": "JP",
+   "num": "No.42",
+   "words": [
+    "hypno"
+   ],
+   "keys": [
+    "town on no map"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 138,
+    "PSA 4": 56,
+    "PSA 5": 65,
+    "PSA 6": 82,
+    "PSA 7": 102,
+    "PSA 8": 302,
+    "PSA 9": 627,
+    "PSA 10": 1740
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-the-town-on-no-map/hypno-1st-edition-42",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-cruel-traitor/ampharos-1st-edition-19",
+   "label": "Japanese Cruel Traitor Ampharos [1st Edition] #19   Pokemon Japanese Cruel Traitor No.19",
+   "lang": "JP",
+   "num": "No.19",
+   "words": [
+    "ampharos"
+   ],
+   "keys": [
+    "cruel",
+    "traitor"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 15,
+    "PSA 9": 62,
+    "PSA 10": 293
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-cruel-traitor/ampharos-1st-edition-19",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-shiny-collection/audino-holo-1st-edition-17",
+   "label": "Japanese Shiny Collection Audino [Holo 1st Edition] #17   Pokemon Japanese Shiny Collection No.17",
+   "lang": "JP",
+   "num": "No.17",
+   "words": [
+    "audino"
+   ],
+   "keys": [
+    "collection",
+    "shiny"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 15,
+    "PSA 8": 17,
+    "PSA 9": 62,
+    "PSA 10": 152
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-shiny-collection/audino-holo-1st-edition-17",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-shiny-collection/serperior-holo-1st-edition-3",
+   "label": "Japanese Shiny Collection Serperior [Holo 1st Edition] #3   Pokemon Japanese Shiny Collection No.3",
+   "lang": "JP",
+   "num": "No.3",
+   "words": [
+    "serperior"
+   ],
+   "keys": [
+    "collection",
+    "shiny"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 15,
+    "PSA 4": 14,
+    "PSA 5": 17,
+    "PSA 6": 22,
+    "PSA 7": 32,
+    "PSA 8": 40,
+    "PSA 9": 94,
+    "PSA 10": 188
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-shiny-collection/serperior-holo-1st-edition-3",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-dream-shine-collection/suicune-10",
+   "label": "Japanese Dream Shine Collection Suicune #10   Pokemon Japanese Dream Shine Collection No.10",
+   "lang": "JP",
+   "num": "No.10",
+   "words": [
+    "suicune"
+   ],
+   "keys": [
+    "coll"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 15,
+    "PSA 4": 11,
+    "PSA 5": 12,
+    "PSA 6": 15,
+    "PSA 7": 19,
+    "PSA 8": 23,
+    "PSA 9": 42,
+    "PSA 10": 147
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-dream-shine-collection/suicune-10",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-dream-shine-collection/jirachi-26",
+   "label": "Japanese Dream Shine Collection Jirachi #26   Pokemon Japanese Dream Shine Collection No.26",
+   "lang": "JP",
+   "num": "No.26",
+   "words": [
+    "jirachi"
+   ],
+   "keys": [
+    "coll"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 19,
+    "PSA 9": 67,
+    "PSA 10": 167
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-dream-shine-collection/jirachi-26",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-shiny-collection/purrloin-holo-1st-edition-13",
+   "label": "Japanese Shiny Collection Purrloin [Holo 1st Edition] #13   Pokemon Japanese Shiny Collection No.13",
+   "lang": "JP",
+   "num": "No.13",
+   "words": [
+    "purrloin"
+   ],
+   "keys": [
+    "collection",
+    "shiny"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 30,
+    "PSA 4": 9,
+    "PSA 5": 11,
+    "PSA 6": 14,
+    "PSA 7": 17,
+    "PSA 8": 22,
+    "PSA 9": 84,
+    "PSA 10": 314
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-shiny-collection/purrloin-holo-1st-edition-13",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-golden-sky-silvery-ocean/umbreon-ex-1st-edition-91",
+   "label": "Japanese Golden Sky Umbreon ex [1st Edition] #91   Pokemon Japanese Golden Sky, Silvery Ocean No.91",
+   "lang": "JP",
+   "num": "No.91",
+   "words": [
+    "umbreon",
+    "ex"
+   ],
+   "keys": [
+    "golden sky"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 757,
+    "PSA 4": 179,
+    "PSA 5": 210,
+    "PSA 6": 263,
+    "PSA 7": 947,
+    "PSA 8": 2553,
+    "PSA 9": 4673,
+    "PSA 10": 18645
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-golden-sky-silvery-ocean/umbreon-ex-1st-edition-91",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bonds-to-the-end-of-time/raichu-gl-1st-edition-27:JP|No.27|raichu gl|1st|||bonds end time",
+   "label": "Japanese Bonds To The End Of Time Raichu GL [1st Edition] #27   Pokemon Japanese Bonds to the End of Time No.27",
+   "lang": "JP",
+   "num": "No.27",
+   "words": [
+    "raichu",
+    "gl"
+   ],
+   "keys": [
+    "bonds",
+    "end",
+    "time"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 10,
+    "PSA 9": 50,
+    "PSA 10": 435
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bonds-to-the-end-of-time/raichu-gl-1st-edition-27",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-leaders%27-stadium/brock%27s-ninetales-38:JP|No.38|brock's ninetales||||brocks gym",
+   "label": "Japanese Gym Brock's Ninetales #38   Pokemon Japanese Leaders' Stadium No.38",
+   "lang": "JP",
+   "num": "No.38",
+   "words": [
+    "brock's",
+    "ninetales"
+   ],
+   "keys": [
+    "gym"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 43,
+    "PSA 4": 26,
+    "PSA 5": 30,
+    "PSA 6": 39,
+    "PSA 7": 49,
+    "PSA 8": 106,
+    "PSA 9": 176,
+    "PSA 10": 1052
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-leaders%27-stadium/brock%27s-ninetales-38",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-clash-at-the-summit/drapion-1st-edition-52:JP|No.52|drapion|1st|||clash summit",
+   "label": "Japanese Clash At The Summit Drapion [1st Edition] #52   Pokemon Japanese Clash at the Summit No.52",
+   "lang": "JP",
+   "num": "No.52",
+   "words": [
+    "drapion"
+   ],
+   "keys": [
+    "clash",
+    "summit"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 2,
+    "PSA 8": 12,
+    "PSA 9": 84,
+    "PSA 10": 232
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-clash-at-the-summit/drapion-1st-edition-52",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vending/bellsprout-series-iii-69",
+   "label": "Japanese Vending Bellsprout [Series III] #69   Pokemon Japanese Vending No.69",
+   "lang": "JP",
+   "num": "No.69",
+   "words": [
+    "bellsprout"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 43,
+    "PSA 4": 20,
+    "PSA 5": 32,
+    "PSA 6": 38,
+    "PSA 7": 52,
+    "PSA 8": 70,
+    "PSA 9": 122,
+    "PSA 10": 619
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vending/bellsprout-series-iii-69",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-gaia-volcano/rhyperior-1st-edition-32",
+   "label": "Japanese Gaia Volcano Rhyperior [1st Edition] #32   Pokemon Japanese Gaia Volcano No.32",
+   "lang": "JP",
+   "num": "No.32",
+   "words": [
+    "rhyperior"
+   ],
+   "keys": [
+    "gaia",
+    "volcano"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 14,
+    "PSA 9": 58,
+    "PSA 10": 215
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-gaia-volcano/rhyperior-1st-edition-32",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-promo/poncho-wearing-pikachu-207xy-p",
+   "label": "Japanese Promo Poncho-Wearing Pikachu #207/XY-P   Pokemon Japanese Promo",
+   "lang": "JP",
+   "num": "207/XY-P",
+   "words": [
+    "pikachu",
+    "wearing",
+    "poncho"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 7736,
+    "PSA 4": 4103,
+    "PSA 5": 4828,
+    "PSA 6": 6034,
+    "PSA 7": 7543,
+    "PSA 8": 10987,
+    "PSA 9": 15628,
+    "PSA 10": 35042
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-promo/poncho-wearing-pikachu-207xy-p",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-holon-research/vaporeon-ex-1st-edition-3",
+   "label": "Japanese Holon Research Vaporeon EX [1st Edition] #3   Pokemon Japanese Holon Research 3/15",
+   "lang": "JP",
+   "num": "3/15",
+   "words": [
+    "vaporeon",
+    "pcg"
+   ],
+   "keys": [
+    "japan"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 63,
+    "PSA 4": 36,
+    "PSA 5": 42,
+    "PSA 6": 53,
+    "PSA 7": 67,
+    "PSA 8": 83,
+    "PSA 9": 283,
+    "PSA 10": 3482
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-holon-research/vaporeon-ex-1st-edition-3",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-wind-from-the-sea/ninetales-1st-edition-23:JP|No.23|ninetales|1st|||from sea wind",
+   "label": "Japanese Wind From The Sea Ninetales [1st Edition] #23   Pokemon Japanese Wind from the Sea No.23",
+   "lang": "JP",
+   "num": "No.23",
+   "words": [
+    "ninetales"
+   ],
+   "keys": [
+    "wind from the sea"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 237,
+    "PSA 4": 65,
+    "PSA 5": 76,
+    "PSA 6": 94,
+    "PSA 7": 118,
+    "PSA 8": 228,
+    "PSA 9": 700,
+    "PSA 10": 2166
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-wind-from-the-sea/ninetales-1st-edition-23",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-red-collection/virizion-67:JP|67/66|virizion|1st|||bw2 collection red",
+   "label": "Japanese Red Collection Virizion #67   Pokemon Japanese Red Collection 67/66",
+   "lang": "JP",
+   "num": "67/66",
+   "words": [
+    "virizion"
+   ],
+   "keys": [
+    "collection",
+    "red"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 38,
+    "PSA 4": 27,
+    "PSA 8": 85,
+    "PSA 9": 120,
+    "PSA 10": 520
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-red-collection/virizion-67",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-rising-fist/korrina-1st-edition-102:JP|102/96|korrina|1st|||fist rising xy3",
+   "label": "Japanese Rising Fist Korrina [1st Edition] #102   Pokemon Japanese Rising Fist 102/96",
+   "lang": "JP",
+   "num": "102/96",
+   "words": [
+    "korrina"
+   ],
+   "keys": [
+    "fist",
+    "rising"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 168,
+    "PSA 4": 147,
+    "PSA 5": 173,
+    "PSA 6": 217,
+    "PSA 7": 271,
+    "PSA 9": 313,
+    "PSA 10": 1013
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-rising-fist/korrina-1st-edition-102",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/bruno%27s-hitmonchan-83:JP|83/141|bruno's hitmonchan|1st|||brunos",
+   "label": "Japanese Vs Bruno's Hitmonchan #83   Pokemon Japanese VS 83/141",
+   "lang": "JP",
+   "num": "83/141",
+   "words": [
+    "bruno's",
+    "hitmonchan"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 114,
+    "PSA 4": 31,
+    "PSA 5": 37,
+    "PSA 6": 46,
+    "PSA 7": 57,
+    "PSA 8": 72,
+    "PSA 9": 215,
+    "PSA 10": 702
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/bruno%27s-hitmonchan-83",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-flight-of-legends/nidoqueen-1st-edition-55",
+   "label": "Japanese Flight Of Legends Nidoqueen [1st Edition] #55   Pokemon Japanese Flight of Legends 55/82",
+   "lang": "JP",
+   "num": "55/82",
+   "words": [
+    "nidoqueen"
+   ],
+   "keys": [
+    "flight",
+    "legends"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 15,
+    "PSA 4": 19,
+    "PSA 5": 22,
+    "PSA 6": 28,
+    "PSA 7": 32,
+    "PSA 8": 33,
+    "PSA 9": 123,
+    "PSA 10": 1114
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-flight-of-legends/nidoqueen-1st-edition-55",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-rocket-gang/eevee-133",
+   "label": "Japanese Rocket Gang Eevee #133   Pokemon Japanese Rocket Gang No.133",
+   "lang": "JP",
+   "num": "No.133",
+   "words": [
+    "eevee"
+   ],
+   "keys": [
+    "rocket gang",
+    "team rocket"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 10,
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 12,
+    "PSA 7": 15,
+    "PSA 8": 35,
+    "PSA 9": 75,
+    "PSA 10": 875
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-rocket-gang/eevee-133",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-rocket-gang/dark-charmeleon-5",
+   "label": "Japanese Rocket Gang Dark Charmeleon #5   Pokemon Japanese Rocket Gang No.5",
+   "lang": "JP",
+   "num": "No.5",
+   "words": [
+    "dark",
+    "charmeleon"
+   ],
+   "keys": [
+    "rocket gang",
+    "team rocket"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 9,
+    "PSA 4": 22,
+    "PSA 5": 25,
+    "PSA 6": 32,
+    "PSA 7": 27,
+    "PSA 8": 39,
+    "PSA 9": 88,
+    "PSA 10": 905
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-rocket-gang/dark-charmeleon-5",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-blue-shock/gengar-1st-edition-24:JP|No.24|gengar|1st|||blue shock",
+   "label": "Japanese Blue Shock Gengar [1st Edition] #24   Pokemon Japanese Blue Shock No.24",
+   "lang": "JP",
+   "num": "No.24",
+   "words": [
+    "gengar"
+   ],
+   "keys": [
+    "blue",
+    "shock"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 132,
+    "PSA 4": 39,
+    "PSA 5": 46,
+    "PSA 8": 84,
+    "PSA 9": 272,
+    "PSA 10": 706
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-blue-shock/gengar-1st-edition-24",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/pryce%27s-delibird-45:JP|45/141|pryce's delibird|1st|||pryces",
+   "label": "Japanese Vs Pryce's Delibird #45   Pokemon Japanese VS 45/141",
+   "lang": "JP",
+   "num": "45/141",
+   "words": [
+    "pryce's",
+    "delibird"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 68,
+    "PSA 4": 28,
+    "PSA 5": 34,
+    "PSA 6": 43,
+    "PSA 7": 55,
+    "PSA 8": 80,
+    "PSA 9": 115,
+    "PSA 10": 704
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/pryce%27s-delibird-45",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/jasmine%27s-electabuzz-29:JP|No.29|jasmine's electabuzz|1st|||jasmines",
+   "label": "Japanese Vs Jasmine's Electabuzz #29   Pokemon Japanese VS No.29",
+   "lang": "JP",
+   "num": "No.29",
+   "words": [
+    "jasmine's",
+    "electabuzz"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 77,
+    "PSA 4": 26,
+    "PSA 5": 31,
+    "PSA 6": 39,
+    "PSA 7": 46,
+    "PSA 8": 96,
+    "PSA 9": 176,
+    "PSA 10": 619
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/jasmine%27s-electabuzz-29",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-crossing-the-ruins/houndour-228",
+   "label": "Japanese Neo Discovery Houndour #228   Pokemon Japanese Crossing the Ruins No.228",
+   "lang": "JP",
+   "num": "No.228",
+   "words": [
+    "houndour"
+   ],
+   "keys": [
+    "neo discovery",
+    "neo 2",
+    "crossing the ruins"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 77,
+    "PSA 4": 50,
+    "PSA 5": 58,
+    "PSA 6": 58,
+    "PSA 7": 82,
+    "PSA 8": 132,
+    "PSA 9": 228,
+    "PSA 10": 1160
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-crossing-the-ruins/houndour-228",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bonds-to-the-end-of-time/aerodactyl-gl-1st-edition-49",
+   "label": "Japanese Bonds To The End Of Time Aerodactyl GL [1st Edition] #49   Pokemon Japanese Bonds to the End of Time No.49",
+   "lang": "JP",
+   "num": "No.49",
+   "words": [
+    "aerodactyl",
+    "gl"
+   ],
+   "keys": [
+    "bonds",
+    "end",
+    "japan",
+    "time"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 4,
+    "PSA 8": 22,
+    "PSA 9": 38,
+    "PSA 10": 217
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bonds-to-the-end-of-time/aerodactyl-gl-1st-edition-49",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vending/slowbro-series-iii-80:JP|No.80|slowbro||||iii series vending",
+   "label": "Japanese Vending Slowbro [Series III] #80   Pokemon Japanese Vending No.80",
+   "lang": "JP",
+   "num": "No.80",
+   "words": [
+    "slowbro"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 93,
+    "PSA 4": 43,
+    "PSA 5": 51,
+    "PSA 6": 63,
+    "PSA 7": 64,
+    "PSA 8": 125,
+    "PSA 9": 271,
+    "PSA 10": 1470
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vending/slowbro-series-iii-80",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-cruel-traitor/pokemon-ranger-1st-edition-58:JP|58/54|ranger|1st|||",
+   "label": "Japanese Cruel Traitor Pokemon Ranger [1st Edition] #58   Pokemon Japanese Cruel Traitor 58/54",
+   "lang": "JP",
+   "num": "58/54",
+   "words": [
+    "ranger"
+   ],
+   "keys": [],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 12,
+    "PSA 7": 16,
+    "PSA 9": 46,
+    "PSA 10": 190
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-cruel-traitor/pokemon-ranger-1st-edition-58",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-fever-burst-fighter/xerneas-1st-edition-41",
+   "label": "Japanese Fever Burst Fighter Xerneas [1st Edition] #41   Pokemon Japanese Fever-Burst Fighter No.41",
+   "lang": "JP",
+   "num": "No.41",
+   "words": [
+    "xerneas"
+   ],
+   "keys": [
+    "burst",
+    "fever"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 5,
+    "PSA 9": 38,
+    "PSA 10": 70
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-fever-burst-fighter/xerneas-1st-edition-41",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bandit-ring/gardevoir-1st-edition-54",
+   "label": "Japanese Bandit Ring Gardevoir [1st Edition] #54   Pokemon Japanese Bandit Ring No.54",
+   "lang": "JP",
+   "num": "No.54",
+   "words": [
+    "gardevoir"
+   ],
+   "keys": [
+    "bandit",
+    "ring"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 31,
+    "PSA 4": 22,
+    "PSA 5": 25,
+    "PSA 6": 31,
+    "PSA 7": 40,
+    "PSA 9": 40,
+    "PSA 10": 311
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bandit-ring/gardevoir-1st-edition-54",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-fever-burst-fighter/steelix-ex-1st-edition-32",
+   "label": "Japanese Fever Burst Fighter Steelix EX [1st Edition] #32   Pokemon Japanese Fever-Burst Fighter No.32",
+   "lang": "JP",
+   "num": "No.32",
+   "words": [
+    "steelix",
+    "ex"
+   ],
+   "keys": [
+    "burst",
+    "fever"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 10,
+    "PSA 8": 26,
+    "PSA 9": 49,
+    "PSA 10": 141
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-fever-burst-fighter/steelix-ex-1st-edition-32",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/bruno%27s-ursaring-85",
+   "label": "Japanese Vs Bruno's Ursaring #85   Pokemon Japanese VS No.85",
+   "lang": "JP",
+   "num": "No.85",
+   "words": [
+    "bruno's",
+    "ursaring"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 128,
+    "PSA 4": 11,
+    "PSA 5": 13,
+    "PSA 6": 90,
+    "PSA 7": 113,
+    "PSA 8": 155,
+    "PSA 9": 227,
+    "PSA 10": 642
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/bruno%27s-ursaring-85",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/will%27s-espeon-76:JP|No.76|will's espeon|1st|||wills",
+   "label": "Japanese Vs Will's Espeon #76   Pokemon Japanese VS No.76",
+   "lang": "JP",
+   "num": "No.76",
+   "words": [
+    "will's",
+    "espeon"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 362,
+    "PSA 4": 116,
+    "PSA 5": 136,
+    "PSA 6": 170,
+    "PSA 7": 213,
+    "PSA 8": 356,
+    "PSA 9": 525,
+    "PSA 10": 2011
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/will%27s-espeon-76",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-emerald-break/m-latios-ex-1st-edition-83",
+   "label": "Japanese Emerald Break M Latios EX [1st Edition] #83   Pokemon Japanese Emerald Break No.83",
+   "lang": "JP",
+   "num": "No.83",
+   "words": [
+    "fa",
+    "latios",
+    "ex"
+   ],
+   "keys": [
+    "break",
+    "emerald"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "PSA 9": 251,
+    "PSA 10": 1100
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-emerald-break/m-latios-ex-1st-edition-83",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-legendary-shine-collection/regigigas-23",
+   "label": "Japanese Legendary Shine Regigigas #23   Pokemon Japanese Legendary Shine Collection 23/27",
+   "lang": "JP",
+   "num": "23/27",
+   "words": [
+    "regigigas"
+   ],
+   "keys": [
+    "legendary shine"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 82,
+    "PSA 4": 28,
+    "PSA 5": 32,
+    "PSA 6": 40,
+    "PSA 7": 50,
+    "PSA 8": 51,
+    "PSA 9": 142,
+    "PSA 10": 313
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-legendary-shine-collection/regigigas-23",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vending/kadabra-series-iii-64",
+   "label": "Japanese Vending Kadabra [Series III] #64   Pokemon Japanese Vending No.64",
+   "lang": "JP",
+   "num": "No.64",
+   "words": [
+    "kadabra"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 120,
+    "PSA 4": 22,
+    "PSA 5": 25,
+    "PSA 6": 31,
+    "PSA 7": 147,
+    "PSA 8": 272,
+    "PSA 9": 429,
+    "PSA 10": 1306
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vending/kadabra-series-iii-64",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vending/tauros-series-iii-128",
+   "label": "Japanese Vending Tauros [Series III] #128   Pokemon Japanese Vending No.128",
+   "lang": "JP",
+   "num": "No.128",
+   "words": [
+    "tauros"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 43,
+    "PSA 4": 23,
+    "PSA 5": 27,
+    "PSA 6": 62,
+    "PSA 7": 63,
+    "PSA 8": 141,
+    "PSA 9": 197,
+    "PSA 10": 766
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vending/tauros-series-iii-128",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vending/hypno-series-iii-97",
+   "label": "Japanese Vending Hypno [Series III] #97   Pokemon Japanese Vending No.97",
+   "lang": "JP",
+   "num": "No.97",
+   "words": [
+    "hypno"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 101,
+    "PSA 4": 20,
+    "PSA 5": 23,
+    "PSA 6": 56,
+    "PSA 7": 73,
+    "PSA 8": 91,
+    "PSA 9": 326,
+    "PSA 10": 1547
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vending/hypno-series-iii-97",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-soulsilver-collection/typhlosion-17:JP|17/70|typhlosion||||collection soulsilver",
+   "label": "Japanese Soulsilver Collection Typhlosion #17   Pokemon Japanese SoulSilver Collection 17/70",
+   "lang": "JP",
+   "num": "17/70",
+   "words": [
+    "typhlosion"
+   ],
+   "keys": [
+    "soulsilver collection",
+    "soul silver collection"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 83,
+    "PSA 8": 181,
+    "PSA 9": 174,
+    "PSA 10": 1492
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-soulsilver-collection/typhlosion-17",
+   "checked": "2026-12-15",
+   "thin": [],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-miracle-twins/aerodactyl-gx-110",
+   "label": "Japanese Miracle Twins Aerodactyl GX #110   Pokemon Japanese Miracle Twins 110/94",
+   "lang": "JP",
+   "num": "110/94",
+   "words": [
+    "aerodactyl",
+    "gx"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 25,
+    "PSA 8": 2,
+    "PSA 9": 46,
+    "PSA 10": 156
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-miracle-twins/aerodactyl-gx-110",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-golden-sky-silvery-ocean/vaporeon-1st-edition-25",
+   "label": "Japanese Golden Sky Silvery Ocean Vaporeon [1st Edition] #25   Pokemon Japanese Golden Sky, Silvery Ocean No.25",
+   "lang": "JP",
+   "num": "No.25",
+   "words": [
+    "vaporeon"
+   ],
+   "keys": [
+    "golden",
+    "ocean",
+    "sky"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 35,
+    "PSA 4": 40,
+    "PSA 5": 48,
+    "PSA 6": 60,
+    "PSA 7": 76,
+    "PSA 8": 153,
+    "PSA 9": 273,
+    "PSA 10": 1393
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-golden-sky-silvery-ocean/vaporeon-1st-edition-25",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-heartgold-collection/shuckle-11:JP|No.11|shuckle|1st|||coll heartgold",
+   "label": "Japanese Heartgold Collection Shuckle #11   Pokemon Japanese HeartGold Collection No.11",
+   "lang": "JP",
+   "num": "No.11",
+   "words": [
+    "shuckle"
+   ],
+   "keys": [
+    "coll",
+    "heartgold"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 33,
+    "PSA 4": 22,
+    "PSA 5": 25,
+    "PSA 6": 31,
+    "PSA 7": 38,
+    "PSA 8": 67,
+    "PSA 9": 139,
+    "PSA 10": 381
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-heartgold-collection/shuckle-11",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-pokekyun-collection/espurr-16",
+   "label": "Japanese Pokekyun Collection Espurr #16   Pokemon Japanese PokeKyun Collection 16/32",
+   "lang": "JP",
+   "num": "16/32",
+   "words": [
+    "espurr"
+   ],
+   "keys": [
+    "collection",
+    "pokekyun"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 99,
+    "PSA 4": 62,
+    "PSA 5": 73,
+    "PSA 8": 100,
+    "PSA 9": 120,
+    "PSA 10": 309
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-pokekyun-collection/espurr-16",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/morty%27s-misdreavus-26:JP|No.26|morty's misdreavus|1st|||mortys",
+   "label": "Japanese Vs Morty's Misdreavus #26   Pokemon Japanese VS No.26",
+   "lang": "JP",
+   "num": "No.26",
+   "words": [
+    "morty's",
+    "misdreavus"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 67,
+    "PSA 4": 11,
+    "PSA 5": 12,
+    "PSA 6": 15,
+    "PSA 7": 20,
+    "PSA 8": 93,
+    "PSA 9": 180,
+    "PSA 10": 704
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/morty%27s-misdreavus-26",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-rage-of-the-broken-heavens/greninja-break-30",
+   "label": "Japanese Rage Of The Broken Heavens Greninja BREAK #30   Pokemon Japanese Rage of the Broken Heavens 30/80",
+   "lang": "JP",
+   "num": "30/80",
+   "words": [
+    "greninja",
+    "break"
+   ],
+   "keys": [
+    "broken",
+    "heavens",
+    "rage"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 21,
+    "PSA 9": 56,
+    "PSA 10": 362
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-rage-of-the-broken-heavens/greninja-break-30",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-holon-research/starmie-1st-edition-29",
+   "label": "Japanese Holon Research Starmie [1st Edition] #29   Pokemon Japanese Holon Research No.29",
+   "lang": "JP",
+   "num": "No.29",
+   "words": [
+    "starmie"
+   ],
+   "keys": [
+    "holon"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 31,
+    "PSA 4": 23,
+    "PSA 5": 28,
+    "PSA 6": 36,
+    "PSA 7": 45,
+    "PSA 8": 72,
+    "PSA 9": 113,
+    "PSA 10": 1006
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-holon-research/starmie-1st-edition-29",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/switch-134:JP|134/141|switch|1st|||",
+   "label": "Japanese Vs Switch #134   Pokemon Japanese VS 134/141",
+   "lang": "JP",
+   "num": "134/141",
+   "words": [
+    "switch"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 5,
+    "PSA 4": 9,
+    "PSA 5": 9,
+    "PSA 6": 11,
+    "PSA 7": 14,
+    "PSA 8": 18,
+    "PSA 9": 50,
+    "PSA 10": 249
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/switch-134",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-dawn-dash/espeon-163:JP|No.163|espeon||||dash dawn dp4 dpbp",
+   "label": "Japanese Dawn Dash Espeon #163   Pokemon Japanese Dawn Dash No.163",
+   "lang": "JP",
+   "num": "No.163",
+   "words": [
+    "espeon"
+   ],
+   "keys": [
+    "dash",
+    "dawn"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 27,
+    "PSA 4": 12,
+    "PSA 5": 14,
+    "PSA 6": 17,
+    "PSA 7": 22,
+    "PSA 9": 70,
+    "PSA 10": 774
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-dawn-dash/espeon-163",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-crossing-the-ruins/unown-a-201:JP|No.201|unown||||neo",
+   "label": "Japanese Neo Discovery Unown A #201   Pokemon Japanese Crossing the Ruins No.201 (promo)",
+   "lang": "JP",
+   "num": "No.201",
+   "words": [
+    "unown"
+   ],
+   "keys": [
+    "neo discovery",
+    "neo 2",
+    "crossing the ruins"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 34,
+    "PSA 4": 14,
+    "PSA 5": 15,
+    "PSA 6": 19,
+    "PSA 7": 21,
+    "PSA 8": 50,
+    "PSA 9": 89,
+    "PSA 10": 564
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-crossing-the-ruins/unown-a-201",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-leaders%27-stadium/rocket%27s-scyther-123:JP|No.123|rocket's scyther||||gym rockets",
+   "label": "Japanese Gym Rocket's Scyther #123   Pokemon Japanese Leaders' Stadium No.123",
+   "lang": "JP",
+   "num": "No.123",
+   "words": [
+    "rocket's",
+    "scyther"
+   ],
+   "keys": [
+    "gym"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 62,
+    "PSA 4": 42,
+    "PSA 5": 57,
+    "PSA 6": 68,
+    "PSA 7": 93,
+    "PSA 8": 159,
+    "PSA 9": 232,
+    "PSA 10": 1315
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-leaders%27-stadium/rocket%27s-scyther-123",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vending/jynx-series-ii-124",
+   "label": "Japanese Vending Jynx [Series II] #124   Pokemon Japanese Vending No.124 (carddass, bandai)",
+   "lang": "JP",
+   "num": "No.124",
+   "words": [
+    "jynx"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 77,
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 12,
+    "PSA 7": 16,
+    "PSA 8": 136,
+    "PSA 9": 288,
+    "PSA 10": 1549
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vending/jynx-series-ii-124",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bandit-ring/entei-1st-edition-15",
+   "label": "Japanese Bandit Ring Entei [1st Edition] #15   Pokemon Japanese Bandit Ring 15/81",
+   "lang": "JP",
+   "num": "15/81",
+   "words": [
+    "entei"
+   ],
+   "keys": [
+    "bandit",
+    "ring"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 35,
+    "PSA 4": 23,
+    "PSA 5": 28,
+    "PSA 6": 35,
+    "PSA 9": 66,
+    "PSA 10": 310
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bandit-ring/entei-1st-edition-15",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-legendary-shine-collection/regigigas-23:JP|23/27|regigigas|1st|||collection kira legend",
+   "label": "Japanese Legendary Shine Collection Regigigas #23   Pokemon Japanese Legendary Shine Collection 23/27",
+   "lang": "JP",
+   "num": "23/27",
+   "words": [
+    "regigigas"
+   ],
+   "keys": [
+    "collection",
+    "legend"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 82,
+    "PSA 4": 28,
+    "PSA 5": 32,
+    "PSA 6": 40,
+    "PSA 7": 50,
+    "PSA 8": 51,
+    "PSA 9": 142,
+    "PSA 10": 313
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-legendary-shine-collection/regigigas-23",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bandit-ring/hoopa-ex-1st-edition-87",
+   "label": "Japanese Bandit Ring Hoopa EX [1st Edition] #87   Pokemon Japanese Bandit Ring No.87",
+   "lang": "JP",
+   "num": "No.87",
+   "words": [
+    "fa",
+    "hoopa",
+    "ex"
+   ],
+   "keys": [
+    "bandit",
+    "ring"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 89,
+    "PSA 8": 156,
+    "PSA 9": 85,
+    "PSA 10": 627
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bandit-ring/hoopa-ex-1st-edition-87",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 8",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-leaders%27-stadium/brock%27s-rhydon-112:JP|No.112|brock's rhydon||||brocks gym",
+   "label": "Japanese Gym Brock's Rhydon #112   Pokemon Japanese Leaders' Stadium No.112",
+   "lang": "JP",
+   "num": "No.112",
+   "words": [
+    "brock's",
+    "rhydon"
+   ],
+   "keys": [
+    "gym"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 25,
+    "PSA 4": 25,
+    "PSA 5": 28,
+    "PSA 6": 31,
+    "PSA 7": 44,
+    "PSA 8": 85,
+    "PSA 9": 148,
+    "PSA 10": 921
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-leaders%27-stadium/brock%27s-rhydon-112",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-web/ivysaur-1st-edition-1",
+   "label": "Japanese Web Ivysaur [1st Edition] #1   Pokemon Japanese Web 1/48",
+   "lang": "JP",
+   "num": "1/48",
+   "words": [
+    "ivysaur"
+   ],
+   "keys": [
+    "web"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 217,
+    "PSA 4": 31,
+    "PSA 5": 37,
+    "PSA 6": 46,
+    "PSA 7": 59,
+    "PSA 8": 141,
+    "PSA 9": 240,
+    "PSA 10": 618
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-web/ivysaur-1st-edition-1",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-leaders%27-stadium/misty%27s-golduck-55",
+   "label": "Japanese Gym Misty's Golduck #55   Pokemon Japanese Leaders' Stadium No.55",
+   "lang": "JP",
+   "num": "No.55",
+   "words": [
+    "misty's",
+    "golduck"
+   ],
+   "keys": [
+    "gym"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 39,
+    "PSA 4": 28,
+    "PSA 5": 40,
+    "PSA 6": 58,
+    "PSA 7": 68,
+    "PSA 8": 101,
+    "PSA 9": 169,
+    "PSA 10": 1072
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-leaders%27-stadium/misty%27s-golduck-55",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-spiral-force/zekrom-19",
+   "label": "Japanese Spiral Force Zekrom #19   Pokemon Japanese Spiral Force No.19",
+   "lang": "JP",
+   "num": "No.19",
+   "words": [
+    "zekrom"
+   ],
+   "keys": [
+    "force",
+    "spiral"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 10,
+    "PSA 4": 6,
+    "PSA 5": 8,
+    "PSA 6": 9,
+    "PSA 7": 12,
+    "PSA 8": 16,
+    "PSA 9": 39,
+    "PSA 10": 719
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-spiral-force/zekrom-19",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-leaders%27-stadium/misty%27s-magikarp-129",
+   "label": "Japanese Gym Misty's Magikarp #129   Pokemon Japanese Leaders' Stadium No.129",
+   "lang": "JP",
+   "num": "No.129",
+   "words": [
+    "misty's",
+    "magikarp"
+   ],
+   "keys": [
+    "gym"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 8,
+    "PSA 4": 13,
+    "PSA 5": 28,
+    "PSA 6": 34,
+    "PSA 7": 39,
+    "PSA 8": 62,
+    "PSA 9": 54,
+    "PSA 10": 1393
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-leaders%27-stadium/misty%27s-magikarp-129",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-rocket-gang/dark-magneton-82",
+   "label": "Japanese Rocket Gang Dark Magneton #82   Pokemon Japanese Rocket Gang No.82",
+   "lang": "JP",
+   "num": "No.82",
+   "words": [
+    "dark",
+    "magneton"
+   ],
+   "keys": [
+    "rocket gang",
+    "team rocket"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 31,
+    "PSA 4": 26,
+    "PSA 5": 31,
+    "PSA 6": 39,
+    "PSA 7": 53,
+    "PSA 8": 77,
+    "PSA 9": 123,
+    "PSA 10": 789
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-rocket-gang/dark-magneton-82",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-the-town-on-no-map/hypno-1st-edition-42:JP|42/92|hypno|1st|||map town",
+   "label": "Japanese Town On No Map Hypno [1st Edition] #42   Pokemon Japanese The Town on No Map 42/92",
+   "lang": "JP",
+   "num": "42/92",
+   "words": [
+    "hypno"
+   ],
+   "keys": [
+    "town on no map"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 138,
+    "PSA 4": 56,
+    "PSA 5": 65,
+    "PSA 6": 82,
+    "PSA 7": 102,
+    "PSA 8": 302,
+    "PSA 9": 627,
+    "PSA 10": 1740
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-the-town-on-no-map/hypno-1st-edition-42",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/falkner%27s-togetic-5",
+   "label": "Japanese Vs Falkner's Togetic #5   Pokemon Japanese VS No.5",
+   "lang": "JP",
+   "num": "No.5",
+   "words": [
+    "falkner's",
+    "togetic"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 64,
+    "PSA 4": 12,
+    "PSA 5": 15,
+    "PSA 6": 53,
+    "PSA 7": 65,
+    "PSA 8": 99,
+    "PSA 9": 181,
+    "PSA 10": 774
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/falkner%27s-togetic-5",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-tidal-storm/milotic-1st-edition-23",
+   "label": "Japanese Tidal Storm Milotic [1st Edition] #23   Pokemon Japanese Tidal Storm No.23",
+   "lang": "JP",
+   "num": "No.23",
+   "words": [
+    "milotic"
+   ],
+   "keys": [
+    "storm",
+    "tidal"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 7,
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 12,
+    "PSA 7": 16,
+    "PSA 9": 31,
+    "PSA 10": 144
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-tidal-storm/milotic-1st-edition-23",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-clash-of-the-blue-sky/skarmory-1st-edition-74",
+   "label": "Japanese Clash Of The Blue Sky Skarmory [1st Edition] #74   Pokemon Japanese Clash of the Blue Sky No.74",
+   "lang": "JP",
+   "num": "No.74",
+   "words": [
+    "skarmory"
+   ],
+   "keys": [
+    "blue",
+    "clash",
+    "sky"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 18,
+    "PSA 4": 5,
+    "PSA 5": 5,
+    "PSA 6": 6,
+    "PSA 7": 9,
+    "PSA 8": 59,
+    "PSA 9": 159,
+    "PSA 10": 844
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-clash-of-the-blue-sky/skarmory-1st-edition-74",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vending/machoke-series-iii-67",
+   "label": "Japanese Vending Machoke [Series III] #67   Pokemon Japanese Vending No.67",
+   "lang": "JP",
+   "num": "No.67",
+   "words": [
+    "machoke"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 117,
+    "PSA 4": 48,
+    "PSA 5": 77,
+    "PSA 6": 96,
+    "PSA 7": 166,
+    "PSA 8": 234,
+    "PSA 9": 464,
+    "PSA 10": 2553
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vending/machoke-series-iii-67",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-wind-from-the-sea/bellossom-20",
+   "label": "Japanese Wind From The Sea Bellossom #20   Pokemon Japanese Wind from the Sea 20/87",
+   "lang": "JP",
+   "num": "20/87",
+   "words": [
+    "bellossom"
+   ],
+   "keys": [
+    "wind from the sea"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 147,
+    "PSA 4": 53,
+    "PSA 5": 62,
+    "PSA 8": 193,
+    "PSA 9": 212,
+    "PSA 10": 1242
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-wind-from-the-sea/bellossom-20",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-advent-of-arceus/arceus-1st-edition-65:JP|No.65|arceus|1st|||advent",
+   "label": "Japanese Advent Of Arceus Arceus [1st Edition] #65   Pokemon Japanese Advent of Arceus No.65",
+   "lang": "JP",
+   "num": "No.65",
+   "words": [
+    "arceus"
+   ],
+   "keys": [
+    "advent"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 32,
+    "PSA 4": 12,
+    "PSA 5": 14,
+    "PSA 6": 22,
+    "PSA 7": 26,
+    "PSA 8": 32,
+    "PSA 9": 170,
+    "PSA 10": 997
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-advent-of-arceus/arceus-1st-edition-65",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-emerald-break/gallade-ex-80",
+   "label": "Japanese Emerald Break Gallade EX #80   Pokemon Japanese Emerald Break No.80",
+   "lang": "JP",
+   "num": "No.80",
+   "words": [
+    "fa",
+    "gallade",
+    "ex"
+   ],
+   "keys": [
+    "break",
+    "emerald"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 55,
+    "PSA 8": 68,
+    "PSA 9": 74,
+    "PSA 10": 530
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-emerald-break/gallade-ex-80",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-mysterious-mountains/magneton-1st-edition-38",
+   "label": "Japanese Mysterious Mountains Magneton [1st Edition] #38   Pokemon Japanese Mysterious Mountains 38/88",
+   "lang": "JP",
+   "num": "38/88",
+   "words": [
+    "magneton"
+   ],
+   "keys": [
+    "mysterious mountains"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 125,
+    "PSA 4": 74,
+    "PSA 5": 87,
+    "PSA 6": 108,
+    "PSA 7": 136,
+    "PSA 8": 321,
+    "PSA 9": 658,
+    "PSA 10": 1145
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-mysterious-mountains/magneton-1st-edition-38",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-thunder-knuckle/professor-juniper-1st-edition-55:JP|No.55|fa professor juniper|1st|||knuckle thunder",
+   "label": "Japanese Thunder Knuckle Professor Juniper [1st Edition] #55   Pokemon Japanese Thunder Knuckle No.55",
+   "lang": "JP",
+   "num": "No.55",
+   "words": [
+    "fa",
+    "professor",
+    "juniper"
+   ],
+   "keys": [
+    "knuckle",
+    "thunder"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 123,
+    "PSA 9": 327,
+    "PSA 10": 739
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-thunder-knuckle/professor-juniper-1st-edition-55",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bandit-ring/gardevoir-1st-edition-54:JP|54/81|gardevoir|1st|||bandit ring",
+   "label": "Japanese Bandit Ring Gardevoir [1st Edition] #54   Pokemon Japanese Bandit Ring 54/81",
+   "lang": "JP",
+   "num": "54/81",
+   "words": [
+    "gardevoir"
+   ],
+   "keys": [
+    "bandit",
+    "ring"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 31,
+    "PSA 4": 22,
+    "PSA 5": 25,
+    "PSA 6": 31,
+    "PSA 7": 40,
+    "PSA 9": 40,
+    "PSA 10": 311
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bandit-ring/gardevoir-1st-edition-54",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-rising-fist/mega-heracross-ex-1st-edition-5",
+   "label": "Japanese Rising Fist Mega Heracross EX [1st Edition] #5   Pokemon Japanese Rising Fist No.5",
+   "lang": "JP",
+   "num": "No.5",
+   "words": [
+    "heracross",
+    "ex"
+   ],
+   "keys": [
+    "fist",
+    "rising"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 27,
+    "PSA 8": 32,
+    "PSA 10": 240
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-rising-fist/mega-heracross-ex-1st-edition-5",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 8",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-dream-shine-collection/shaymin-4",
+   "label": "Japanese Dream Shine Collection Shaymin #4   Pokemon Japanese Dream Shine Collection 4/36",
+   "lang": "JP",
+   "num": "4/36",
+   "words": [
+    "shaymin"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 139,
+    "PSA 4": 48,
+    "PSA 5": 56,
+    "PSA 6": 70,
+    "PSA 7": 87,
+    "PSA 8": 116,
+    "PSA 9": 166,
+    "PSA 10": 458
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-dream-shine-collection/shaymin-4",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-leaders%27-stadium/lt-surge%27s-fearow-22",
+   "label": "Japanese Gym Lt. Surge's Fearow #22   Pokemon Japanese Leaders' Stadium No.22",
+   "lang": "JP",
+   "num": "No.22",
+   "words": [
+    "lt.",
+    "surge's",
+    "fearow"
+   ],
+   "keys": [
+    "gym"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 44,
+    "PSA 4": 26,
+    "PSA 5": 54,
+    "PSA 6": 56,
+    "PSA 7": 57,
+    "PSA 8": 94,
+    "PSA 9": 155,
+    "PSA 10": 910
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-leaders%27-stadium/lt-surge%27s-fearow-22",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-soulsilver-collection/azumarill-25:JP|No.25|azumarill|1st|||coll soulsilver",
+   "label": "Japanese Soulsilver Collection Azumarill #25   Pokemon Japanese SoulSilver Collection No.25",
+   "lang": "JP",
+   "num": "No.25",
+   "words": [
+    "azumarill"
+   ],
+   "keys": [
+    "coll",
+    "soulsilver"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 21,
+    "PSA 4": 11,
+    "PSA 5": 12,
+    "PSA 6": 15,
+    "PSA 7": 26,
+    "PSA 8": 35,
+    "PSA 9": 102,
+    "PSA 10": 356
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-soulsilver-collection/azumarill-25",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-red-flash/chesnaught-break-1st-edition-6",
+   "label": "Japanese Red Flash Chesnaught BREAK [1st Edition] #6   Pokemon Japanese Red Flash No.6",
+   "lang": "JP",
+   "num": "No.6",
+   "words": [
+    "chesnaught",
+    "break"
+   ],
+   "keys": [
+    "flash",
+    "red"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 6,
+    "PSA 9": 26,
+    "PSA 10": 124
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-red-flash/chesnaught-break-1st-edition-6",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vending/gastly-series-iii-92",
+   "label": "Japanese Vending Gastly [Series III] #92   Pokemon Japanese Vending No.92",
+   "lang": "JP",
+   "num": "No.92",
+   "words": [
+    "gastly"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 69,
+    "PSA 4": 53,
+    "PSA 5": 60,
+    "PSA 6": 87,
+    "PSA 7": 108,
+    "PSA 8": 220,
+    "PSA 9": 304,
+    "PSA 10": 1315
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vending/gastly-series-iii-92",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-dream-shine-collection/yveltal-25:JP|25/36|yveltal|1st|||",
+   "label": "Japanese Dream Shine Collection Yveltal #25   Pokemon Japanese Dream Shine Collection 25/36",
+   "lang": "JP",
+   "num": "25/36",
+   "words": [
+    "yveltal"
+   ],
+   "keys": [],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 8,
+    "PSA 4": 6,
+    "PSA 5": 8,
+    "PSA 6": 9,
+    "PSA 7": 11,
+    "PSA 9": 21,
+    "PSA 10": 112
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-dream-shine-collection/yveltal-25",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-clash-at-the-summit/rapidash-1st-edition-11",
+   "label": "Japanese Clash At The Summit Rapidash [1st Edition] #11   Pokemon Japanese Clash at the Summit No.11",
+   "lang": "JP",
+   "num": "No.11",
+   "words": [
+    "rapidash"
+   ],
+   "keys": [
+    "clash",
+    "summit"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 37,
+    "PSA 4": 20,
+    "PSA 5": 23,
+    "PSA 6": 23,
+    "PSA 7": 36,
+    "PSA 8": 54,
+    "PSA 9": 140,
+    "PSA 10": 542
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-clash-at-the-summit/rapidash-1st-edition-11",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-dream-shine-collection/arceus-36",
+   "label": "Japanese Dream Shine Arceus #36   Pokemon Japanese Dream Shine Collection 36/36",
+   "lang": "JP",
+   "num": "36/36",
+   "words": [
+    "arceus"
+   ],
+   "keys": [
+    "dream shine"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 85,
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 12,
+    "PSA 7": 49,
+    "PSA 8": 77,
+    "PSA 9": 144,
+    "PSA 10": 568
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-dream-shine-collection/arceus-36",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-dream-league/pikachu-54",
+   "label": "Japanese Dream League Pikachu #54   Pokemon Japanese Dream League 54/49",
+   "lang": "JP",
+   "num": "54/49",
+   "words": [
+    "pikachu"
+   ],
+   "keys": [
+    "dream",
+    "league"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 234,
+    "PSA 4": 60,
+    "PSA 5": 70,
+    "PSA 6": 118,
+    "PSA 7": 147,
+    "PSA 8": 182,
+    "PSA 9": 248,
+    "PSA 10": 473
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-dream-league/pikachu-54",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/sabrina%27s-xatu-55",
+   "label": "Japanese Vs Sabrina's Xatu #55   Pokemon Japanese VS No.55",
+   "lang": "JP",
+   "num": "No.55",
+   "words": [
+    "sabrina's",
+    "xatu"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 62,
+    "PSA 4": 22,
+    "PSA 5": 25,
+    "PSA 6": 31,
+    "PSA 7": 39,
+    "PSA 8": 35,
+    "PSA 9": 110,
+    "PSA 10": 625
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/sabrina%27s-xatu-55",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-miracle-crystal/ludicolo-14",
+   "label": "Japanese Miracle Crystal Ludicolo #14   Pokemon Japanese Miracle Crystal No.14",
+   "lang": "JP",
+   "num": "No.14",
+   "words": [
+    "ludicolo"
+   ],
+   "keys": [
+    "crystal",
+    "miracle"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 23,
+    "PSA 4": 13,
+    "PSA 5": 15,
+    "PSA 6": 19,
+    "PSA 7": 22,
+    "PSA 8": 47,
+    "PSA 9": 133,
+    "PSA 10": 1300
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-miracle-crystal/ludicolo-14",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-mirage-forest/wobbuffet-1st-edition-43",
+   "label": "Japanese Mirage Forest Wobbuffet [1st Edition] #43   Pokemon Japanese Mirage Forest No.43",
+   "lang": "JP",
+   "num": "No.43",
+   "words": [
+    "wobbuffet"
+   ],
+   "keys": [
+    "forest",
+    "mirage"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 22,
+    "PSA 8": 25,
+    "PSA 9": 66,
+    "PSA 10": 1191
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-mirage-forest/wobbuffet-1st-edition-43",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-20th-anniversary/chansey-1st-edition-68",
+   "label": "Japanese 20Th Anniversary Chansey [1st Edition] #68   Pokemon Japanese 20th Anniversary 68/87",
+   "lang": "JP",
+   "num": "68/87",
+   "words": [
+    "chansey"
+   ],
+   "keys": [],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 17,
+    "PSA 4": 11,
+    "PSA 5": 12,
+    "PSA 6": 15,
+    "PSA 7": 19,
+    "PSA 8": 25,
+    "PSA 9": 45,
+    "PSA 10": 164
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-20th-anniversary/chansey-1st-edition-68",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-clash-of-the-blue-sky/mightyena-1st-edition-69",
+   "label": "Japanese Clash Of The Blue Sky Mightyena [1st Edition] #69   Pokemon Japanese Clash of the Blue Sky No.69",
+   "lang": "JP",
+   "num": "No.69",
+   "words": [
+    "mightyena"
+   ],
+   "keys": [
+    "blue",
+    "clash",
+    "sky"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 15,
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 12,
+    "PSA 7": 15,
+    "PSA 8": 56,
+    "PSA 9": 88,
+    "PSA 10": 401
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-clash-of-the-blue-sky/mightyena-1st-edition-69",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-arceus-lvx-deck/arceus-holo-1st-edition-5:JP|No.5|arceus|1st|||deck fire grass",
+   "label": "Japanese Arceus Lvx Deck Arceus [Holo 1st Edition] #5   Pokemon Japanese Arceus LV.X Deck No.5",
+   "lang": "JP",
+   "num": "No.5",
+   "words": [
+    "arceus"
+   ],
+   "keys": [
+    "deck"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 13,
+    "PSA 9": 113,
+    "PSA 10": 503
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-arceus-lvx-deck/arceus-holo-1st-edition-5",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-clash-of-the-blue-sky/minun-35",
+   "label": "Japanese Clash Of The Blue Sky Minun #35   Pokemon Japanese Clash of the Blue Sky No.35",
+   "lang": "JP",
+   "num": "No.35",
+   "words": [
+    "minun"
+   ],
+   "keys": [
+    "blue",
+    "clash",
+    "sky"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 39,
+    "PSA 9": 12,
+    "PSA 10": 147
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-clash-of-the-blue-sky/minun-35",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bonds-to-the-end-of-time/froslass-1st-edition-26",
+   "label": "Japanese Bonds To The End Of Time Froslass [1st Edition] #26   Pokemon Japanese Bonds to the End of Time No.26",
+   "lang": "JP",
+   "num": "No.26",
+   "words": [
+    "froslass",
+    "gl"
+   ],
+   "keys": [
+    "bonds",
+    "end",
+    "time"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 15,
+    "PSA 4": 17,
+    "PSA 5": 20,
+    "PSA 6": 25,
+    "PSA 8": 28,
+    "PSA 9": 42,
+    "PSA 10": 174
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bonds-to-the-end-of-time/froslass-1st-edition-26",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-vs/blaine%27s-magcargo-71",
+   "label": "Japanese Vs Blaine's Magcargo #71   Pokemon Japanese VS No.71",
+   "lang": "JP",
+   "num": "No.71",
+   "words": [
+    "blaine's",
+    "magcargo"
+   ],
+   "keys": [
+    "vs"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 40,
+    "PSA 4": 19,
+    "PSA 5": 22,
+    "PSA 6": 28,
+    "PSA 7": 35,
+    "PSA 8": 79,
+    "PSA 9": 149,
+    "PSA 10": 542
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-vs/blaine%27s-magcargo-71",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bonds-to-the-end-of-time/mismagius-gl-1st-edition-46",
+   "label": "Japanese Bonds To The End Of Time Mismagius GL [1st Edition] #46   Pokemon Japanese Bonds to the End of Time No.46",
+   "lang": "JP",
+   "num": "No.46",
+   "words": [
+    "mismagius"
+   ],
+   "keys": [
+    "bonds",
+    "end",
+    "time"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 10,
+    "PSA 4": 17,
+    "PSA 5": 20,
+    "PSA 6": 25,
+    "PSA 7": 35,
+    "PSA 8": 54,
+    "PSA 9": 54,
+    "PSA 10": 201
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bonds-to-the-end-of-time/mismagius-gl-1st-edition-46",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-pokekyun-collection/yveltal-18",
+   "label": "Japanese Pokekyun Collection Yveltal #18   Pokemon Japanese PokeKyun Collection 18/32",
+   "lang": "JP",
+   "num": "18/32",
+   "words": [
+    "yveltal",
+    "pokekyun",
+    "collection"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 47,
+    "PSA 8": 58,
+    "PSA 9": 61,
+    "PSA 10": 187
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-pokekyun-collection/yveltal-18",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-star-birth/charizard-v-102",
+   "label": "Japanese Star Birth Charizard V #102   Pokemon Japanese Star Birth 102/100",
+   "lang": "JP",
+   "num": "102/100",
+   "words": [
+    "charizard"
+   ],
+   "keys": [
+    "birth"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 46,
+    "PSA 4": 15,
+    "PSA 5": 19,
+    "PSA 6": 23,
+    "PSA 7": 27,
+    "PSA 8": 40,
+    "PSA 9": 43,
+    "PSA 10": 136
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-star-birth/charizard-v-102",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-leaders%27-stadium/erika%27s-vileplume-45:JP|No.45|erika's vileplume||||erikas gym",
+   "label": "Japanese Gym Erika's Vileplume #45   Pokemon Japanese Leaders' Stadium No.45",
+   "lang": "JP",
+   "num": "No.45",
+   "words": [
+    "erika's",
+    "vileplume"
+   ],
+   "keys": [
+    "gym"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 31,
+    "PSA 4": 26,
+    "PSA 5": 29,
+    "PSA 6": 41,
+    "PSA 7": 51,
+    "PSA 8": 65,
+    "PSA 9": 108,
+    "PSA 10": 575
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-leaders%27-stadium/erika%27s-vileplume-45",
+   "checked": "2026-12-15",
+   "thin": [
+    "PSA 4",
+    "PSA 5",
+    "PSA 6"
+   ],
+   "auto": 1,
+   "alias": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-dawn-dash/phione-1st-edition-528",
+   "label": "Japanese Dawn Dash Phione [1st Edition] #528   Pokemon Japanese Dawn Dash No.528",
+   "lang": "JP",
+   "num": "No.528",
+   "words": [
+    "phione"
+   ],
+   "keys": [
+    "dash",
+    "dawn"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 14,
+    "PSA 4": 6,
+    "PSA 5": 8,
+    "PSA 6": 9,
+    "PSA 7": 12,
+    "PSA 8": 16,
+    "PSA 9": 82,
+    "PSA 10": 259
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-dawn-dash/phione-1st-edition-528",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-bonds-to-the-end-of-time/rampardos-gl-1st-edition-51",
+   "label": "Japanese Bonds To The End Of Time Rampardos GL [1st Edition] #51   Pokemon Japanese Bonds to the End of Time No.51",
+   "lang": "JP",
+   "num": "No.51",
+   "words": [
+    "rampardos",
+    "gl"
+   ],
+   "keys": [
+    "bonds",
+    "end",
+    "time"
+   ],
+   "first": true,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 7,
+    "PSA 4": 8,
+    "PSA 5": 9,
+    "PSA 6": 20,
+    "PSA 7": 25,
+    "PSA 9": 46,
+    "PSA 10": 224
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-bonds-to-the-end-of-time/rampardos-gl-1st-edition-51",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 9",
+    "PSA 10"
+   ],
+   "auto": 1
+  },
+  {
+   "id": "auto:JP:/game/pokemon-japanese-the-town-on-no-map/electrode-36",
+   "label": "Japanese Town On No Map Electrode #36   Pokemon Japanese The Town on No Map 36/92",
+   "lang": "JP",
+   "num": "36/92",
+   "words": [
+    "electrode"
+   ],
+   "keys": [
+    "town on no map"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 74,
+    "PSA 4": 17,
+    "PSA 5": 21,
+    "PSA 6": 23,
+    "PSA 7": 97,
+    "PSA 8": 122,
+    "PSA 9": 299,
+    "PSA 10": 1212
+   },
+   "src": "PriceCharting 2026-12-15 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "pc": "/game/pokemon-japanese-the-town-on-no-map/electrode-36",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 4",
+    "PSA 5",
+    "PSA 6",
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
+   ],
+   "auto": 1
   }
  ],
  "rate": {
-  "usd_aud": 1.5328,
+  "usd_aud": 1.5473,
   "source": "open.er-api.com"
  }
 }
