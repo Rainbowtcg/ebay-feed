@@ -119,7 +119,7 @@ US$1 = A$1.5534. Value = median of the last 90 days' sales at the card's grade (
 - **A$231** [Pokemon - Psyduck 53/62 1ST Edition Fossil PSA 9](https://megacash.com.au/products/pokemon-psyduck-53-62-1st-edition-fossil-psa-10) · PSA 9 · value A$78 (+196%)
 - …122 older, in megacash.json
 
-## Unpriced (check by hand): 187 (19 new)
+## Unpriced (check by hand): 186 (19 new)
 - **A$711** [Pokemon- Charizard Ex 201/165 (JPN) S&V 151 PSA 10](https://megacash.com.au/products/pokemon-charizard-ex-201-165-jpn-s-v-151-psa-10) · PSA 10 · HTTP Error 403: Forbidden
 - **A$381** [Pokemon - Cynthias Garchomp Ex 087/063 JPN PSA 10](https://megacash.com.au/products/pokemon-cynthia-s-garchomp-ex-087-063-jpn-psa-10) · PSA 10 · HTTP Error 403: Forbidden
 - **A$161** [Pokemon - Pikachu 291/SV-P PSA 10](https://megacash.com.au/products/pokemon-pikachu-291-sv-p-psa-10) · PSA 10 · HTTP Error 403: Forbidden
@@ -139,4 +139,4 @@ US$1 = A$1.5534. Value = median of the last 90 days' sales at the card's grade (
 - **A$151** [Pokemon - Charmander 168/165 S&V 151 JPN PSA 10](https://megacash.com.au/products/pokemon-charmander-168-165-s-v-151-jpn-psa-10) · PSA 10 · HTTP Error 403: Forbidden
 - **A$961** [Pokemon - PSA 9 JP Jolteon 003/T Trainers Magazine Vol.14](https://megacash.com.au/products/pokemon-psa-9-jp-jolteon-003-t-trainers-magazine-vol-15) · PSA 9 · no PriceCharting card fit (top result /game/pokemon-legendary-collection/jolteon-reverse-holo-14)
 - **A$301** [Pokemon - Espeon 066/SV-P PSA 10](https://megacash.com.au/products/pokemon-espeon-066-sv-p-psa-10) · PSA 10 · no PriceCharting card fit (top result /game/pokemon-japanese-promo/espeon-nagaba-66sv-p)
-- …168 older, in megacash.json
+- …167 older, in megacash.json
