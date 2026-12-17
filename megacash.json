@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T01:27+00:00",
+ "generated": "2026-12-17T07:28+00:00",
  "usd_aud": 1.5642,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 11,
+ "lookups_this_run": 15,
  "cards": [
   {
    "title": "Pokemon - Houndoom 15/147 Aquapolis",
@@ -28,6 +28,79 @@
    "why": "HTTP Error 403: Forbidden"
   },
   {
+   "title": "Pokemon - Dunsparce 53/144 Rev Holo Skyridge",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-dunsparce-53-144-rev-holo-skyridge",
+   "listed": "2026-12-17",
+   "price": 139.0,
+   "post": 12.0,
+   "cost": 151.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=dunsparce+%2853%2F144%2C053%2F144%29+%28reverse%2Crev%29&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=dunsparce+%2853%2F144%2C053%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=dunsparce+%2853%2F144%2C053%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=dunsparce+%2853%2F144%2C053%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Beedrill 5/144 Rev Holo Skyridge",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-beedrill-5-144-rev-holo-skyridge-1",
+   "listed": "2026-12-17",
+   "price": 129.0,
+   "post": 12.0,
+   "cost": 141.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=beedrill+%285%2F144%2C005%2F144%29+%28reverse%2Crev%29&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=beedrill+%285%2F144%2C005%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=beedrill+%285%2F144%2C005%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=beedrill+%285%2F144%2C005%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": {
+    "aud": 359.99,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/137948166447",
+    "copies": 1
+   },
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-skyridge/beedrill-reverse-holo-5",
+   "matched": "Beedrill [Reverse Holo] #5   Pokemon Skyridge",
+   "aud": {
+    "raw": 78,
+    "g7": 89,
+    "g8": 174,
+    "g9": 352,
+    "g95": 386,
+    "g10": 2313
+   },
+   "basis": {
+    "n90": 3,
+    "last": "2026-11-26",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
+    "pc_avg": 50.05,
+    "grade": "raw (NM)"
+   },
+   "value": 156,
+   "landed": 200,
+   "gap": -0.1,
+   "thin": false,
+   "signal": "FAIR",
+   "psa8_net": -76,
+   "psa9_net": 45
+  },
+  {
    "title": "Pokemon - Blissey 6/147 Rev Holo Aquapolis",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-blissey-6-147-rev-holo-aquapolis",
@@ -51,6 +124,29 @@
    "why": "HTTP Error 403: Forbidden"
   },
   {
+   "title": "Pokemon - Hoothoot 65/144 Rev Holo Skyridge",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-hoothoot-65-144-rev-holo-skyridge",
+   "listed": "2026-12-17",
+   "price": 109.0,
+   "post": 12.0,
+   "cost": 121.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=hoothoot+%2865%2F144%2C065%2F144%29+%28reverse%2Crev%29&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=hoothoot+%2865%2F144%2C065%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=hoothoot+%2865%2F144%2C065%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=hoothoot+%2865%2F144%2C065%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
    "title": "Pokemon - Hoppip 83/147 Rev Holo Aquapolis",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-hoppip-83-147-rev-holo-aquapolis",
@@ -66,6 +162,52 @@
     "jp": "https://www.ebay.com.au/sch/i.html?_nkw=hoppip+%2883%2F147%2C083%2F147%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=hoppip+%2883%2F147%2C083%2F147%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=hoppip+%2883%2F147%2C083%2F147%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Cubone 103/165 Expedition",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-cubine-103-165-expedition",
+   "listed": "2026-12-17",
+   "price": 99.0,
+   "post": 12.0,
+   "cost": 111.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=cubone+%28103%2F165%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=cubone+%28103%2F165%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=cubone+%28103%2F165%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=cubone+%28103%2F165%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Xatu 35/144 Rev Holo Skyridge",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-xatu-35-144-rev-holo-skyridge",
+   "listed": "2026-12-17",
+   "price": 99.0,
+   "post": 12.0,
+   "cost": 111.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=xatu+%2835%2F144%2C035%2F144%29+%28reverse%2Crev%29&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=xatu+%2835%2F144%2C035%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=xatu+%2835%2F144%2C035%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=xatu+%2835%2F144%2C035%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,
@@ -120,6 +262,51 @@
    "why": "HTTP Error 403: Forbidden"
   },
   {
+   "title": "Pokemon - Magikarp 118/165 Expedition",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-magikarp-118-165-expedition-1",
+   "listed": "2026-12-17",
+   "price": 89.0,
+   "post": 12.0,
+   "cost": 101.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=magikarp+%28118%2F165%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=magikarp+%28118%2F165%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=magikarp+%28118%2F165%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=magikarp+%28118%2F165%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-expedition/magikarp-118",
+   "matched": "Magikarp #118   Pokemon Expedition",
+   "aud": {
+    "raw": 42,
+    "g7": 62,
+    "g8": 106,
+    "g9": 291,
+    "g95": 321,
+    "g10": 1742
+   },
+   "basis": {
+    "n90": 17,
+    "last": "2026-12-14",
+    "basis": "90-day NM median",
+    "pc_avg": 27.07,
+    "grade": "raw (NM)"
+   },
+   "value": 63,
+   "landed": 96,
+   "gap": 0.6,
+   "thin": false,
+   "signal": "OVER",
+   "psa8_net": -92,
+   "psa9_net": 37
+  },
+  {
    "title": "Pokemon - Lanturn 21/147 Rev Holo Aquapolis",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-lanturn-21-147-rev-holo-aquapolis",
@@ -135,6 +322,52 @@
     "jp": "https://www.ebay.com.au/sch/i.html?_nkw=lanturn+%2821%2F147%2C021%2F147%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=104",
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=lanturn+%2821%2F147%2C021%2F147%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=lanturn+%2821%2F147%2C021%2F147%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Zapdos 44/147 Aquapolis",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-zapdos-44-147-aquapolis",
+   "listed": "2026-12-17",
+   "price": 79.0,
+   "post": 12.0,
+   "cost": 91.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+%2844%2F147%2C044%2F147%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+%2844%2F147%2C044%2F147%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+%2844%2F147%2C044%2F147%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+%2844%2F147%2C044%2F147%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Bulbasaur 94/165 Expedition",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-bulbasaur-94-165-expedition",
+   "listed": "2026-12-17",
+   "price": 79.0,
+   "post": 12.0,
+   "cost": 91.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=bulbasaur+%2894%2F165%2C094%2F165%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=bulbasaur+%2894%2F165%2C094%2F165%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=bulbasaur+%2894%2F165%2C094%2F165%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=bulbasaur+%2894%2F165%2C094%2F165%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,
@@ -188,6 +421,154 @@
    "psa9_net": 9
   },
   {
+   "title": "Pokemon - Raichu 14/102 Holo Base Set Unlimited",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-raichu-14-102-holo-base-set-unlimited",
+   "listed": "2026-12-17",
+   "price": 69.0,
+   "post": 12.0,
+   "cost": 81.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=raichu+%2814%2F102%2C014%2F102%29+-1st+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=raichu+%2814%2F102%2C014%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=raichu+%2814%2F102%2C014%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=raichu+%2814%2F102%2C014%2F102%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": {
+    "aud": 149.09,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/880192573440",
+    "copies": 1
+   },
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Venusaur 68/165 Expedition",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-venusaur-68-165-expedition",
+   "listed": "2026-12-17",
+   "price": 69.0,
+   "post": 12.0,
+   "cost": 81.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+%2868%2F165%2C068%2F165%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+%2868%2F165%2C068%2F165%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+%2868%2F165%2C068%2F165%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+%2868%2F165%2C068%2F165%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": {
+    "aud": 69.9,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/147455163860",
+    "copies": 1
+   },
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Pidgeot 8/64 Holo Jungle",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-pidgeot-8-64-holo-jungle",
+   "listed": "2026-12-17",
+   "price": 65.0,
+   "post": 12.0,
+   "cost": 77.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%288%2F64%2C008%2F64%29+-1st+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%288%2F64%2C008%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%288%2F64%2C008%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%288%2F64%2C008%2F64%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Feraligatr 47/165 Expedition",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-feraligatr-47-165-expedition",
+   "listed": "2026-12-17",
+   "price": 59.0,
+   "post": 12.0,
+   "cost": 71.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=feraligatr+%2847%2F165%2C047%2F165%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=feraligatr+%2847%2F165%2C047%2F165%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=feraligatr+%2847%2F165%2C047%2F165%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=feraligatr+%2847%2F165%2C047%2F165%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Zapdos 30/62 1ST Edition Fossil",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-zapdos-30-62-1st-edition-fossil",
+   "listed": "2026-12-17",
+   "price": 49.0,
+   "post": 12.0,
+   "cost": 61.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+%2830%2F62%2C030%2F62%29+1st+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+%2830%2F62%2C030%2F62%29+1st+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+%2830%2F62%2C030%2F62%29+1st+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=zapdos+%2830%2F62%2C030%2F62%29+1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Nintendo DS- Pokemon SoulSilver Version",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/nintendo-ds-pokemon-soulsilver-version",
+   "listed": "2026-12-17",
+   "price": 254.15,
+   "post": 12.0,
+   "cost": 266.15,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Nintendo+DS+SoulSilver+Version+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Nintendo+DS+SoulSilver+Version+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Nintendo+DS+SoulSilver+Version+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Nintendo+DS+SoulSilver+Version+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
    "title": "Pokemon - 2015 World Championships Deck Roman Stavenow",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-2015-world-championships-deck-roman-stavenow",
@@ -203,6 +584,29 @@
     "jp": "https://www.ebay.com.au/sch/i.html?_nkw=2015+World+Championships+Deck+Roman+Stavenow+-reverse&LH_LocatedIn=1&_salic=104",
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=2015+World+Championships+Deck+Roman+Stavenow+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=2015+World+Championships+Deck+Roman+Stavenow+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - M Venusaur Ex 100/108 XY Evolutions",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-m-venusaur-ex-100-108-xy-evolutions",
+   "listed": "2026-12-17",
+   "price": 69.0,
+   "post": 12.0,
+   "cost": 81.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28100%2F108%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28100%2F108%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28100%2F108%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28100%2F108%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,
@@ -2802,18 +3206,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-unleashed/entei-&-raikou-legend-91",
    "matched": "Entei & Raikou [Legend] #91   Pokemon Unleashed",
    "aud": {
-    "raw": 190,
-    "g7": 288,
-    "g8": 391,
+    "raw": 179,
+    "g7": 290,
+    "g8": 389,
     "g9": 730,
     "g95": 802,
-    "g10": 917
+    "g10": 874
    },
    "basis": {
     "n90": 7,
     "last": "2026-11-23",
     "basis": "90-day median",
-    "pc_avg": 250.0,
+    "pc_avg": 248.89,
     "grade": "PSA 8"
    },
    "value": 469,
@@ -3133,7 +3537,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-30th-celebration/mew-ex-152)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - Gardevoir Ex 116/114 Steam Siege",
@@ -18443,49 +18847,6 @@
    "signal": "OVER-US"
   },
   {
-   "title": "Pokemon - PSA 9 Pikachu 241/236 Cosmic Eclipse",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-psa-9-pikachu-241-236-cosmic-eclipse",
-   "listed": "2026-07-30",
-   "price": 299.0,
-   "post": 12.0,
-   "cost": 311.0,
-   "grader": "PSA",
-   "grade": "9",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28241%2F236%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28241%2F236%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28241%2F236%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28241%2F236%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-cosmic-eclipse/pikachu-241",
-   "matched": "Pikachu #241   Pokemon Cosmic Eclipse",
-   "aud": {
-    "raw": 269,
-    "g7": 253,
-    "g8": 258,
-    "g9": 325,
-    "g95": 431,
-    "g10": 2230
-   },
-   "basis": {
-    "n90": 30,
-    "last": "2026-12-16",
-    "basis": "90-day median",
-    "pc_avg": 207.72,
-    "grade": "PSA 9"
-   },
-   "value": 329,
-   "landed": 411,
-   "gap": -0.05,
-   "thin": false,
-   "signal": "FAIR"
-  },
-  {
    "title": "Pokemon - Mr. Mime Holo 6/64",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-mr-mime-holo-6-64",
@@ -20772,75 +21133,6 @@
    "why": "HTTP Error 403: Forbidden"
   },
   {
-   "title": "Pokemon-Stellar Crown Booster Box Scarlet & Violet",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-tcg-scarlet-violet-stellar-crown-booster-box",
-   "listed": "",
-   "price": 499.0,
-   "post": 0.0,
-   "cost": 499.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-scarlet-&-violet-151/booster-box)"
-  },
-  {
-   "title": "Pokemon- Phantasmal Flames Booster Box- Mega Evolutions",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/phantasmal-flames-booster-box",
-   "listed": "",
-   "price": 549.0,
-   "post": 0.0,
-   "cost": 549.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-phantasmal-flames/mega-charizard-x-ex-125)"
-  },
-  {
-   "title": "Pokemon - Mega Evolutions Base Booster Box",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-mega-evolutions-base-booster-box",
-   "listed": "",
-   "price": 449.0,
-   "post": 0.0,
-   "cost": 449.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+Base+Booster+Box+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+Base+Booster+Box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-mega-evolution/booster-box)"
-  },
-  {
    "title": "Pokemon- Scarlet & Violet Base booster box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-scarlet-violet-base-booster-box",
@@ -20879,6 +21171,52 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
+  },
+  {
+   "title": "Pokemon-Stellar Crown Booster Box Scarlet & Violet",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-tcg-scarlet-violet-stellar-crown-booster-box",
+   "listed": "",
+   "price": 499.0,
+   "post": 0.0,
+   "cost": 499.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Stellar+Crown+Booster+Box+Scarlet+%26+Violet+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-scarlet-&-violet-151/booster-box)"
+  },
+  {
+   "title": "Pokemon - Mega Evolutions Base Booster Box",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-mega-evolutions-base-booster-box",
+   "listed": "",
+   "price": 449.0,
+   "post": 0.0,
+   "cost": 449.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+Base+Booster+Box+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+Base+Booster+Box+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+Base+Booster+Box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no PriceCharting card fit (top result /game/pokemon-mega-evolution/booster-box)"
   },
   {
    "title": "Pokemon - Mega Evolutions Base Booster Box",
@@ -20982,6 +21320,29 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
+  },
+  {
+   "title": "Pokemon-Brilliant Stars Booster Box Sword & Shield",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-tcg-sword-shield-brilliant-stars-booster-box",
+   "listed": "",
+   "price": 899.0,
+   "post": 0.0,
+   "cost": 899.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Brilliant+Stars+Booster+Box+Sword+%26+Shield+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Brilliant+Stars+Booster+Box+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Brilliant+Stars+Booster+Box+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Brilliant+Stars+Booster+Box+Sword+%26+Shield+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon- VStar Universe Booster Box (JPN) s12a",
