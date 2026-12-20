@@ -1,84 +1,84 @@
 # New card values 2026-12-20
-0 cards added from PriceCharting at US$1 = A$1.5482 (open.er-api.com); 400 not matched; 3884 unvalued cards still waiting; 2723 cards valued in all.
+0 cards added from PriceCharting at US$1 = A$1.5482 (open.er-api.com); 400 not matched; 3434 unvalued cards still waiting; 2723 cards valued in all.
 
 ## Not matched (retried after 14 days)
-- Mew DPBP#182 DP3 Shining Darkness Holo Japanese Pokemon TCG - 2007: HTTP Error 403: Forbidden
-- PSA 7 POKEMON CARD 1997 MEW LILY GLOSSY #151 JAPANESE COROCORO COMICS PROMO NM: HTTP Error 403: Forbidden
-- 【PSA 10】 Torchic P [ADV-P 017] 7-Eleven Pokemon Fair Pokemon from Japan: HTTP Error 403: Forbidden
-- PSA 10 Kingdra Prime 015/080 Holo Reviving Legends 2010 Pokemon Card Japanese: HTTP Error 403: Forbidden
-- PSA 10 Arceus LV.X Holo #077 Advent of Arceus 1st Edition Japanese Pokemon 2009: HTTP Error 403: Forbidden
-- PSA 7 Team Aqua's Kyogre EX 006 Pokemon Double Crisis Japanese 2015: HTTP Error 403: Forbidden
-- Lightning Energy 058/PCG-P Pokemon Card Promo Holo Japanese Basic Energy: HTTP Error 403: Forbidden
-- PSA 9 Pokemon Card Garchomp Lv.x-Holo Official Book Promo 2007 058 Japanese: HTTP Error 403: Forbidden
-- Grass Energy 055/PCG-P Pokemon Card Japanese Promo Holo: HTTP Error 403: Forbidden
-- Pokemon Card Fighting Energy 060/PCG-P Promo Holo Japanese Basic Energy Card: HTTP Error 403: Forbidden
-- PSA 10 Togekiss Holo #061 Reviving Legends 1st Edition Japanese Pokemon 2010: HTTP Error 403: Forbidden
-- PSA 10 Regigigas Holo 009/009 11th Movie Commemoration 2008 Japanese Pokemon: HTTP Error 403: Forbidden
-- PSA 10 Jirachi Master Ball Mirror 108/187 SV8a Terastal Fest Japanese Pokemon: HTTP Error 403: Forbidden
-- Grass Energy Promo 011/L-P LEGEND Promos - Pokemon Card Japanese: HTTP Error 403: Forbidden
-- Pokemon PSA 10 Poncho Pikachu Mega Charizard X 207/XY-P Japanese Promo Rare: HTTP Error 403: Forbidden
-- PSA 10 Mew #182 1st Ed Shining Darkness 2007 Japanese Pokemon Card Holo Vintage: HTTP Error 403: Forbidden
-- 2015 Pokemon Japanese Xy-p Promo #175 Pikachu Battle Festa PSA 10: HTTP Error 403: Forbidden
-- PSA 10 Absol Prime Holo 027/040 Lost Link LL 2010 Japanese Pokemon Card: HTTP Error 403: Forbidden
-- 【PSA 10】 Boss Pikachu Team Magma: PROMO[SM-P 193] Pokemon from Japan: HTTP Error 403: Forbidden
-- PSA 10 Steelix Holo Mirror 1st Edition 047/080 Reviving Legends Japanese Pokemon: HTTP Error 403: Forbidden
-- PSA 10 Victini P Promo 234 Pokemon Mewtwo VS Genesect Deck Japanese 2013: HTTP Error 403: Forbidden
-- 【PSA 10】 Slowpoke #028 2009 Pokemon Japan Domino's Pizza Promo Japanese Gem Mint: HTTP Error 403: Forbidden
-- Pikachu Holo #003 PSA 10 Gem Mint 2008 Pokemon Japanese 11th Movie Commemoration: HTTP Error 403: Forbidden
-- PSA 10 2016 Japanese Pokémon TCG XY Promo Pokemon Center Kyoto Pikachu 221/XY-P: HTTP Error 403: Forbidden
-- PSA 10 Pikachu 281/XY-P Trade Please 20th Promo Japanese Pokemon Card Gem Mint: HTTP Error 403: Forbidden
-- PSA 9 Jirachi 235/XY-P XY-P Japanese Pokemon Card MINT: HTTP Error 403: Forbidden
-- Pokemon Poncho Pikachu (038/SM-P) (PSA 9) Vulpix Promo Japanese 2017 Holo: HTTP Error 403: Forbidden
-- PSA 10 POKEMON Card DUSKNOIR LV.X-HOLO #042 STORMFRONT 1ST EDITION 2008 JAPANESE: HTTP Error 403: Forbidden
-- Pokemon Warm Pikachu 2014 Uniqlo Kids XY Promo 094/XY-P PSA 8 Japanese Card: HTTP Error 403: Forbidden
-- PSA 10 Tornadus Full Art SR #054 Black Collection BW1 Japanese Pokemon Card 2010: HTTP Error 403: Forbidden
-- PSA 10 GEM MT Pokemon Japanese SM-P PROMO 393 Pikachu GX Buyer Pays Shipping: HTTP Error 403: Forbidden
-- PSA 10 Ash's Pikachu Promo 075/SM-P SM-P Promotional cards Japanese Pokemon Card: HTTP Error 403: Forbidden
-- 2017 Pokemon TCG Japanese SM-P PROMO 072 Ash'S Pikachu PSA 10 GEM MT: HTTP Error 403: Forbidden
-- 【PSA 10】 Arceus [DPt-P 040] Official Deck Case Arceus Pokemon from Japan: HTTP Error 403: Forbidden
-- 2017 Pokemon TCG Japanese SM-P PROMO 073 Ash'S Pikachu PSA 10 GEM MT: HTTP Error 403: Forbidden
-- 【PSA 9】 Pokemon Center P [BW-P 190/BW-P] Pokemon from Japan: HTTP Error 403: Forbidden
-- PSA 10 POKEMON LANTURN #031/P EXCLUSIVE 2002 JAPANESE MCDONALD'S PROMO POP 119: HTTP Error 403: Forbidden
-- PSA 9 Eevee wearing a poncho PROMO SM-P 139 SM-P Pokemon Japanese: HTTP Error 403: Forbidden
-- 【PSA 10】 Arceus [DPt-P 041] Pokemon from Japan: HTTP Error 403: Forbidden
-- Pikachu 033/L-P Victory Medal Gold PSA 9 Mint Pokemon Card Japanese 2009: HTTP Error 403: Forbidden
-- PSA 9 Pokemon Card Lucario 2006 Japanese LV.X Holo Promo 004 Ship From Japan: HTTP Error 403: Forbidden
-- Hakama Pikachu 208/SM-P Pokemon Center Tokyo DX 2018 Promo Pokemon Card Japanes: HTTP Error 403: Forbidden
-- 【】Pokemon Card Mew FILE No.151: HTTP Error 403: Forbidden
-- Pokemon Carddass Mew Green No.151: HTTP Error 403: Forbidden
-- Ash's Pikachu 076/SM-P SM-P: Sun & Moon Promos Pokemon Japanese NM: HTTP Error 403: Forbidden
-- 【PSA 10】 Sylveon GX: PROMO[SM-P 323] SM-P Promotional cards Pokemon from Japan: HTTP Error 403: Forbidden
-- 【PSA 10】 Charizard: PROMO[SM-P 366] SM-P Promotional cards Pokemon from Japan: HTTP Error 403: Forbidden
-- PSA 9 Rescue Team DX Pikachu Promo 036/S-P Mint Japanese Pokemon Card 2020: HTTP Error 403: Forbidden
-- PSA 10 Pokemon Card Togekiss Holo Reviving Legends 1st Edition 2010 061 Japanese: HTTP Error 403: Forbidden
-- 【PSA 8】 Moltres #146 1999 Pokemon Japan Promo All Nippon Airways NM-MT Japanese: HTTP Error 403: Forbidden
-- PSA 10 Jigglypuff L1 051/070 1st Edition Holo Pokemon Card Japanese: HTTP Error 403: Forbidden
-- PSA 9 Groudon P ADV-P 027 7-Eleven Pokemon Fair Promotional Cards 2003 Japanese: HTTP Error 403: Forbidden
-- 【PSA 10】 Whismur P [ADV-P 030] 7-Eleven Pokemon Fair Pokemon from Japan: HTTP Error 403: Forbidden
-- 【PSA 10】 Bronzong G [DPt-P 006] Pokemon from Japan: HTTP Error 403: Forbidden
-- PSA 10 Giratina 109 DP-P Japanese Pokemon Card GEM MINT: HTTP Error 403: Forbidden
-- PSA 10 Phanpy P 009/L-P Card Japanese: HTTP Error 403: Forbidden
-- PSA 9 Palkia LV.X 005/013 1st Edition Pokemon Card Japanese: HTTP Error 403: Forbidden
-- 【PSA 10】 Time-Space Distortion [PtS 012/012] Shaymin LV.X Pokemon from Japan: HTTP Error 403: Forbidden
-- PSA 10 Ditto PR 043/060 SM7a Japanese Pokemon Card GEM MINT: HTTP Error 403: Forbidden
-- Pokemon Japanese Pikachu PROMO SM-P 307 SM-P Promotional cards PSA 10: HTTP Error 403: Forbidden
-- 【PSA 9】 Lucario [DPt-P 015] Pokemon from Japan: HTTP Error 403: Forbidden
-- PSA8 NM-MT Pikachu Promo ADV-P 057 2004 Japanese Pokemon Card: HTTP Error 403: Forbidden
-- PSA 8 NM-MT Moltres Promo 146 All Nippon Airways Pokemon Card Japanese 1999: HTTP Error 403: Forbidden
-- PSA 10 Eevee P 399 SM-P Japanese Pokemon Card GEM MINT: HTTP Error 403: Forbidden
-- PSA 8 - Mew 151 - 1999 POKEMON JAPANESE VENDING CD PROMO: HTTP Error 403: Forbidden
-- PSA10 GEM MINT Victini V Promo S-P 243 2021 Pokemon Card Japanese: HTTP Error 403: Forbidden
-- PSA 9 Matchi no Raichu R 026 Pokemon Card Japanese: HTTP Error 403: Forbidden
-- 【PSA 9】 Leafeon P [BW-P 182/BW-P] Pokemon from Japan: HTTP Error 403: Forbidden
-- 2002 POKEMON JAPANESE MCDONALD'S PROMO #036/P SNEASEL PSA 9: HTTP Error 403: Forbidden
-- Pokemon Japanese Eevee PSA 9 Mint BW-P Promotional cards BW-P 235 #36a7: HTTP Error 403: Forbidden
-- Pokemon TCG Manaphy Holo Promo 004/PPP Japanese Player's Club Card: HTTP Error 403: Forbidden
-- Pokemon Alto Mare's Latios Holo 10th Movie Promo Japanese #3 NM: HTTP Error 403: Forbidden
-- PSA 9 Pokemon Card Lt. Surge's Raichu Holo 026 Japanese Ship From Japan: HTTP Error 403: Forbidden
-- PSA 7 Lucario Lv.X Holo 012/020 Pokemon Card Japanese: HTTP Error 403: Forbidden
-- 【PSA 9】 Latias P [ADV-P 006] McDonald's Promo Pokemon from Japan: HTTP Error 403: Forbidden
-- 【PSA 9】 Flygon P [ADV-P 032] 7-Eleven Pokemon Fair Pokemon from Japan: HTTP Error 403: Forbidden
-- Darkrai P XY-P 037 Mythical Pokemon Original Kira Promo Card JP 2014 Sealed: HTTP Error 403: Forbidden
-- PSA 8 NM-MT Palkia Promo 039/DP-P Meiji Chocolate DP-P Pokemon Card Japanese: HTTP Error 403: Forbidden
-- PSA 9 Pikachu playing in the sea PROMO SM-P 392 SM-P Pokemon Japanese: HTTP Error 403: Forbidden
-- PSA 10 Celebi Amazing Rare 009/076 Pokemon Card Japanese: HTTP Error 403: Forbidden
+- Pokemon 2008 Galactic's Conquest #052 Giratina LV.X-HOLO PSA 10 Japanese: HTTP Error 403: Forbidden
+- PSA 10 Palkia 006/PPP DP-P Japanese Pokemon Card GEM MINT: HTTP Error 403: Forbidden
+- 【PSA 10】 Rotom [DPt-P 003] Pokemon from Japan: HTTP Error 403: Forbidden
+- PSA10 Pokémon Card 2019 Jirachi Holo 091/173 Tag All Stars Japanese GEM MINT: HTTP Error 403: Forbidden
+- PSA 10 Pokemon Lunala 047/150 Prism Sun Moon Japanese: HTTP Error 403: Forbidden
+- PSA 9 Ho-Oh No.250 Promo Neo Premium File 3 Pokemon Card Japanese 2000 Mint: HTTP Error 403: Forbidden
+- PSA 10 211/S-P Trading Card Pokemon Turtonator S-P Promo Holo Dragon Used Japan: HTTP Error 403: Forbidden
+- Mega Dragonite ex SAR 246/193 – Japanese Pokémon TCG: HTTP Error 403: Forbidden
+- Latias PROMO Pokemon Card 045/L-P Holo Used: HTTP Error 403: Forbidden
+- Chikorita 373/SM-P Promo Card Station event Pokemon Card: HTTP Error 403: Forbidden
+- 2002 DEWGONG-HOLO #025 MYSTERIOUS MOUNTAINS POKEMON JAPANESE MYSTERIOUS PSA 9: HTTP Error 403: Forbidden
+- PSA 10 Porygon-Z Holo 067/081 1st Edition XY Bandit Ring Pokemon Japanese 2015: HTTP Error 403: Forbidden
+- PSA 10 Slowking Holo 1st Edition 053/087 Japanese Wind from the Sea Pokemon Card: HTTP Error 403: Forbidden
+- PSA 10 Wooper 194 Promo CoroCoro Comic Jan 2000 Neo Pokemon Card Japanese 1999: HTTP Error 403: Forbidden
+- PSA 10 Flareon 013/106 Holo 1st Edition Gold Sky Silver Ocean Pokemon Japanese: HTTP Error 403: Forbidden
+- PSA 10 Mudkip PROMO 109/XY-P Pokemon Card Japanese 2015 Limited Release: HTTP Error 403: Forbidden
+- Ivysaur Old Back PMCG-P No.002 Promo PSA 10 Pokemon Card Japanese: HTTP Error 403: Forbidden
+- PSA 7 Mewtwo EX #063 FA/M red flash 1st edition Japanese XY Pokemon NM Card 2015: HTTP Error 403: Forbidden
+- Pokemon Raichu Web 1st Edition Japanese Rare #036 PSA 10 Gem Mint Population 101: HTTP Error 403: Forbidden
+- PSA 9 Pokemon Card Tyranitar Holon Research Tower 1st Ed 2005 020 Japanese: HTTP Error 403: Forbidden
+- PSA 10 Pupitar Delta Species 014/086 Pokemon Holon's Research Tower Japanese: HTTP Error 403: Forbidden
+- PSA 9 MINT Pokemon Japanese Chansey #113 Neo Destiny 2001: HTTP Error 403: Forbidden
+- PSA 10 Ninetales #034 1st edition Japanese web Pokemon card Gem Mint 2001: HTTP Error 403: Forbidden
+- Pokemon PSA 10 Zekrom 1st Edition CP2 009/027 Japanese: HTTP Error 403: Forbidden
+- PSA 9 Pokemon Card PokePark's Munchlax PokePark Forest Holo 2005 008 Japanese: HTTP Error 403: Forbidden
+- PSA 10 Muk R No.089 PMCG3 Japanese Pokemon Card GEM MINT: HTTP Error 403: Forbidden
+- Shining Lugia 058/072 SM3+ Shining Legends Holo (Japanese) PSA 10 SICK CARD!: HTTP Error 403: Forbidden
+- PSA 10 IVYSAUR #2 002 POKEMON JAPANESE PROMO SOUTHERN ISLAND R.I. Rainbow 1999: HTTP Error 403: Forbidden
+- PSA 9 Jolteon 038/086 Delta Holon Research Tower 1st Ed Pokemon Card Japanese: HTTP Error 403: Forbidden
+- PSA 10 Pokemon Card Aggron Holo Secret of the Lakes 1st Ed 2007 357 Japanese: HTTP Error 403: Forbidden
+- PSA 10 Marowak Non-Holo No.105 Jungle 1997 Japanese Pokemon Card Vintage: HTTP Error 403: Forbidden
+- PSA 9 Dark Steelix 072/084 Holo 1st Edition Rocket Gang Strikes Back Japanese: HTTP Error 403: Forbidden
+- Japanese Pokemon Gourmet Snorlax No.143 CD Promo Old Back Holo PSA 9: HTTP Error 403: Forbidden
+- Light Ninetales Old Back neo4 No.038 PSA 10 Pokemon Card Japanese TCG Graded: HTTP Error 403: Forbidden
+- 1996 Pokemon Japanese Base Set Magikarp #129 No Rarity Symbol PSA 7 NM 1st Editi: HTTP Error 403: Forbidden
+- 2001 Pokemon Japanese Web Ninetales #034 1st Edition PSA 10 GEM MT Holo japan: HTTP Error 403: Forbidden
+- PSA 9 Raichu e1 113/128 Holo Card Pokemon Japanese: HTTP Error 403: Forbidden
+- 2001 Pokemon Japanese Web 1st Edition - Raichu #036 PSA 10: HTTP Error 403: Forbidden
+- PSA 10 Croconaw 023/029 e Starter Deck 2001 Pokemon Card Japanese: HTTP Error 403: Forbidden
+- Arceus Holo 065/090 1st Edition Pokemon Japanese PSA 10 Gem Mint: HTTP Error 403: Forbidden
+- Eevee Reverse Holo 058/080 1st Edition Pokemon Japanese PSA 10 Gem Mint: HTTP Error 403: Forbidden
+- Whitney's Lickitung 017/141 1st Edition Vs Pokemon Japanese PSA 10 Gem Mint: HTTP Error 403: Forbidden
+- PSA 10 Rocket's Sneak Attack 1st Edition 1ED 040/048 web Japanese Pokemon Card: HTTP Error 403: Forbidden
+- 2006 Pokemon Japanese Holon Phantoms 023 Pidgeot-Holo Holon Phantoms-1St Ed. - P: HTTP Error 403: Forbidden
+- JAPANESE PSA 10 Umbreon & Darkrai GX - 215/173 HR -  Pokemon GX All Stars 697: HTTP Error 403: Forbidden
+- JAPANESE PSA 10 Entei & Raikou Legend-Holo - 064/080 - 1st Ed. Reviving Legends : HTTP Error 403: Forbidden
+- JAPANESE PSA 9 Gardevoir & Sylveon GX - 061/055 SR - Alt. Art Night Unison 050: HTTP Error 403: Forbidden
+- PSA 10 Sandslash Delta Species R 1ED PCG6 057/086 Japanese Pokemon Card: HTTP Error 403: Forbidden
+- PSA 10 Larvitar Delta Species 013 Pokemon Holon's Research Tower Japanese 2005: HTTP Error 403: Forbidden
+- Pokemon Card Charizard DPBP#006 Holo Rare Japanese PSA 9 2x Swirl 🌀🌀!!: HTTP Error 403: Forbidden
+- 2016 POKEMON JAPANESE DREAM SHINE COLLECTION 1ST EDITION #031 MAGEARNA PSA 10: HTTP Error 403: Forbidden
+- Japanese Pokemon Scary Big Sister (CP){Supporter}〈184/171〉[XY/171] Best of XY: HTTP Error 403: Forbidden
+- PSA 10 2006 Mismagius-Holo #228 Space-Time Creation 1st Edition Japanese Pokemon: HTTP Error 403: Forbidden
+- PSA 9 Team Rocket's Mewtwo No.150 Gym Challenge Old Back Pokemon Card Japanese: HTTP Error 403: Forbidden
+- Chansey PSA 9 Pokemon Card Japanese ADV 1st Edition 036/055: HTTP Error 403: Forbidden
+- PSA 9 A.Jigglypuff #170 Prism Bandai Carddass Vending Ser. 5 1999 Pokemon Jpn: HTTP Error 403: Forbidden
+- PSA 10 Hitmonlee #014 1st edition web Japanese Pokemon Gem Mint Card 2001: HTTP Error 403: Forbidden
+- PSA 9 Gengar Holo 102 DP1 Space-Time Creation 2006 Japanese Pokemon Card: HTTP Error 403: Forbidden
+- PSA 7 Near Mint Rayquaza Ex-Holo 028 Pokemon Card Japanese 2006: HTTP Error 403: Forbidden
+- PSA 9 Pokemon Card Marill All Nippon Airways Promo 2000 183 Japanese: HTTP Error 403: Forbidden
+- PSA 10 Jirachi 027 Pokemon Mythical & Legendary Dream Shine Collection Japanese: HTTP Error 403: Forbidden
+- PSA 10 Feraligatr LV.53 Holo 191 Pokemon Secret of the Lakes Japanese 2007: HTTP Error 403: Forbidden
+- Pokemon Card PSA 9 Flareon 016/088 Split Earth e-Card 1st Edition Japanese 2002: HTTP Error 403: Forbidden
+- PSA 10 Venomoth R No.049 PMCG2 Japanese Pokemon Card GEM MINT: HTTP Error 403: Forbidden
+- PSA 10 Palkia 005 Pokemon Legendary Shine Collection Japanese 2015: HTTP Error 403: Forbidden
+- PSA 10 Magneton R No.082 PMCG3 Japanese Pokemon Card GEM MINT: HTTP Error 403: Forbidden
+- 【PSA 10】 Sandslash Delta Species R: 1ED[PCG6 057/086] Pokemon from Japan: HTTP Error 403: Forbidden
+- PSA 9 Metagross Delta Holon Research Tower 040 1st Ed Japanese 2005 Pokemon Card: HTTP Error 403: Forbidden
+- PSA 9 Gengar GL LV.65 043 Pokemon Bonds to the End of Time Japanese 2008: HTTP Error 403: Forbidden
+- Pokemon Card Magikarp No Rarity Symbol 1996 Japanese Base Set #129 PSA 7 NM: HTTP Error 403: Forbidden
+- Ludicolo DPBP#322 Japanese Pokemon Card PSA 10: HTTP Error 403: Forbidden
+- 2001 Pokemon Japanese Neo 4 Light Ninetales #38 PSA 10 GEM MINT POP 49 Holo: HTTP Error 403: Forbidden
+- 2002 Pokemon Japanese Kabuto Split Earth 1st Edition PSA 10 Gem Mint #056 e-Card: HTTP Error 403: Forbidden
+- 2002 Pokemon Japanese Wind From The Sea #053 Slowking-Holo PSA 9: HTTP Error 403: Forbidden
+- 2015 Pokemon Japanese XY Double Crisis 1st edition #015 Team Magma's Groudon EX : HTTP Error 403: Forbidden
+- Slowbro Old Back PMCG3 No.080 PSA 10 Pokemon Card Japanese TCG Graded: HTTP Error 403: Forbidden
+- [PSA 8 NM-MT] Rayquaza Delta 043/086 Holon Research Tower Japanese Pokemon: HTTP Error 403: Forbidden
+- （NM) Bandai Carddass Venusaur 003 Prism Holo Red Japanese Pokemon Card K02: HTTP Error 403: Forbidden
+- Pokemon Greninja & Zoroark GX UR Gold Tag Team All Stars 223 PSA 10 GEM MINT JP: HTTP Error 403: Forbidden
+- Nintendo 2015 Pokémon TCG Japanese Zekrom Holo 1st Ed 009/027 PSA 10: HTTP Error 403: Forbidden

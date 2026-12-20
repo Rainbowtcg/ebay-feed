@@ -1,37 +1,86 @@
 # Card value refresh 2026-12-20
-92 cards refreshed at US$1 = A$1.5482; 2333 still due.
-
-## Big jumps not written (check the match)
-- Japanese Dark Order Tapu Koko Prism Star #14   Pokemon Japanese Dark Order 14/52 PSA 10: was A$99, PriceCharting now A$321 — kept the old value; check the match [Tapu Koko Prism Star #14   Pokemon Japanese Dark Order](https://www.pricecharting.com/game/pokemon-japanese-dark-order/tapu-koko-prism-star-14)
-- Japanese Flight Of Legends Marowak #63   Pokemon Japanese Flight of Legends No.63 Raw: was A$32, PriceCharting now A$135 — kept the old value; check the match [Marowak #63   Pokemon Japanese Flight of Legends](https://www.pricecharting.com/game/pokemon-japanese-flight-of-legends/marowak-63)
-- Japanese Flight Of Legends Marowak [1st Edition] #63   Pokemon Japanese Flight of Legends No.63 Raw: was A$26, PriceCharting now A$280 — kept the old value; check the match [Marowak [1st Edition] #63   Pokemon Japanese Flight of Legends](https://www.pricecharting.com/game/pokemon-japanese-flight-of-legends/marowak-1st-edition-63)
+38 cards refreshed at US$1 = A$1.5482; 2213 still due.
 
 ## Not found on PriceCharting
-- Japanese Promo Butler's Kirlia #39/ADV-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo M Slowbro EX #263/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Gym Alolan Meowth #255/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Diancie [Movie Commemoration] #54/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Blastoise EX #234/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Shaymin #225/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Pikachu #64/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Skyla #164/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Meiji Promo Murkrow #15/PCG-P   Pokemon Japanese Meiji Promo: HTTP Error 403: Forbidden
-- Japanese Promo Noctowl BREAK #216/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Arcanine [Illustration Contest 2022] #338/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Zorua #116/BW-P   Pokemon Japanese Promo (dark): HTTP Error 403: Forbidden
-- Japanese Promo Xerneas [Movie Commemoration] #51/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Palkia #30/DP-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Beheeyem BREAK #189/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Gym Slowpoke #253/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Swampert #48/ADV-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Zoroark #7/BW-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Deoxys #19/PCG-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Eevee VMAX #101/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Eevee #306/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Galarian Slowpoke #172/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Gym Umbreon [Gym Promo] #140/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Moonlit Pursuit Skarmory   Pokemon Japanese Moonlit Pursuit No.285: HTTP Error 403: Forbidden
-- Japanese Gym Greninja EX #21/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Mimikyu #9/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Gym Fearow #115/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
-- Japanese Promo Altaria #162/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Detective Pikachu #337/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Latios #174/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Slowking #30/L-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Summer Festa Pikachu #108/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Teddiursa #10/L-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Buneary #115/DP-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Mewtwo [Battle Festa] #176/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Groudon #184/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Detective Pikachu #339/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Zekrom GX #238/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Rayquaza #3/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Raichu #58/ADV-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Victini #234/BW-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Lugia [Holo] #237/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Reshiram #161/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Regirock #104/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Special Set Pikachu #3/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo AEON Pikachu #307/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Sea's Manaphy #139/PCG-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Aurorus EX #168/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Charmander #165/BW-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Metagross #197/BW-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo All Night Party [Pokemon Gym Promo] #139/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Poncho-Wearing Pikachu [Pokemon Center Mega Battle] #275/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Mewtwo #49/DPT-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Swallowed Up Pikachu #105/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Poncho-Wearing Eevee #140/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Pikachu Victory Medal [1st] #33/L-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Snorlax [Daiichi Pan] #261/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Umbreon GX #125/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Poncho-Wearing Pikachu [Pokemon Center Mega Battle] #275/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Vs Victini #234/BW-P   Pokemon Japanese Promo (deck): HTTP Error 403: Forbidden
+- Japanese Promo Ash's Greninja EX #290/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Eevee #403/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Vulpix #146/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Minun [Mcdonalds] #50/ADV-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Arceus #40/DPt-P   Pokemon Japanese Promo 40/DPT-P: HTTP Error 403: Forbidden
+- Japanese Promo Pidgeot #73/PCG-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Dragonite VSTAR #293/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Korean Promo Armored Mewtwo #196/SM-P   Pokemon Korean Promo: HTTP Error 403: Forbidden
+- Japanese Promo Electabuzz #69/L-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Latias #145/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Gym Eevee #181/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Pikachu #64/XY-P   Pokemon Japanese Promo (deck): HTTP Error 403: Forbidden
+- Japanese Promo Croagunk #122/DP-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Hoopa #157/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Dedenne [Pokemon Pan] #13/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Quagsire V [Gym Promo Pack] #311/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Poipole #202/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Deoxys #17/PCG-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Latias #101/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Jangmo-o #45/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Alolan Ninetales #389/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Slowpoke #253/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Alolan Ninetales #389/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Cynthia [Gym Promo] #266/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Garchomp EX #10/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Marshadow #123/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Gym Charmander #112/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Chesnaught EX #29/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Meowstic EX #196/XY-P   Pokemon Japanese Promo (deck): HTTP Error 403: Forbidden
+- Japanese Promo Aura's Lucario #90/PCG-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Gym Sylveon [Gym] #237/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Turtwig #117/DP-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Hau #394/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Turtonator [Pikachu's Easter] #54/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Talonflame BREAK #238/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Charmander #60/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Yveltal #343/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Multi Energy #42/ADV-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Glameow #24/DP-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Golem EX #197/XY-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo The Masked Royal #84/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Blaziken EX #127/XY-P   Pokemon Japanese Promo (deck): HTTP Error 403: Forbidden
+- Japanese Promo Leafeon V #268/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Vulpix #146/SM-P   Pokemon Japanese Promo (crystal): HTTP Error 403: Forbidden
+- Japanese Promo Jirachi #89/SM-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Luxio #103/BW-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Vaporeon #71/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Eevee #163/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Galarian Meowth #314/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden
+- Japanese Promo Galarian Meowth #314/S-P   Pokemon Japanese Promo: HTTP Error 403: Forbidden

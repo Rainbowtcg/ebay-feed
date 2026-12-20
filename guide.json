@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:54+00:00",
+ "generated": "2026-12-20T19:02+00:00",
  "usd_aud": 1.5482,
  "rate_source": "open.er-api.com",
  "source": "PriceCharting sold-price averages (Ungraded, Grade 7, 8, 9, 9.5, PSA 10)",
@@ -495,20 +495,20 @@
     "matched": "Charizard #4   Pokemon Base Set",
     "url": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
     "usd": {
-     "raw": 356.12,
-     "g7": 711.48,
+     "raw": 300.0,
+     "g7": 714.98,
      "g8": 1191.19,
      "g9": 3026.37,
-     "g95": 7216.66,
-     "g10": 32775.03
+     "g95": 7268.33,
+     "g10": 32775.87
     },
     "aud": {
-     "raw": 551,
-     "g7": 1102,
+     "raw": 464,
+     "g7": 1107,
      "g8": 1844,
      "g9": 4685,
-     "g95": 11173,
-     "g10": 50742
+     "g95": 11253,
+     "g10": 50744
     }
    },
    {
@@ -645,12 +645,12 @@
     "matched": "Umbreon #10   Pokemon Undaunted",
     "url": "https://www.pricecharting.com/game/pokemon-undaunted/umbreon-10",
     "usd": {
-     "raw": 25.42,
+     "raw": 25.44,
      "g7": 102.5,
      "g8": 236.13,
      "g9": 241.74,
      "g95": 266.0,
-     "g10": 3819.67
+     "g10": 3835.42
     },
     "aud": {
      "raw": 39,
@@ -658,7 +658,7 @@
      "g8": 366,
      "g9": 374,
      "g95": 412,
-     "g10": 5914
+     "g10": 5938
     }
    }
   ],
