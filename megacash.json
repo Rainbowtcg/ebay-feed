@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T01:21+00:00",
+ "generated": "2026-12-20T07:21+00:00",
  "usd_aud": 1.5482,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 0,
+ "lookups_this_run": 13,
  "cards": [
   {
    "title": "Pokemon - Team Rockets Crobat Ex 242/182 Destined Rivals PSA 10",
@@ -1715,10 +1715,10 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/mankey-reverse-holo-92?q=mankey+92+reverse+holo+aquapolis",
+   "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/mankey-reverse-holo-92",
    "matched": "Mankey [Reverse Holo] #92   Pokemon Aquapolis",
    "aud": {
-    "raw": 161,
+    "raw": 139,
     "g7": 132,
     "g8": 165,
     "g9": 441,
@@ -1726,10 +1726,10 @@
     "g10": 1548
    },
    "basis": {
-    "n90": 6,
-    "last": "2026-12-10",
+    "n90": 7,
+    "last": "2026-12-14",
     "basis": "90-day NM median",
-    "pc_avg": 104.22,
+    "pc_avg": 89.77,
     "grade": "raw (NM)"
    },
    "value": 186,
@@ -2352,7 +2352,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-promo/electabuzz-69l-p)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - Squirtle 63/100 City Champions",
@@ -2375,7 +2375,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-base-set/squirtle-63)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - Wartortle 63/130 W Stamp",
@@ -2403,8 +2403,8 @@
     "raw": 64,
     "g7": 65,
     "g8": 81,
-    "g9": 401,
-    "g95": 441,
+    "g9": 399,
+    "g95": 438,
     "g10": 8515
    },
    "basis": {
@@ -2420,7 +2420,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -178,
-   "psa9_net": 73
+   "psa9_net": 71
   },
   {
    "title": "Pokemon - Magmar Black Star Promo 44",
@@ -2454,9 +2454,9 @@
    },
    "basis": {
     "n90": 31,
-    "last": "2026-12-11",
+    "last": "2026-12-18",
     "basis": "90-day NM median",
-    "pc_avg": 32.14,
+    "pc_avg": 32.0,
     "grade": "raw (NM)"
    },
    "value": 52,
@@ -2532,18 +2532,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-promo/articuno-48",
    "matched": "Articuno #48   Pokemon Promo",
    "aud": {
-    "raw": 142,
+    "raw": 144,
     "g7": 78,
     "g8": 138,
-    "g9": 238,
-    "g95": 262,
-    "g10": 923
+    "g9": 225,
+    "g95": 248,
+    "g10": 927
    },
    "basis": {
-    "n90": 23,
-    "last": "2026-12-06",
+    "n90": 25,
+    "last": "2026-12-15",
     "basis": "90-day NM median",
-    "pc_avg": 92.02,
+    "pc_avg": 92.87,
     "grade": "raw (NM)"
    },
    "value": 144,
@@ -2552,7 +2552,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -162,
-   "psa9_net": -89
+   "psa9_net": -90
   },
   {
    "title": "Pokemon - Nidoqueen 22/144 Rev Holo Skyridge",
@@ -3704,18 +3704,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/gastly-reverse-holo-57",
    "matched": "Gastly [Reverse Holo] #57   Pokemon Skyridge",
    "aud": {
-    "raw": 348,
-    "g7": 484,
-    "g8": 550,
-    "g9": 674,
-    "g95": 742,
+    "raw": 232,
+    "g7": 320,
+    "g8": 401,
+    "g9": 669,
+    "g95": 735,
     "g10": 15637
    },
    "basis": {
     "n90": 3,
-    "last": "2026-12-07",
+    "last": "2026-12-18",
     "basis": "90-day NM median",
-    "pc_avg": 224.64,
+    "pc_avg": 149.98,
     "grade": "raw (NM)"
    },
    "value": 307,
@@ -15607,7 +15607,7 @@
     "aud": 14.32,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/801055556296",
-    "copies": 24
+    "copies": 23
    },
    "auction": false,
    "offers": false,
@@ -17269,12 +17269,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=sm+reshiram+charizard+sm247+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=sm+reshiram+charizard+sm247+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 658.0,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/920249452359",
-    "copies": 1
-   },
+   "live": null,
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-promo/reshiram-&-charizard-gx-sm247",
@@ -19229,15 +19224,15 @@
     "raw": 50
    },
    "basis": {
-    "n90": 20,
-    "last": "2026-10-30",
+    "n90": 27,
+    "last": "2026-12-16",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 32.0,
     "grade": "raw (NM)"
    },
-   "value": 290,
-   "landed": 347,
-   "gap": -0.28,
+   "value": 350,
+   "landed": 413,
+   "gap": -0.4,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": null,
@@ -19310,7 +19305,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-shrouded-fable/persian-78)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon- Pokemon GO ETB",
@@ -19356,7 +19351,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-destined-rivals/blaziken-192)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - Destined Rivals ETB",
@@ -19379,7 +19374,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-destined-rivals/blaziken-192)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon- Perfect Order ETB",
@@ -19506,7 +19501,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-scarlet-&-violet-151/booster-box)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - Mega Evolutions Base Booster Box",
@@ -19581,7 +19576,7 @@
    },
    "basis": {
     "n90": 60,
-    "last": "2026-12-12",
+    "last": "2026-12-18",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 290.0,
     "grade": "raw (NM)"
@@ -19615,7 +19610,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-phantasmal-flames/mega-charizard-x-ex-125)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon- VStar Universe Booster Box (JPN) s12a",
