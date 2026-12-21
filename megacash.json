@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T07:19+00:00",
+ "generated": "2026-12-21T13:03+00:00",
  "usd_aud": 1.547,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 31,
+ "lookups_this_run": 10,
  "cards": [
   {
    "title": "Pokemon - Charizard 146/144 Skyridge Holo PSA 5",
@@ -2788,7 +2788,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-promo/espeon-nagaba-66sv-p)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - PSA 10 - Team Rocket's Zapdos EB Games Promo",
@@ -11574,7 +11574,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-mcdonalds-2026/pikachu-4)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon- Blaines Arcanine Holo 1/132 Gym Challenge",
@@ -13109,7 +13109,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-prismatic-evolutions/flareon-ex-14)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - PSA 10 Dewgong #087 - 7 Of Spades - Gold P/C",
@@ -13284,7 +13284,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-promo/vaporeon-gold-star-22)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - PSA 7 JP Mew LV.40 DPBP#182 Shining Darkness",
@@ -14176,12 +14176,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=slowking+%2814%2F111%2C014%2F111%29+1st+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=slowking+%2814%2F111%2C014%2F111%29+1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 599.95,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/960296590002",
-    "copies": 1
-   },
+   "live": null,
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-neo-genesis/slowking-1st-edition-14",
@@ -15606,23 +15601,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-svg-special-set/charmander-51",
    "matched": "Charmander #51   Pokemon Japanese SVG Special Set",
    "aud": {
-    "raw": 134,
+    "raw": 139,
     "g7": 70,
     "g8": 124,
     "g9": 136,
     "g95": 150,
-    "g10": 282
+    "g10": 291
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-10",
+    "last": "2026-12-13",
     "basis": "90-day median",
-    "pc_avg": 182.5,
+    "pc_avg": 188.4,
     "grade": "PSA 10"
    },
-   "value": 288,
-   "landed": 366,
-   "gap": 0.25,
+   "value": 295,
+   "landed": 374,
+   "gap": 0.22,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -15690,7 +15685,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-japanese-vmax-climax/rayquaza-vmax-252)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - Haunter JPN Fossil - No.093",
@@ -18113,23 +18108,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-crown-zenith/darkrai-vstar-gg50",
    "matched": "Darkrai VStar #GG50   Pokemon Crown Zenith",
    "aud": {
-    "raw": 107,
+    "raw": 108,
     "g7": 32,
     "g8": 109,
     "g9": 116,
-    "g95": 127,
-    "g10": 304
+    "g95": 131,
+    "g10": 328
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-13",
+    "last": "2026-12-21",
     "basis": "90-day median",
-    "pc_avg": 196.75,
+    "pc_avg": 211.73,
     "grade": "PSA 10"
    },
-   "value": 302,
-   "landed": 381,
-   "gap": 0.43,
+   "value": 309,
+   "landed": 390,
+   "gap": 0.39,
    "thin": false,
    "signal": "OVER"
   },
@@ -18705,7 +18700,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no PriceCharting card fit (top result /game/pokemon-unbroken-bonds/reshiram-&-charizard-gx-20)"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon- Galarian Articuno V 074/070 PSA 10- Peerless Fighters (JPN)",
@@ -18854,7 +18849,7 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "page had no prices"
+   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - Dark Charmeleon 32/82 W Stamped WOTC Promo",
@@ -19503,7 +19498,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-battle-styles/rapid-strike-urshifu-vmax-170",
    "matched": "Rapid Strike Urshifu VMAX #170   Pokemon Battle Styles",
    "aud": {
-    "raw": 93,
+    "raw": 91,
     "g7": 79,
     "g8": 93,
     "g9": 102,
@@ -20253,6 +20248,29 @@
    "why": "HTTP Error 403: Forbidden"
   },
   {
+   "title": "Pokemon- 30th celebrations ETB - 1 per person-",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-30th-anniversary-etb-1-per-person-black-friday-special",
+   "listed": "",
+   "price": 229.0,
+   "post": 0.0,
+   "cost": 229.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=30th+celebrations+ETB+1+per+person+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=30th+celebrations+ETB+1+per+person+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=30th+celebrations+ETB+1+per+person+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=30th+celebrations+ETB+1+per+person+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
    "title": "Pokemon - Shrouded Fable ETB",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-shrouded-fable-etb-with-acrylic",
@@ -20361,29 +20379,6 @@
    "signal": "OVER-US",
    "psa8_net": -122,
    "psa9_net": null
-  },
-  {
-   "title": "Pokemon - 30TH Celebrations ETB",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-30th-celebrations-etb",
-   "listed": "",
-   "price": 229.0,
-   "post": 0.0,
-   "cost": 229.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=30TH+Celebrations+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "HTTP Error 403: Forbidden"
   },
   {
    "title": "Pokemon - Pitch Black Booster Box",
@@ -20579,69 +20574,6 @@
    "offers": false,
    "signal": "UNPRICED",
    "why": "no PriceCharting card fit (top result /game/pokemon-mega-evolution/booster-box)"
-  },
-  {
-   "title": "Pokemon- Phantasmal Flames Booster Box- Mega Evolutions",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/phantasmal-flames-booster-box",
-   "listed": "",
-   "price": 549.0,
-   "post": 0.0,
-   "cost": 549.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Phantasmal+Flames+Booster+Box+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "HTTP Error 403: Forbidden"
-  },
-  {
-   "title": "Pokemon Chaos Rising Booster Box",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-chaos-rising-booster-box",
-   "listed": "",
-   "price": 329.0,
-   "post": 0.0,
-   "cost": 329.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Chaos+Rising+Booster+Box+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Chaos+Rising+Booster+Box+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Chaos+Rising+Booster+Box+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Chaos+Rising+Booster+Box+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-chaos-rising/booster-box",
-   "matched": "Booster Box   Pokemon Chaos Rising",
-   "aud": {
-    "raw": 269
-   },
-   "basis": {
-    "n90": 60,
-    "last": "2026-12-18",
-    "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 173.97,
-    "grade": "raw (NM)"
-   },
-   "value": 285,
-   "landed": 341,
-   "gap": 0.15,
-   "thin": false,
-   "signal": "OVER-US",
-   "psa8_net": null,
-   "psa9_net": null
   },
   {
    "title": "Pokemon- VStar Universe Booster Box (JPN) s12a",
