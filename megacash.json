@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21T00:27+00:00",
+ "generated": "2026-12-21T01:20+00:00",
  "usd_aud": 1.547,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 23,
+ "lookups_this_run": 2,
  "cards": [
   {
    "title": "Pokemon - Charizard 146/144 Skyridge Holo PSA 5",
@@ -188,6 +188,97 @@
     "url": "https://www.ebay.com.au/itm/800953813777",
     "copies": 1
    },
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - Gyarados 21/98 XY Ancient Origins",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-gyarados-21-98-xy-ancient-origins",
+   "listed": "2026-12-21",
+   "price": 79.0,
+   "post": 12.0,
+   "cost": 91.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=gyarados+%2821%2F98%2C021%2F98%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=gyarados+%2821%2F98%2C021%2F98%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=gyarados+%2821%2F98%2C021%2F98%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=gyarados+%2821%2F98%2C021%2F98%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "pc": "https://www.pricecharting.com/game/pokemon-ancient-origins/gyarados-21",
+   "matched": "Gyarados #21   Pokemon Ancient Origins",
+   "aud": {
+    "raw": 58,
+    "g7": 190,
+    "g8": 332,
+    "g9": 637,
+    "g95": 701,
+    "g10": 5406
+   },
+   "basis": {
+    "n90": 30,
+    "last": "2026-12-20",
+    "basis": "90-day NM median",
+    "pc_avg": 37.65,
+    "grade": "raw (NM)"
+   },
+   "value": 101,
+   "landed": 138,
+   "gap": -0.1,
+   "thin": false,
+   "signal": "FAIR",
+   "psa8_net": 79,
+   "psa9_net": 376
+  },
+  {
+   "title": "Pokemon - Gyarados Ex XY106 Black Star Promo",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-gyarados-ex-xy106-blsck-star-promo",
+   "listed": "2026-12-21",
+   "price": 49.0,
+   "post": 12.0,
+   "cost": 61.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=gyarados+ex+xy106+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=gyarados+ex+xy106+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=gyarados+ex+xy106+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=gyarados+ex+xy106+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "HTTP Error 403: Forbidden"
+  },
+  {
+   "title": "Pokemon - M Venusaur Ex 100/108 XY Evolutions",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-m-venusaur-ex-100-108-xy-evolutions-1",
+   "listed": "2026-12-21",
+   "price": 49.0,
+   "post": 12.0,
+   "cost": 61.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28100%2F108%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28100%2F108%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28100%2F108%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=venusaur+ex+%28100%2F108%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
