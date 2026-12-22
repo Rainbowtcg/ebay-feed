@@ -1151,7 +1151,8 @@ def main():
             d["drops"] += bool(drop)
             n_cards, n_rare = bulk_count(t)
             filler = bool(BULK_FILLER.search(t)) and not n_rare     # "+ 50 bulk commons": the count isn't all rares
-            each_ok = n_cards and not filler
+            # multi-option listing: eBay reports the cheapest option's price (often 10 cards), not the title's 100
+            each_ok = n_cards and not filler and not x.get("var")
             BULK.append({"id": i, "t": t[:110], "pl": round(pl, 2), "n": n_cards,
                          "each": round(pl / n_cards, 2) if each_ok else None, "filler": 1 if filler else 0,
                          "lang": bulk_lang(t, x.get("country")), "tier": bulk_tier(t), "chase": bulk_chase(t),
