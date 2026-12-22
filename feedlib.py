@@ -259,16 +259,27 @@ def card_key(title):
     return "|".join((n, set_of(title), var, g, lang_of(title), name_word(title)))
 
 
-GST = 0.10        # eBay adds 10% GST at checkout on items from overseas sellers up to A$1,000
+GST = 0.10        # 10% GST on items from overseas sellers up to A$1,000
 GST_MAX = 1000
 
 
 def landed_aud(it, p=None):
-    """What it costs delivered to Australia: price + postage, plus GST on overseas items up to A$1,000."""
+    """What it costs delivered to Australia: price + postage, plus any GST still to be added on overseas items.
+
+    eBay's API already includes GST in overseas Buy It Now prices (checked against live listings 23 Dec 2026: the API
+    figure is exactly 1.1 x the page price up to A$1,000), so only the postage still needs it. Auction bids and
+    shop prices come without GST, so there it goes on the whole amount."""
     p = land_aud(it) if p is None else p
-    if (it.get("country") or "AU") != "AU" and 0 < p <= GST_MAX:
-        return round(p * (1 + GST), 2)
-    return p
+    if (it.get("country") or "AU") == "AU" or p <= 0:
+        return p
+    shop = str(it.get("id") or "").startswith("s-")
+    if shop or "AUCTION" in (it.get("options") or []):
+        return round(p * (1 + GST), 2) if p <= GST_MAX else p
+    try:
+        post = float(it.get("post") or 0) * FX.get(it.get("postCurrency") or it.get("currency") or "AUD", 0)
+    except (TypeError, ValueError):
+        post = 0.0
+    return round(p + post * GST, 2) if p - post <= GST_MAX * (1 + GST) else p
 
 
 def land_aud(it):
