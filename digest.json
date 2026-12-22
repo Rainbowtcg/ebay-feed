@@ -2,11 +2,11 @@
  "day": "2026-12-22",
  "generated": "2026-12-21T18:04+00:00",
  "totals": {
-  "listings": 76858,
-  "new": 1889,
-  "drops": 699,
-  "relisted": 5471,
-  "valued": 13673
+  "listings": 76446,
+  "new": 1953,
+  "drops": 706,
+  "relisted": 5248,
+  "valued": 13635
  },
  "first_day": false,
  "warnings": [],
@@ -16,10 +16,24 @@
    "want": true,
    "total": 43,
    "new": 1,
-   "drops": 1,
+   "drops": 2,
    "relisted": 0,
    "under": 0,
    "hi": [
+    {
+     "id": "960259079535",
+     "t": "Pokémon TCG - Charizard G Lv.X - Supreme Victors 143/147 - Holo - 2009 - Eng",
+     "p": 658.26,
+     "pl": 658.26,
+     "cc": "AU",
+     "seller": "igreous",
+     "url": "https://www.ebay.com.au/itm/960259079535",
+     "why": "grade play: A$658 landed raw → PSA 7 ~A$2,063 · PSA 8 ~A$2,159 · PSA 9 ~A$7,652 · PSA 10 ~A$151,890; net after A$90 grading and fees: PSA 7 +A$867 · PSA 8 +A$942 · PSA 9 +A$5,243 · expected +A$1,780 — private seller — PriceCharting 2026-12-05. Check the photos: raw 'NM' is the seller's word",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "143/147|SV||raw?|EN|charizard"
+    },
     {
      "id": "880199327494",
      "t": "Pokemon English: Gengar LV.X 97/99 Ultra Rare Holo - Arceus - 2009",
@@ -33,20 +47,6 @@
      "shop": 0,
      "post?": 0,
      "ck": "97/99|AR||raw?|EN|gengar"
-    },
-    {
-     "id": "960259079535",
-     "t": "Pokémon TCG - Charizard G Lv.X - Supreme Victors 143/147 - Holo - 2009 - Eng",
-     "p": 708.26,
-     "pl": 708.26,
-     "cc": "AU",
-     "seller": "igreous",
-     "url": "https://www.ebay.com.au/itm/960259079535",
-     "why": "grade play: A$708 landed raw → PSA 7 ~A$2,063 · PSA 8 ~A$2,159 · PSA 9 ~A$7,652 · PSA 10 ~A$151,890; net after A$90 grading and fees: PSA 7 +A$817 · PSA 8 +A$892 · PSA 9 +A$5,193 · expected +A$1,730 — private seller — PriceCharting 2026-12-05. Check the photos: raw 'NM' is the seller's word",
-     "auc": false,
-     "shop": 0,
-     "post?": 0,
-     "ck": "143/147|SV||raw?|EN|charizard"
     },
     {
      "id": "366857070261",
@@ -247,10 +247,10 @@
   {
    "cat": "e-Card era",
    "want": false,
-   "total": 1248,
+   "total": 1247,
    "new": 43,
    "drops": 12,
-   "relisted": 103,
+   "relisted": 102,
    "under": 17,
    "hi": [
     {
@@ -370,10 +370,10 @@
   {
    "cat": "EX era",
    "want": true,
-   "total": 1555,
+   "total": 1553,
    "new": 41,
    "drops": 25,
-   "relisted": 146,
+   "relisted": 144,
    "under": 3,
    "hi": [
     {
@@ -462,10 +462,10 @@
   {
    "cat": "DP & Platinum",
    "want": true,
-   "total": 1726,
+   "total": 1723,
    "new": 59,
-   "drops": 28,
-   "relisted": 132,
+   "drops": 29,
+   "relisted": 130,
    "under": 6,
    "hi": [
     {
@@ -525,20 +525,6 @@
      "ck": "97/99|AR||raw?|EN|gengar"
     },
     {
-     "id": "880208293049",
-     "t": "Charizard G LV.X 002/016 Garchomp vs Charizard Sp Deck Kit (Charizard) PSA 6 JP",
-     "p": 159.7,
-     "pl": 159.7,
-     "cc": "AU",
-     "seller": "rhyzieboi1",
-     "url": "https://www.ebay.com.au/itm/880208293049",
-     "why": "auction ends in 17h (Tue 9:49pm): A$160 now, 43% under A$281 value (PSA 6; 1 bids) — the bid will rise",
-     "auc": true,
-     "shop": 0,
-     "post?": 0,
-     "ck": "2/16|VS||PSA 6|JP|charizard"
-    },
-    {
      "id": "377410373897",
      "t": "Cresselia DPBP#527 Rare Moonlit Pursuit Pokemon Japanese Unlimited Holo NM/M",
      "p": 30.8,
@@ -579,13 +565,27 @@
      "shop": 0,
      "post?": 1,
      "ck": "No.2|||PSA 10|JP|leafeon"
+    },
+    {
+     "id": "960259079535",
+     "t": "Pokémon TCG - Charizard G Lv.X - Supreme Victors 143/147 - Holo - 2009 - Eng",
+     "p": 658.26,
+     "pl": 658.26,
+     "cc": "AU",
+     "seller": "igreous",
+     "url": "https://www.ebay.com.au/itm/960259079535",
+     "why": "price dropped A$708 → A$658; A$658 landed is 96% of A$684 value (Raw, PriceCharting 2026-12-05)",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "143/147|SV||raw?|EN|charizard"
     }
    ]
   },
   {
    "cat": "HGSS & Prime",
    "want": true,
-   "total": 193,
+   "total": 192,
    "new": 11,
    "drops": 4,
    "relisted": 15,
@@ -595,20 +595,20 @@
   {
    "cat": "XY Generations",
    "want": false,
-   "total": 374,
+   "total": 372,
    "new": 2,
    "drops": 2,
-   "relisted": 13,
+   "relisted": 12,
    "under": 1,
    "hi": []
   },
   {
    "cat": "Celebi / Prism Star / promos",
    "want": true,
-   "total": 2242,
+   "total": 2240,
    "new": 51,
    "drops": 22,
-   "relisted": 205,
+   "relisted": 203,
    "under": 6,
    "hi": [
     {
@@ -647,7 +647,7 @@
      "cc": "AU",
      "seller": "Ozzie Collectables",
      "url": "https://ozziecollectables.com/products/2000-pokemon-japanese-neo-2-promo-201-unown-n-promo-psa-10",
-     "why": "A$362 landed, 36% under A$564 value, A$508 at Australian resale (PSA 10, PriceCharting 2026-12-15) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "A$362 landed, 36% under A$564 value, A$508 at Australian resale (PSA 10, PriceCharting 2026-12-15) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -688,10 +688,10 @@
   {
    "cat": "WotC classics",
    "want": false,
-   "total": 3482,
-   "new": 113,
+   "total": 3478,
+   "new": 112,
    "drops": 28,
-   "relisted": 230,
+   "relisted": 228,
    "under": 5,
    "hi": [
     {
@@ -811,10 +811,10 @@
   {
    "cat": "Japanese vintage",
    "want": false,
-   "total": 2065,
+   "total": 2064,
    "new": 47,
    "drops": 40,
-   "relisted": 172,
+   "relisted": 171,
    "under": 3,
    "hi": [
     {
@@ -839,7 +839,7 @@
      "cc": "AU",
      "seller": "Mint Collectables",
      "url": "https://mintcollectables.com.au/products/1999-pokemon-japanese-neo-no-157-blaziken-holo-psa-10",
-     "why": "A$962 landed, 42% under A$1,658 value, A$1,492 at Australian resale (PSA 10, PriceCharting 2026-11-23); next-cheapest other seller A$1,000, typical asking A$1,191 across 4 sellers · shop listing, last checked 22 Dec 6:26pm",
+     "why": "A$962 landed, 42% under A$1,658 value, A$1,492 at Australian resale (PSA 10, PriceCharting 2026-11-23); next-cheapest other seller A$1,000, typical asking A$1,191 across 4 sellers · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1072,10 +1072,10 @@
   {
    "cat": "Want list: other",
    "want": true,
-   "total": 318,
+   "total": 317,
    "new": 5,
    "drops": 3,
-   "relisted": 29,
+   "relisted": 28,
    "under": 5,
    "hi": [
     {
@@ -1097,10 +1097,10 @@
   {
    "cat": "XY Evolutions",
    "want": true,
-   "total": 249,
-   "new": 1,
+   "total": 179,
+   "new": 0,
    "drops": 1,
-   "relisted": 22,
+   "relisted": 19,
    "under": 0,
    "hi": [
     {
@@ -1264,10 +1264,10 @@
   {
    "cat": "Promos: WotC & Japanese vintage",
    "want": true,
-   "total": 1210,
+   "total": 1208,
    "new": 35,
    "drops": 10,
-   "relisted": 88,
+   "relisted": 86,
    "under": 7,
    "hi": [
     {
@@ -1320,7 +1320,7 @@
      "cc": "AU",
      "seller": "Ozzie Collectables",
      "url": "https://ozziecollectables.com/products/2000-pokemon-japanese-neo-2-promo-201-unown-n-promo-psa-10",
-     "why": "A$362 landed, 36% under A$564 value, A$508 at Australian resale (PSA 10, PriceCharting 2026-12-15) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "A$362 landed, 36% under A$564 value, A$508 at Australian resale (PSA 10, PriceCharting 2026-12-15) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1374,10 +1374,10 @@
   {
    "cat": "Promos: EX / DP / HGSS",
    "want": true,
-   "total": 1108,
+   "total": 1101,
    "new": 34,
    "drops": 18,
-   "relisted": 141,
+   "relisted": 134,
    "under": 21,
    "hi": [
     {
@@ -1500,10 +1500,10 @@
   {
    "cat": "Promos: BW & XY",
    "want": true,
-   "total": 1561,
-   "new": 22,
+   "total": 1549,
+   "new": 23,
    "drops": 14,
-   "relisted": 178,
+   "relisted": 164,
    "under": 27,
    "hi": [
     {
@@ -1625,10 +1625,10 @@
   {
    "cat": "Promos: SM / SWSH / SV / Mega",
    "want": true,
-   "total": 3426,
+   "total": 3413,
    "new": 80,
    "drops": 25,
-   "relisted": 247,
+   "relisted": 236,
    "under": 40,
    "hi": [
     {
@@ -1775,10 +1775,10 @@
   {
    "cat": "Mew",
    "want": true,
-   "total": 867,
+   "total": 864,
    "new": 19,
    "drops": 36,
-   "relisted": 82,
+   "relisted": 80,
    "under": 1,
    "hi": [
     {
@@ -1844,10 +1844,10 @@
   {
    "cat": "Southern Islands",
    "want": true,
-   "total": 323,
+   "total": 322,
    "new": 7,
    "drops": 2,
-   "relisted": 32,
+   "relisted": 31,
    "under": 0,
    "hi": [
     {
@@ -1870,8 +1870,8 @@
   {
    "cat": "Mega Cash list",
    "want": true,
-   "total": 360,
-   "new": 15,
+   "total": 358,
+   "new": 14,
    "drops": 0,
    "relisted": 22,
    "under": 4,
@@ -1943,10 +1943,10 @@
   {
    "cat": "BW / Plasma-era secret rares",
    "want": true,
-   "total": 400,
+   "total": 396,
    "new": 8,
    "drops": 0,
-   "relisted": 27,
+   "relisted": 23,
    "under": 1,
    "hi": [
     {
@@ -1968,9 +1968,9 @@
   {
    "cat": "Sealed: ETBs & booster boxes",
    "want": false,
-   "total": 689,
+   "total": 684,
    "new": 20,
-   "drops": 13,
+   "drops": 12,
    "relisted": 49,
    "under": 17,
    "hi": [
@@ -2010,7 +2010,7 @@
      "cc": "AU",
      "seller": "Mega Cash",
      "url": "https://megacash.com.au/products/pokemon-pitch-black-booster-box-1",
-     "why": "at or under RRP: A$279 vs A$306 Booster box (36 packs) RRP (9% under) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "at or under RRP: A$279 vs A$306 Booster box (36 packs) RRP (9% under) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2024,7 +2024,7 @@
      "cc": "AU",
      "seller": "Pokeworld Australia",
      "url": "https://pwatcg.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2066,7 +2066,7 @@
      "cc": "AU",
      "seller": "Gameology",
      "url": "https://gameology.com.au/products/mega-evolution-pitch-black-booster-box-pokemon-tcg",
-     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "at or under RRP: A$288 vs A$306 Booster box (36 packs) RRP (6% under) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2312,7 +2312,7 @@
   {
    "cat": "Modern SIR/SAR & IR/AR bulk",
    "want": false,
-   "total": 567,
+   "total": 566,
    "new": 19,
    "drops": 11,
    "relisted": 1,
@@ -2533,10 +2533,10 @@
   {
    "cat": "Under-labelled",
    "want": false,
-   "total": 274,
+   "total": 267,
    "new": 6,
    "drops": 5,
-   "relisted": 16,
+   "relisted": 15,
    "under": 0,
    "hi": []
   },
@@ -2553,10 +2553,10 @@
   {
    "cat": "Not in a category",
    "want": false,
-   "total": 19479,
-   "new": 222,
-   "drops": 20,
-   "relisted": 194,
+   "total": 19309,
+   "new": 230,
+   "drops": 27,
+   "relisted": 184,
    "under": 3,
    "hi": [
     {
@@ -2567,7 +2567,7 @@
      "cc": "AU",
      "seller": "Urban Empire Collectables",
      "url": "https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt",
-     "why": "A$611 landed, 44% under A$1,092 value, A$983 at Australian resale (PSA 8, PriceCharting 2026-12-10) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "A$611 landed, 44% under A$1,092 value, A$983 at Australian resale (PSA 8, PriceCharting 2026-12-10) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2581,7 +2581,7 @@
      "cc": "JP",
      "seller": "Hareruya 2",
      "url": "https://www.hareruya2.com/en/products/9063437893952",
-     "why": "A$122 landed incl. GST, 43% under A$213 value, A$192 at Australian resale (Raw, TCGplayer market price 2026-12-21) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "A$122 landed incl. GST, 43% under A$213 value, A$192 at Australian resale (Raw, TCGplayer market price 2026-12-21) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2595,7 +2595,7 @@
      "cc": "AU",
      "seller": "Mint Collectables",
      "url": "https://mintcollectables.com.au/products/1996-pokemon-japanes-basic-no-009-blastoise-holo-psa-9",
-     "why": "A$562 landed, 32% under A$829 value, A$746 at Australian resale (PSA 9, PriceCharting 2026-11-23) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "A$562 landed, 32% under A$829 value, A$746 at Australian resale (PSA 9, PriceCharting 2026-11-23) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2609,7 +2609,7 @@
      "cc": "AU",
      "seller": "Cherry Collectables",
      "url": "https://cherrycollectables.com.au/products/japanese-psa-9-typhlosion-holo-034-068-pokemon-dragon-frontiers-holo-rare-019",
-     "why": "no sold value yet — A$412 landed, 51% under the next-cheapest other seller A$841, typical asking A$996 across 3 sellers · shop listing, last checked 22 Dec 6:26pm",
+     "why": "no sold value yet — A$412 landed, 51% under the next-cheapest other seller A$841, typical asking A$996 across 3 sellers · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2623,7 +2623,7 @@
      "cc": "AU",
      "seller": "Urban Empire Collectables",
      "url": "https://urbanempirecollectables.com/products/2016-pokemon-jirachi-xy112-black-star-promo-full-art-holo-nm",
-     "why": "new, cheapest of 7 copies seen in 30 days; no sold value yet — A$111 landed, the cheapest live copy (next-cheapest other seller A$112, typical asking A$133 across 3 sellers) · shop listing, last checked 22 Dec 6:26pm",
+     "why": "new, cheapest of 7 copies seen in 30 days; no sold value yet — A$111 landed, the cheapest live copy (next-cheapest other seller A$112, typical asking A$133 across 3 sellers) · shop listing, last checked 22 Dec 11:41pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -8937,7 +8937,7 @@
    {
     "id": "s-trollaustralia.com.au-7718038339840",
     "t": "Flying Pikachu (110/108) [XY: Evolutions] [Near Mint Non Holo]",
-    "pl": 30,
+    "pl": 31,
     "cc": "AU",
     "seller": "Troll Australia",
     "url": "https://www.trollaustralia.com.au/products/flying-pikachu-110-108-xy-evolutions",
@@ -8946,8 +8946,8 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -91,
-    "ev": -91,
+    "net7": -92,
+    "ev": -92,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -11614,7 +11614,7 @@
    {
     "id": "s-trollaustralia.com.au-7717514313984-42701074202880",
     "t": "Mew (53/108) [XY: Evolutions] [Near Mint Holofoil]",
-    "pl": 79,
+    "pl": 80,
     "cc": "AU",
     "seller": "Troll Australia",
     "url": "https://www.trollaustralia.com.au/products/mew-53-108-xy-evolutions?variant=42701074202880",
@@ -11623,7 +11623,7 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -124,
+    "net7": -125,
     "ev": -117,
     "who": "shop",
     "rank": 3,
@@ -11653,25 +11653,6 @@
    }
   ],
   "/game/pokemon-evolutions/charizard-reverse-holo-11": [
-   {
-    "id": "s-mintcollectables.com.au-10664092991652-53852294381732",
-    "t": "Charizard 11/108 (XY - Evolutions)  - Reverse Holofoil [NM]",
-    "pl": 162,
-    "cc": "AU",
-    "seller": "Mint Collectables",
-    "url": "https://mintcollectables.com.au/products/charizard-11-108-xy-evolutions-reverse-holofoil-1?variant=53852294381732",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -152,
-    "ev": -145,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   },
    {
     "id": "s-pokemoncardsperth.com.au-15407728787552",
     "t": "Pokemon TCG - Charizard Reverse Holo - #11/108 - Evolutions - NM",
@@ -11715,7 +11696,7 @@
    {
     "id": "s-trollaustralia.com.au-7717383405824",
     "t": "Charizard (19/113) [Black & White: Legendary Treasures] [Near Mint Holofoil]",
-    "pl": 158,
+    "pl": 157,
     "cc": "AU",
     "seller": "Troll Australia",
     "url": "https://www.trollaustralia.com.au/products/charizard-19-113-black-white-legendary-treasures",
@@ -11724,7 +11705,7 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -118,
+    "net7": -117,
     "ev": -84,
     "who": "shop",
     "rank": 3,
@@ -11778,7 +11759,7 @@
    {
     "id": "s-trollaustralia.com.au-7717643223296",
     "t": "Lugia LEGEND (113/123) [HeartGold & SoulSilver: Base Set] [Near Mint Holofoil]",
-    "pl": 685,
+    "pl": 683,
     "cc": "AU",
     "seller": "Troll Australia",
     "url": "https://www.trollaustralia.com.au/products/lugia-legend-113-123-heartgold-soulsilver-base-set",
@@ -11787,8 +11768,8 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -325,
-    "ev": -226,
+    "net7": -323,
+    "ev": -224,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -14908,32 +14889,6 @@
    "post?": 0,
    "vs": 0.46,
    "score": 0.423,
-   "best": 0
-  },
-  {
-   "id": "407447498986",
-   "t": "Clefairy AR 086/080 Perfect Order Munikis Nihil Zero M3 Pokemon Japanese X10",
-   "pl": 21.93,
-   "n": 10,
-   "each": 2.19,
-   "filler": 0,
-   "lang": "JP",
-   "tier": "IR/AR",
-   "chase": [],
-   "lp": 0,
-   "cc": "JP",
-   "seller": "jpnpokecards",
-   "url": "https://www.ebay.com.au/itm/407447498986",
-   "auc": 1,
-   "bids": 0,
-   "ends_h": 15.0,
-   "new": 0,
-   "drop": 0,
-   "first": "2026-12-22",
-   "graded": 0,
-   "post?": 0,
-   "vs": 0.39,
-   "score": 0.448,
    "best": 0
   },
   {
