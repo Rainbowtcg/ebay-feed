@@ -9,7 +9,7 @@
 import html as H, re, statistics, time, urllib.parse
 from datetime import date, timedelta
 
-from pc_prices import get, parse, BASE
+from pc_prices import get, parse, BASE, Blocked
 
 NOISE = set("pokemon rare foil card tcg english eng the black star wotc promo -".split())
 SET_SKIP = NOISE | set("psa cgc bgs tag ace ccic cic ags gem mint pristine japanese jpn edition 1st reverse holo "
@@ -149,6 +149,28 @@ def score(path, c):
     return 1 + hits + bonus
 
 
+BLOCK_LIMIT = 5      # refusals in a row before a run stops asking PriceCharting's search
+_blocks = 0
+
+
+def search_blocked():
+    return _blocks >= BLOCK_LIMIT
+
+
+def _search(url):
+    """PriceCharting's search page; after BLOCK_LIMIT refusals in a row it is left alone for the rest of the run."""
+    global _blocks
+    if search_blocked():
+        raise Blocked("PriceCharting is refusing searches; will retry next run")
+    try:
+        out = get(url)
+    except Blocked:
+        _blocks += 1
+        raise
+    _blocks = 0
+    return out
+
+
 def find_card(c, ref=None):
     """(url, html) of the card's PriceCharting page. ref: a known /game/ path to try first."""
     if ref and ref.startswith("/game/") and score(ref, c):
@@ -160,7 +182,7 @@ def find_card(c, ref=None):
             pass
         time.sleep(1.5)
     url = BASE + "/search-products?type=prices&q=" + urllib.parse.quote_plus(c["query"])
-    final, page = get(url)
+    final, page = _search(url)
     path = urllib.parse.urlparse(final).path
     if path.startswith("/game/") and ('id="price_data"' in page or "used_price" in page):
         if score(path, c):

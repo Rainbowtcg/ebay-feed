@@ -21,8 +21,8 @@ from datetime import date, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from pc_prices import usd_aud  # noqa: E402
-from pc_more import find_card, read_page, value, set_words, jp_set, SELLER_CODE  # noqa: E402
+from pc_prices import usd_aud, Blocked  # noqa: E402
+from pc_more import search_blocked, find_card, read_page, value, set_words, jp_set, SELLER_CODE  # noqa: E402
 from megacash_prices import card_of  # noqa: E402
 from feedlib import grade_of, lang_of, land_aud, norm, REPRINT, fix_spelling  # noqa: E402
 from enrich import Values, MODERN, NEWER, SV_MEP, SKIP_CC, FIRST, REV, PRE, ODD, NOSYM  # noqa: E402
@@ -200,7 +200,7 @@ def main():
     t0 = time.time()
     rate, rate_src = usd_aud()
     added, missed = [], []
-    done = 0
+    done = blocked = 0
     for ident, cand in todo[:GROW_MAX]:
         if time.time() - t0 > GROW_SECS:
             break
@@ -230,6 +230,13 @@ def main():
                 # keep a second row for the same page so listings worded this way get the value too
                 row["alias"] = 1
                 row["id"] += ":" + ident[:60]
+        except Blocked:
+            blocked += 1          # refused, not "no such card": don't shelve it for RETRY_DAYS
+            done -= 1
+            if search_blocked():
+                break             # every new card needs a search, so there is nothing more to do this run
+            time.sleep(1.5)
+            continue
         except Exception as ex:
             row, why = None, str(ex)[:160]
         tried["tried"][ident] = {"day": today, "ok": bool(row), "why": why}
@@ -246,7 +253,8 @@ def main():
     left = max(0, len(todo) - done)
     md = [f"# New card values {today}",
           f"{len(added)} cards added from PriceCharting at US$1 = A${rate} ({rate_src}); {len(missed)} not matched; "
-          f"{left} unvalued cards still waiting; {len(data['cards'])} cards valued in all.", ""]
+          f"{left} unvalued cards still waiting; {len(data['cards'])} cards valued in all."
+          + (" ⚠️ PriceCharting refused the searches, so the run stopped early; those cards are retried next run." if blocked else ""), ""]
     if added:
         md += ["## Added"] + added + [""]
     if missed:

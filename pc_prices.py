@@ -5,7 +5,7 @@ Each card gets PriceCharting's current sold-price averages (Ungraded, Grade 7, 8
 the PriceCharting card it matched (so a wrong match is easy to spot), and today's US$→A$ rate.
 Read-only: one page per card, politely spaced. Failures are listed in guide.json "errors" rather than stopping the run.
 """
-import html as H, json, os, re, time, urllib.parse, urllib.request
+import html as H, json, os, re, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -17,10 +17,20 @@ IDS = [("used_price", "raw"), ("complete_price", "g7"), ("new_price", "g8"), ("g
 HEAD = {"ungraded": "raw", "grade 7": "g7", "grade 8": "g8", "grade 9": "g9", "grade 9.5": "g95", "psa 10": "g10"}
 
 
+class Blocked(Exception):
+    """PriceCharting refused the request (403/429). Says nothing about the card, so it must never be recorded as
+    "not found": the card keeps its old value and is looked up again on a later run."""
+
+
 def get(url):
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.geturl(), r.read().decode("utf-8", "replace")
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.geturl(), r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            raise Blocked(f"PriceCharting refused the lookup ({e.code}); will retry") from e
+        raise
 
 
 def money(s):

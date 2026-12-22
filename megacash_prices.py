@@ -22,7 +22,7 @@ from datetime import datetime, timezone, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from pc_prices import usd_aud  # noqa: E402
+from pc_prices import usd_aud, Blocked  # noqa: E402
 from pc_more import find_card, read_page, value, NOISE  # noqa: E402
 from feedlib import card_key, grade_of, land_aud  # noqa: E402
 
@@ -260,7 +260,7 @@ def main():
     items += ebay_items()
     cards = [(i, card_of(i["title"])) for i in items]
     cards.sort(key=lambda ic: str(ic[0].get("listed", "")), reverse=True)  # today's stock first
-    looked = 0
+    looked = blocked = 0
     for i, c in cards:
         if c["other"]:
             continue
@@ -277,6 +277,10 @@ def main():
             if not any(info["main"].values()) and not any(info["full"].values()):
                 raise RuntimeError("page had no prices")
             cache[k] = {"url": url, "path": urllib.parse.urlparse(url).path, "info": info, "checked": now.isoformat()}
+        except Blocked:
+            blocked += 1          # keep any older value; not recorded, so it is retried next run
+            if "info" not in (hit or {}):
+                cache.pop(k, None)
         except Exception as e:
             cache[k] = {"error": str(e)[:200], "checked": now.isoformat()}
         time.sleep(1.5)
@@ -292,7 +296,7 @@ def main():
                "jp": c["jp"], "links": ebay_links(c), "live": cheapest_live(live, c["title"]),
                "auction": i.get("auction", False), "offers": i.get("offers", False)}
         if "info" not in hit:
-            row.update(signal="UNPRICED", why=hit.get("error", "not looked up yet"))
+            row.update(signal="UNPRICED", why=hit.get("error", "no value yet, will be looked up on a later run"))
             out.append(row)
             continue
         info = hit["info"]
@@ -325,7 +329,7 @@ def main():
     json.dump(cache, open(cpath, "w", encoding="utf-8"), ensure_ascii=False)
     write_md(out, rate, now)
     n = {s: sum(r["signal"] == s for r in out) for s in ("UNDER", "FAIR", "OVER-US", "OVER", "UNPRICED")}
-    print(f"shop pricer: {len(out)} cards, {looked} PriceCharting lookups, US$1 = A${rate} | " +
+    print(f"shop pricer: {len(out)} cards, {looked} PriceCharting lookups ({blocked} refused), US$1 = A${rate} | " +
           ", ".join(f"{k} {v}" for k, v in n.items()))
 
 

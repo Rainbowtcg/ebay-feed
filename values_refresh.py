@@ -15,7 +15,7 @@ from datetime import date, datetime, timezone, timedelta
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from pc_prices import usd_aud  # noqa: E402
+from pc_prices import usd_aud, Blocked  # noqa: E402
 from pc_more import find_card, read_page, value  # noqa: E402
 
 MAX_REFRESH = int(os.environ.get("VALUES_MAX", "120"))
@@ -64,12 +64,16 @@ def main():
                  or ("PSA 6" not in e.get("g", {}) and e.get("checked", "") < today))]   # backfill PSA 4-6 once
     todo.sort(key=lambda e: (e.get("id") not in sus, "PSA 6" in e.get("g", {}), e.get("checked", "")))  # suspect first, then backfill, then oldest
     hand = [e["label"] for e in data["cards"] if e.get("id") in sus and not AUTO_SRC.search(e.get("src", ""))]
-    done, errors, checks = 0, [], []
+    done, errors, checks, blocked = 0, [], [], 0
     for e in todo[:MAX_REFRESH]:
         c = card_of(e)
         try:
             url, page = find_card(c, ref=e.get("pc"))
             info = read_page(page)
+        except Blocked:
+            blocked += 1          # not the card's fault: leave "checked" alone so it is retried
+            time.sleep(1.5)
+            continue
         except Exception as ex:
             errors.append(f"- {e['label']}: {str(ex)[:160]}")
             e["checked"] = today  # try again after STALE_DAYS, not every run
@@ -100,7 +104,8 @@ def main():
     data["rate"] = {"usd_aud": rate, "source": rate_src}
     json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     left = max(0, len(todo) - MAX_REFRESH)
-    md = [f"# Card value refresh {today}", f"{done} cards refreshed at US$1 = A${rate}; {left} still due.", ""]
+    md = [f"# Card value refresh {today}", f"{done} cards refreshed at US$1 = A${rate}; {left} still due."
+          + (f" ⚠️ PriceCharting refused {blocked} lookups; those cards keep their old values and will be retried." if blocked else ""), ""]
     if checks:
         md += ["## Big jumps not written (check the match)"] + checks + [""]
     if hand:
