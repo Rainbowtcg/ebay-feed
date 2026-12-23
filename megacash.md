@@ -81,12 +81,13 @@ US$1 = A$1.5382. Value = median of the last 90 days' sales at the card's grade (
 - **A$161** [Pokemon - Gengar 5/62 Holo Fossil PSA 2](https://megacash.com.au/products/pokemon-gengar-5-62-holo-fossil-psa-2) · PSA 2 · value A$129 (+25%) · ⚠️THIN
 - …131 older, in megacash.json
 
-## Over (dearer than importing): 131 (2 new)
+## Over (dearer than importing): 130 (2 new)
 - **A$341** [Pokemon - Venusaur 15/102 Holo Shadowless Base Set](https://megacash.com.au/products/pokemon-venusaur-15-102-holo-shadowless-base-set) · raw · value A$223 (+53%)
 - **A$511** [Pokemon - Espeon Holo Japanese Neo 2](https://megacash.com.au/products/pokemon-espeon-holo-japanese-neo-2) · raw · value A$208 (+146%)
-- …129 older, in megacash.json
+- …128 older, in megacash.json
 
 ## Unpriced (check by hand): 273 (75 new)
+- **A$711** [Pokemon - Lugia V 186/195 Silver Tempest BGS 9](https://megacash.com.au/products/pokemon-lugia-v-186-195-silver-tempest-bgs-9) · BGS 9 · no value yet, will be looked up on a later run
 - **A$261** [Pokemon - Mega Gengar Ex MEP073](https://megacash.com.au/products/pokemon-mega-gengar-ex-mep073) · raw · no value yet, will be looked up on a later run
 - **A$251** [Pokemon - Origin Forme Palkia Vstar 259/172 Vstar Universe CGC Pristine 10](https://megacash.com.au/products/pokemon-origin-forme-palkia-vstar-259-172-vstar-universe-cgc-pristine-10) · CGC 10 · no value yet, will be looked up on a later run
 - **A$211** [Pokemon - Pikachu Ex 008/027 1ST ED Legendary Shine Collection JPN PSA 8](https://megacash.com.au/products/pokemon-pikachu-ex-008-027-1st-ed-legendary-shine-collection-jpn-psa-8) · PSA 8 · no value yet, will be looked up on a later run
@@ -143,7 +144,6 @@ US$1 = A$1.5382. Value = median of the last 90 days' sales at the card's grade (
 - **A$341** [Pokemon - Dragonair 181/165 S&V 151 PSA 10](https://megacash.com.au/products/pokemon-dragonair-181-165-s-v-151-psa-10) · PSA 10 · no value yet, will be looked up on a later run
 - **A$311** [Pokemon - Gastly 50/102 Base Set Unlimited PSA 10](https://megacash.com.au/products/pokemon-gastly-50-102-base-set-unlimited-psa-10) · PSA 10 · no value yet, will be looked up on a later run
 - **A$271** [Pokemon - N's Zoroark Ex 286/217 Ascended Heroes PSA 10](https://megacash.com.au/products/pokemon-n-s-zoroark-ex-286-217-ascended-heroes-psa-10) · PSA 10 · no value yet, will be looked up on a later run
-- **A$261** [Pokemon - Mew Ex 193/165 S&V 151 PSA 10](https://megacash.com.au/products/pokemon-mew-ex-193-165-s-v-151-psa-10) · PSA 10 · no value yet, will be looked up on a later run
 - **A$251** [Pokemon - Galarian Zapdos SWSH283 Black Star Promo PSA 10](https://megacash.com.au/products/pokemon-galarian-zapdos-swsh283-black-star-promo) · PSA 10 · no value yet, will be looked up on a later run
 - **A$241** [Pokemon -Machoke 177/165 S&V 151 PSA 10](https://megacash.com.au/products/pokemon-machoke-177-165-s-v-151-psa-11) · PSA 10 · no value yet, will be looked up on a later run
 - **A$241** [Pokemon -Machoke 177/165 S&V 151 PSA 10](https://megacash.com.au/products/pokemon-machoke-177-165-s-v-151-psa-10) · PSA 10 · no value yet, will be looked up on a later run
