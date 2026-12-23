@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22T18:35+00:00",
- "usd_aud": 1.5414,
+ "generated": "2026-12-23T18:23+00:00",
+ "usd_aud": 1.5382,
  "rate_source": "open.er-api.com",
  "source": "PriceCharting sold-price averages (Ungraded, Grade 7, 8, 9, 9.5, PSA 10)",
  "cats": {
@@ -10,20 +10,20 @@
     "matched": "Charizard #6   Pokemon Expedition",
     "url": "https://www.pricecharting.com/game/pokemon-expedition/charizard-6",
     "usd": {
-     "raw": 343.39,
-     "g7": 1114.16,
-     "g8": 1956.1,
-     "g9": 4269.0,
-     "g95": 7997.46,
-     "g10": 124134.3
+     "raw": 374.5,
+     "g7": 1081.5,
+     "g8": 2069.39,
+     "g9": 4277.65,
+     "g95": 7119.22,
+     "g10": 79883.47
     },
     "aud": {
-     "raw": 529,
-     "g7": 1717,
-     "g8": 3015,
+     "raw": 576,
+     "g7": 1664,
+     "g8": 3183,
      "g9": 6580,
-     "g95": 12327,
-     "g10": 191341
+     "g95": 10951,
+     "g10": 122877
     }
    },
    {
@@ -32,19 +32,19 @@
     "url": "https://www.pricecharting.com/game/pokemon-expedition/dugtrio-10",
     "usd": {
      "raw": 69.38,
-     "g7": 100.03,
+     "g7": 138.3,
      "g8": 242.51,
-     "g9": 394.77,
-     "g95": 3844.77,
+     "g9": 394.59,
+     "g95": 3010.67,
      "g10": 36600.0
     },
     "aud": {
      "raw": 107,
-     "g7": 154,
-     "g8": 374,
-     "g9": 608,
-     "g95": 5926,
-     "g10": 56415
+     "g7": 213,
+     "g8": 373,
+     "g9": 607,
+     "g95": 4631,
+     "g10": 56298
     }
    },
    {
@@ -61,11 +61,11 @@
     },
     "aud": {
      "raw": 192,
-     "g7": 388,
-     "g8": 694,
-     "g9": 1291,
-     "g95": 1420,
-     "g10": 9248
+     "g7": 387,
+     "g8": 692,
+     "g9": 1288,
+     "g95": 1417,
+     "g10": 9229
     }
    },
    {
@@ -81,12 +81,12 @@
      "g10": 132257.98
     },
     "aud": {
-     "raw": 3889,
-     "g7": 12485,
-     "g8": 17957,
-     "g9": 34296,
-     "g95": 37726,
-     "g10": 203862
+     "raw": 3881,
+     "g7": 12459,
+     "g8": 17920,
+     "g9": 34225,
+     "g95": 37647,
+     "g10": 203439
     }
    },
    {
@@ -94,20 +94,20 @@
     "matched": "Charizard #146   Pokemon Skyridge",
     "url": "https://www.pricecharting.com/game/pokemon-skyridge/charizard-146",
     "usd": {
-     "raw": 4132.04,
+     "raw": 3875.16,
      "g7": 14990.0,
      "g8": 21200.0,
      "g9": 29440.0,
      "g95": 34771.22,
-     "g10": 127746.59
+     "g10": 111020.0
     },
     "aud": {
-     "raw": 6369,
-     "g7": 23106,
-     "g8": 32678,
-     "g9": 45379,
-     "g95": 53596,
-     "g10": 196909
+     "raw": 5961,
+     "g7": 23058,
+     "g8": 32610,
+     "g9": 45285,
+     "g95": 53485,
+     "g10": 170771
     }
    },
    {
@@ -123,12 +123,12 @@
      "g10": 128100.0
     },
     "aud": {
-     "raw": 5097,
-     "g7": 8236,
-     "g8": 15106,
-     "g9": 17110,
-     "g95": 30828,
-     "g10": 197453
+     "raw": 5087,
+     "g7": 8219,
+     "g8": 15074,
+     "g9": 17074,
+     "g95": 30764,
+     "g10": 197043
     }
    },
    {
@@ -138,18 +138,18 @@
     "usd": {
      "raw": 2200.0,
      "g7": 3596.51,
-     "g8": 4475.0,
-     "g9": 9068.92,
+     "g8": 4151.0,
+     "g9": 7875.0,
      "g95": 20750.0,
-     "g10": 98850.61
+     "g10": 91300.11
     },
     "aud": {
-     "raw": 3391,
-     "g7": 5544,
-     "g8": 6898,
-     "g9": 13979,
-     "g95": 31984,
-     "g10": 152368
+     "raw": 3384,
+     "g7": 5532,
+     "g8": 6385,
+     "g9": 12113,
+     "g95": 31918,
+     "g10": 140438
     }
    }
   ],
@@ -167,12 +167,12 @@
      "g10": 1180180.29
     },
     "aud": {
-     "raw": 14247,
-     "g7": 47901,
-     "g8": 59877,
-     "g9": 130486,
-     "g95": 143534,
-     "g10": 1819130
+     "raw": 14218,
+     "g7": 47801,
+     "g8": 59752,
+     "g9": 130215,
+     "g95": 143236,
+     "g10": 1815353
     }
    },
    {
@@ -188,12 +188,12 @@
      "g10": 358753.56
     },
     "aud": {
-     "raw": 2505,
-     "g7": 11293,
-     "g8": 14450,
-     "g9": 18497,
-     "g95": 29262,
-     "g10": 552983
+     "raw": 2500,
+     "g7": 11269,
+     "g8": 14420,
+     "g9": 18458,
+     "g95": 29201,
+     "g10": 551835
     }
    },
    {
@@ -209,37 +209,37 @@
      "g10": 341600.0
     },
     "aud": {
-     "raw": 10028,
-     "g7": 15269,
-     "g8": 42707,
-     "g9": 46977,
-     "g95": 74431,
-     "g10": 526542
+     "raw": 10007,
+     "g7": 15237,
+     "g8": 42618,
+     "g9": 46880,
+     "g95": 74277,
+     "g10": 525449
     }
    },
    {
     "label": "FireRed LeafGreen Charizard ex 105/112",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Dragon Frontiers Mew Gold Star 101/101",
     "matched": "Mew [Gold Star] #101   Pokemon Dragon Frontiers",
     "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/mew-gold-star-101",
     "usd": {
-     "raw": 2907.91,
+     "raw": 3057.87,
      "g7": 6400.0,
-     "g8": 9375.0,
+     "g8": 8320.0,
      "g9": 19309.5,
      "g95": 21240.0,
      "g10": 207400.0
     },
     "aud": {
-     "raw": 4482,
-     "g7": 9865,
-     "g8": 14451,
-     "g9": 29764,
-     "g95": 32739,
-     "g10": 319686
+     "raw": 4704,
+     "g7": 9844,
+     "g8": 12798,
+     "g9": 29702,
+     "g95": 32671,
+     "g10": 319023
     }
    }
   ],
@@ -257,12 +257,12 @@
      "g10": 296187.94
     },
     "aud": {
-     "raw": 7168,
-     "g7": 20115,
-     "g8": 25387,
-     "g9": 41942,
-     "g95": 46136,
-     "g10": 456544
+     "raw": 7153,
+     "g7": 20074,
+     "g8": 25335,
+     "g9": 41855,
+     "g95": 46040,
+     "g10": 455596
     }
    },
    {
@@ -278,29 +278,29 @@
      "g10": 21000.0
     },
     "aud": {
-     "raw": 539,
-     "g7": 1332,
-     "g8": 1850,
-     "g9": 6338,
-     "g95": 6972,
-     "g10": 32369
+     "raw": 538,
+     "g7": 1329,
+     "g8": 1846,
+     "g9": 6325,
+     "g95": 6957,
+     "g10": 32302
     }
    },
    {
     "label": "Dragon Frontiers Dragonite ex δ",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Dragon Frontiers Tyranitar ex δ",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Unseen Forces Celebi ex",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Holon Phantoms Mew ex",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Japanese Charizard ex 012/052 2004 Starter Deck",
@@ -316,34 +316,34 @@
     },
     "aud": {
      "raw": 208,
-     "g7": 326,
-     "g8": 483,
-     "g9": 1258,
-     "g95": 1384,
-     "g10": 11332
+     "g7": 325,
+     "g8": 482,
+     "g9": 1256,
+     "g95": 1381,
+     "g10": 11308
     }
    }
   ],
   "DP & Platinum": [
    {
     "label": "Stormfront Raichu LV.X 99/100",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Supreme Victors Charizard G LV.X",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Supreme Victors Garchomp C LV.X",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Darkrai LV.X",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Arceus Gengar LV.X",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "HGSS & Prime": [
@@ -361,11 +361,11 @@
     },
     "aud": {
      "raw": 177,
-     "g7": 321,
-     "g8": 401,
-     "g9": 1806,
-     "g95": 1987,
-     "g10": 17499
+     "g7": 320,
+     "g8": 400,
+     "g9": 1803,
+     "g95": 1983,
+     "g10": 17463
     }
    },
    {
@@ -381,12 +381,12 @@
      "g10": 5287.51
     },
     "aud": {
-     "raw": 177,
-     "g7": 257,
-     "g8": 620,
-     "g9": 1587,
-     "g95": 1745,
-     "g10": 8150
+     "raw": 176,
+     "g7": 256,
+     "g8": 619,
+     "g9": 1583,
+     "g95": 1741,
+     "g10": 8133
     }
    },
    {
@@ -402,12 +402,12 @@
      "g10": 8600.0
     },
     "aud": {
-     "raw": 170,
-     "g7": 432,
-     "g8": 581,
-     "g9": 1926,
-     "g95": 2118,
-     "g10": 13256
+     "raw": 169,
+     "g7": 431,
+     "g8": 579,
+     "g9": 1922,
+     "g95": 2113,
+     "g10": 13229
     }
    },
    {
@@ -424,11 +424,11 @@
     },
     "aud": {
      "raw": 139,
-     "g7": 347,
-     "g8": 636,
-     "g9": 2166,
-     "g95": 2929,
-     "g10": 16048
+     "g7": 346,
+     "g8": 635,
+     "g9": 2161,
+     "g95": 2923,
+     "g10": 16015
     }
    },
    {
@@ -447,46 +447,46 @@
      "raw": 71,
      "g7": 238,
      "g8": 308,
-     "g9": 489,
-     "g95": 538,
-     "g10": 8277
+     "g9": 488,
+     "g95": 537,
+     "g10": 8260
     }
    },
    {
     "label": "HeartGold SoulSilver Typhlosion Prime 110/123",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "XY Generations": [
    {
     "label": "Sylveon EX RC21",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "M Gardevoir EX RC31",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Charizard RC5",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Charizard EX 11/83",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Celebi / Prism Star / promos": [
    {
     "label": "Neo Destiny Shining Celebi 106/105",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Lost Thunder Ditto Prism Star 154/214",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Unseen Forces Celebi ex",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "WotC classics": [
@@ -503,12 +503,12 @@
      "g10": 32775.87
     },
     "aud": {
-     "raw": 462,
-     "g7": 1102,
-     "g8": 1836,
-     "g9": 4665,
-     "g95": 11203,
-     "g10": 50521
+     "raw": 461,
+     "g7": 1100,
+     "g8": 1832,
+     "g9": 4655,
+     "g95": 11180,
+     "g10": 50416
     }
    },
    {
@@ -516,20 +516,20 @@
     "matched": "Umbreon #13   Pokemon Neo Discovery",
     "url": "https://www.pricecharting.com/game/pokemon-neo-discovery/umbreon-13",
     "usd": {
-     "raw": 405.0,
-     "g7": 700.0,
-     "g8": 972.71,
-     "g9": 1538.0,
+     "raw": 414.02,
+     "g7": 734.99,
+     "g8": 962.27,
+     "g9": 1717.03,
      "g95": 6100.0,
      "g10": 18100.0
     },
     "aud": {
-     "raw": 624,
-     "g7": 1079,
-     "g8": 1499,
-     "g9": 2371,
-     "g95": 9403,
-     "g10": 27899
+     "raw": 637,
+     "g7": 1131,
+     "g8": 1480,
+     "g9": 2641,
+     "g95": 9383,
+     "g10": 27841
     }
    },
    {
@@ -537,20 +537,20 @@
     "matched": "Lugia #9   Pokemon Neo Genesis",
     "url": "https://www.pricecharting.com/game/pokemon-neo-genesis/lugia-9",
     "usd": {
-     "raw": 337.6,
-     "g7": 736.74,
-     "g8": 1232.3,
-     "g9": 2098.43,
+     "raw": 389.69,
+     "g7": 716.91,
+     "g8": 1178.77,
+     "g9": 1961.89,
      "g95": 2775.0,
      "g10": 32100.0
     },
     "aud": {
-     "raw": 520,
-     "g7": 1136,
-     "g8": 1899,
-     "g9": 3235,
-     "g95": 4277,
-     "g10": 49479
+     "raw": 599,
+     "g7": 1103,
+     "g8": 1813,
+     "g9": 3018,
+     "g95": 4269,
+     "g10": 49376
     }
    },
    {
@@ -558,20 +558,20 @@
     "matched": "Gengar #5   Pokemon Fossil",
     "url": "https://www.pricecharting.com/game/pokemon-fossil/gengar-5",
     "usd": {
-     "raw": 83.79,
-     "g7": 207.92,
-     "g8": 359.84,
+     "raw": 78.52,
+     "g7": 214.5,
+     "g8": 350.34,
      "g9": 425.0,
      "g95": 551.12,
-     "g10": 18000.0
+     "g10": 24000.0
     },
     "aud": {
-     "raw": 129,
-     "g7": 320,
-     "g8": 555,
-     "g9": 655,
-     "g95": 849,
-     "g10": 27745
+     "raw": 121,
+     "g7": 330,
+     "g8": 539,
+     "g9": 654,
+     "g95": 848,
+     "g10": 36917
     }
    },
    {
@@ -590,28 +590,28 @@
      "raw": 31,
      "g7": 94,
      "g8": 182,
-     "g9": 270,
-     "g95": 445,
-     "g10": 7152
+     "g9": 269,
+     "g95": 444,
+     "g10": 7137
     }
    }
   ],
   "Japanese vintage": [
    {
     "label": "Japanese Base Set Charizard No.006",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Japanese Neo Destiny Dark Gengar No.094",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Japanese Neo Discovery Umbreon No.197",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Japanese Neo Genesis Lugia No.249",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Undaunted reverse & Scyther": [
@@ -631,14 +631,14 @@
      "raw": 81,
      "g7": 187,
      "g8": 313,
-     "g9": 462,
-     "g95": 509,
-     "g10": 1056
+     "g9": 461,
+     "g95": 508,
+     "g10": 1054
     }
    },
    {
     "label": "Undaunted Scyther 36/90 reverse",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Undaunted Umbreon 10/90 holo",
@@ -655,29 +655,29 @@
     "aud": {
      "raw": 39,
      "g7": 158,
-     "g8": 364,
-     "g9": 373,
-     "g95": 410,
-     "g10": 5912
+     "g8": 363,
+     "g9": 372,
+     "g95": 409,
+     "g10": 5900
     }
    }
   ],
   "Want list: other": [
    {
     "label": "FireRed LeafGreen Pidgeot 10/112",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Plasma Freeze Latias EX 112/116",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Ancient Origins Sceptile EX 84/98",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Galarian Ponyta SWSH013",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "XY Evolutions": [
@@ -694,100 +694,100 @@
      "g10": 9322.67
     },
     "aud": {
-     "raw": 116,
+     "raw": 115,
      "g7": 141,
      "g8": 190,
-     "g9": 311,
-     "g95": 617,
-     "g10": 14370
+     "g9": 310,
+     "g95": 615,
+     "g10": 14340
     }
    },
    {
     "label": "Evolutions Charizard EX 12/108",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Evolutions Blastoise 2/108",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Evolutions Venusaur 15/108",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Shining / Legend / POP": [
    {
     "label": "Neo Destiny Shining Charizard 107/105",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Neo Revelation Shining Magikarp 66/64",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Neo Revelation Shining Gyarados 65/64",
     "matched": "Shining Gyarados #65   Pokemon Neo Revelation",
     "url": "https://www.pricecharting.com/game/pokemon-neo-revelation/shining-gyarados-65",
     "usd": {
-     "raw": 614.59,
+     "raw": 634.4,
      "g7": 1250.0,
-     "g8": 1844.44,
-     "g9": 3160.73,
-     "g95": 3477.0,
-     "g10": 17131.66
+     "g8": 1835.22,
+     "g9": 3853.33,
+     "g95": 4239.0,
+     "g10": 17112.02
     },
     "aud": {
-     "raw": 947,
-     "g7": 1927,
-     "g8": 2843,
-     "g9": 4872,
-     "g95": 5359,
-     "g10": 26407
+     "raw": 976,
+     "g7": 1923,
+     "g8": 2823,
+     "g9": 5927,
+     "g95": 6520,
+     "g10": 26322
     }
    }
   ],
   "BW & XY era": [
    {
     "label": "Flashfire Charizard EX 100/106 full art",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Roaring Skies M Rayquaza EX 105/108",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "BREAKthrough Mewtwo EX 164/162",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Furious Fists Lucario EX 107/111",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Primes & chase cards": [
    {
     "label": "HeartGold SoulSilver Feraligatr Prime 108/123",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Unleashed Kingdra Prime 85/95",
     "matched": "Kingdra #85   Pokemon Unleashed",
     "url": "https://www.pricecharting.com/game/pokemon-unleashed/kingdra-85",
     "usd": {
-     "raw": 84.95,
-     "g7": 310.0,
-     "g8": 310.0,
+     "raw": 85.0,
+     "g7": 150.0,
+     "g8": 187.5,
      "g9": 721.0,
      "g95": 793.0,
      "g10": 6300.0
     },
     "aud": {
      "raw": 131,
-     "g7": 478,
-     "g8": 478,
-     "g9": 1111,
-     "g95": 1222,
-     "g10": 9711
+     "g7": 231,
+     "g8": 288,
+     "g9": 1109,
+     "g95": 1220,
+     "g10": 9691
     }
    },
    {
@@ -804,11 +804,11 @@
     },
     "aud": {
      "raw": 213,
-     "g7": 415,
-     "g8": 651,
-     "g9": 1256,
-     "g95": 1850,
-     "g10": 17856
+     "g7": 414,
+     "g8": 650,
+     "g9": 1254,
+     "g95": 1846,
+     "g10": 17819
     }
    }
   ],
@@ -826,12 +826,12 @@
      "g10": 1966.88
     },
     "aud": {
-     "raw": 49,
+     "raw": 48,
      "g7": 108,
      "g8": 150,
-     "g9": 849,
-     "g95": 934,
-     "g10": 3032
+     "g9": 848,
+     "g95": 932,
+     "g10": 3025
     }
    },
    {
@@ -850,9 +850,9 @@
      "raw": 42,
      "g7": 61,
      "g8": 116,
-     "g9": 250,
+     "g9": 249,
      "g95": 274,
-     "g10": 2393
+     "g10": 2388
     }
    },
    {
@@ -868,12 +868,12 @@
      "g10": 762.0
     },
     "aud": {
-     "raw": 72,
+     "raw": 71,
      "g7": 147,
      "g8": 213,
-     "g9": 435,
-     "g95": 478,
-     "g10": 1175
+     "g9": 434,
+     "g95": 477,
+     "g10": 1172
     }
    },
    {
@@ -881,20 +881,20 @@
     "matched": "Kingdra #8   Pokemon Neo Genesis",
     "url": "https://www.pricecharting.com/game/pokemon-neo-genesis/kingdra-8",
     "usd": {
-     "raw": 17.19,
+     "raw": 17.1,
      "g7": 40.0,
      "g8": 65.0,
-     "g9": 173.0,
-     "g95": 190.0,
+     "g9": 165.5,
+     "g95": 182.0,
      "g10": 2000.0
     },
     "aud": {
      "raw": 26,
      "g7": 62,
      "g8": 100,
-     "g9": 267,
-     "g95": 293,
-     "g10": 3083
+     "g9": 255,
+     "g95": 280,
+     "g10": 3076
     }
    },
    {
@@ -913,82 +913,82 @@
      "raw": 27,
      "g7": 77,
      "g8": 154,
-     "g9": 476,
-     "g95": 523,
-     "g10": 12412
+     "g9": 475,
+     "g95": 521,
+     "g10": 12386
     }
    }
   ],
   "Promos: WotC & Japanese vintage": [
    {
     "label": "WotC Black Star Mew #8",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "WotC Black Star Mew #9",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Japanese CoroCoro Shining Mew",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Promos: EX / DP / HGSS": [
    {
     "label": "Nintendo Black Star Rayquaza ex 039",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Promos: BW & XY": [
    {
     "label": "Umbreon 115/BW-P",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Rayquaza 144/BW-P",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Reshiram EX 158/BW-P",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Charizard EX XY121",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Promos: SM / SWSH / SV / Mega": [
    {
     "label": "Mew SM215",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Pikachu with Grey Felt Hat SVP 085",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Movie & event promos": [
    {
     "label": "Japanese 10th Movie Mewtwo promo",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Japanese 10th Movie Deoxys promo",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Mew": [
    {
     "label": "Japanese Best of XY Mew 044/171",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Legend Maker Mew 10/92",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Secret Wonders Mew 15/132",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Triumphant Mew Prime 97/102",
@@ -1003,41 +1003,41 @@
      "g10": 21459.19
     },
     "aud": {
-     "raw": 462,
-     "g7": 1141,
-     "g8": 1225,
-     "g9": 2222,
-     "g95": 3468,
-     "g10": 33077
+     "raw": 461,
+     "g7": 1138,
+     "g8": 1223,
+     "g9": 2218,
+     "g95": 3461,
+     "g10": 33009
     }
    },
    {
     "label": "Japanese CP5 Dream Shine Mew 016/036",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Southern Islands": [
    {
     "label": "Southern Islands Mew",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Southern Islands Lugia",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Mega Cash list": [
    {
     "label": "Primal Clash Kyogre EX 148/160",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Japanese Cold Flare Terrakion 064/059",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Japanese Rising Fist Dragonite EX 100/096",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Slab play cards": [
@@ -1046,20 +1046,20 @@
     "matched": "Shining Gyarados #65   Pokemon Neo Revelation",
     "url": "https://www.pricecharting.com/game/pokemon-neo-revelation/shining-gyarados-65",
     "usd": {
-     "raw": 614.59,
+     "raw": 634.4,
      "g7": 1250.0,
-     "g8": 1844.44,
-     "g9": 3160.73,
-     "g95": 3477.0,
-     "g10": 17131.66
+     "g8": 1835.22,
+     "g9": 3853.33,
+     "g95": 4239.0,
+     "g10": 17112.02
     },
     "aud": {
-     "raw": 947,
-     "g7": 1927,
-     "g8": 2843,
-     "g9": 4872,
-     "g95": 5359,
-     "g10": 26407
+     "raw": 976,
+     "g7": 1923,
+     "g8": 2823,
+     "g9": 5927,
+     "g95": 6520,
+     "g10": 26322
     }
    },
    {
@@ -1075,12 +1075,12 @@
      "g10": 296187.94
     },
     "aud": {
-     "raw": 7168,
-     "g7": 20115,
-     "g8": 25387,
-     "g9": 41942,
-     "g95": 46136,
-     "g10": 456544
+     "raw": 7153,
+     "g7": 20074,
+     "g8": 25335,
+     "g9": 41855,
+     "g95": 46040,
+     "g10": 455596
     }
    },
    {
@@ -1096,12 +1096,12 @@
      "g10": 1180180.29
     },
     "aud": {
-     "raw": 14247,
-     "g7": 47901,
-     "g8": 59877,
-     "g9": 130486,
-     "g95": 143534,
-     "g10": 1819130
+     "raw": 14218,
+     "g7": 47801,
+     "g8": 59752,
+     "g9": 130215,
+     "g95": 143236,
+     "g10": 1815353
     }
    },
    {
@@ -1109,20 +1109,20 @@
     "matched": "Charizard #146   Pokemon Skyridge",
     "url": "https://www.pricecharting.com/game/pokemon-skyridge/charizard-146",
     "usd": {
-     "raw": 4132.04,
+     "raw": 3875.16,
      "g7": 14990.0,
      "g8": 21200.0,
      "g9": 29440.0,
      "g95": 34771.22,
-     "g10": 127746.59
+     "g10": 111020.0
     },
     "aud": {
-     "raw": 6369,
-     "g7": 23106,
-     "g8": 32678,
-     "g9": 45379,
-     "g95": 53596,
-     "g10": 196909
+     "raw": 5961,
+     "g7": 23058,
+     "g8": 32610,
+     "g9": 45285,
+     "g95": 53485,
+     "g10": 170771
     }
    }
   ],
@@ -1140,17 +1140,17 @@
      "g10": 70000.0
     },
     "aud": {
-     "raw": 1079,
-     "g7": 2013,
-     "g8": 3157,
-     "g9": 4665,
-     "g95": 5131,
-     "g10": 107898
+     "raw": 1077,
+     "g7": 2008,
+     "g8": 3150,
+     "g9": 4655,
+     "g95": 5121,
+     "g10": 107674
     }
    },
    {
     "label": "Japanese Plasma Gale Charizard 077/070",
-    "error": "HTTP Error 403: Forbidden"
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "Slab plays": [
@@ -1168,11 +1168,11 @@
     },
     "aud": {
      "raw": 208,
-     "g7": 326,
-     "g8": 483,
-     "g9": 1258,
-     "g95": 1384,
-     "g10": 11332
+     "g7": 325,
+     "g8": 482,
+     "g9": 1256,
+     "g95": 1381,
+     "g10": 11308
     }
    },
    {
@@ -1188,75 +1188,75 @@
      "g10": 21000.0
     },
     "aud": {
-     "raw": 539,
-     "g7": 1332,
-     "g8": 1850,
-     "g9": 6338,
-     "g95": 6972,
-     "g10": 32369
+     "raw": 538,
+     "g7": 1329,
+     "g8": 1846,
+     "g9": 6325,
+     "g95": 6957,
+     "g10": 32302
     }
    }
   ]
  },
  "errors": [
-  "EX era | FireRed LeafGreen Charizard ex 105/112: HTTP Error 403: Forbidden",
-  "EX era chase cards | Dragon Frontiers Dragonite ex δ: HTTP Error 403: Forbidden",
-  "EX era chase cards | Dragon Frontiers Tyranitar ex δ: HTTP Error 403: Forbidden",
-  "EX era chase cards | Unseen Forces Celebi ex: HTTP Error 403: Forbidden",
-  "EX era chase cards | Holon Phantoms Mew ex: HTTP Error 403: Forbidden",
-  "DP & Platinum | Stormfront Raichu LV.X 99/100: HTTP Error 403: Forbidden",
-  "DP & Platinum | Supreme Victors Charizard G LV.X: HTTP Error 403: Forbidden",
-  "DP & Platinum | Supreme Victors Garchomp C LV.X: HTTP Error 403: Forbidden",
-  "DP & Platinum | Darkrai LV.X: HTTP Error 403: Forbidden",
-  "DP & Platinum | Arceus Gengar LV.X: HTTP Error 403: Forbidden",
-  "HGSS & Prime | HeartGold SoulSilver Typhlosion Prime 110/123: HTTP Error 403: Forbidden",
-  "XY Generations | Sylveon EX RC21: HTTP Error 403: Forbidden",
-  "XY Generations | M Gardevoir EX RC31: HTTP Error 403: Forbidden",
-  "XY Generations | Charizard RC5: HTTP Error 403: Forbidden",
-  "XY Generations | Charizard EX 11/83: HTTP Error 403: Forbidden",
-  "Celebi / Prism Star / promos | Neo Destiny Shining Celebi 106/105: HTTP Error 403: Forbidden",
-  "Celebi / Prism Star / promos | Lost Thunder Ditto Prism Star 154/214: HTTP Error 403: Forbidden",
-  "Celebi / Prism Star / promos | Unseen Forces Celebi ex: HTTP Error 403: Forbidden",
-  "Japanese vintage | Japanese Base Set Charizard No.006: HTTP Error 403: Forbidden",
-  "Japanese vintage | Japanese Neo Destiny Dark Gengar No.094: HTTP Error 403: Forbidden",
-  "Japanese vintage | Japanese Neo Discovery Umbreon No.197: HTTP Error 403: Forbidden",
-  "Japanese vintage | Japanese Neo Genesis Lugia No.249: HTTP Error 403: Forbidden",
-  "Undaunted reverse & Scyther | Undaunted Scyther 36/90 reverse: HTTP Error 403: Forbidden",
-  "Want list: other | FireRed LeafGreen Pidgeot 10/112: HTTP Error 403: Forbidden",
-  "Want list: other | Plasma Freeze Latias EX 112/116: HTTP Error 403: Forbidden",
-  "Want list: other | Ancient Origins Sceptile EX 84/98: HTTP Error 403: Forbidden",
-  "Want list: other | Galarian Ponyta SWSH013: HTTP Error 403: Forbidden",
-  "XY Evolutions | Evolutions Charizard EX 12/108: HTTP Error 403: Forbidden",
-  "XY Evolutions | Evolutions Blastoise 2/108: HTTP Error 403: Forbidden",
-  "XY Evolutions | Evolutions Venusaur 15/108: HTTP Error 403: Forbidden",
-  "Shining / Legend / POP | Neo Destiny Shining Charizard 107/105: HTTP Error 403: Forbidden",
-  "Shining / Legend / POP | Neo Revelation Shining Magikarp 66/64: HTTP Error 403: Forbidden",
-  "BW & XY era | Flashfire Charizard EX 100/106 full art: HTTP Error 403: Forbidden",
-  "BW & XY era | Roaring Skies M Rayquaza EX 105/108: HTTP Error 403: Forbidden",
-  "BW & XY era | BREAKthrough Mewtwo EX 164/162: HTTP Error 403: Forbidden",
-  "BW & XY era | Furious Fists Lucario EX 107/111: HTTP Error 403: Forbidden",
-  "Primes & chase cards | HeartGold SoulSilver Feraligatr Prime 108/123: HTTP Error 403: Forbidden",
-  "Promos: WotC & Japanese vintage | WotC Black Star Mew #8: HTTP Error 403: Forbidden",
-  "Promos: WotC & Japanese vintage | WotC Black Star Mew #9: HTTP Error 403: Forbidden",
-  "Promos: WotC & Japanese vintage | Japanese CoroCoro Shining Mew: HTTP Error 403: Forbidden",
-  "Promos: EX / DP / HGSS | Nintendo Black Star Rayquaza ex 039: HTTP Error 403: Forbidden",
-  "Promos: BW & XY | Umbreon 115/BW-P: HTTP Error 403: Forbidden",
-  "Promos: BW & XY | Rayquaza 144/BW-P: HTTP Error 403: Forbidden",
-  "Promos: BW & XY | Reshiram EX 158/BW-P: HTTP Error 403: Forbidden",
-  "Promos: BW & XY | Charizard EX XY121: HTTP Error 403: Forbidden",
-  "Promos: SM / SWSH / SV / Mega | Mew SM215: HTTP Error 403: Forbidden",
-  "Promos: SM / SWSH / SV / Mega | Pikachu with Grey Felt Hat SVP 085: HTTP Error 403: Forbidden",
-  "Movie & event promos | Japanese 10th Movie Mewtwo promo: HTTP Error 403: Forbidden",
-  "Movie & event promos | Japanese 10th Movie Deoxys promo: HTTP Error 403: Forbidden",
-  "Mew | Japanese Best of XY Mew 044/171: HTTP Error 403: Forbidden",
-  "Mew | Legend Maker Mew 10/92: HTTP Error 403: Forbidden",
-  "Mew | Secret Wonders Mew 15/132: HTTP Error 403: Forbidden",
-  "Mew | Japanese CP5 Dream Shine Mew 016/036: HTTP Error 403: Forbidden",
-  "Southern Islands | Southern Islands Mew: HTTP Error 403: Forbidden",
-  "Southern Islands | Southern Islands Lugia: HTTP Error 403: Forbidden",
-  "Mega Cash list | Primal Clash Kyogre EX 148/160: HTTP Error 403: Forbidden",
-  "Mega Cash list | Japanese Cold Flare Terrakion 064/059: HTTP Error 403: Forbidden",
-  "Mega Cash list | Japanese Rising Fist Dragonite EX 100/096: HTTP Error 403: Forbidden",
-  "BW / Plasma-era secret rares | Japanese Plasma Gale Charizard 077/070: HTTP Error 403: Forbidden"
+  "EX era | FireRed LeafGreen Charizard ex 105/112: PriceCharting refused the lookup (403); will retry",
+  "EX era chase cards | Dragon Frontiers Dragonite ex δ: PriceCharting refused the lookup (403); will retry",
+  "EX era chase cards | Dragon Frontiers Tyranitar ex δ: PriceCharting refused the lookup (403); will retry",
+  "EX era chase cards | Unseen Forces Celebi ex: PriceCharting refused the lookup (403); will retry",
+  "EX era chase cards | Holon Phantoms Mew ex: PriceCharting refused the lookup (403); will retry",
+  "DP & Platinum | Stormfront Raichu LV.X 99/100: PriceCharting refused the lookup (403); will retry",
+  "DP & Platinum | Supreme Victors Charizard G LV.X: PriceCharting refused the lookup (403); will retry",
+  "DP & Platinum | Supreme Victors Garchomp C LV.X: PriceCharting refused the lookup (403); will retry",
+  "DP & Platinum | Darkrai LV.X: PriceCharting refused the lookup (403); will retry",
+  "DP & Platinum | Arceus Gengar LV.X: PriceCharting refused the lookup (403); will retry",
+  "HGSS & Prime | HeartGold SoulSilver Typhlosion Prime 110/123: PriceCharting refused the lookup (403); will retry",
+  "XY Generations | Sylveon EX RC21: PriceCharting refused the lookup (403); will retry",
+  "XY Generations | M Gardevoir EX RC31: PriceCharting refused the lookup (403); will retry",
+  "XY Generations | Charizard RC5: PriceCharting refused the lookup (403); will retry",
+  "XY Generations | Charizard EX 11/83: PriceCharting refused the lookup (403); will retry",
+  "Celebi / Prism Star / promos | Neo Destiny Shining Celebi 106/105: PriceCharting refused the lookup (403); will retry",
+  "Celebi / Prism Star / promos | Lost Thunder Ditto Prism Star 154/214: PriceCharting refused the lookup (403); will retry",
+  "Celebi / Prism Star / promos | Unseen Forces Celebi ex: PriceCharting refused the lookup (403); will retry",
+  "Japanese vintage | Japanese Base Set Charizard No.006: PriceCharting refused the lookup (403); will retry",
+  "Japanese vintage | Japanese Neo Destiny Dark Gengar No.094: PriceCharting refused the lookup (403); will retry",
+  "Japanese vintage | Japanese Neo Discovery Umbreon No.197: PriceCharting refused the lookup (403); will retry",
+  "Japanese vintage | Japanese Neo Genesis Lugia No.249: PriceCharting refused the lookup (403); will retry",
+  "Undaunted reverse & Scyther | Undaunted Scyther 36/90 reverse: PriceCharting refused the lookup (403); will retry",
+  "Want list: other | FireRed LeafGreen Pidgeot 10/112: PriceCharting refused the lookup (403); will retry",
+  "Want list: other | Plasma Freeze Latias EX 112/116: PriceCharting refused the lookup (403); will retry",
+  "Want list: other | Ancient Origins Sceptile EX 84/98: PriceCharting refused the lookup (403); will retry",
+  "Want list: other | Galarian Ponyta SWSH013: PriceCharting refused the lookup (403); will retry",
+  "XY Evolutions | Evolutions Charizard EX 12/108: PriceCharting refused the lookup (403); will retry",
+  "XY Evolutions | Evolutions Blastoise 2/108: PriceCharting refused the lookup (403); will retry",
+  "XY Evolutions | Evolutions Venusaur 15/108: PriceCharting refused the lookup (403); will retry",
+  "Shining / Legend / POP | Neo Destiny Shining Charizard 107/105: PriceCharting refused the lookup (403); will retry",
+  "Shining / Legend / POP | Neo Revelation Shining Magikarp 66/64: PriceCharting refused the lookup (403); will retry",
+  "BW & XY era | Flashfire Charizard EX 100/106 full art: PriceCharting refused the lookup (403); will retry",
+  "BW & XY era | Roaring Skies M Rayquaza EX 105/108: PriceCharting refused the lookup (403); will retry",
+  "BW & XY era | BREAKthrough Mewtwo EX 164/162: PriceCharting refused the lookup (403); will retry",
+  "BW & XY era | Furious Fists Lucario EX 107/111: PriceCharting refused the lookup (403); will retry",
+  "Primes & chase cards | HeartGold SoulSilver Feraligatr Prime 108/123: PriceCharting refused the lookup (403); will retry",
+  "Promos: WotC & Japanese vintage | WotC Black Star Mew #8: PriceCharting refused the lookup (403); will retry",
+  "Promos: WotC & Japanese vintage | WotC Black Star Mew #9: PriceCharting refused the lookup (403); will retry",
+  "Promos: WotC & Japanese vintage | Japanese CoroCoro Shining Mew: PriceCharting refused the lookup (403); will retry",
+  "Promos: EX / DP / HGSS | Nintendo Black Star Rayquaza ex 039: PriceCharting refused the lookup (403); will retry",
+  "Promos: BW & XY | Umbreon 115/BW-P: PriceCharting refused the lookup (403); will retry",
+  "Promos: BW & XY | Rayquaza 144/BW-P: PriceCharting refused the lookup (403); will retry",
+  "Promos: BW & XY | Reshiram EX 158/BW-P: PriceCharting refused the lookup (403); will retry",
+  "Promos: BW & XY | Charizard EX XY121: PriceCharting refused the lookup (403); will retry",
+  "Promos: SM / SWSH / SV / Mega | Mew SM215: PriceCharting refused the lookup (403); will retry",
+  "Promos: SM / SWSH / SV / Mega | Pikachu with Grey Felt Hat SVP 085: PriceCharting refused the lookup (403); will retry",
+  "Movie & event promos | Japanese 10th Movie Mewtwo promo: PriceCharting refused the lookup (403); will retry",
+  "Movie & event promos | Japanese 10th Movie Deoxys promo: PriceCharting refused the lookup (403); will retry",
+  "Mew | Japanese Best of XY Mew 044/171: PriceCharting refused the lookup (403); will retry",
+  "Mew | Legend Maker Mew 10/92: PriceCharting refused the lookup (403); will retry",
+  "Mew | Secret Wonders Mew 15/132: PriceCharting refused the lookup (403); will retry",
+  "Mew | Japanese CP5 Dream Shine Mew 016/036: PriceCharting refused the lookup (403); will retry",
+  "Southern Islands | Southern Islands Mew: PriceCharting refused the lookup (403); will retry",
+  "Southern Islands | Southern Islands Lugia: PriceCharting refused the lookup (403); will retry",
+  "Mega Cash list | Primal Clash Kyogre EX 148/160: PriceCharting refused the lookup (403); will retry",
+  "Mega Cash list | Japanese Cold Flare Terrakion 064/059: PriceCharting refused the lookup (403); will retry",
+  "Mega Cash list | Japanese Rising Fist Dragonite EX 100/096: PriceCharting refused the lookup (403); will retry",
+  "BW / Plasma-era secret rares | Japanese Plasma Gale Charizard 077/070: PriceCharting refused the lookup (403); will retry"
  ]
 }
