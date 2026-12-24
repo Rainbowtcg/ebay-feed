@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:23+00:00",
+ "generated": "2026-12-24T02:09+00:00",
  "usd_aud": 1.5388,
  "rate_source": "open.er-api.com",
  "lookups_this_run": 250,
@@ -1730,18 +1730,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/venusaur-15",
    "matched": "Venusaur #15   Pokemon Base Set",
    "aud": {
-    "raw": 93,
-    "g7": 264,
-    "g8": 435,
-    "g9": 727,
-    "g95": 800,
-    "g10": 4261
+    "raw": 108,
+    "g7": 262,
+    "g8": 370,
+    "g9": 749,
+    "g95": 823,
+    "g10": 5003
    },
    "basis": {
-    "n90": 11,
-    "last": "2026-12-16",
+    "n90": 13,
+    "last": "2026-12-23",
     "basis": "90-day NM median",
-    "pc_avg": 60.5,
+    "pc_avg": 70.33,
     "grade": "raw (NM)"
    },
    "value": 223,
@@ -1749,8 +1749,8 @@
    "gap": 0.38,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -41,
-   "psa9_net": 157
+   "psa8_net": -55,
+   "psa9_net": 169
   },
   {
    "title": "Pokemon - Champions Festival Worlds 2013 BW-P JPN",
@@ -2930,23 +2930,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-mega-dream-ex/mega-gengar-ex-230",
    "matched": "Mega Gengar ex #230   Pokemon Japanese Mega Dream ex",
    "aud": {
-    "raw": 26,
-    "g7": 23,
-    "g8": 29,
-    "g9": 33,
+    "raw": 24,
+    "g7": 25,
+    "g8": 32,
+    "g9": 36,
     "g95": 44,
-    "g10": 69
+    "g10": 75
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-16",
+    "last": "2026-12-23",
     "basis": "90-day median",
-    "pc_avg": 45.0,
+    "pc_avg": 48.48,
     "grade": "PSA 10"
    },
-   "value": 76,
-   "landed": 133,
-   "gap": 0.92,
+   "value": 75,
+   "landed": 132,
+   "gap": 0.95,
    "thin": false,
    "signal": "OVER"
   },
@@ -3783,21 +3783,21 @@
    "aud": {
     "raw": 11,
     "g7": 16,
-    "g8": 23,
-    "g9": 35,
-    "g95": 38,
-    "g10": 83
+    "g8": 21,
+    "g9": 36,
+    "g95": 40,
+    "g10": 79
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-11",
+    "last": "2026-12-20",
     "basis": "90-day median",
-    "pc_avg": 53.7,
+    "pc_avg": 51.14,
     "grade": "PSA 10"
    },
-   "value": 69,
-   "landed": 126,
-   "gap": 0.47,
+   "value": 70,
+   "landed": 127,
+   "gap": 0.44,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -3829,13 +3829,13 @@
     "g8": 19,
     "g9": 20,
     "g95": 22,
-    "g10": 67
+    "g10": 66
    },
    "basis": {
     "n90": 6,
     "last": "2026-12-09",
     "basis": "90-day median",
-    "pc_avg": 43.4,
+    "pc_avg": 43.17,
     "grade": "PSA 10"
    },
    "value": 69,
@@ -16737,10 +16737,10 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-rocket-gang/dark-magneton-82",
    "matched": "Dark Magneton #82   Pokemon Japanese Rocket Gang",
    "aud": {
-    "raw": 26,
+    "raw": 27,
     "g7": 56,
-    "g8": 72,
-    "g9": 112,
+    "g8": 68,
+    "g9": 117,
     "g95": 154,
     "g10": 746
    },
@@ -16748,7 +16748,7 @@
     "n90": 30,
     "last": "2026-12-23",
     "basis": "90-day median",
-    "pc_avg": 73.1,
+    "pc_avg": 76.2,
     "grade": "PSA 9"
    },
    "value": 122,
@@ -17270,10 +17270,10 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-rocket-gang/dark-magneton-82",
    "matched": "Dark Magneton #82   Pokemon Japanese Rocket Gang",
    "aud": {
-    "raw": 26,
+    "raw": 27,
     "g7": 56,
-    "g8": 72,
-    "g9": 112,
+    "g8": 68,
+    "g9": 117,
     "g95": 154,
     "g10": 746
    },
@@ -17281,7 +17281,7 @@
     "n90": 30,
     "last": "2026-12-23",
     "basis": "90-day median",
-    "pc_avg": 73.1,
+    "pc_avg": 76.2,
     "grade": "PSA 9"
    },
    "value": 122,
