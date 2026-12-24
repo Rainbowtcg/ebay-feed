@@ -1,6 +1,6 @@
 {
  "note": "Card values in A$ by grade. tg: rows come from the Slab Finder's TG benchmarks; others from PriceCharting (US$ x 1.4232). Edit or add entries freely: num = card number as printed (leading zeros dropped, or No.151 for old Japanese), words = name words that must all be in the title, keys = set words (any one must be in the title; empty = number is enough), first = 1st Edition only, rev = reverse/mirror only. slab = played-copy grading targets: low = typical low-grade (lowg) sale A$, mid = PSA 7 sale A$; the feed lists raw copies where grading clears fees.",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "cards": [
   {
    "id": "tg:Fossil 1st Edition Hypno 8/62",
@@ -25382,9 +25382,9 @@
     "PSA 9": 67,
     "PSA 10": 1154
    },
-   "src": "PriceCharting 2026-12-23 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-thunderclap-spark/ditto-prism-star-43",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 9"
    ],
@@ -35494,11 +35494,11 @@
     "PSA 7": 29,
     "PSA 8": 131,
     "PSA 9": 181,
-    "PSA 10": 5204
+    "PSA 10": 2714
    },
-   "src": "PriceCharting 2026-12-23 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-advent-of-arceus/salamence-lvx-72",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "thin": [
     "Raw",
     "PSA 4",
@@ -47227,14 +47227,14 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 1548,
-    "PSA 8": 591,
-    "PSA 9": 1708,
-    "PSA 10": 14660
+    "Raw": 1539,
+    "PSA 8": 588,
+    "PSA 9": 1699,
+    "PSA 10": 14576
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-arceus/raichu-prerelease-staff-27",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "Raw",
     "PSA 8",
@@ -48194,11 +48194,11 @@
    "g": {
     "Raw": 9,
     "PSA 9": 26,
-    "PSA 10": 87
+    "PSA 10": 231
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-aura-seeker/sceptile-ex-91",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -48804,15 +48804,14 @@
    "rev": false,
    "g": {
     "Raw": 43,
-    "PSA 9": 81,
-    "PSA 10": 299
+    "PSA 9": 80,
+    "PSA 10": 757
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-tag-all-stars/darkrai-prism-star-77",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
-    "PSA 9",
-    "PSA 10"
+    "PSA 9"
    ],
    "auto": 1,
    "alias": 1
@@ -49099,11 +49098,11 @@
    "rev": false,
    "g": {
     "Raw": 6,
-    "PSA 10": 43
+    "PSA 10": 42
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-tag-all-stars/diancie-prism-star-70",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 10"
    ],
@@ -49344,11 +49343,11 @@
    "g": {
     "Raw": 11,
     "PSA 9": 29,
-    "PSA 10": 155
+    "PSA 10": 154
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-gx-ultra-shiny/shaymin-prism-star-6",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 9"
    ],
@@ -49374,9 +49373,9 @@
     "Raw": 3,
     "PSA 9": 7
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-battle-region/rhydon-reverse-holo-38",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "Raw",
     "PSA 9"
@@ -49401,11 +49400,11 @@
    "rev": true,
    "g": {
     "Raw": 5,
-    "PSA 10": 118
+    "PSA 10": 117
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-shiny-treasure-ex/lucario-reverse-holo-105",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 10"
    ],
@@ -49540,12 +49539,12 @@
     "PSA 4": 12,
     "PSA 5": 15,
     "PSA 8": 45,
-    "PSA 9": 80,
-    "PSA 10": 310
+    "PSA 9": 79,
+    "PSA 10": 308
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-heartgold-collection/clefable-51",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -49784,19 +49783,20 @@
    "rev": false,
    "g": {
     "Raw": 88,
-    "PSA 4": 44,
-    "PSA 8": 64,
-    "PSA 9": 549,
-    "PSA 10": 2811
+    "PSA 4": 43,
+    "PSA 8": 63,
+    "PSA 9": 546,
+    "PSA 10": 2661
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-advent-of-arceus/arceus-lvx-77",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "Raw",
     "PSA 4",
     "PSA 8",
-    "PSA 9"
+    "PSA 9",
+    "PSA 10"
    ],
    "auto": 1,
    "alias": 1
@@ -49993,12 +49993,12 @@
    "rev": false,
    "g": {
     "Raw": 3,
-    "PSA 9": 100,
+    "PSA 9": 99,
     "PSA 10": 100
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-dark-order/tapu-koko-prism-star-14",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "Raw",
     "PSA 9"
@@ -50023,11 +50023,11 @@
    "g": {
     "Raw": 45,
     "PSA 9": 75,
-    "PSA 10": 190
+    "PSA 10": 189
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-best-of-xy/m-lucario-ex-63",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "Raw",
     "PSA 9"
@@ -50129,11 +50129,11 @@
    "g": {
     "Raw": 7,
     "PSA 9": 37,
-    "PSA 10": 155
+    "PSA 10": 154
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-gx-ultra-shiny/diancie-prism-star-58",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 9",
     "PSA 10"
@@ -50829,11 +50829,11 @@
     "Raw": 16,
     "PSA 8": 6,
     "PSA 9": 18,
-    "PSA 10": 77
+    "PSA 10": 76
    },
-   "src": "PriceCharting 2026-12-19 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-terastal-festival/vaporeon-master-ball-30",
-   "checked": "2026-12-19",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 8",
     "PSA 9",
@@ -62316,17 +62316,17 @@
    "rev": false,
    "g": {
     "Raw": 365,
-    "PSA 4": 246,
+    "PSA 4": 245,
     "PSA 5": 289,
-    "PSA 6": 429,
+    "PSA 6": 402,
     "PSA 7": 546,
     "PSA 8": 769,
     "PSA 9": 1321,
-    "PSA 10": 9844
+    "PSA 10": 9848
    },
-   "src": "PriceCharting 2026-12-23 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-crossing-the-ruins/umbreon-197",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -65930,13 +65930,13 @@
     "PSA 5": 54,
     "PSA 6": 92,
     "PSA 7": 123,
-    "PSA 8": 204,
+    "PSA 8": 202,
     "PSA 9": 389,
-    "PSA 10": 2542
+    "PSA 10": 2543
    },
-   "src": "PriceCharting 2026-12-23 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-awakening-legends/suicune-245",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -78289,12 +78289,12 @@
     "PSA 6": 620,
     "PSA 7": 764,
     "PSA 8": 907,
-    "PSA 9": 2271,
-    "PSA 10": 12921
+    "PSA 9": 2272,
+    "PSA 10": 12926
    },
-   "src": "PriceCharting 2026-12-23 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-24 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-advent-of-arceus/gengar-lvx-1st-edition-43",
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "thin": [
     "Raw",
     "PSA 4",
@@ -93178,7 +93178,7 @@
   }
  ],
  "rate": {
-  "usd_aud": 1.5382,
+  "usd_aud": 1.5388,
   "source": "open.er-api.com"
  }
 }
