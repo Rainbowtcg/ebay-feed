@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T07:23+00:00",
+ "generated": "2026-12-25T12:25+00:00",
  "usd_aud": 1.5345,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 211,
+ "lookups_this_run": 212,
  "cards": [
   {
    "title": "Mewtwo & Mew GX #SM191 2019 Pokemon SM Black Star Promo Tag Team Holo PSA 9 MINT",
@@ -1057,29 +1057,6 @@
    "why": "no value yet, will be looked up on a later run"
   },
   {
-   "title": "Pokemon - Salamance 14/113 Holo Delta Species PSA 9",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-salamance-14-113-holo-delta-species-psa-9",
-   "listed": "2026-12-21",
-   "price": 539.0,
-   "post": 12.0,
-   "cost": 551.0,
-   "grader": "PSA",
-   "grade": "9",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=salamance+%2814%2F113%2C014%2F113%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=salamance+%2814%2F113%2C014%2F113%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=salamance+%2814%2F113%2C014%2F113%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=salamance+%2814%2F113%2C014%2F113%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
-  },
-  {
    "title": "Pokemon - Poliwhirl 176/165 S&V 151 PSA 10",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-poliwhirl-176-165-s-v-151-psa-10",
@@ -1743,29 +1720,6 @@
     "url": "https://www.ebay.com.au/itm/267880247490",
     "copies": 1
    },
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
-  },
-  {
-   "title": "Pokemon - Houndoom 16/147 Aquapolis",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-houndoom-147-aquapolis",
-   "listed": "2026-12-18",
-   "price": 99.0,
-   "post": 12.0,
-   "cost": 111.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=houndoom+%2816%2F147%2C016%2F147%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=houndoom+%2816%2F147%2C016%2F147%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=houndoom+%2816%2F147%2C016%2F147%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=houndoom+%2816%2F147%2C016%2F147%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -3180,18 +3134,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-neo-premium-file/entei-244",
    "matched": "Entei #244   Pokemon Japanese Neo Premium File",
    "aud": {
-    "raw": 34,
+    "raw": 38,
     "g7": 34,
     "g8": 61,
-    "g9": 71,
+    "g9": 69,
     "g95": 153,
-    "g10": 627
+    "g10": 614
    },
    "basis": {
     "n90": 3,
     "last": "2026-11-22",
     "basis": "90-day median",
-    "pc_avg": 408.52,
+    "pc_avg": 399.86,
     "grade": "PSA 10"
    },
    "value": 631,
@@ -3223,7 +3177,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-temporal-forces/iron-leaves-ex-213",
    "matched": "Iron Leaves ex #213   Pokemon Temporal Forces",
    "aud": {
-    "raw": 12,
+    "raw": 13,
     "g8": 18,
     "g9": 34,
     "g95": 37,
@@ -3288,7 +3242,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-intense-fight-in-the-destroyed-sky/charizard-92",
    "matched": "Charizard #92   Pokemon Japanese Intense Fight in the Destroyed Sky",
    "aud": {
-    "raw": 400,
+    "raw": 298,
     "g7": 767,
     "g8": 919,
     "g9": 1452,
@@ -3296,10 +3250,10 @@
     "g10": 9360
    },
    "basis": {
-    "n90": 4,
-    "last": "2026-12-16",
+    "n90": 5,
+    "last": "2026-12-24",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 260.57,
+    "pc_avg": 194.43,
     "grade": "raw (NM)"
    },
    "value": 539,
@@ -3309,51 +3263,6 @@
    "signal": "UNDER",
    "psa8_net": 329,
    "psa9_net": 790
-  },
-  {
-   "title": "Pokemon - Houndoom 12/144 Skyridge",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-houndoom-12-144-skyridge",
-   "listed": "2026-12-11",
-   "price": 199.0,
-   "post": 12.0,
-   "cost": 211.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=houndoom+%2812%2F144%2C012%2F144%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=houndoom+%2812%2F144%2C012%2F144%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=houndoom+%2812%2F144%2C012%2F144%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=houndoom+%2812%2F144%2C012%2F144%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-skyridge/houndoom-12",
-   "matched": "Houndoom #12   Pokemon Skyridge",
-   "aud": {
-    "raw": 171,
-    "g7": 126,
-    "g8": 157,
-    "g9": 346,
-    "g95": 381,
-    "g10": 2072
-   },
-   "basis": {
-    "n90": 8,
-    "last": "2026-12-06",
-    "basis": "90-day NM median",
-    "pc_avg": 111.25,
-    "grade": "raw (NM)"
-   },
-   "value": 199,
-   "landed": 247,
-   "gap": 0.06,
-   "thin": false,
-   "signal": "OVER-US",
-   "psa8_net": -178,
-   "psa9_net": -1
   },
   {
    "title": "Pokemon - Tyrogue 63/147 Rev Holo Aquapolis",
