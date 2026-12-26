@@ -540,8 +540,8 @@ class Values:
         c = max(best, key=lambda b: b[0])[1]
         if label != gl:
             nxt = c["g"].get("PSA 10")
-            if gl != "PSA 10" and nxt and nxt <= c["g"][gl]:
-                return None      # a PSA 9 worth more than the PSA 10 is a misfiled sale, no base for an estimate
+            if gl != "PSA 10" and nxt and c["g"][gl] >= 0.6 * nxt:
+                return None      # a lower grade priced close to (or over) the PSA 10 means a misfiled sale: no base for an estimate
             return c, f"{label} (valued at {f:.0%} of {gl})", int(round(c["g"][gl] * f))
         return c, gl, c["g"][gl]
 

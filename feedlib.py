@@ -342,6 +342,9 @@ _SPELL_EXTRA = [(re.compile(r"\bpsa ?1o\b", re.I), "PSA 10"), (re.compile(r"\bge
 
 def fix_spelling(title):
     """Title with known misspellings / romanised Japanese names replaced by the English card name."""
+    # "Neo 2 Promo" is the Premium File 2 card, not the (far dearer) holo from the Neo 2 set
+    if title and not re.search(r"premium\s*file", title, re.I):
+        title = re.sub(r"\bneo\s*([123])\s*promos?\b", r"Neo Premium File \1 Promo", title, flags=re.I)
     t = _SPELL_RX.sub(lambda m: _SPELL_MAP[m.group(1).lower()], title or "")
     for rx, right in _SPELL_EXTRA:
         t = rx.sub(right, t)
