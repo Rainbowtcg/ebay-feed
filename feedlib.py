@@ -218,6 +218,21 @@ def grade_of(title):
     return ""
 
 
+# eBay's condition for slabs, in each site language it comes back in
+GRADED_COND = re.compile(r"^(graded|bewertet|valutata|clasificada|grad[eé]e|professionally graded|new|sealed)", re.I)
+HEDGED = re.compile(r"ready|worthy|potential|possib|contender|candidate|\?|equiv|could|grade[- ]?able|not psa|\braw\b|ungraded", re.I)
+
+
+def unproven(x):
+    """Title gives a slab grade ("PSA 9") but the seller marked the card as not graded. Some are real slabs filed under
+    the wrong condition, others are raw cards or another company's slab, so none is valued as a slab until the item page
+    has confirmed the grader. Shops don't state a condition and are left alone."""
+    c = str(x.get("condition") or "")
+    if x.get("shop") or x.get("lot") or x.get("sealed") or not c or GRADED_COND.search(c) or x.get("grader"):
+        return False
+    return bool(GRADE.search(x.get("title") or ""))
+
+
 def set_of(title):
     t = norm(title) + " "
     for name, code in SETS:

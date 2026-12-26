@@ -5,6 +5,7 @@
 # even when they look modern (post-2018), because want-list items are an exception to the era rule.
 import json, os,sys,re
 FX={'AUD':1,'JPY':0.009002,'USD':1.4232,'HKD':0.1813,'GBP':1.9062,'KRW':0.001073,'SGD':1.1138,'CAD':1.03,'NZD':0.91,'EUR':1.65}
+from feedlib import unproven
 d=json.load(open(sys.argv[1]))
 MODERN=re.compile(r'\b(2019|202\d)\b|\b151\b|\bsar\b|\bsir\b|\bsv\d|scarlet|violet|vmax|vstar|master ball',re.I)
 STOP={'under','below','psa','cgc','bgs','raw','near','mint','only','english','japanese','japan','era','holo','card','cards','pokemon','and','the','full','art','promo','promos'}
@@ -38,6 +39,7 @@ for it in items:
   except: post=0
   auc=1 if 'AUCTION' in (it.get('options') or []) else 0
   bo=1 if 'BEST_OFFER' in (it.get('options') or []) else 0
+  if not it.get('flag') and unproven(it): it['flag']='slab?'
   if it.get('flag'): flags[str(it['id'])]=it['flag'][:40]
   rows.append([it['id'],t,round(p,2),round(post,2),it.get('country') or '',it.get('seller') or '',auc,bo,it.get('bids') or 0,(it.get('ends') or '')[:16]]+([it.get('url') or ''] if it.get('shop') else []))
 # pawn shops / general sellers buy slabs in rather than grading their own, so they're never tagged

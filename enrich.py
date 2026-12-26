@@ -16,6 +16,7 @@ try:
     SYD = ZoneInfo("Australia/Sydney")
 except Exception:  # pragma: no cover
     SYD = timezone(timedelta(hours=11))
+import feedlib
 from feedlib import categories, QueryMatcher, card_key, grade_of, land_aud, lang_of, norm, set_of, SETS, REPRINT, VARIANTS, fix_spelling
 try:
     from feedlib import landed_aud
@@ -502,9 +503,16 @@ class Values:
         if not g or g == "graded?":
             return None
         eq = gem_eq(title, g)   # CGC Pristine / BGS 10 / Black Label / TAG 10: valued off the PSA 10 price
-        if g in ("CGC 10", "BGS 10", "TAG 10") and not eq:
+        rough = None if eq else rough_eq(g)
+        if g in ("BGS 10", "TAG 10") and not eq:
             return None
-        label, gl, f = (eq[0], "PSA 10", eq[1]) if eq else (g, g, 1.0)
+        if eq:
+            return self._find(title, (eq[0], "PSA 10", eq[1]))
+        hit = None if g == "CGC 10" else self._find(title, (g, g, 1.0))   # that grader's own price when there is one
+        return hit or (self._find(title, rough) if rough else None)
+
+    def _find(self, title, how):
+        label, gl, f = how
         tl, lang = norm(title), lang_of(title)
         first, rev, sl = bool(FIRST.search(title)), bool(REV.search(title)), "shadowless" in tl
         best = []
@@ -530,14 +538,17 @@ class Values:
         if not best:
             return None
         c = max(best, key=lambda b: b[0])[1]
-        if eq:
-            return c, f"{label} (valued at {f:.0%} of PSA 10)", int(round(c["g"][gl] * f))
-        return c, g, c["g"][g]
+        if label != gl:
+            nxt = c["g"].get("PSA 10")
+            if gl != "PSA 10" and nxt and nxt <= c["g"][gl]:
+                return None      # a PSA 9 worth more than the PSA 10 is a misfiled sale, no base for an estimate
+            return c, f"{label} (valued at {f:.0%} of {gl})", int(round(c["g"][gl] * f))
+        return c, gl, c["g"][gl]
 
 
 # Other graders' top grades count as gem copies for buying slabs (grading plays stay PSA-only). No sold columns for
 # them, so each is valued at a share of the card's PSA 10 price: Black Label 100%, BGS 10 90%, CGC Pristine 85%, TAG 70%.
-# A plain CGC 10 (Gem Mint, not Pristine) isn't counted.
+# Below that (and for a plain CGC 10 Gem Mint) see rough_eq.
 GEM_EQ_F = {"black": ("BGS Black Label 10", 1.0), "BGS 10": ("BGS 10", 0.9), "CGC 10": ("CGC Pristine 10", 0.85), "TAG 10": ("TAG 10", 0.7)}
 
 
@@ -552,9 +563,49 @@ def gem_eq(title, g):
     return None
 
 
+# Celebrations (2021) and 30th Celebration (2026) Classic Collection reprints keep the original's name and number, and
+# sellers often title the slab with the original set only. A slab like that with no original year or edition in the title,
+# at under 60% of the original's value, gets no value.
+CLASSIC = {"2/102": "blastoise", "4/102": "charizard", "15/102": "venusaur", "73/102": "oak", "15/82": "rocket", "8/82": "gyarados",
+           "15/132": "zapdos", "20/111": "cleffa", "66/64": "magikarp", "9/95": "groudon", "93/101": "gardevoir", "17/17": "umbreon",
+           "88/92": "mew", "15/106": "claydol", "109/111": "luxray", "145/147": "garchomp", "107/123": "donphan", "113/114": "reshiram",
+           "114/114": "zekrom", "54/99": "mewtwo", "97/146": "xerneas", "76/108": "rayquaza", "60/145": "lele"}
+try:
+    for _r in json.load(open(P("tcg.json"), encoding="utf-8")).get("cards", []):
+        if "30th Celebration Classic" in _r[2] and "/" in _r[0]:
+            CLASSIC.setdefault("/".join(p.lstrip("0") for p in _r[0].split("/")), norm(_r[1]).split()[0])
+except Exception:
+    pass
+ORIGINAL = re.compile(r"\b(199\d|200\d|201\d)\b|1st ed|first ed|shadowless|unlimited", re.I)
+
+
+def classic_reprint(title, price, val):
+    if not SLAB.search(title) or ORIGINAL.search(title) or lang_of(title) == "JP" or price >= 0.6 * val[2]:
+        return False
+    t = norm(title)
+    return any(CLASSIC.get(f"{int(a)}/{int(b)}", "\0") in t for a, b in re.findall(r"\b(\d{1,3})\s*/\s*(\d{2,3})\b", title))
+
+
+# Other companies' lower grades, valued at a cautious share of a PSA price. Checked against Dec 2026 sales of three vintage
+# cards: CGC 9 and CGC 8 made about 60% of the same PSA grade, a CGC 10 Gem Mint about 80% of a PSA 9. BGS, SGC and TAG
+# shares are cautious guesses. Half grades use the PSA grade below. ACE and small local graders are never valued this way.
+def rough_eq(g):
+    """(label, PSA column, share) for a CGC / BGS / SGC / TAG slab, else None."""
+    m = re.match(r"(CGC|BGS|SGC|TAG) (10|9\.5|9|8\.5|8|7\.5|7)$", g or "")
+    if not m:
+        return None
+    co, n = m.groups()
+    if n == "10":
+        return (f"{co} 10 Gem Mint", "PSA 9", 0.8) if co == "CGC" else ("SGC 10", "PSA 9", 0.8) if co == "SGC" else None
+    if n == "9.5":
+        return g, "PSA 9", {"CGC": 0.7, "BGS": 1.0, "SGC": 0.7, "TAG": 0.7}[co]
+    return g, f"PSA {int(float(n))}", 0.7 if co == "BGS" else 0.6
+
+
 def base_g(g):
     """The value column a grade label was read from ('PSA 10' for the other graders' gem grades)."""
-    return "PSA 10" if g and "of PSA 10)" in g else g
+    m = re.search(r"of (PSA \d+)\)", g or "")
+    return m.group(1) if m else g
 
 
 # corrections.txt: your own condition calls on listings the title gets wrong. One per line:
@@ -831,6 +882,8 @@ def main():
         m = re.search(r"(\d{9,15})", str(x.get("id") or "")) or re.search(r"/itm/(?:[^/]*/)?(\d{9,15})", str(x.get("url") or ""))
         if m and m.group(1) in CORR:
             x["flag"], x["nm"] = CORR[m.group(1)], 0      # your condition call beats the title's
+        elif not x.get("flag") and feedlib.unproven(x):
+            x["flag"] = "slab?"      # says PSA etc., listed as not graded: no value, no highlights
     ids = H.get("ids", {})
     had_before = any(r.get("f", today) < today for r in ids.values())
 
@@ -892,8 +945,10 @@ def main():
         now = datetime.now(timezone.utc)
     vals, groups = {}, {}
     for i, x in cur.items():
-        val = None if x.get("lot") else with_tcg(V.find(x.get("title", ""), x.get("nm") == 1), x.get("title", ""),
+        val = None if x.get("lot") or x.get("flag") == "slab?" else with_tcg(V.find(x.get("title", ""), x.get("nm") == 1), x.get("title", ""),
                                                     x.get("nm") == 1, T)
+        if val and classic_reprint(x.get("title", ""), ids[i]["p"], val):
+            val = None       # number and name were reprinted in a Classic Collection and it costs far less than the original
         vals[i] = val
         if val and "AUCTION" not in (x.get("options") or []) and x.get("country") not in SKIP_CC and not x.get("flag"):
             groups.setdefault(vkey(val), []).append(
@@ -983,7 +1038,7 @@ def main():
                 hours = None
         slab, slab_why = None, ""
         flag = str(x.get("flag") or "")
-        if not auc and x.get("country") not in SKIP_CC and not flag.startswith(("reprint", "grader")):
+        if not auc and x.get("country") not in SKIP_CC and not flag.startswith(("reprint", "grader", "slab?")):
             slab = V.find_slab(t)
             if slab:
                 sv = slab["slab"]
@@ -999,7 +1054,7 @@ def main():
         # usually gets (Excellent PSA 6, Lightly Played PSA 5); it has to pay at that grade and lose little one grade lower.
         # Moderately / heavily played and damaged copies stay out (only the slab-play want-list cards above take those).
         if (not slab and not auc and x.get("country") not in SKIP_CC | {"CN"} and not x.get("var") and not x.get("lot")
-                and not SLAB.search(t) and not OTHER_SLAB.search(t) and not flag.startswith(("reprint", "grader"))):
+                and not SLAB.search(t) and not OTHER_SLAB.search(t) and not flag.startswith(("reprint", "grader", "slab?"))):
             cond = played_grade(t, flag, x.get("cardCondition"))
             if cond:
                 pv = V.find(t, True)
