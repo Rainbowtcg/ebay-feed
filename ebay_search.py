@@ -118,7 +118,7 @@ def search(tok, q, country, offset=0, limit=200, aspect=None, sellers=None, cate
         params["aspect_filter"] = aspect
     req = urllib.request.Request(API + "/buy/browse/v1/item_summary/search?" + urllib.parse.urlencode(params),
                                  headers={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_AU",
-                                          "X-EBAY-C-ENDUSERCTX": "contextualLocation=country=AU,zip=2447"})
+                                          "X-EBAY-C-ENDUSERCTX": "contextualLocation=country=AU,zip=2000"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
 
