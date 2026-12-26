@@ -47,7 +47,17 @@ except Exception: pawn=set()
 tens=sorted({str(it.get('seller') or '') for it in items if it.get('seller') and TEN.search(it.get('title') or '')
              and not PAWN.search(str(it.get('seller'))) and str(it.get('seller')).lower() not in pawn})
 print('sellers listing graded 10s:',len(tens))
-out={'tenSellers':tens,'generated':d.get('generated'),'count':len(rows),'shops':sum(1 for r in rows if len(r)>10),'items':rows,'flags':flags}
+# Artist labels (artists.json): row ids of cards by an artist worth pointing out, matched on "number/total" plus name
+ART=[]
+try:
+  _a=json.load(open('artists.json',encoding='utf8')).get('Yuka Morii',{})
+  for r in rows:
+    m=re.search(r'\b0*([a-z]{0,2}\d{1,3}[a-z]?)\s*/\s*0*(\d{2,3})\b',r[1].lower())
+    n=re.sub(r'[^a-z]','',r[1].lower().replace('é','e'))
+    if re.search(r'\bmorii\b',r[1],re.I) or (m and not re.search(r'japan|jpn|\bjp\b',r[1],re.I) and any(w and w in n for w in _a.get(m.group(1)+'/'+m.group(2),[]))): ART.append(str(r[0]))
+except Exception as e: print('artists.json not used:',e)
+print('Yuka Morii cards labelled:',len(ART))
+out={'morii':ART,'tenSellers':tens,'generated':d.get('generated'),'count':len(rows),'shops':sum(1 for r in rows if len(r)>10),'items':rows,'flags':flags}
 # enrich.json (from enrich.py): categories, price history and card values, one entry per row in the same order as items.
 # x[i] = 0 or [category indexes, days since first seen, previous price if it dropped, lowest A$ for this card in 30 days,
 #              live copies of this card, card value A$ at this grade, value label, tags (n new, d dropped, r relisted, l lowest in 30 days)]

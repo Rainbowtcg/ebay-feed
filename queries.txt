@@ -420,6 +420,12 @@ pokemon japanese (vs,web) 1st edition psa
 +pokemon japanese "shiny collection" (021/020,022/020,023/020,024/020)
 +pokemon japanese ("ex battle boost","dragon selection") (sr,ur)
 
+# ---------- Yuka Morii (clay artist) ----------
+# Her cards are photographs of clay models. artists.json holds her English card numbers, so the finder also labels
+# her cards when the seller doesn't name her (added 26 Dec 2026).
++pokemon "yuka morii" @c=AU,NZ,JP
++pokemon morii (clay,psa,cgc,holo,reverse,promo) @c=AU,NZ,JP
+
 # ---------- Sealed: ETBs & booster boxes
 # "@sealed" lines: Elite Trainer Boxes and 36-pack booster boxes from Australian sellers, any year, judged against
 # Australian RRP (A$100 ETB, A$306 English booster box). Shops' ETBs and boxes join this category too.

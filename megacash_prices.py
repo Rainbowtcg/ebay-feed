@@ -245,8 +245,134 @@ def ebay_items():
         post = it.get("post") if (it.get("postCurrency") or "AUD") == "AUD" else None
         out.append({"title": it.get("title", ""), "seller": shop, "url": it.get("url"), "price": it.get("price"),
                     "post": post or 0, "listed": (seen.get(str(it.get("id"))) or {}).get("f", ""),
-                    "auction": "AUCTION" in (it.get("options") or []), "offers": "BEST_OFFER" in (it.get("options") or [])})
+                    "auction": "AUCTION" in (it.get("options") or []), "offers": "BEST_OFFER" in (it.get("options") or []),
+                    "nocond": it.get("flag") == "unverified"})
     return out
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().lower())
+
+
+SET_ALIAS = {"expedition": "expedition", "aquapolis": "aquapolis", "skyridge": "skyridge"}
+HIGH_SETS = re.compile(r"expedition|aquapolis|skyridge|legendary collection|^ex ", re.I)
+
+
+def tcg_index():
+    """TCGplayer Near Mint prices (tcg.json) by (number, language), for cards PriceCharting hasn't priced yet."""
+    path = os.path.join(HERE, "tcg.json")
+    idx = {}
+    if os.path.exists(path):
+        for r in json.load(open(path, encoding="utf-8")).get("cards", []):
+            idx.setdefault((norm(r[0].split("/")[0]).lstrip("0"), norm(r[0].split("/")[-1]).lstrip("0"), r[6]), []).append(r)
+    return idx
+
+
+def rough_value(idx, c):
+    """Rough A$ value of a raw card from TCGplayer, or None. The set total, name, language, reverse holo and 1st Edition
+    must all agree. Old reverse holos are halved: their TCGplayer prices run at about double real sales."""
+    if c["grade"] or c["other"] or not c["num"] or not c["tot"] or not c["name"]:
+        return None
+    rows = idx.get((norm(c["num"]).lstrip("0"), norm(c["tot"]).lstrip("0"), "JP" if c["jp"] else "EN"), [])
+    names = [norm(w) for w in c["name"] if len(w) > 2]
+    ok = [r for r in rows if names and all(n in norm(r[1]) for n in names[:1]) and ("everse" in r[3]) == c["rev"]
+          and ("1st" in r[3]) == c["first"] and "Jumbo" not in r[2] and "World Champ" not in r[2] and "Exclusive" not in r[2]]
+    if not ok:
+        return None
+    if len({r[2] for r in ok}) > 1:      # same number in two sets: only trust the one named in the shop's title
+        t = norm(c["title"])
+        ok = [r for r in ok if norm(re.sub(r"^.*?[-:]\s*", "", r[2])) in t]
+        if len({r[2] for r in ok}) != 1:
+            return None
+    r = min(ok, key=lambda r: r[5])
+    halved = c["rev"] and bool(HIGH_SETS.search(r[2]))
+    return {"aud": round(r[5] * (0.5 if halved else 1)), "card": r[1], "set": r[2], "halved": halved}
+
+
+def psa8_index():
+    """PSA 8 values (A$) from the weekly gem-rate table by (set slug, name, number, reverse)."""
+    path = os.path.join(HERE, "gemrates.json")
+    idx = {}
+    if os.path.exists(path):
+        for p, d in json.load(open(path, encoding="utf-8")).get("cards", {}).items():
+            m = re.match(r"/game/pokemon-(.+?)/(.+?)-([a-z]{0,2}\d+[a-z]?)$", p)
+            if m and (d.get("v") or {}).get("PSA 8"):
+                slug = m.group(2)
+                rev, first = "reverse" in slug, "1st-edition" in slug or "shadowless" in slug
+                name = norm(slug.replace("reverse-holo", "").replace("1st-edition", "").replace("shadowless", ""))
+                idx.setdefault((m.group(3), rev, first), []).append((norm(m.group(1)), name, d))
+    return idx
+
+
+def psa8_of(idx, c):
+    """(PSA 7, PSA 8) A$ values when number, name, set and variant all agree, else None."""
+    if c["grade"] or c["other"] or not c["num"] or not c["name"]:
+        return None
+    t = norm(c["title"])
+    first = c["first"] or "shadowless" in t
+    for s, name, d in idx.get((norm(c["num"]).lstrip("0"), c["rev"], first), []):
+        jp = s.startswith("japanese")
+        if jp == c["jp"] and s.replace("japanese", "") in t and norm(c["name"][0]) in name and name[:4] in t:
+            v = d["v"]
+            return v.get("PSA 7"), v["PSA 8"], "PSA 8" in d.get("thin", [])
+    return None
+
+
+TRACK = os.path.join(HERE, "megacash_track.json")
+
+
+def track(items, now, scan=""):
+    """Day-by-day record of the shop: price cuts, sold or removed cards, stock numbers. A scan that comes back with far
+    fewer cards than the last one is treated as a failed read, so nothing is marked sold because of it."""
+    t = json.load(open(TRACK, encoding="utf-8")) if os.path.exists(TRACK) else {"items": {}}
+    if scan and t.get("scan") == scan:   # same shop scan as last time (this pricer runs from several jobs): nothing new to record
+        return t
+    db, day = t["items"], now.date().isoformat()
+    cur = {i["url"]: i for i in items if i.get("seller") == "Mega Cash" and i.get("url")}
+    live = sum(1 for v in db.values() if not v.get("gone"))
+    if not cur or (live >= 50 and len(cur) < live * 0.7):
+        print(f"stock tracker: skipped, only {len(cur)} cards read against {live} last time")
+        return t
+    for u, i in cur.items():
+        p, v = float(i.get("price") or 0), db.get(u)
+        if not v:
+            db[u] = v = {"t": i["title"], "l": i.get("listed"), "p": [[day, p]]}
+        elif p and v["p"][-1][1] != p:
+            v["p"].append([day, p])
+        if i.get("sku"):
+            v["sku"] = i["sku"]
+        v.pop("miss", None); v.pop("gone", None)
+    for u, v in db.items():
+        if u not in cur and not v.get("gone"):
+            v["miss"] = v.get("miss", 0) + 1
+            if v["miss"] >= 2:            # missing from two scans running
+                v["gone"] = day
+    old = (now - timedelta(days=180)).date().isoformat()
+    t["items"] = {u: v for u, v in db.items() if not v.get("gone") or v["gone"] >= old}
+    t["scan"] = scan
+    t["updated"] = now.isoformat(timespec="minutes")
+    json.dump(t, open(TRACK, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    return t
+
+
+def track_md(t, now):
+    week = (now - timedelta(days=7)).date().isoformat()
+    cuts = sorted(((v["p"][-1][1] / v["p"][-2][1] - 1, u, v) for u, v in t["items"].items()
+                   if not v.get("gone") and len(v["p"]) > 1 and v["p"][-1][0] >= week and v["p"][-1][1] < v["p"][-2][1]), key=lambda x: x[0])
+    gone = sorted((v for v in t["items"].values() if v.get("gone", "") >= week), key=lambda v: -v["p"][-1][1])
+    L = [f"## Mega Cash movement, last 7 days: {len(cuts)} price cuts, {len(gone)} sold or removed"]
+    L += [f"- ⬇️ {d:+.0%} **A${v['p'][-1][1]:.0f}** (was A${v['p'][-2][1]:.0f}) [{v['t']}]({u}) · listed {v.get('l')}" for d, u, v in cuts[:30]]
+    L += [f"- ✔️ gone: {v['t']} · last A${v['p'][-1][1]:.0f} · listed {v.get('l')}" for v in gone[:20]]
+    lots = {}
+    for v in t["items"].values():
+        m = re.match(r"(\d{5,})-\d+$", v.get("sku", ""))
+        if m:
+            lots.setdefault(m.group(1), []).append(v)
+    for k, vs in sorted(lots.items(), key=lambda x: -len(x[1]))[:5]:
+        on = [v for v in vs if not v.get("gone")]
+        if len(vs) >= 10:
+            L.append(f"- 📦 stock lot {k}: {len(on)} still listed (A${sum(v['p'][-1][1] for v in on):,.0f}), {len(vs) - len(on)} gone")
+    return L + [""]
 
 
 def main():
@@ -286,6 +412,7 @@ def main():
         time.sleep(1.5)
 
     live = live_index()
+    tcg, g8 = tcg_index(), psa8_index()
     out = []
     for i, c in cards:
         price, post = float(i.get("price") or 0), float(i.get("post") or 0)
@@ -295,8 +422,18 @@ def main():
                "price": price, "post": post, "cost": cost, "grader": c["grader"], "grade": c["grade"],
                "jp": c["jp"], "links": ebay_links(c), "live": cheapest_live(live, c["title"]),
                "auction": i.get("auction", False), "offers": i.get("offers", False)}
+        if i.get("nocond"):
+            row["nocond"] = True
         if "info" not in hit:
             row.update(signal="UNPRICED", why=hit.get("error", "no value yet, will be looked up on a later run"))
+            rv = None if played_of(c["title"]) else rough_value(tcg, c)
+            if rv:                        # signal stays UNPRICED, so alerts and deal lists never act on a rough price
+                row["rough"] = dict(rv, gap=round(cost / rv["aud"] - 1, 2) if rv["aud"] else None)
+            gp = None if played_of(c["title"]) else psa8_of(g8, c)
+            if gp:
+                row["psa8_rough"] = round(gp[1] * SELL_KEEP - cost - GRADING)
+                row["psa7_rough"] = round(gp[0] * SELL_KEEP - cost - GRADING) if gp[0] else None
+                row["psa8_thin"] = gp[2]
             out.append(row)
             continue
         info = hit["info"]
@@ -327,7 +464,7 @@ def main():
                "lookups_this_run": looked, "cards": out}, open(os.path.join(HERE, "megacash.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     json.dump(cache, open(cpath, "w", encoding="utf-8"), ensure_ascii=False)
-    write_md(out, rate, now)
+    write_md(out, rate, now, track(items, now, stores.get("generated", "")))
     n = {s: sum(r["signal"] == s for r in out) for s in ("UNDER", "FAIR", "OVER-US", "OVER", "UNPRICED")}
     print(f"shop pricer: {len(out)} cards, {looked} PriceCharting lookups ({blocked} refused), US$1 = A${rate} | " +
           ", ".join(f"{k} {v}" for k, v in n.items()))
@@ -361,11 +498,29 @@ def line(r, full):
     return s + f" · [AU]({L['au']}) [JP]({L['jp']}) [CN]({L['cn']}) [Sold]({L['sold']})"
 
 
-def write_md(out, rate, now):
+def write_md(out, rate, now, tracked=None):
     new_cut = (now - timedelta(days=2)).date().isoformat()
     L = [f"# Shop pricer {now.date().isoformat()}",
          f"US$1 = A${rate}. Value = median of the last 90 days' sales at the card's grade (raw = NM), or PriceCharting's "
          f"average marked ⚠️THIN when there were under 3 sales. Cost = shop price + post. Graded net = value x 0.90 (Australian resale) less eBay fees, minus A${GRADING} all-in grading.", ""]
+    if tracked:
+        L += track_md(tracked, now)
+    net = lambda r: r.get("psa8_net") if r.get("psa8_net") is not None else r.get("psa8_rough")
+    plays = sorted((r for r in out if not r["grade"] and not r.get("auction") and (net(r) or 0) >= 40), key=lambda r: -net(r))
+    L.append(f"## Raw cards by profit at PSA 8: {len(plays)} (check photos first; condition isn't known)")
+    for r in plays[:25]:
+        p7 = r.get("psa7_rough")
+        est = r.get("psa8_net") is None
+        L.append(f"- **A${r['cost']:.0f}** [{r['title']}]({r['url']}) · PSA 8 {net(r):+.0f}" + (f", PSA 7 {p7:+.0f}" if p7 is not None else "")
+                 + (" · condition not stated" if r.get("nocond") else "")
+                 + (" · weekly value, not checked today" if est else "") + (" · ⚠️THIN" if r.get("psa8_thin") or r.get("thin") else ""))
+    L.append("")
+    rough = sorted((r for r in out if r.get("rough") and r["rough"]["gap"] is not None and r["rough"]["gap"] <= 0), key=lambda r: r["rough"]["gap"])
+    L.append(f"## Not on PriceCharting yet, at or under a rough TCGplayer value: {len(rough)}")
+    for r in rough[:25]:
+        v = r["rough"]
+        L.append(f"- **A${r['cost']:.0f}** [{r['title']}]({r['url']}) · rough A${v['aud']} ({v['gap']:+.0%}, {v['set']})" + (" · halved, old reverse holo" if v["halved"] else ""))
+    L.append("")
     groups = [("UNDER", "Under value (cost 20%+ below value)", True),
               ("FAIR", "Fair (within value)", True),
               ("OVER-US", "Above US value, below import cost", False),

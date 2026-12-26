@@ -358,7 +358,10 @@ def shopify(shop, coll):
                 continue
             vt = (vs[0].get("title") or "").strip()
             title = p.get("title", "") + (f" [{vt}]" if vt.lower() not in ("", "default title", "default") else "")
-            out.append(item(shop, p["id"], title, price, shop["currency"], True, url, listed))
+            r = item(shop, p["id"], title, price, shop["currency"], True, url, listed)
+            if shop["name"] == "Mega Cash" and vs[0].get("sku"):
+                r["sku"] = str(vs[0]["sku"])   # stock number: cards bought in together share the part before the dash
+            out.append(r)
         time.sleep(PAUSE)
     return out
 
