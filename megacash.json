@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-26T01:13+00:00",
+ "generated": "2026-12-26T07:23+00:00",
  "usd_aud": 1.5336,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 207,
+ "lookups_this_run": 206,
  "cards": [
   {
    "title": "Mewtwo & Mew GX #SM191 2019 Pokemon SM Black Star Promo Tag Team Holo PSA 9 MINT",
@@ -52,8 +52,16 @@
    "live": null,
    "auction": false,
    "offers": true,
+   "nocond": true,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 47,
+    "card": "M Blastoise EX",
+    "set": "XY Base Set",
+    "halved": false,
+    "gap": 0.06
+   }
   },
   {
    "title": "Pokemon - Mega Gengar Ex MEP073 PSA 10",
@@ -191,7 +199,17 @@
    "auction": false,
    "offers": true,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 93,
+    "card": "Gengar",
+    "set": "Generations",
+    "halved": false,
+    "gap": 0.08
+   },
+   "psa8_rough": 201,
+   "psa7_rough": -87,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon TCG - Mewtwo - SM214 - Black Star Promo - Hidden Fates",
@@ -218,6 +236,7 @@
    },
    "auction": false,
    "offers": true,
+   "nocond": true,
    "signal": "UNPRICED",
    "why": "no value yet, will be looked up on a later run"
   },
@@ -399,7 +418,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 59,
+    "card": "Chikorita 99",
+    "set": "Expedition",
+    "halved": true,
+    "gap": 0.88
+   }
   },
   {
    "title": "Pokemon - Smoochum 61/147 Rev Holo Aquapolis",
@@ -422,7 +448,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 54,
+    "card": "Smoochum",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.06
+   }
   },
   {
    "title": "Pokemon - Gengar Ex 114/119 Phantom Forces",
@@ -445,7 +478,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 1287,
+    "card": "Gengar EX 114 Full Art",
+    "set": "XY - Phantom Forces",
+    "halved": false,
+    "gap": -0.29
+   },
+   "psa8_rough": 1389,
+   "psa7_rough": 61,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Gardevoir Ex 119/114 XY Steam Siege",
@@ -491,7 +534,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 66,
+    "card": "M Mewtwo EX 63",
+    "set": "XY - BREAKthrough",
+    "halved": false,
+    "gap": 0.38
+   },
+   "psa8_rough": -99,
+   "psa7_rough": -113,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Snorlax SVP051 Black Star Promo",
@@ -541,6 +594,7 @@
    },
    "auction": false,
    "offers": true,
+   "nocond": true,
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/alakazam-shadowless-1",
    "matched": "Alakazam [Shadowless] #1   Pokemon Base Set",
    "aud": {
@@ -586,6 +640,7 @@
    "live": null,
    "auction": false,
    "offers": true,
+   "nocond": true,
    "signal": "UNPRICED",
    "why": "no value yet, will be looked up on a later run"
   },
@@ -637,8 +692,19 @@
    "live": null,
    "auction": false,
    "offers": true,
+   "nocond": true,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 33,
+    "card": "Hitmontop 3",
+    "set": "Neo Discovery",
+    "halved": false,
+    "gap": -0.24
+   },
+   "psa8_rough": -38,
+   "psa7_rough": -81,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon TCG - Mega Gardevoir EX - 187 / 132 - Mega Evolutions",
@@ -660,6 +726,7 @@
    "live": null,
    "auction": false,
    "offers": true,
+   "nocond": true,
    "pc": "https://www.pricecharting.com/game/pokemon-mega-evolution/mega-gardevoir-ex-187",
    "matched": "Mega Gardevoir Ex #187   Pokemon Mega Evolution",
    "aud": {
@@ -939,34 +1006,6 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28131%2F091%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
-  },
-  {
-   "title": "Pokemon - PSA 9 Celebi 3/64 Neo Revelation",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-psa-9-celebi-3-64-neo-revelation",
-   "listed": "2026-12-21",
-   "price": 649.0,
-   "post": 12.0,
-   "cost": 661.0,
-   "grader": "PSA",
-   "grade": "9",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=celebi+%283%2F64%2C003%2F64%29+-1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=celebi+%283%2F64%2C003%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=celebi+%283%2F64%2C003%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=celebi+%283%2F64%2C003%2F64%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 1000.0,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/840227852270",
-    "copies": 1
-   },
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -1499,7 +1538,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 74,
+    "card": "Articuno",
+    "set": "Generations",
+    "halved": false,
+    "gap": -0.18
+   },
+   "psa8_rough": -56,
+   "psa7_rough": -92,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Gyarados Ex XY106 Black Star Promo",
@@ -1545,7 +1594,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 50,
+    "card": "M Venusaur EX Full Art",
+    "set": "XY - Evolutions",
+    "halved": false,
+    "gap": 0.22
+   },
+   "psa8_rough": -109,
+   "psa7_rough": -115,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Team Rockets Crobat Ex 242/182 Destined Rivals PSA 10",
@@ -1639,7 +1698,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 54,
+    "card": "Jynx",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.24
+   }
   },
   {
    "title": "Pokemon - Squirtle 132/165 Expedition",
@@ -1707,7 +1773,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 46,
+    "card": "Houndour",
+    "set": "Expedition",
+    "halved": true,
+    "gap": 1.2
+   }
   },
   {
    "title": "Pokemon - Slowking 34/147 Aquapolis",
@@ -1730,7 +1803,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 76,
+    "card": "Slowking",
+    "set": "Aquapolis",
+    "halved": false,
+    "gap": 0.2
+   },
+   "psa8_rough": -92,
+   "psa7_rough": -136,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Suicune 37/147 Aquapolis",
@@ -1753,7 +1836,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 102,
+    "card": "Suicune",
+    "set": "Aquapolis",
+    "halved": false,
+    "gap": -0.11
+   },
+   "psa8_rough": -92,
+   "psa7_rough": -119,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Machamp 16/144 Skyridge",
@@ -1776,7 +1869,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 71,
+    "card": "Machamp 16",
+    "set": "Skyridge",
+    "halved": false,
+    "gap": 0.28
+   }
   },
   {
    "title": "Pokemon - Rhydon 29/144 Skyridge",
@@ -1799,7 +1899,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 58,
+    "card": "Rhydon 29",
+    "set": "Skyridge",
+    "halved": false,
+    "gap": 0.57
+   }
   },
   {
    "title": "Pokemon - Ampharos 1/147 Aquapolis",
@@ -1822,7 +1929,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 55,
+    "card": "Ampharos",
+    "set": "Aquapolis",
+    "halved": false,
+    "gap": 0.47
+   },
+   "psa8_rough": -136,
+   "psa7_rough": -145,
+   "psa8_thin": true
   },
   {
    "title": "Pokemon - Poliwrath 60/165 Expedition",
@@ -1845,7 +1962,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 65,
+    "card": "Poliwrath 60",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.25
+   },
+   "psa8_rough": -126,
+   "psa7_rough": -126,
+   "psa8_thin": true
   },
   {
    "title": "Pokemon - Venusaur 68/165 Expedition",
@@ -1873,7 +2000,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 54,
+    "card": "Venusaur 68",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.5
+   },
+   "psa8_rough": -97,
+   "psa7_rough": -117,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Totodile 134/165 Expedition",
@@ -1896,7 +2033,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 52,
+    "card": "Totodile 134",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.29
+   },
+   "psa8_rough": -75,
+   "psa7_rough": -97,
+   "psa8_thin": true
   },
   {
    "title": "Pokemon - Typhlosion 65/165 Expedition",
@@ -1919,7 +2066,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 68,
+    "card": "Typhlosion 65",
+    "set": "Expedition",
+    "halved": false,
+    "gap": -0.16
+   },
+   "psa8_rough": -92,
+   "psa7_rough": -104,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Raichu 61/165 Expedition",
@@ -1942,7 +2099,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 38,
+    "card": "Raichu 61",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.34
+   },
+   "psa8_rough": -60,
+   "psa7_rough": -81,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Houndoom 15/147 Aquapolis",
@@ -1965,7 +2132,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 176,
+    "card": "Houndoom 15",
+    "set": "Aquapolis",
+    "halved": false,
+    "gap": -0.09
+   },
+   "psa8_rough": -97,
+   "psa7_rough": -108,
+   "psa8_thin": true
   },
   {
    "title": "Pokemon - Dunsparce 53/144 Rev Holo Skyridge",
@@ -1993,7 +2170,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 230,
+    "card": "Dunsparce",
+    "set": "Skyridge",
+    "halved": true,
+    "gap": -0.34
+   }
   },
   {
    "title": "Pokemon - Beedrill 5/144 Rev Holo Skyridge",
@@ -2066,7 +2250,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 38,
+    "card": "Blissey",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 2.45
+   }
   },
   {
    "title": "Pokemon - Hoothoot 65/144 Rev Holo Skyridge",
@@ -2089,7 +2280,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 123,
+    "card": "Hoothoot",
+    "set": "Skyridge",
+    "halved": true,
+    "gap": -0.02
+   }
   },
   {
    "title": "Pokemon - Hoppip 83/147 Rev Holo Aquapolis",
@@ -2112,7 +2310,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 62,
+    "card": "Hoppip",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 0.95
+   }
   },
   {
    "title": "Pokemon - Cubone 103/165 Expedition",
@@ -2135,7 +2340,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 119,
+    "card": "Cubone",
+    "set": "Expedition",
+    "halved": false,
+    "gap": -0.07
+   },
+   "psa8_rough": -51,
+   "psa7_rough": -124,
+   "psa8_thin": true
   },
   {
    "title": "Pokemon - Xatu 35/144 Rev Holo Skyridge",
@@ -2158,7 +2373,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 69,
+    "card": "Xatu 35",
+    "set": "Skyridge",
+    "halved": true,
+    "gap": 0.61
+   }
   },
   {
    "title": "Pokemon - Jumpluff 17/147 Rev Holo Aquapolis",
@@ -2181,7 +2403,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 50,
+    "card": "Jumpluff",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.22
+   }
   },
   {
    "title": "Pokemon - Skiploom 60/147 Rev Holo Aquapolis",
@@ -2204,7 +2433,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 50,
+    "card": "Skiploom",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.22
+   }
   },
   {
    "title": "Pokemon - Magikarp 118/165 Expedition",
@@ -2272,7 +2508,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 39,
+    "card": "Lanturn 21",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.59
+   }
   },
   {
    "title": "Pokemon - Zapdos 44/147 Aquapolis",
@@ -2295,7 +2538,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 105,
+    "card": "Zapdos",
+    "set": "Aquapolis",
+    "halved": false,
+    "gap": -0.13
+   },
+   "psa8_rough": 48,
+   "psa7_rough": -102,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Bulbasaur 94/165 Expedition",
@@ -2318,7 +2571,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 68,
+    "card": "Bulbasaur 94",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.34
+   },
+   "psa8_rough": -97,
+   "psa7_rough": -124,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Pikachu 124/165 Expedition",
@@ -2391,7 +2654,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 109,
+    "card": "Raichu",
+    "set": "Base Set",
+    "halved": false,
+    "gap": -0.26
+   },
+   "psa8_rough": -16,
+   "psa7_rough": -82,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Venusaur 68/165 Expedition",
@@ -2419,7 +2692,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 54,
+    "card": "Venusaur 68",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.5
+   },
+   "psa8_rough": -97,
+   "psa7_rough": -117,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Pidgeot 8/64 Holo Jungle",
@@ -2442,7 +2725,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 81,
+    "card": "Pidgeot 8",
+    "set": "Jungle",
+    "halved": false,
+    "gap": -0.05
+   },
+   "psa8_rough": -58,
+   "psa7_rough": -92,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Feraligatr 47/165 Expedition",
@@ -2465,7 +2758,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 70,
+    "card": "Feraligatr 47",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.01
+   },
+   "psa8_rough": -60,
+   "psa7_rough": -80,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Zapdos 30/62 1ST Edition Fossil",
@@ -2488,7 +2791,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 48,
+    "card": "Zapdos 30",
+    "set": "Fossil",
+    "halved": false,
+    "gap": 0.27
+   }
   },
   {
    "title": "Pokemon - 2015 World Championships Deck Roman Stavenow",
@@ -2534,7 +2844,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 50,
+    "card": "M Venusaur EX Full Art",
+    "set": "XY - Evolutions",
+    "halved": false,
+    "gap": 0.62
+   },
+   "psa8_rough": -129,
+   "psa7_rough": -135,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon- Mega Gengar EX 230/193 PSA 10 (JPN)",
@@ -2651,7 +2971,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 38,
+    "card": "Croconaw",
+    "set": "Expedition",
+    "halved": true,
+    "gap": 3.24
+   }
   },
   {
    "title": "Pokemon - Hypno 16/147 Aquapolis Rev Holo",
@@ -2674,7 +3001,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 33,
+    "card": "Hypno",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 3.88
+   }
   },
   {
    "title": "Pokemon - Meganium 54/165 Rev Holo Expedition",
@@ -2697,7 +3031,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 26,
+    "card": "Meganium 54",
+    "set": "Expedition",
+    "halved": true,
+    "gap": 4.42
+   }
   },
   {
    "title": "Pokemon - Chinchou 70/147 Rev Holo Aquapolis",
@@ -2720,7 +3061,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 50,
+    "card": "Chinchou 70",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.62
+   }
   },
   {
    "title": "Pokemon - Pidgey 123/165 Rev Holo Expedition",
@@ -2793,7 +3141,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 43,
+    "card": "Sentret",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.35
+   }
   },
   {
    "title": "Pokemon - Rattata 128/165 Rev Holo Expedition",
@@ -2821,7 +3176,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 58,
+    "card": "Rattata",
+    "set": "Expedition",
+    "halved": true,
+    "gap": 0.74
+   }
   },
   {
    "title": "Pokemon - Houndour 113/165 Rev Holo Expedition",
@@ -2844,7 +3206,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 46,
+    "card": "Houndour",
+    "set": "Expedition",
+    "halved": true,
+    "gap": 0.76
+   }
   },
   {
    "title": "Pokemon - Shining Legends Pikachu Pin Collection",
@@ -3454,7 +3823,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 130,
+    "card": "Lt Surges Raichu",
+    "set": "Gym Challenge",
+    "halved": false,
+    "gap": -0.3
+   },
+   "psa8_rough": -12,
+   "psa7_rough": -49,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Rowlet 001/026 Ash VS Team Rocket Deck Kit (JPN)",
@@ -4583,7 +4962,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 181,
+    "card": "Dark Charmeleon W Stamped",
+    "set": "WoTC Promo",
+    "halved": false,
+    "gap": 0.99
+   }
   },
   {
    "title": "Pokemon - Dark Charmeleon 32/82 W Stamped WOTC Promo",
@@ -4606,7 +4992,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 181,
+    "card": "Dark Charmeleon W Stamped",
+    "set": "WoTC Promo",
+    "halved": false,
+    "gap": 0.99
+   }
   },
   {
    "title": "Pokemon - Charmander 46/102 1ST Edition Base Set",
@@ -5040,7 +5433,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 154,
+    "card": "Rayquaza 144 BW P",
+    "set": "BW-P Promotional cards",
+    "halved": false,
+    "gap": 2.32
+   }
   },
   {
    "title": "Pokemon - Pikachu SM86 General Mills Promo PSA 8",
@@ -6196,7 +6596,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 199,
+    "card": "Golem 14",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.01
+   },
+   "psa8_rough": -70,
+   "psa7_rough": -114,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon- Ponyta 102/147 Rev Holo Aquapolis",
@@ -6399,7 +6809,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 62,
+    "card": "Houndour 86",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.92
+   }
   },
   {
    "title": "Pokemon - Weedle 115/144 Rev Holo Skyridge",
@@ -6837,7 +7254,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 145,
+    "card": "Magby 17",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.04
+   },
+   "psa8_rough": 112,
+   "psa7_rough": -4,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Espeon Ex SVP175 Black Star Promo",
@@ -6971,7 +7398,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 128,
+    "card": "Slowking",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.82
+   }
   },
   {
    "title": "Pokemon - Wartortle 92/165 Rev Holo Expedition",
@@ -7664,7 +8098,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 78,
+    "card": "Crobat",
+    "set": "Neo Revelation",
+    "halved": false,
+    "gap": 0.29
+   },
+   "psa8_rough": -81,
+   "psa7_rough": -70,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Scyther 10/64 Jungle No Symbol Error",
@@ -8208,6 +8652,7 @@
    "live": null,
    "auction": false,
    "offers": true,
+   "nocond": true,
    "pc": "https://www.pricecharting.com/game/pokemon-evolutions/charizard-11",
    "matched": "Charizard #11   Pokemon Evolutions",
    "aud": {
@@ -8483,6 +8928,7 @@
    "live": null,
    "auction": false,
    "offers": true,
+   "nocond": true,
    "pc": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/espeon-ex-155",
    "matched": "Espeon ex #155   Pokemon Prismatic Evolutions",
    "aud": {
@@ -8692,8 +9138,16 @@
    "live": null,
    "auction": false,
    "offers": true,
+   "nocond": true,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 158,
+    "card": "Pikachu 26 83 Toys R Us",
+    "set": "Miscellaneous Cards & Products",
+    "halved": false,
+    "gap": -0.11
+   }
   },
   {
    "title": "Pokemon TCG Raichu 27/99 Prerelease Promo Arceus 2009 TCG 7.5 NM",
@@ -10556,7 +11010,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 210,
+    "card": "Kingler 15",
+    "set": "Expedition",
+    "halved": false,
+    "gap": -0.42
+   },
+   "psa8_rough": 22,
+   "psa7_rough": -23,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Chandelure 101/99 Next Destinies",
@@ -11158,7 +11622,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 181,
+    "card": "Dark Charmeleon W Stamped",
+    "set": "WoTC Promo",
+    "halved": false,
+    "gap": -0.11
+   }
   },
   {
    "title": "Pokemon- Golem 14/165 Holo Expedition",
@@ -11181,7 +11652,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 199,
+    "card": "Golem 14",
+    "set": "Expedition",
+    "halved": false,
+    "gap": -0.19
+   },
+   "psa8_rough": -30,
+   "psa7_rough": -74,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Giovannis Nidoking Holo 7/132 Gym Challenge",
@@ -11204,7 +11685,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 136,
+    "card": "Giovannis Nidoking",
+    "set": "Gym Challenge",
+    "halved": false,
+    "gap": 0.11
+   }
   },
   {
    "title": "Pokemon- Kingler 15/165 Holo Expedition",
@@ -11227,7 +11715,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 210,
+    "card": "Kingler 15",
+    "set": "Expedition",
+    "halved": false,
+    "gap": -0.42
+   },
+   "psa8_rough": 21,
+   "psa7_rough": -24,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Bellossom Holo 3/111 Neo Genesis 1ST Edition PSA 8",
@@ -11341,7 +11839,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 167,
+    "card": "Blaines Arcanine",
+    "set": "Gym Challenge",
+    "halved": false,
+    "gap": -0.04
+   }
   },
   {
    "title": "Pokemon- Lt.Surges Raichu 11/132 Gym Challenge",
@@ -11364,7 +11869,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 130,
+    "card": "Lt Surges Raichu",
+    "set": "Gym Challenge",
+    "halved": false,
+    "gap": 0.24
+   },
+   "psa8_rough": -82,
+   "psa7_rough": -119,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon- Dark Machamp Holo 10/82 Rocket",
@@ -11545,7 +12060,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 128,
+    "card": "Slowking",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.82
+   },
+   "psa8_rough": -186,
+   "psa7_rough": -97,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Azumarill H4/H32 Holo Aquapolis",
@@ -11838,7 +12363,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 214,
+    "card": "Venusaur",
+    "set": "Legendary Collection",
+    "halved": false,
+    "gap": 0.45
+   },
+   "psa8_rough": -113,
+   "psa7_rough": -237,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Wartortle 92/165 Rev Holo Expedition",
@@ -12176,7 +12711,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 210,
+    "card": "Kingler 15",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.0
+   },
+   "psa8_rough": -68,
+   "psa7_rough": -113,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Dark Vaporeon 9/110 Holo Legendary Collection",
@@ -12204,7 +12749,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 226,
+    "card": "Dark Vaporeon",
+    "set": "Legendary Collection",
+    "halved": false,
+    "gap": -0.07
+   },
+   "psa8_rough": 14,
+   "psa7_rough": -128,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon- Piloswine 24/144 Rev Holo Skyridge",
@@ -12390,7 +12945,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 130,
+    "card": "Crobat Prime",
+    "set": "Unleashed",
+    "halved": false,
+    "gap": 0.47
+   },
+   "psa8_rough": 190,
+   "psa7_rough": -59,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon- Primal Groudon Ex 97/98 Ancient Origins",
@@ -12526,7 +13091,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 202,
+    "card": "Venusaur EX 141 Full Art",
+    "set": "XY Base Set",
+    "halved": false,
+    "gap": -0.15
+   }
   },
   {
    "title": "Pokemon - Gyarados Holo XY109 Black Star Promo",
@@ -12599,7 +13171,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 181,
+    "card": "Xerneas EX 146 Full Art",
+    "set": "XY Base Set",
+    "halved": false,
+    "gap": -0.28
+   },
+   "psa8_rough": 0,
+   "psa7_rough": -103,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon- M Gardevoir Ex RC31/RC32 Radiant Collection",
@@ -13591,7 +14173,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 145,
+    "card": "Magby 17",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 1.49
+   },
+   "psa8_rough": -98,
+   "psa7_rough": -214,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Pichu 58/165 Rev Holo Expedition",
@@ -13704,7 +14296,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 151,
+    "card": "Machamp 16",
+    "set": "Expedition",
+    "halved": false,
+    "gap": 0.66
+   },
+   "psa8_rough": -34,
+   "psa7_rough": -135,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Gastly 109/165 Rev Holo Expedition",
@@ -14782,7 +15384,17 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 128,
+    "card": "Slowking",
+    "set": "Aquapolis",
+    "halved": true,
+    "gap": 1.04
+   },
+   "psa8_rough": -86,
+   "psa7_rough": 3,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - Oracle 138/144 Rev Holo Skyridge",
@@ -15672,7 +16284,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 543,
+    "card": "Charizard",
+    "set": "s8a-P: Promo Card Pack 25th Anniversary Edition",
+    "halved": false,
+    "gap": 0.86
+   }
   },
   {
    "title": "Pokemon - Charizard Holo 11/108 XY Evolutions PSA 9",
@@ -16235,7 +16854,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 313,
+    "card": "Hoopa 155 XY P",
+    "set": "XY-P: XY Promos",
+    "halved": false,
+    "gap": -0.39
+   }
   },
   {
    "title": "Pokemon - PSA 9 Magneton Holo #82 JPN",
@@ -18378,7 +19004,14 @@
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
+   "why": "no value yet, will be looked up on a later run",
+   "rough": {
+    "aud": 181,
+    "card": "Dark Charmeleon W Stamped",
+    "set": "WoTC Promo",
+    "halved": false,
+    "gap": 0.99
+   }
   },
   {
    "title": "Pokemon - PSA 10 Ditto 132/165 Masterball 151 (JPN)",

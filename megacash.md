@@ -1,6 +1,66 @@
 # Shop pricer 2026-12-26
 US$1 = A$1.5336. Value = median of the last 90 days' sales at the card's grade (raw = NM), or PriceCharting's average marked ⚠️THIN when there were under 3 sales. Cost = shop price + post. Graded net = value x 0.90 (Australian resale) less eBay fees, minus A$90 all-in grading.
 
+## Mega Cash movement, last 7 days: 0 price cuts, 0 sold or removed
+- 📦 stock lot 443774: 215 still listed (A$95,910), 0 gone
+- 📦 stock lot 98243: 20 still listed (A$5,790), 0 gone
+- 📦 stock lot 448398: 16 still listed (A$4,854), 0 gone
+- 📦 stock lot 441303: 10 still listed (A$5,262), 0 gone
+- 📦 stock lot 430558: 10 still listed (A$1,581), 0 gone
+
+## Raw cards by profit at PSA 8: 40 (check photos first; condition isn't known)
+- **A$961** [Pokemon - Espeon Holo H9/H32 Aquapolis](https://megacash.com.au/products/pokemon-espeon-holo-h9-h32-aquapolis) · PSA 8 +1396
+- **A$911** [Pokemon - Gengar Ex 114/119 Phantom Forces](https://megacash.com.au/products/pokemon-gengar-ex-114-119-phantom-forces-1) · PSA 8 +1389, PSA 7 +61 · weekly value, not checked today
+- **A$511** [Pokemon - Suicune H25/H32 Holo Aquapolis](https://megacash.com.au/products/pokemon-suicune-h25-h32-holo-aquapolis) · PSA 8 +960
+- **A$401** [Pokemon- Poliwrath H24/H32 Skyridge](https://megacash.com.au/products/pokemon-poliwrath-h24-h32-skyridge) · PSA 8 +796
+- **A$461** [Pokemon - Weakness Guard 141/147 Rev Holo Aquapolis](https://megacash.com.au/products/pokemon-weakness-guard-141-147-rev-holo-aquapolis) · PSA 8 +650
+- **A$80** [Pokemon TCG - Alakazam - 1 / 102 - Holo - Base Set](https://www.ebay.com.au/itm/840237446458) · PSA 8 +553 · condition not stated
+- **A$611** [Pokemon - Mewtwo 56/165 Rev Holo Expedition](https://megacash.com.au/products/untitled-23-oct-at-12-09-pm) · PSA 8 +419
+- **A$1111** [Pokemon - Ho-Oh Rev Holo 149/144 Skyridge](https://megacash.com.au/products/pokemon-ho-oh-rev-holo-149-144-skyridge) · PSA 8 +390
+- **A$341** [Pokemon - Azumarill H4/H32 Holo Aquapolis](https://megacash.com.au/products/pokemon-azumarill-h4-h32-aquapolis) · PSA 8 +350
+- **A$1011** [Pokemon - Cubone 103/165 Rev Holo Expedition](https://megacash.com.au/products/pokemon-cubone-103-165-rev-holo-expedition) · PSA 8 +340
+- **A$361** [Pokemon - Charizard 092/092 Holo Japanese](https://megacash.com.au/products/pokemon-charizard-092-092-holo-japanese) · PSA 8 +329
+- **A$811** [Pokemon- Umbreon 13/75 Holo Neo Discovery](https://megacash.com.au/products/pokemon-umbreon-13-75-holo-neo-discovery) · PSA 8 +239
+- **A$311** [Pokemon - Rayquaza 015/052 (JPN)](https://megacash.com.au/products/pokemon-rayquaza-015-052-jpn) · PSA 8 +218
+- **A$100** [Pokemon TCG - Gengar - Reverse Holo - 35 / 83 - Generations](https://www.ebay.com.au/itm/840240369322) · PSA 8 +201, PSA 7 -87 · weekly value, not checked today
+- **A$611** [Pokemon - Kabutops 150/144 Rev Holo Skyridge](https://megacash.com.au/products/pokemon-kabutops-150-144-rev-holo-skyridge) · PSA 8 +196
+- **A$261** [Pokemon - Haunter 80/165 Rev Holo Expedition](https://megacash.com.au/products/pokemon-haunter-80-165-rev-holo-expedition-1) · PSA 8 +195
+- **A$191** [Pokemon - Crobat Prime 84/95 HGSS Unleashed](https://megacash.com.au/products/pokemon-crobat-prime-84-95-hgss-unleashed) · PSA 8 +190, PSA 7 -59 · weekly value, not checked today
+- **A$411** [Pokemon - Magcargo Holo H17/H32 Skyridge](https://megacash.com.au/products/pokemon-magcargo-holo-h17-h32-skyridge) · PSA 8 +185
+- **A$131** [Pokemon- Charizard 19/113 Legendary Treasures Rev Holo](https://megacash.com.au/products/pokemon-charizard-19-113-legendary-treasures-rev-holo) · PSA 8 +175
+- **A$511** [Pokemon - Dewgong H6/H32 Holo Skyridge](https://megacash.com.au/products/pokemon-dewgong-h6-h32-holo-skyridge) · PSA 8 +175
+- **A$311** [Pokemon- Totodile 135/165 Rev Holo Expedition](https://megacash.com.au/products/pokemon-totodile-135-165-rev-holo-expedition) · PSA 8 +169
+- **A$281** [Pokemon - Pichu 22/165 Rev Holo Expedition](https://megacash.com.au/products/pokemon-pichu-22-165-rev-holo-expedition-1) · PSA 8 +164
+- **A$281** [Pokemon- Pichu 22/165 Rev Holo Expedition](https://megacash.com.au/products/pokemon-pichu-22-165-rev-holo-expedition) · PSA 8 +164
+- **A$661** [Pokemon - Crobat 147/144 Rev Holo Skyridge](https://megacash.com.au/products/pokemon-crobat-147-144-rev-holo-skyridge) · PSA 8 +163
+- **A$811** [Pokemon - Shining Celebi 106/105 Neo Destiny](https://megacash.com.au/products/pokemon-shining-celebi-106-105-neo-destiny) · PSA 8 +120
+
+## Not on PriceCharting yet, at or under a rough TCGplayer value: 24
+- **A$121** [Pokemon - Kingler 15/165 Holo Expedition](https://megacash.com.au/products/pokemon-kingler-15-165-holo-expedition-2) · rough A$210 (-42%, Expedition)
+- **A$122** [Pokemon- Kingler 15/165 Holo Expedition](https://megacash.com.au/products/pokemon-kingler-15-165-holo-expedition-1) · rough A$210 (-42%, Expedition)
+- **A$191** [Pokemon - Hoopa 155/XY-P Black Star Promo JPN](https://megacash.com.au/products/pokemon-hoopa-155-xy-p-black-star-promo-jpn) · rough A$313 (-39%, XY-P: XY Promos)
+- **A$151** [Pokemon - Dunsparce 53/144 Rev Holo Skyridge](https://megacash.com.au/products/pokemon-dunsparce-53-144-rev-holo-skyridge) · rough A$230 (-34%, Skyridge) · halved, old reverse holo
+- **A$91** [Pokemon - Lt. Surges Raichu 11/132 Holo Gym Challenge](https://megacash.com.au/products/pokemon-lt-surge-s-raichu-11-132-holo-gym-challenge) · rough A$130 (-30%, Gym Challenge)
+- **A$911** [Pokemon - Gengar Ex 114/119 Phantom Forces](https://megacash.com.au/products/pokemon-gengar-ex-114-119-phantom-forces-1) · rough A$1287 (-29%, XY - Phantom Forces)
+- **A$131** [Pokemon - Xerneas Ex 146/146 XY Base Set](https://megacash.com.au/products/pokemon-xerneas-ex-146-146-xy-base-set) · rough A$181 (-28%, XY Base Set)
+- **A$81** [Pokemon - Raichu 14/102 Holo Base Set Unlimited](https://megacash.com.au/products/pokemon-raichu-14-102-holo-base-set-unlimited) · rough A$109 (-26%, Base Set)
+- **A$25** [Pokemon TCG - Hitmontop - Holo - 3 / 75 - Neo Discovery](https://www.ebay.com.au/itm/840237447370) · rough A$33 (-24%, Neo Discovery)
+- **A$161** [Pokemon- Golem 14/165 Holo Expedition](https://megacash.com.au/products/pokemon-golem-14-165-holo-expedition) · rough A$199 (-19%, Expedition)
+- **A$61** [Pokemon - Articuno 25/83 Generations](https://megacash.com.au/products/pokemon-articuno-25-83-generations) · rough A$74 (-18%, Generations)
+- **A$57** [Pokemon - Typhlosion 65/165 Expedition](https://megacash.com.au/products/pokemon-typhlosion-65-165-expedition) · rough A$68 (-16%, Expedition)
+- **A$171** [Pokemon - Venusaur Ex 141/146 XY Base](https://megacash.com.au/products/pokemon-venusaur-ex-141-146-xy-base) · rough A$202 (-15%, XY Base Set)
+- **A$91** [Pokemon - Zapdos 44/147 Aquapolis](https://megacash.com.au/products/pokemon-zapdos-44-147-aquapolis) · rough A$105 (-13%, Aquapolis)
+- **A$91** [Pokemon - Suicune 37/147 Aquapolis](https://megacash.com.au/products/pokemon-suicune-37-147-aquapolis) · rough A$102 (-11%, Aquapolis)
+- **A$140** [Pokemon TCG Pikachu Holo 26/83 - 20th Promo Sealed](https://www.ebay.com.au/itm/188841030109) · rough A$158 (-11%, Miscellaneous Cards & Products)
+- **A$161** [Pokemon - Dark Charmeleon 32/82 W Stamped WOTC Promo](https://megacash.com.au/products/pokemon-dark-charmeleon-32-82-w-stamped-wotc-promo-1) · rough A$181 (-11%, WoTC Promo)
+- **A$161** [Pokemon - Houndoom 15/147 Aquapolis](https://megacash.com.au/products/pokemon-houndoom-15-147-aquapolis) · rough A$176 (-9%, Aquapolis)
+- **A$111** [Pokemon - Cubone 103/165 Expedition](https://megacash.com.au/products/pokemon-cubine-103-165-expedition) · rough A$119 (-7%, Expedition)
+- **A$211** [Pokemon - Dark Vaporeon 9/110 Holo Legendary Collection](https://megacash.com.au/products/pokemon-dark-vaporeon-9-110-holo-legendary-collection) · rough A$226 (-7%, Legendary Collection)
+- **A$77** [Pokemon - Pidgeot 8/64 Holo Jungle](https://megacash.com.au/products/pokemon-pidgeot-8-64-holo-jungle) · rough A$81 (-5%, Jungle)
+- **A$161** [Pokemon- Blaines Arcanine Holo 1/132 Gym Challenge](https://megacash.com.au/products/pokemon-blaine-s-arcanine-holo-1-132-gym-challenge) · rough A$167 (-4%, Gym Challenge)
+- **A$121** [Pokemon - Hoothoot 65/144 Rev Holo Skyridge](https://megacash.com.au/products/pokemon-hoothoot-65-144-rev-holo-skyridge) · rough A$123 (-2%, Skyridge) · halved, old reverse holo
+- **A$211** [Pokemon- Kingler 15/165 Holo Expedition](https://megacash.com.au/products/pokemon-kingler-15-165-holo-expedition) · rough A$210 (+0%, Expedition)
+
 ## Under value (cost 20%+ below value): 31 (0 new)
 - **A$25** [Pokemon TCG - Vaporeon - 12 / 64 - Holo - Jungle - MP](https://www.ebay.com.au/itm/840237444543) · raw · Mega Cash eBay (Best Offer) · value A$61 (-59%) · 90-day NM median, 13 sales/90d, last 2026-12-21 · import A$95 · cheapest live [AU A$77](https://www.ebay.com.au/itm/128258010678) (4 copies) · graded PSA 8 +15 / PSA 9 +89 · [PC: Vaporeon #12   Pokemon Jungle](https://www.pricecharting.com/game/pokemon-jungle/vaporeon-12) · [AU](https://www.ebay.com.au/sch/i.html?_nkw=vaporeon+%2812%2F64%2C012%2F64%29+-1st+-reverse&LH_PrefLoc=1) [JP](https://www.ebay.com.au/sch/i.html?_nkw=vaporeon+%2812%2F64%2C012%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=104) [CN](https://www.ebay.com.au/sch/i.html?_nkw=vaporeon+%2812%2F64%2C012%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=45) [Sold](https://www.ebay.com.au/sch/i.html?_nkw=vaporeon+%2812%2F64%2C012%2F64%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2)
 - **A$80** [Pokemon TCG - Alakazam - 1 / 102 - Holo - Base Set](https://www.ebay.com.au/itm/840237446458) · raw · Mega Cash eBay (Best Offer) · value A$183 (-56%) · 90-day upper quarter (few NM-labelled sales), 13 sales/90d, last 2026-12-19 · import A$229 · cheapest live [AU A$206](https://www.ebay.com.au/itm/820025772600) (1 copies) · graded PSA 8 +553 / PSA 9 +1631 · [PC: Alakazam [Shadowless] #1   Pokemon Base Set](https://www.pricecharting.com/game/pokemon-base-set/alakazam-shadowless-1) · [AU](https://www.ebay.com.au/sch/i.html?_nkw=alakazam+%281%2F102%2C001%2F102%29+-1st+-reverse&LH_PrefLoc=1) [JP](https://www.ebay.com.au/sch/i.html?_nkw=alakazam+%281%2F102%2C001%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=104) [CN](https://www.ebay.com.au/sch/i.html?_nkw=alakazam+%281%2F102%2C001%2F102%29+-1st+-reverse&LH_LocatedIn=1&_salic=45) [Sold](https://www.ebay.com.au/sch/i.html?_nkw=alakazam+%281%2F102%2C001%2F102%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2)
@@ -75,7 +135,7 @@ US$1 = A$1.5336. Value = median of the last 90 days' sales at the card's grade (
 ## Over (dearer than importing): 125 (0 new)
 - …125 older, in megacash.json
 
-## Unpriced (check by hand): 241 (2 new)
+## Unpriced (check by hand): 240 (2 new)
 - **A$693** [Mewtwo & Mew GX #SM191 2019 Pokemon SM Black Star Promo Tag Team Holo PSA 9 MINT](https://www.ebay.com.au/itm/840243236067) · PSA 9 · Mega Cash eBay (Best Offer) · no value yet, will be looked up on a later run
 - **A$50** [Pokemon TCG - M Blastoise EX - 30 / 146 - XY Base](https://www.ebay.com.au/itm/840243240894) · raw · Mega Cash eBay (Best Offer) · no value yet, will be looked up on a later run
-- …239 older, in megacash.json
+- …238 older, in megacash.json
