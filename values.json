@@ -1,6 +1,6 @@
 {
  "note": "Card values in A$ by grade. tg: rows come from the Slab Finder's TG benchmarks; others from PriceCharting (US$ x 1.4232). Edit or add entries freely: num = card number as printed (leading zeros dropped, or No.151 for old Japanese), words = name words that must all be in the title, keys = set words (any one must be in the title; empty = number is enough), first = 1st Edition only, rev = reverse/mirror only. slab = played-copy grading targets: low = typical low-grade (lowg) sale A$, mid = PSA 7 sale A$; the feed lists raw copies where grading clears fees.",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "cards": [
   {
    "id": "tg:Fossil 1st Edition Hypno 8/62",
@@ -17400,11 +17400,11 @@
    "g": {
     "Raw": 43,
     "PSA 9": 80,
-    "PSA 10": 758
+    "PSA 10": 755
    },
-   "src": "PriceCharting 2026-12-22 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-26 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-tag-all-stars/darkrai-prism-star-77",
-   "checked": "2026-12-22",
+   "checked": "2026-12-26",
    "thin": [
     "PSA 9"
    ],
@@ -25380,11 +25380,11 @@
    "g": {
     "Raw": 52,
     "PSA 9": 67,
-    "PSA 10": 1151
+    "PSA 10": 1150
    },
-   "src": "PriceCharting 2026-12-25 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-26 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-thunderclap-spark/ditto-prism-star-43",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "thin": [
     "PSA 9"
    ],
@@ -46554,11 +46554,11 @@
    "rev": false,
    "g": {
     "Raw": 11,
-    "PSA 10": 869
+    "PSA 10": 866
    },
-   "src": "PriceCharting 2026-12-23 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-26 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-ultra-sun/solgaleo-prism-star-43",
-   "checked": "2026-12-23",
+   "checked": "2026-12-26",
    "thin": [
     "PSA 10"
    ],
@@ -62318,14 +62318,14 @@
     "PSA 4": 244,
     "PSA 5": 288,
     "PSA 6": 400,
-    "PSA 7": 545,
-    "PSA 8": 767,
-    "PSA 9": 1293,
-    "PSA 10": 9820
+    "PSA 7": 541,
+    "PSA 8": 755,
+    "PSA 9": 1292,
+    "PSA 10": 9814
    },
-   "src": "PriceCharting 2026-12-25 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-26 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-crossing-the-ruins/umbreon-197",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -78283,17 +78283,17 @@
    "rev": false,
    "g": {
     "Raw": 411,
-    "PSA 4": 315,
+    "PSA 4": 314,
     "PSA 5": 370,
     "PSA 6": 618,
     "PSA 7": 762,
-    "PSA 8": 905,
-    "PSA 9": 2378,
-    "PSA 10": 12890
+    "PSA 8": 904,
+    "PSA 9": 2377,
+    "PSA 10": 12882
    },
-   "src": "PriceCharting 2026-12-25 (90-day sales median where 3+ sales)",
+   "src": "PriceCharting 2026-12-26 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-advent-of-arceus/gengar-lvx-1st-edition-43",
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "thin": [
     "Raw",
     "PSA 4",
@@ -93177,7 +93177,7 @@
   }
  ],
  "rate": {
-  "usd_aud": 1.5345,
+  "usd_aud": 1.5336,
   "source": "open.er-api.com"
  }
 }
