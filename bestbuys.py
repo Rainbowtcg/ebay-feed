@@ -34,6 +34,7 @@ OFFER_AT = 0.85                   # aim to pay this share of the fair price
 OFFER_LOW = 0.65                  # offers under 65% of the asking price are rarely taken (accepted ones seen: 66% and 80%)
 AUC_HOURS, AUC_CAP = 84, 0.70     # auctions ending within 3.5 days; most to pay = 70% of the cautious value
 BUDGET = 1000                     # A$: the finder hides dearer slabs by default, so does this page
+JPT = re.compile(r"japan|\bjpn?\b|/[a-z]{1,4}-p\b", re.I)
 RAW_OK = re.compile(r"near mint|\bmint\b", re.I)
 PLAYED_CC = re.compile(r"played|poor|damaged|excellent(?!.*near mint)|very good", re.I)
 JP_NO = re.compile(r"\bno\.?\s?\d{1,3}\b", re.I)
@@ -220,7 +221,11 @@ def main():
             r["vage"] = (today - date.fromisoformat(r["vday"])).days
         except Exception:
             r["vage"] = 0          # TCGplayer prices are read daily
-        r["auv"] = r["v"] * AU_RESALE * (THIN if r["thin"] else 1) * (STALE if r["vage"] > STALE_DAYS else 1)
+        # TCGplayer's price with no PriceCharting sales behind it: often far over real sales for Japanese promos and old
+        # reverse holos (Yokohama's Pikachu 283/SM-P: US$460 there, sells about US$200)
+        r["tcg"] = not r["vday"]
+        r["tcg_f"] = 1 if not r["tcg"] else 0.5 if (JPT.search(r["t"]) or re.search(r"reverse", r["lab"], re.I)) else 0.8
+        r["auv"] = r["tcg_f"] * r["v"] * AU_RESALE * (THIN if r["thin"] else 1) * (STALE if r["vage"] > STALE_DAYS else 1)
         r["next"] = next((a[0] for a in asks.get((r["lab"], r["g"]), []) if a[1] != r["seller"].lower()), None)
         r["fair"] = min(r["auv"], r["next"]) if r["next"] else r["auv"]
         r["gap"] = r["fair"] - r["pl"]
@@ -290,7 +295,11 @@ def main():
             tok = None
             print("bestbuys: no eBay token:", e, file=sys.stderr)
         fresh = (now - timedelta(hours=RECHECK_H)).strftime("%Y-%m-%dT%H:%MZ")
-        queue = [r for r in uniq(buys, 60, 25) + uniq(offers, 30, 10) + aucs[:30] if not r["shop"] and (r["checked"] < fresh)]
+        # the daily summary's raw highlights get the same condition check with whatever calls are left
+        hi = {str(h.get("id")) for c in load("digest.json", {}).get("categories", []) for h in c.get("hi", [])}
+        queue = [r for r in uniq(buys, 60, 25) + uniq(offers, 30, 10) + aucs[:30] + [r for r in rows if r["id"] in hi and r["g"] == "Raw"]
+                 if not r["shop"] and (r["checked"] < fresh)]
+        queue = list({r["id"]: r for r in queue}.values())
         for r in queue[:BEST_CHECKS] if tok else []:
             calls += 1
             rec = {"at": now.strftime("%Y-%m-%dT%H:%MZ")}
@@ -356,6 +365,8 @@ def main():
                 con.append(f"unsold for {r['age']}+ days: look for the reason")
             if r["p"] < r["p0"] * 0.97 and not r["auc"]:
                 pro.append(f"cut from A${r['p0']:,.0f}")
+            if r.get("tcg"):
+                con.append("value is TCGplayer's alone and can run high: check sold copies")
             if r.get("vage", 0) > STALE_DAYS:
                 con.append(f"value last checked {r['vage']} days ago: look at recent sales")
             if str(r["x"].get("feedback")) in ("0", "0.0"):
@@ -370,7 +381,7 @@ def main():
              "age": r["age"], "pro": pro, "con": con, "look": advice(r["t"], r["g"] or "Raw"), "bo": 1 if r["bo"] else 0}
         if r["v"] and r["lab"]:
             o.update(v=r["v"], lab=re.sub(r"\s+", " ", r["lab"])[:80], fair=round(r["fair"]), gap=round(r["gap"]), sw=r["sw"],
-                     resale=round(r["v"] * (THIN if r["thin"] else 1) * SELL_KEEP - r["pl"]))
+                     resale=round(r["v"] * r.get("tcg_f", 1) * (THIN if r["thin"] else 1) * SELL_KEEP - r["pl"]))
         serious = [c for c in con if not c.startswith("postage")]
         o["tier"] = 1 if (r["next"] if "next" in r else None) and not serious else 2 if len(serious) <= 1 else 3
         return o

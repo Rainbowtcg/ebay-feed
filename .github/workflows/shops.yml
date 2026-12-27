@@ -76,7 +76,7 @@ jobs:
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
-        run: python bestbuys.py
+        run: python bestbuys.py && python enrich.py   # the second pass takes copies found to be played out of the summary
       - name: Phone alerts for new deals
         continue-on-error: true
         env:
