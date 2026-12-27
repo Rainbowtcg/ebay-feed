@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T07:26+00:00",
+ "generated": "2026-12-27T12:00+00:00",
  "usd_aud": 1.5336,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 212,
+ "lookups_this_run": 206,
  "cards": [
   {
    "title": "PSA 10 Charizard GX - Black Star Promo #SM211 - Pokemon Hidden Fates Tins",
@@ -645,7 +645,7 @@
    "gap": -0.56,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 553,
+   "psa8_net": 442,
    "psa9_net": 1271
   },
   {
@@ -828,7 +828,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 15,
-   "psa9_net": 89
+   "psa9_net": 77
   },
   {
    "title": "Pokemon - Charizard 146/144 Skyridge Holo PSA 5",
@@ -1006,13 +1006,13 @@
    "basis": {
     "n90": 30,
     "last": "2026-12-22",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 741.24,
     "grade": "PSA 10"
    },
-   "value": 1135,
-   "landed": 1298,
-   "gap": -0.02,
+   "value": 1127,
+   "landed": 1289,
+   "gap": -0.01,
    "thin": false,
    "signal": "FAIR"
   },
@@ -1098,29 +1098,6 @@
     "jp": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gardevoir+ex+%28178%2F132%29+-reverse&LH_LocatedIn=1&_salic=104",
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gardevoir+ex+%28178%2F132%29+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gardevoir+ex+%28178%2F132%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
-  },
-  {
-   "title": "Pokemon - Dragonair 181/165 S&V 151 PSA 10",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-dragonair-181-165-s-v-151-psa-10",
-   "listed": "2026-12-21",
-   "price": 329.0,
-   "post": 12.0,
-   "cost": 341.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=dragonair+%28181%2F165%29+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=dragonair+%28181%2F165%29+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=dragonair+%28181%2F165%29+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=dragonair+%28181%2F165%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,
@@ -1452,7 +1429,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -69,
-   "psa9_net": 564
+   "psa9_net": 546
   },
   {
    "title": "Pokemon - Venusaur 15/102 Holo Shadowless Base Set",
@@ -1711,7 +1688,7 @@
    "gap": 0.34,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 76,
+   "psa8_net": 15,
    "psa9_net": 159
   },
   {
@@ -2446,7 +2423,7 @@
    "gap": 0.66,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -94,
+   "psa8_net": -158,
    "psa9_net": 32
   },
   {
@@ -2587,8 +2564,8 @@
    "gap": 1.12,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -120,
-   "psa9_net": 5
+   "psa8_net": -126,
+   "psa9_net": 2
   },
   {
    "title": "Pokemon - Raichu 14/102 Holo Base Set Unlimited",
@@ -3512,7 +3489,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 329,
-   "psa9_net": 789
+   "psa9_net": 588
   },
   {
    "title": "Pokemon - Tyrogue 63/147 Rev Holo Aquapolis",
@@ -3977,8 +3954,8 @@
    "gap": 0.39,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -105,
-   "psa9_net": -41
+   "psa8_net": -117,
+   "psa9_net": -63
   },
   {
    "title": "Pokemon - Articuno Black Star Promo 48",
@@ -4022,8 +3999,8 @@
    "gap": 0.34,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -163,
-   "psa9_net": -90
+   "psa8_net": -179,
+   "psa9_net": -133
   },
   {
    "title": "Pokemon - Nidoqueen 22/144 Rev Holo Skyridge",
@@ -4067,7 +4044,7 @@
    "gap": 0.15,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -98,
+   "psa8_net": -120,
    "psa9_net": 134
   },
   {
@@ -4202,8 +4179,8 @@
    "gap": -0.29,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -47,
-   "psa9_net": 217
+   "psa8_net": -59,
+   "psa9_net": 97
   },
   {
    "title": "Pokemon - Pikachu 124/165 Expedition",
@@ -4247,8 +4224,8 @@
    "gap": 1.12,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -120,
-   "psa9_net": 5
+   "psa8_net": -126,
+   "psa9_net": 2
   },
   {
    "title": "Pokemon - Jirachi Black Star Promo XY112",
@@ -4864,8 +4841,8 @@
    "gap": -0.11,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -61,
-   "psa9_net": 53
+   "psa8_net": -64,
+   "psa9_net": 38
   },
   {
    "title": "Pokemon - Snorlax Holo 11/64 Jungle PSA 6",
@@ -5008,8 +4985,8 @@
    "gap": 0.26,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 18,
-   "psa9_net": 515
+   "psa8_net": -33,
+   "psa9_net": 188
   },
   {
    "title": "Pokemon - Gastly 57/144 Rev Holo Skyridge",
@@ -5053,7 +5030,7 @@
    "gap": 0.68,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -151,
+   "psa8_net": -175,
    "psa9_net": -2
   },
   {
@@ -5325,7 +5302,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": 218,
-   "psa9_net": 1340
+   "psa9_net": 827
   },
   {
    "title": "Pokemon - Rayquaza Promo 144/BW-P (JPN) Sealed",
@@ -5522,13 +5499,13 @@
    "basis": {
     "n90": 22,
     "last": "2026-12-15",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 69.19,
     "grade": "PSA 8"
    },
-   "value": 105,
-   "landed": 165,
-   "gap": 0.34,
+   "value": 100,
+   "landed": 159,
+   "gap": 0.41,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -5937,7 +5914,7 @@
    "gap": 0.54,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -15,
+   "psa8_net": -94,
    "psa9_net": 193
   },
   {
@@ -5982,7 +5959,7 @@
    "gap": 0.74,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -71,
+   "psa8_net": -127,
    "psa9_net": 269
   },
   {
@@ -6217,7 +6194,7 @@
    "gap": 0.43,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 5,
+   "psa8_net": -74,
    "psa9_net": 213
   },
   {
@@ -6447,7 +6424,7 @@
    "gap": 0.25,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 35,
+   "psa8_net": -44,
    "psa9_net": 243
   },
   {
@@ -6615,7 +6592,7 @@
    "gap": 0.33,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -11,
+   "psa8_net": -67,
    "psa9_net": 329
   },
   {
@@ -6705,7 +6682,7 @@
    "gap": 0.15,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -98,
+   "psa8_net": -120,
    "psa9_net": 134
   },
   {
@@ -6785,7 +6762,7 @@
    "gap": 0.44,
    "thin": true,
    "signal": "OVER",
-   "psa8_net": -88,
+   "psa8_net": -96,
    "psa9_net": 45
   },
   {
@@ -7470,7 +7447,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -60,
-   "psa9_net": 21
+   "psa9_net": -22
   },
   {
    "title": "Pokemon - Wobbuffet 45/144 Rev Holo Skyridge",
@@ -7520,7 +7497,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -60,
-   "psa9_net": 21
+   "psa9_net": -22
   },
   {
    "title": "Pokemon - Misdreavus 39/144 Rev Holo Skyridge",
@@ -7904,7 +7881,7 @@
    "gap": 0.2,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -125,
+   "psa8_net": -128,
    "psa9_net": -71
   },
   {
@@ -8217,8 +8194,8 @@
    "gap": 0.02,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -103,
-   "psa9_net": 161
+   "psa8_net": -115,
+   "psa9_net": 41
   },
   {
    "title": "Pokemon - Feraligatr 47/165 Rev Holo Expedition",
@@ -8876,7 +8853,7 @@
    "gap": 0.42,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -301,
+   "psa8_net": -330,
    "psa9_net": -299
   },
   {
@@ -8944,7 +8921,7 @@
    "gap": 4.29,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -243,
+   "psa8_net": -244,
    "psa9_net": -219
   },
   {
@@ -9033,15 +9010,15 @@
    "basis": {
     "n90": 4,
     "last": "2026-12-23",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 55.55,
     "grade": "PSA 9"
    },
-   "value": 75,
-   "landed": 132,
-   "gap": 0.73,
+   "value": 69,
+   "landed": 125,
+   "gap": 0.88,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon TCG Pikachu Holo 26/83 - 20th Promo Sealed",
@@ -9509,7 +9486,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -393,
-   "psa9_net": 311
+   "psa9_net": 84
   },
   {
    "title": "Pokemon- Golduck 50A/147 Rev Holo Aquapolis",
@@ -9666,7 +9643,7 @@
    "gap": 0.71,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -206,
+   "psa8_net": -264,
    "psa9_net": -84
   },
   {
@@ -9711,7 +9688,7 @@
    "gap": 0.69,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -133,
+   "psa8_net": -137,
    "psa9_net": -134
   },
   {
@@ -10036,7 +10013,7 @@
    "gap": 0.54,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -15,
+   "psa8_net": -94,
    "psa9_net": 193
   },
   {
@@ -10132,7 +10109,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 13,
-   "psa9_net": 716
+   "psa9_net": 524
   },
   {
    "title": "Pokemon - Seel 95/144 Rev Holo Skyridge",
@@ -10266,7 +10243,7 @@
    "gap": 1.51,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 33,
+   "psa8_net": 21,
    "psa9_net": 339
   },
   {
@@ -10546,7 +10523,7 @@
    "gap": 0.6,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 17,
+   "psa8_net": -35,
    "psa9_net": 206
   },
   {
@@ -10776,7 +10753,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -196,
-   "psa9_net": -140
+   "psa9_net": -154
   },
   {
    "title": "Pokemon - Elekid 9/147 Rev Holo 147",
@@ -10911,7 +10888,7 @@
    "gap": 1.15,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -124,
+   "psa8_net": -188,
    "psa9_net": 2
   },
   {
@@ -10989,7 +10966,7 @@
    "gap": -0.42,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 1,
+   "psa8_net": -92,
    "psa9_net": 1480
   },
   {
@@ -11208,7 +11185,7 @@
    "gap": 0.14,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -101,
+   "psa8_net": -139,
    "psa9_net": 305
   },
   {
@@ -11343,7 +11320,7 @@
    "gap": -0.19,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -17,
+   "psa8_net": -109,
    "psa9_net": 20
   },
   {
@@ -11685,13 +11662,13 @@
    "basis": {
     "n90": 23,
     "last": "2026-12-18",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 126.49,
     "grade": "PSA 8"
    },
-   "value": 232,
-   "landed": 304,
-   "gap": 0.34,
+   "value": 192,
+   "landed": 260,
+   "gap": 0.62,
    "thin": false,
    "signal": "OVER"
   },
@@ -11893,8 +11870,8 @@
    "gap": -0.1,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -49,
-   "psa9_net": 208
+   "psa8_net": -61,
+   "psa9_net": 2
   },
   {
    "title": "Pokemon- Jolteon 13/144 Rev Holo Expedition",
@@ -11961,8 +11938,8 @@
    "gap": -0.55,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 796,
-   "psa9_net": 1340
+   "psa8_net": 651,
+   "psa9_net": 1081
   },
   {
    "title": "Pokemon - Slowking 34/147 Rev Holo Aquapolis",
@@ -12040,7 +12017,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": 350,
-   "psa9_net": 543
+   "psa9_net": 445
   },
   {
    "title": "Pokemon - Dark Scizor 9/105 Holo Neo Destiny",
@@ -12084,7 +12061,7 @@
    "gap": 0.06,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 1,
+   "psa8_net": -176,
    "psa9_net": 284
   },
   {
@@ -12129,8 +12106,8 @@
    "gap": 0.48,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -86,
-   "psa9_net": 58
+   "psa8_net": -144,
+   "psa9_net": 19
   },
   {
    "title": "Pokemon- Feraligatr 12/165 Rev Holo Expedition",
@@ -12265,7 +12242,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -101,
-   "psa9_net": 259
+   "psa9_net": 58
   },
   {
    "title": "Pokemon- Venusaur 18/110 Holo Legendary Collection",
@@ -12778,7 +12755,7 @@
    "gap": 0.33,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -259,
+   "psa8_net": -302,
    "psa9_net": 17
   },
   {
@@ -12924,8 +12901,8 @@
    "gap": -0.01,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -107,
-   "psa9_net": 464
+   "psa8_net": -126,
+   "psa9_net": 283
   },
   {
    "title": "Pokemon - Virizion 103/101 Plasma Blast",
@@ -13178,8 +13155,8 @@
    "gap": -0.28,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -31,
-   "psa9_net": 83
+   "psa8_net": -34,
+   "psa9_net": 68
   },
   {
    "title": "Pokemon - Mewtwo Gold Star 103/110 Holon Phantoms (HP)",
@@ -13306,13 +13283,13 @@
    "basis": {
     "n90": 9,
     "last": "2026-12-21",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 817.23,
     "grade": "PSA 10"
    },
-   "value": 1300,
-   "landed": 1480,
-   "gap": 0.01,
+   "value": 1264,
+   "landed": 1440,
+   "gap": 0.04,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -13710,7 +13687,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 175,
-   "psa9_net": 504
+   "psa9_net": -91
   },
   {
    "title": "Pokemon - Suicune H25/H32 Holo Aquapolis",
@@ -13754,8 +13731,8 @@
    "gap": -0.26,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 960,
-   "psa9_net": 2075
+   "psa8_net": 780,
+   "psa9_net": 1865
   },
   {
    "title": "Pokemon - Raichu 27/144 Rev Holo Skyridge",
@@ -13805,7 +13782,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -61,
-   "psa9_net": 177
+   "psa9_net": -75
   },
   {
    "title": "Pokemon - Piloswine H22/H32 Holo Skyridge",
@@ -13850,7 +13827,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -5,
-   "psa9_net": 212
+   "psa9_net": -101
   },
   {
    "title": "Pokemon - Weakness Guard 141/147 Rev Holo Aquapolis",
@@ -13984,8 +13961,8 @@
    "gap": 0.08,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 77,
-   "psa9_net": 264
+   "psa8_net": -165,
+   "psa9_net": 219
   },
   {
    "title": "Pokemon - Magcargo Holo H17/H32 Skyridge",
@@ -14074,7 +14051,7 @@
    "gap": 0.07,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -21,
+   "psa8_net": -49,
    "psa9_net": 1002
   },
   {
@@ -14276,7 +14253,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -41,
-   "psa9_net": 391
+   "psa9_net": 348
   },
   {
    "title": "Pokemon - PSA 7 Arcanine H2/H32 Aquapolis",
@@ -14311,15 +14288,15 @@
    "basis": {
     "n90": 10,
     "last": "2026-12-21",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 933.47,
     "grade": "PSA 7"
    },
-   "value": 1541,
-   "landed": 1744,
-   "gap": 0.11,
+   "value": 1361,
+   "landed": 1547,
+   "gap": 0.26,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - PSA 10 Poliwhirl 176/165 151",
@@ -14440,15 +14417,15 @@
    "basis": {
     "n90": 30,
     "last": "2026-12-21",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 509.06,
     "grade": "PSA 8"
    },
-   "value": 978,
-   "landed": 1126,
-   "gap": 0.03,
+   "value": 843,
+   "landed": 977,
+   "gap": 0.2,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon- Ditto ( Charmander ) 012/086 - PSA 9 (JPN)",
@@ -14521,7 +14498,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -196,
-   "psa9_net": 3049
+   "psa9_net": 2842
   },
   {
    "title": "Pokemon - Eevee 54/144 Rev Holo Skyridge",
@@ -14566,7 +14543,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -160,
-   "psa9_net": 1
+   "psa9_net": -448
   },
   {
    "title": "Pokemon - Ho-Oh Rev Holo 149/144 Skyridge",
@@ -14610,8 +14587,8 @@
    "gap": 0.15,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 390,
-   "psa9_net": 976
+   "psa8_net": -30,
+   "psa9_net": 350
   },
   {
    "title": "Pokemon - Pikachu 84/144 Rev Holo Skyridge",
@@ -14656,7 +14633,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -46,
-   "psa9_net": 3199
+   "psa9_net": 2992
   },
   {
    "title": "Pokemon - Cubone 103/165 Rev Holo Expedition",
@@ -14745,8 +14722,8 @@
    "gap": 0.87,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 1396,
-   "psa9_net": 2856
+   "psa8_net": 1167,
+   "psa9_net": 2535
   },
   {
    "title": "Pokemon- Umbreon 13/75 Holo Neo Discovery",
@@ -14791,7 +14768,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": 239,
-   "psa9_net": 1795
+   "psa9_net": 1056
   },
   {
    "title": "Pokemon - Shining Celebi 106/105 Neo Destiny",
@@ -14835,8 +14812,8 @@
    "gap": 0.42,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 120,
-   "psa9_net": 1007
+   "psa8_net": 79,
+   "psa9_net": 450
   },
   {
    "title": "Pokemon - Espeon 11/147 Rev Holo Aquapolis",
@@ -14970,8 +14947,8 @@
    "gap": -0.24,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -103,
-   "psa9_net": 648
+   "psa8_net": -142,
+   "psa9_net": 88
   },
   {
    "title": "Pokemon - Crobat 147/144 Rev Holo Skyridge",
@@ -15016,7 +14993,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": 163,
-   "psa9_net": 694
+   "psa9_net": 282
   },
   {
    "title": "Pokemon - Arcanine 2/147 Rev Holo Aquapolis",
@@ -15105,8 +15082,8 @@
    "gap": -0.2,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 196,
-   "psa9_net": 1206
+   "psa8_net": -15,
+   "psa9_net": 641
   },
   {
    "title": "Pokemon - Mewtwo 56/165 Rev Holo Expedition",
@@ -15195,7 +15172,7 @@
    "gap": 0.03,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -33,
+   "psa8_net": -124,
    "psa9_net": 826
   },
   {
@@ -15364,7 +15341,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -91,
-   "psa9_net": 16
+   "psa9_net": -4
   },
   {
    "title": "Pokemon - Kangaskhan 88/147 Rev Holo Aquapolis",
@@ -15504,13 +15481,13 @@
    "basis": {
     "n90": 26,
     "last": "2026-12-21",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 99.99,
     "grade": "PSA 9"
    },
-   "value": 153,
-   "landed": 218,
-   "gap": 0.71,
+   "value": 135,
+   "landed": 198,
+   "gap": 0.93,
    "thin": false,
    "signal": "OVER"
   },
@@ -15826,15 +15803,15 @@
    "basis": {
     "n90": 27,
     "last": "2026-12-21",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 644.11,
     "grade": "PSA 10"
    },
-   "value": 1089,
-   "landed": 1247,
-   "gap": -0.07,
+   "value": 960,
+   "landed": 1106,
+   "gap": 0.05,
    "thin": false,
-   "signal": "FAIR"
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - Charmander 051/049 PSA 10 (JPN)",
@@ -15869,15 +15846,15 @@
    "basis": {
     "n90": 27,
     "last": "2026-12-13",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 188.4,
     "grade": "PSA 10"
    },
-   "value": 294,
-   "landed": 373,
-   "gap": 0.23,
+   "value": 280,
+   "landed": 357,
+   "gap": 0.29,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - Alakazam Ex 203/165 (JPN) PSA 10",
@@ -15992,8 +15969,8 @@
    "gap": 0.59,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -64,
-   "psa9_net": 33
+   "psa8_net": -71,
+   "psa9_net": 12
   },
   {
    "title": "Pokemon - Arvens Mabosstiff EX PSA 10 - Glory Of Team Rocket - 081/063",
@@ -16135,13 +16112,13 @@
    "basis": {
     "n90": 24,
     "last": "2026-12-15",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 194.25,
     "grade": "PSA 10"
    },
-   "value": 307,
-   "landed": 387,
-   "gap": 0.01,
+   "value": 283,
+   "landed": 360,
+   "gap": 0.1,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16178,13 +16155,13 @@
    "basis": {
     "n90": 18,
     "last": "2026-12-15",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 1006.85,
     "grade": "PSA 8"
    },
-   "value": 1571,
-   "landed": 1778,
-   "gap": 0.15,
+   "value": 1488,
+   "landed": 1687,
+   "gap": 0.22,
    "thin": false,
    "signal": "OVER"
   },
@@ -16299,13 +16276,13 @@
    "basis": {
     "n90": 8,
     "last": "2026-12-17",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 110.0,
     "grade": "PSA 10"
    },
-   "value": 186,
-   "landed": 254,
-   "gap": 0.13,
+   "value": 176,
+   "landed": 244,
+   "gap": 0.2,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16700,15 +16677,15 @@
    "basis": {
     "n90": 29,
     "last": "2026-12-20",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 141.14,
     "grade": "PSA 10"
    },
-   "value": 245,
-   "landed": 319,
-   "gap": -0.02,
+   "value": 212,
+   "landed": 282,
+   "gap": 0.14,
    "thin": false,
-   "signal": "FAIR"
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - Charmander 168/165 PSA 9 - 151",
@@ -16826,13 +16803,13 @@
    "basis": {
     "n90": 29,
     "last": "2026-12-23",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 76.2,
     "grade": "PSA 9"
    },
-   "value": 122,
-   "landed": 184,
-   "gap": 0.89,
+   "value": 120,
+   "landed": 181,
+   "gap": 0.93,
    "thin": false,
    "signal": "OVER"
   },
@@ -16949,8 +16926,8 @@
    "gap": -0.36,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 8,
-   "psa9_net": 109
+   "psa8_net": -8,
+   "psa9_net": 79
   },
   {
    "title": "Pokemon - Blastoise Holo Base Set Japanese",
@@ -17008,13 +16985,13 @@
    "basis": {
     "n90": 30,
     "last": "2026-12-21",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 57.55,
     "grade": "PSA 9"
    },
-   "value": 101,
-   "landed": 161,
-   "gap": 0.3,
+   "value": 100,
+   "landed": 159,
+   "gap": 0.31,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17136,13 +17113,13 @@
    "basis": {
     "n90": 30,
     "last": "2026-12-14",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 62.52,
     "grade": "PSA 9"
    },
-   "value": 100,
-   "landed": 159,
-   "gap": 0.61,
+   "value": 99,
+   "landed": 158,
+   "gap": 0.63,
    "thin": false,
    "signal": "OVER"
   },
@@ -17316,13 +17293,13 @@
    "basis": {
     "n90": 29,
     "last": "2026-12-23",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 76.2,
     "grade": "PSA 9"
    },
-   "value": 122,
-   "landed": 184,
-   "gap": 0.48,
+   "value": 120,
+   "landed": 181,
+   "gap": 0.51,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -17691,15 +17668,15 @@
    "basis": {
     "n90": 6,
     "last": "2026-12-13",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 153.25,
     "grade": "PSA 7"
    },
-   "value": 232,
-   "landed": 305,
-   "gap": -0.0,
+   "value": 199,
+   "landed": 269,
+   "gap": 0.16,
    "thin": false,
-   "signal": "FAIR"
+   "signal": "OVER-US"
   },
   {
    "title": "Pokemon - PSA 9 Magikarp - 203/193 - Paldea Evolved",
@@ -17777,13 +17754,13 @@
    "basis": {
     "n90": 30,
     "last": "2026-12-19",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 60.0,
     "grade": "PSA 9"
    },
-   "value": 70,
-   "landed": 126,
-   "gap": 0.73,
+   "value": 69,
+   "landed": 125,
+   "gap": 0.75,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -18015,13 +17992,13 @@
    "basis": {
     "n90": 30,
     "last": "2026-12-22",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 46.5,
     "grade": "PSA 10"
    },
-   "value": 71,
-   "landed": 128,
-   "gap": 0.42,
+   "value": 65,
+   "landed": 121,
+   "gap": 0.55,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -18095,8 +18072,8 @@
    "gap": -0.29,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -51,
-   "psa9_net": 129
+   "psa8_net": -69,
+   "psa9_net": 68
   },
   {
    "title": "Pokemon - Entei 011/171 Best Of XY Japanese",
@@ -18282,13 +18259,13 @@
    "basis": {
     "n90": 29,
     "last": "2026-12-19",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 493.12,
     "grade": "PSA 10"
    },
-   "value": 768,
-   "landed": 895,
-   "gap": 0.06,
+   "value": 759,
+   "landed": 885,
+   "gap": 0.07,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -18588,7 +18565,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -63,
-   "psa9_net": -21
+   "psa9_net": -35
   },
   {
    "title": "Pokemon - M Pidgeot Ex 097/087 CP6 XY Evolutions Japanese",
@@ -18875,13 +18852,13 @@
    "basis": {
     "n90": 8,
     "last": "2026-12-13",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 74.71,
     "grade": "PSA 10"
    },
-   "value": 97,
-   "landed": 156,
-   "gap": 0.14,
+   "value": 95,
+   "landed": 154,
+   "gap": 0.17,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -18970,13 +18947,13 @@
    "basis": {
     "n90": 10,
     "last": "2026-12-20",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 86.97,
     "grade": "PSA 10"
    },
-   "value": 135,
-   "landed": 198,
-   "gap": 0.12,
+   "value": 115,
+   "landed": 176,
+   "gap": 0.31,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19013,13 +18990,13 @@
    "basis": {
     "n90": 26,
     "last": "2026-12-21",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 79.0,
     "grade": "PSA 10"
    },
-   "value": 123,
-   "landed": 184,
-   "gap": 0.15,
+   "value": 121,
+   "landed": 183,
+   "gap": 0.17,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19056,15 +19033,15 @@
    "basis": {
     "n90": 13,
     "last": "2026-11-23",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 98.64,
     "grade": "PSA 10"
    },
-   "value": 161,
-   "landed": 227,
-   "gap": 0.31,
+   "value": 121,
+   "landed": 183,
+   "gap": 0.74,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - PSA 10 Muk 089/165 Masterball (JPN)",
@@ -19221,15 +19198,15 @@
    "basis": {
     "n90": 30,
     "last": "2026-12-21",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 41.5,
     "grade": "PSA 10"
    },
-   "value": 62,
-   "landed": 118,
-   "gap": 0.79,
+   "value": 53,
+   "landed": 108,
+   "gap": 1.09,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - BGS 9 Turtok (Blastoise) 1ST Edition 2/102 GERMAN",
@@ -19463,13 +19440,13 @@
    "basis": {
     "n90": 19,
     "last": "2026-12-22",
-    "basis": "90-day median",
+    "basis": "45-day median (falling)",
     "pc_avg": 91.0,
     "grade": "PSA 10"
    },
-   "value": 138,
-   "landed": 201,
-   "gap": 0.02,
+   "value": 136,
+   "landed": 199,
+   "gap": 0.04,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19950,8 +19927,8 @@
    "gap": 8.0,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -93,
-   "psa9_net": -92
+   "psa8_net": -94,
+   "psa9_net": -98
   },
   {
    "title": "Water Energy 102/102 1st Edition Shadowless Base Set 1999 NM",
@@ -20130,7 +20107,7 @@
    "gap": 1.67,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -99,
+   "psa8_net": -111,
    "psa9_net": -50
   },
   {

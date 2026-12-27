@@ -1,5 +1,5 @@
 # Best buys 2026-12-27
-12,588 valued listings compared; 0 finalists dropped after their eBay page was read.
+12,567 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$611 landed, fair price A$983 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: price · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
@@ -38,7 +38,6 @@
 - offer up to A$360 on A$500 (72%) — Armored Mewtwo - SM228 - Black Star Promo - Sun & Moon - Pokémon Card - NM (Raw, AU, coverlads) https://www.ebay.com.au/itm/147738277471
 
 ## Auctions ending soon
-- top bid A$85 before postage, now A$25 with 0 bids — Pokemon Reshiram 113/114 Black & White Secret Rare Holo English 2011 130HP (Raw, AU) ends 2026-12-27T12:43:07.000Z https://www.ebay.com.au/itm/820504914359
 - top bid A$150 before postage, now A$101 with 12 bids — Pikachu #XY95 Holo Pokemon Black Star Promo XY95 NM (Raw, AU) ends 2026-12-28T02:11:07.000Z https://www.ebay.com.au/itm/820507115601
 - top bid A$100 before postage, now A$31 with 10 bids — Pokemon PSA 8 Shibuya's Pikachu Promo 2019 002/S-P PC Shibuya Opening Japanese (PSA 8, CN) ends 2026-12-29T01:00:54.000Z https://www.ebay.com.au/itm/801083685186
 - top bid A$445 before postage, now A$78 with 9 bids — 1998 Pokemon TCG Japanese Mewtwo Vending Series 3 #150 PSA 9 EC56 (PSA 9, CN) ends 2026-12-29T01:04:03.000Z https://www.ebay.com.au/itm/407453349963
