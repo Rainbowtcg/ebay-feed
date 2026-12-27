@@ -948,6 +948,7 @@ details.wcard:not([open]) .wlabel{display:none}
 </div>
 
 <div id="toast" role="status" aria-live="polite" style="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:999px;font:600 14px var(--body);box-shadow:0 4px 16px rgba(0,0,0,.25);z-index:50;max-width:calc(100vw - 32px);text-align:center" hidden></div>
+<script src="rates.js"></script>
 <script>
 const GROUPS=[
  {id:"spec",t:"Vintage & mid-era specialists",sub:"pre-2018 is a big share of what they sell"},
@@ -3474,8 +3475,7 @@ document.getElementById("tg-q").addEventListener("input",renderTG);
 renderTG();
 
 // ---------- Price checker ----------
-// Rates checked 19-22 Oct 2026 (OFX JPY; eBay conversions for USD/GBP). Approximate.
-const FX={AUD:1,JPY:0.009290,USD:1.4831,HKD:0.1889,GBP:1.9555,KRW:0.001110,SGD:1.1495}; // open.er-api.com, rates of 17 Nov 2026 (checked 18 Nov)
+const FX=Object.assign({AUD:1,JPY:0.00948,USD:1.536,HKD:0.1889,GBP:1.9555,KRW:0.001110,SGD:1.1495},window.FX_LIVE||{}); // rates.js: refreshed by fx.py at every scan; these are the fallback
 (function(){
   const sel=document.getElementById("ck-card"),inp=document.getElementById("ck-price"),out=document.getElementById("ck-out");
   TG.forEach((r,i)=>{const o=document.createElement("option");o.value=i;o.textContent=r[0]+" · "+r[1];sel.appendChild(o);});

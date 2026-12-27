@@ -4,8 +4,7 @@
 # want.txt (optional): the user's want list, one line per card. Titles matching a want line are kept
 # even when they look modern (post-2018), because want-list items are an exception to the era rule.
 import json, os,sys,re
-FX={'AUD':1,'JPY':0.009002,'USD':1.4232,'HKD':0.1813,'GBP':1.9062,'KRW':0.001073,'SGD':1.1138,'CAD':1.03,'NZD':0.91,'EUR':1.65}
-from feedlib import unproven
+from feedlib import FX, unproven  # FX: daily rates from rates.json
 d=json.load(open(sys.argv[1]))
 MODERN=re.compile(r'\b(2019|202\d)\b|\b151\b|\bsar\b|\bsir\b|\bsv\d|scarlet|violet|vmax|vstar|master ball',re.I)
 STOP={'under','below','psa','cgc','bgs','raw','near','mint','only','english','japanese','japan','era','holo','card','cards','pokemon','and','the','full','art','promo','promos'}

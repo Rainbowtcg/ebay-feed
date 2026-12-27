@@ -6,10 +6,16 @@
 - card_key(): "same card" test used for price comparisons (number + set + variant + grade + language + name)
 - grade_of(), land_aud(): grade label and landed A$ price for a listing
 """
-import re, unicodedata
+import json, os, re, unicodedata
 
-FX = {'AUD': 1, 'JPY': 0.009002, 'USD': 1.4232, 'HKD': 0.1813, 'GBP': 1.9062, 'KRW': 0.001073,
+# A$ per unit. Built-in fallback only: fx.py refreshes rates.json at the start of every scan.
+FX = {'AUD': 1, 'JPY': 0.00948, 'USD': 1.536, 'HKD': 0.1813, 'GBP': 1.9062, 'KRW': 0.001073,
       'SGD': 1.1138, 'CAD': 1.03, 'NZD': 0.91, 'EUR': 1.65}
+try:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "rates.json"), encoding="utf-8") as _f:
+        FX.update({k: float(v) for k, v in json.load(_f)["aud_per_unit"].items() if k in FX and float(v) > 0})
+except (OSError, ValueError, KeyError, TypeError, AttributeError):
+    pass
 
 
 def norm(s):
