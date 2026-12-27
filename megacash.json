@@ -1,9 +1,37 @@
 {
- "generated": "2026-12-26T17:20+00:00",
+ "generated": "2026-12-27T00:40+00:00",
  "usd_aud": 1.5336,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 206,
+ "lookups_this_run": 207,
  "cards": [
+  {
+   "title": "PSA 10 Charizard GX - Black Star Promo #SM211 - Pokemon Hidden Fates Tins",
+   "shop": "Mega Cash eBay",
+   "url": "https://www.ebay.com.au/itm/840250088896",
+   "listed": "2026-12-27",
+   "price": 200.0,
+   "post": 0.0,
+   "cost": 200.0,
+   "grader": "PSA",
+   "grade": "10",
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+gx+sm+sm211+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+gx+sm+sm211+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+gx+sm+sm211+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+gx+sm+sm211+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": {
+    "aud": 200.0,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/840250088896",
+    "copies": 3
+   },
+   "auction": false,
+   "offers": true,
+   "signal": "UNPRICED",
+   "why": "no value yet, will be looked up on a later run"
+  },
   {
    "title": "Mewtwo & Mew GX #SM191 2019 Pokemon SM Black Star Promo Tag Team Holo PSA 9 MINT",
    "shop": "Mega Cash eBay",
@@ -618,7 +646,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 553,
-   "psa9_net": 1631
+   "psa9_net": 1271
   },
   {
    "title": "Pokemon TCG - Dark Ivysaur - 002 - Trainer Magazine Japanese Promo",
@@ -2160,7 +2188,7 @@
    "gap": 0.83,
    "thin": true,
    "signal": "OVER",
-   "psa8_net": -79,
+   "psa8_net": -71,
    "psa9_net": 39
   },
   {
@@ -2560,7 +2588,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -120,
-   "psa9_net": 2
+   "psa9_net": 5
   },
   {
    "title": "Pokemon - Raichu 14/102 Holo Base Set Unlimited",
@@ -2732,7 +2760,10 @@
     "set": "Fossil",
     "halved": false,
     "gap": 0.27
-   }
+   },
+   "psa8_rough": -5,
+   "psa7_rough": -70,
+   "psa8_thin": false
   },
   {
    "title": "Pokemon - 2015 World Championships Deck Roman Stavenow",
@@ -3608,17 +3639,17 @@
     "g95": 713
    },
    "basis": {
-    "n90": 8,
+    "n90": 7,
     "last": "2026-12-22",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 50.0,
     "grade": "raw (NM)"
    },
-   "value": 112,
-   "landed": 151,
-   "gap": -0.13,
+   "value": 95,
+   "landed": 132,
+   "gap": 0.02,
    "thin": false,
-   "signal": "FAIR",
+   "signal": "OVER-US",
    "psa8_net": -157,
    "psa9_net": 320
   },
@@ -3935,7 +3966,7 @@
     "g10": 275
    },
    "basis": {
-    "n90": 28,
+    "n90": 27,
     "last": "2026-12-18",
     "basis": "90-day NM median",
     "pc_avg": 32.0,
@@ -3980,7 +4011,7 @@
     "g10": 919
    },
    "basis": {
-    "n90": 24,
+    "n90": 23,
     "last": "2026-12-15",
     "basis": "90-day NM median",
     "pc_avg": 92.87,
@@ -4217,7 +4248,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -120,
-   "psa9_net": 2
+   "psa9_net": 5
   },
   {
    "title": "Pokemon - Jirachi Black Star Promo XY112",
@@ -4833,7 +4864,7 @@
    "gap": -0.11,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -62,
+   "psa8_net": -61,
    "psa9_net": 53
   },
   {
@@ -4934,51 +4965,6 @@
     "halved": false,
     "gap": 0.99
    }
-  },
-  {
-   "title": "Pokemon - Charmander 46/102 1ST Edition Base Set",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-charmander-46-102-1st-edition-base-set",
-   "listed": "2026-11-30",
-   "price": 289.0,
-   "post": 12.0,
-   "cost": 301.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charmander+%2846%2F102%2C046%2F102%29+1st+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charmander+%2846%2F102%2C046%2F102%29+1st+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charmander+%2846%2F102%2C046%2F102%29+1st+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charmander+%2846%2F102%2C046%2F102%29+1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-base-set/charmander-1st-edition-46",
-   "matched": "Charmander [1st Edition] #46   Pokemon Base Set",
-   "aud": {
-    "raw": 199,
-    "g7": 215,
-    "g8": 380,
-    "g9": 499,
-    "g95": 663,
-    "g10": 4755
-   },
-   "basis": {
-    "n90": 4,
-    "last": "2026-12-20",
-    "basis": "90-day NM median",
-    "pc_avg": 129.99,
-    "grade": "raw (NM)"
-   },
-   "value": 330,
-   "landed": 390,
-   "gap": -0.09,
-   "thin": false,
-   "signal": "FAIR",
-   "psa8_net": -60,
-   "psa9_net": 173
   },
   {
    "title": "Pokemon - Pikachu 115/114 Black & White Base",
@@ -5862,7 +5848,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -101,
-   "psa9_net": 244
+   "psa9_net": 259
   },
   {
    "title": "Pokemon - Arcanine 2/147 Aquapolis",
@@ -6371,7 +6357,7 @@
    "gap": 1.74,
    "thin": true,
    "signal": "OVER",
-   "psa8_net": -149,
+   "psa8_net": -141,
    "psa9_net": -31
   },
   {
@@ -6940,7 +6926,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -182,
-   "psa9_net": 49
+   "psa9_net": 59
   },
   {
    "title": "Pokemon - Victreebel 42/147 Rev Holo Aquapolis",
@@ -7377,17 +7363,17 @@
     "g10": 4723
    },
    "basis": {
-    "n90": 10,
+    "n90": 9,
     "last": "2026-12-10",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 81.98,
     "grade": "raw (NM)"
    },
-   "value": 268,
-   "landed": 323,
-   "gap": 0.12,
+   "value": 230,
+   "landed": 281,
+   "gap": 0.31,
    "thin": false,
-   "signal": "OVER-US",
+   "signal": "OVER",
    "psa8_net": 96,
    "psa9_net": 486
   },
@@ -8175,15 +8161,15 @@
     "g10": 2782
    },
    "basis": {
-    "n90": 5,
+    "n90": 4,
     "last": "2026-12-23",
     "basis": "90-day NM median",
     "pc_avg": 62.99,
     "grade": "raw (NM)"
    },
-   "value": 172,
-   "landed": 216,
-   "gap": 0.11,
+   "value": 178,
+   "landed": 223,
+   "gap": 0.07,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -195,
@@ -8534,15 +8520,15 @@
     "g10": 3488
    },
    "basis": {
-    "n90": 5,
+    "n90": 4,
     "last": "2026-12-20",
     "basis": "90-day NM median",
     "pc_avg": 53.25,
     "grade": "raw (NM)"
    },
-   "value": 153,
-   "landed": 196,
-   "gap": -0.14,
+   "value": 145,
+   "landed": 187,
+   "gap": -0.1,
    "thin": false,
    "signal": "FAIR",
    "psa8_net": 175,
@@ -9523,7 +9509,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -393,
-   "psa9_net": 98
+   "psa9_net": 311
   },
   {
    "title": "Pokemon- Golduck 50A/147 Rev Holo Aquapolis",
@@ -9994,17 +9980,17 @@
     "g10": 9231
    },
    "basis": {
-    "n90": 3,
+    "n90": 8,
     "last": "2026-12-19",
-    "basis": "90-day NM median",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 143.72,
     "grade": "raw (NM)"
    },
-   "value": 459,
-   "landed": 532,
-   "gap": -0.39,
+   "value": 307,
+   "landed": 365,
+   "gap": -0.08,
    "thin": false,
-   "signal": "UNDER",
+   "signal": "FAIR",
    "psa8_net": 164,
    "psa9_net": 447
   },
@@ -10269,7 +10255,7 @@
     "g10": 4984
    },
    "basis": {
-    "n90": 18,
+    "n90": 17,
     "last": "2026-12-16",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 62.5,
@@ -10638,15 +10624,15 @@
     "g10": 1380
    },
    "basis": {
-    "n90": 4,
+    "n90": 3,
     "last": "2026-12-14",
     "basis": "90-day NM median",
     "pc_avg": 55.52,
     "grade": "raw (NM)"
    },
-   "value": 126,
-   "landed": 166,
-   "gap": 0.52,
+   "value": 130,
+   "landed": 171,
+   "gap": 0.47,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -130,
@@ -11211,15 +11197,15 @@
     "g10": 1035
    },
    "basis": {
-    "n90": 3,
+    "n90": 5,
     "last": "2026-11-24",
-    "basis": "90-day NM median",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 252.98,
     "grade": "raw (NM)"
    },
-   "value": 447,
-   "landed": 519,
-   "gap": 0.03,
+   "value": 406,
+   "landed": 475,
+   "gap": 0.14,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -101,
@@ -11436,17 +11422,17 @@
     "g10": 7864
    },
    "basis": {
-    "n90": 3,
+    "n90": 8,
     "last": "2026-12-20",
-    "basis": "90-day NM median",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 90.68,
     "grade": "raw (NM)"
    },
-   "value": 199,
-   "landed": 247,
-   "gap": 0.16,
+   "value": 184,
+   "landed": 230,
+   "gap": 0.26,
    "thin": false,
-   "signal": "OVER-US",
+   "signal": "OVER",
    "psa8_net": -114,
    "psa9_net": 189
   },
@@ -11863,7 +11849,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -111,
-   "psa9_net": -33
+   "psa9_net": -46
   },
   {
    "title": "Pokemon- Nidoqueen H21/H32 Holo Skyridge",
@@ -12279,7 +12265,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -101,
-   "psa9_net": 318
+   "psa9_net": 259
   },
   {
    "title": "Pokemon- Venusaur 18/110 Holo Legendary Collection",
@@ -12345,17 +12331,17 @@
     "g10": 4723
    },
    "basis": {
-    "n90": 10,
+    "n90": 9,
     "last": "2026-12-10",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 81.98,
     "grade": "raw (NM)"
    },
-   "value": 268,
-   "landed": 323,
-   "gap": 0.12,
+   "value": 230,
+   "landed": 281,
+   "gap": 0.31,
    "thin": false,
-   "signal": "OVER-US",
+   "signal": "OVER",
    "psa8_net": 96,
    "psa9_net": 486
   },
@@ -12435,17 +12421,17 @@
     "g10": 9231
    },
    "basis": {
-    "n90": 3,
+    "n90": 8,
     "last": "2026-12-19",
-    "basis": "90-day NM median",
+    "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 143.72,
     "grade": "raw (NM)"
    },
-   "value": 459,
-   "landed": 532,
-   "gap": -0.39,
+   "value": 307,
+   "landed": 365,
+   "gap": -0.08,
    "thin": false,
-   "signal": "UNDER",
+   "signal": "FAIR",
    "psa8_net": 164,
    "psa9_net": 447
   },
@@ -12837,7 +12823,7 @@
    "gap": 0.09,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 51,
+   "psa8_net": 56,
    "psa9_net": 480
   },
   {
@@ -12927,17 +12913,17 @@
     "g10": 8016
    },
    "basis": {
-    "n90": 8,
+    "n90": 7,
     "last": "2026-12-19",
     "basis": "90-day NM median",
     "pc_avg": 226.25,
     "grade": "raw (NM)"
    },
-   "value": 501,
-   "landed": 579,
-   "gap": 0.02,
+   "value": 514,
+   "landed": 593,
+   "gap": -0.01,
    "thin": false,
-   "signal": "OVER-US",
+   "signal": "FAIR",
    "psa8_net": -107,
    "psa9_net": 464
   },
@@ -13086,8 +13072,8 @@
    "gap": 0.27,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 39,
-   "psa9_net": 1090
+   "psa8_net": 32,
+   "psa9_net": 1185
   },
   {
    "title": "Pokemon - Xerneas Ex 146/146 XY Base Set",
@@ -13192,7 +13178,7 @@
    "gap": -0.28,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -32,
+   "psa8_net": -31,
    "psa9_net": 83
   },
   {
@@ -13769,7 +13755,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 960,
-   "psa9_net": 2161
+   "psa9_net": 2075
   },
   {
    "title": "Pokemon - Raichu 27/144 Rev Holo Skyridge",
@@ -13998,7 +13984,7 @@
    "gap": 0.08,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 60,
+   "psa8_net": 77,
    "psa9_net": 264
   },
   {
@@ -15164,7 +15150,7 @@
    "gap": 1.03,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 419,
+   "psa8_net": 459,
    "psa9_net": 1417
   },
   {
@@ -15516,7 +15502,7 @@
     "g10": 7668
    },
    "basis": {
-    "n90": 27,
+    "n90": 26,
     "last": "2026-12-21",
     "basis": "90-day median",
     "pc_avg": 99.99,
@@ -15838,15 +15824,15 @@
     "g10": 988
    },
    "basis": {
-    "n90": 28,
+    "n90": 27,
     "last": "2026-12-21",
     "basis": "90-day median",
     "pc_avg": 644.11,
     "grade": "PSA 10"
    },
-   "value": 1097,
-   "landed": 1256,
-   "gap": -0.08,
+   "value": 1089,
+   "landed": 1247,
+   "gap": -0.07,
    "thin": false,
    "signal": "FAIR"
   },
@@ -15881,15 +15867,15 @@
     "g10": 289
    },
    "basis": {
-    "n90": 29,
+    "n90": 27,
     "last": "2026-12-13",
     "basis": "90-day median",
     "pc_avg": 188.4,
     "grade": "PSA 10"
    },
-   "value": 291,
-   "landed": 370,
-   "gap": 0.24,
+   "value": 294,
+   "landed": 373,
+   "gap": 0.23,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16190,17 +16176,17 @@
     "g10": 38179
    },
    "basis": {
-    "n90": 19,
+    "n90": 18,
     "last": "2026-12-15",
     "basis": "90-day median",
     "pc_avg": 1006.85,
     "grade": "PSA 8"
    },
-   "value": 1610,
-   "landed": 1821,
-   "gap": 0.12,
+   "value": 1571,
+   "landed": 1778,
+   "gap": 0.15,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon - Charizard 001/025 Celebrations ARS 10 (JPN)",
@@ -16451,17 +16437,17 @@
     "g10": 990
    },
    "basis": {
-    "n90": 6,
+    "n90": 5,
     "last": "2026-12-20",
     "basis": "90-day median",
     "pc_avg": 645.78,
     "grade": "PSA 10"
    },
-   "value": 1155,
-   "landed": 1320,
-   "gap": 0.14,
+   "value": 990,
+   "landed": 1139,
+   "gap": 0.32,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "OVER"
   },
   {
    "title": "Pokemon- Hitmonchan 1ST Edition 7/102 ( Spanish )",
@@ -16603,7 +16589,7 @@
     "g10": 235
    },
    "basis": {
-    "n90": 2,
+    "n90": 1,
     "last": "2026-09-28",
     "basis": "PriceCharting average",
     "thin": true,
@@ -18337,15 +18323,15 @@
     "g10": 185
    },
    "basis": {
-    "n90": 5,
+    "n90": 4,
     "last": "2026-12-10",
     "basis": "90-day median",
     "pc_avg": 120.44,
     "grade": "PSA 10"
    },
-   "value": 170,
-   "landed": 237,
-   "gap": 0.24,
+   "value": 156,
+   "landed": 221,
+   "gap": 0.35,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -18803,16 +18789,16 @@
     "g10": 156
    },
    "basis": {
-    "n90": 3,
+    "n90": 2,
     "last": "2026-10-27",
-    "basis": "90-day median",
-    "pc_avg": 101.56,
+    "basis": "PriceCharting average",
+    "thin": true,
     "grade": "PSA 10"
    },
-   "value": 153,
-   "landed": 218,
-   "gap": 0.38,
-   "thin": false,
+   "value": 156,
+   "landed": 221,
+   "gap": 0.35,
+   "thin": true,
    "signal": "OVER-US"
   },
   {
@@ -19475,7 +19461,7 @@
     "g10": 140
    },
    "basis": {
-    "n90": 20,
+    "n90": 19,
     "last": "2026-12-22",
     "basis": "90-day median",
     "pc_avg": 91.0,
@@ -19908,15 +19894,15 @@
     "g10": 962
    },
    "basis": {
-    "n90": 10,
+    "n90": 9,
     "last": "2026-12-19",
     "basis": "90-day NM median",
     "pc_avg": 16.25,
     "grade": "raw (NM)"
    },
-   "value": 31,
-   "landed": 61,
-   "gap": 0.1,
+   "value": 32,
+   "landed": 63,
+   "gap": 0.06,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -98,
@@ -19953,7 +19939,7 @@
     "g10": 335
    },
    "basis": {
-    "n90": 23,
+    "n90": 22,
     "last": "2026-12-23",
     "basis": "90-day NM median",
     "pc_avg": 1.9,
@@ -20054,7 +20040,7 @@
    "gap": 1.13,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -93,
+   "psa8_net": -89,
    "psa9_net": -58
   },
   {
@@ -20100,7 +20086,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -88,
-   "psa9_net": -66
+   "psa9_net": -68
   },
   {
    "title": "Fire Energy 98/102 1st Edition Shadowless Base Set 1999 NM",
@@ -20144,8 +20130,8 @@
    "gap": 1.67,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -95,
-   "psa9_net": -54
+   "psa8_net": -99,
+   "psa9_net": -50
   },
   {
    "title": "Electric Energy 100/102 1st Edition Shadowless Base Set 1999 NM",
@@ -20424,6 +20410,29 @@
    "why": "no value yet, will be looked up on a later run"
   },
   {
+   "title": "Pokemon - Evolving Skies Pokemon Centre ETB (Ripped)",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-evolving-skies-pokemon-centre-etb-ripped",
+   "listed": "",
+   "price": 1399.0,
+   "post": 0.0,
+   "cost": 1399.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Evolving+Skies+Centre+ETB+Ripped+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Evolving+Skies+Centre+ETB+Ripped+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Evolving+Skies+Centre+ETB+Ripped+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Evolving+Skies+Centre+ETB+Ripped+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no value yet, will be looked up on a later run"
+  },
+  {
    "title": "Pokemon- Mega Evolutions ETB- Gardevoir - Mega Evolutions",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-mega-evolutions-etb-gardevoir-mega-evolutions",
@@ -20518,14 +20527,14 @@
     "raw": 257
    },
    "basis": {
-    "n90": 48,
+    "n90": 47,
     "last": "2026-12-21",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 167.38,
     "grade": "raw (NM)"
    },
-   "value": 280,
-   "landed": 336,
+   "value": 279,
+   "landed": 334,
    "gap": 0.07,
    "thin": false,
    "signal": "OVER-US",
@@ -20707,34 +20716,6 @@
    "live": null,
    "auction": false,
    "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
-  },
-  {
-   "title": "PSA 10 Charizard GX - Black Star Promo #SM211 - Pokemon Hidden Fates Tins",
-   "shop": "Mega Cash eBay",
-   "url": "https://www.ebay.com.au/itm/840250088896",
-   "listed": "",
-   "price": 200.0,
-   "post": 0.0,
-   "cost": 200.0,
-   "grader": "PSA",
-   "grade": "10",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+gx+sm+sm211+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+gx+sm+sm211+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+gx+sm+sm211+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+gx+sm+sm211+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 200.0,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/840250088896",
-    "copies": 3
-   },
-   "auction": false,
-   "offers": true,
    "signal": "UNPRICED",
    "why": "no value yet, will be looked up on a later run"
   }
