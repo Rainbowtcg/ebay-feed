@@ -132,8 +132,18 @@ def main():
             val = None
         if not val:
             if (c == "AU" and raw and not played and not HAS_NUM.search(t) and es.PAWN_ERA.search(t) and 5 <= pl <= 300
-                    and not first_run and not re.search(r"\b(proxy|custom|gold metal|sticker|energy|orica|choose|pick|select)\b", t, re.I)):
-                vague.append(dict(base, img=(re.search(r"/images/g/([^/]+)/", (it.get("image") or {}).get("imageUrl") or "") or [0, ""])[1]))
+                    and not first_run and not re.search(r"\bm\d\b|\bme:|mega evolution|\(rr\)|double rare|storm emeralda", t, re.I)
+                    and not re.search(r"\b(proxy|custom|gold metal|sticker|energy|orica|choose|pick|select)\b", t, re.I)):
+                try:
+                    page = call(es.get_item, tok, i) if left[0] > 40 else {}
+                except Exception:
+                    page = {}
+                asp = es.aspects(page)
+                cond = asp.get("card condition") or next((b for a, b in asp.items() if "condition" in a), "")
+                if PLAYED_CC.search(cond) and not RAW_OK.search(cond):
+                    out("page says played")
+                    continue
+                vague.append(dict(base, nm=1 if RAW_OK.search(cond) else 0, img=(re.search(r"/images/g/([^/]+)/", (it.get("image") or {}).get("imageUrl") or "") or [0, ""])[1]))
             else:
                 out("no value on file")
             continue
