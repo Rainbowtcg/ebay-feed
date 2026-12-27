@@ -30,11 +30,15 @@ PAGES_AU = 4                     # up to 800 newest Australian singles a run; st
 UNDER = 0.80                     # a find costs 80% or less of the fair price ...
 MIN_SAVE = 20                    # ... and at least A$20 less
 CHECK_AT = [1, 3, 6, 12, 24, 48, 96]
-YEARS = "(1996,1997,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016)"
-NAMES = "(charizard,blastoise,venusaur,pikachu,mewtwo,mew,lugia,umbreon,espeon,gengar,rayquaza,dragonite,gyarados,eevee,celebi,tyranitar)"
-SEARCHES = [("pokemon", "AU", PAGES_AU), (NAMES + " -pokemon -pokémon", "AU", 1), ("(pokeman,pokmon,pokemom,pokimon,pokémom,pocket monsters)", "AU", 1),
-            ("pokemon (psa,cgc,bgs) " + YEARS, "JP", 1), ("pokemon japanese (nm,\"near mint\") " + YEARS, "JP", 1), ("pokemon japanese promo psa", "JP", 1),
-            ("pokemon japanese \"old back\"", "JP", 1)]
+# eBay refuses searches over 100 characters, so names and years are split over several lines
+SEARCHES = [("pokemon", "AU", PAGES_AU),
+            ("(charizard,blastoise,venusaur,pikachu,mewtwo,mew,lugia,umbreon) -pokemon -pokémon", "AU", 1),
+            ("(espeon,gengar,rayquaza,dragonite,gyarados,eevee,celebi,tyranitar) -pokemon -pokémon", "AU", 1),
+            ("(pokeman,pokmon,pokemom,pokimon,pokémom,\"pocket monsters\")", "AU", 1),
+            ("pokemon psa (1996,1997,1998,1999,2000,2001,2002,2003,2004,2005,2006)", "JP", 1),
+            ("pokemon psa (2007,2008,2009,2010,2011,2012,2013,2014,2015,2016)", "JP", 1),
+            ("pokemon japanese \"near mint\" (1996,1997,1998,1999,2000,2001,2002,2003)", "JP", 1),
+            ("pokemon japanese promo psa", "JP", 1), ("pokemon japanese \"old back\"", "JP", 1)]
 HAS_NUM = re.compile(r"\d+\s*/\s*[\da-z-]+|#\s?\d+|\bno\.?\s?\d+|\b(xy|bw|sm|swsh|dp|hgss)\s?\d{2,3}\b", re.I)
 Z = "%Y-%m-%dT%H:%M:%SZ"
 
@@ -91,13 +95,20 @@ def main():
     book = {(r[0], r[1]): (r[5] or [0])[0] for r in load("prices.json", {"cards": []})["cards"]}
     sus = {(c.get("label"), c.get("grade")) for c in load("values_suspect.json", {}).get("cards", [])}
     today = now.date()
-    finds, vague, valued, ages = [], [], 0, []
+    finds, vague, valued, ages, why = [], [], 0, [], {}
+
+    def out(k):
+        why[k] = why.get(k, 0) + 1
     for i, it, c, q in new:
         t = it.get("title") or ""
         made = ts(it.get("itemCreationDate"))
         if made and made > now - timedelta(days=2):
             ages.append((now - made).total_seconds() / 3600)
-        if es.reprint_hit(t) or es.JUNK.search(t) or MODERN.search(t) or SV_MEP.search(t) or es.keep_lot(t):
+        if es.reprint_hit(t) or es.JUNK.search(t):
+            out("reprint, lot or pick-your-own")
+            continue
+        if MODERN.search(t) or SV_MEP.search(t):
+            out("modern")
             continue
         opts = it.get("buyingOptions") or []
         pr, sh = it.get("price") or {}, (it.get("shippingOptions") or [{}])[0].get("shippingCost") or {}
@@ -105,6 +116,7 @@ def main():
              "options": opts, "country": (it.get("itemLocation") or {}).get("country"), "seller": (it.get("seller") or {}).get("username"),
              "feedback": (it.get("seller") or {}).get("feedbackPercentage")}
         if "FIXED_PRICE" not in opts or it.get("itemGroupHref") or it.get("itemGroupType"):
+            out("auction or several options")
             continue
         p = land_aud(x)
         if not p:
@@ -122,6 +134,8 @@ def main():
             if (c == "AU" and raw and not played and not HAS_NUM.search(t) and es.PAWN_ERA.search(t) and 5 <= pl <= 300
                     and not first_run and not re.search(r"\b(proxy|custom|gold metal|sticker|energy|orica|choose|pick|select)\b", t, re.I)):
                 vague.append(dict(base, img=(re.search(r"/images/g/([^/]+)/", (it.get("image") or {}).get("imageUrl") or "") or [0, ""])[1]))
+            else:
+                out("no value on file")
             continue
         valued += 1
         card, g, v = val
@@ -139,8 +153,10 @@ def main():
         fair = min(v * f, nxt) if nxt else v * f
         r = {"t": t, "lab": lab, "v": v, "g": g, "photo": None, "pl": pl}
         if (played and raw) or v < MIN_VALUE or pl < 0.3 * v or odd_value(card["g"], base_g(g)) or (card["label"], g) in sus or wrong_print(r):
+            out("played, cheap card or doubtful value")
             continue
         if pl > UNDER * fair or fair - pl < MIN_SAVE or left[0] <= 3:
+            out("not under fair")
             continue
         # the listing's own page: condition, and whether it's already gone
         try:
@@ -150,6 +166,7 @@ def main():
         asp = es.aspects(page)
         cond = asp.get("card condition") or next((b for a, b in asp.items() if "condition" in a), "")
         if raw and (PLAYED_CC.search(cond) and not RAW_OK.search(cond) or es.PLAYED.search(es.page_text(page))):
+            out("page says played")
             continue
         if es.REPRINT_SET.search(asp.get("set", "")) and not es.REPRINT_SET.search(t):
             continue
@@ -222,7 +239,7 @@ def main():
              "new24": sum(r["new"] for r in st["runs"] if ts(r["at"]) > now - timedelta(days=1))}
     save("fresh_log.json", st)
     save("fresh.json", {"at": now.strftime(Z), "finds": allf[:60], "vague": vg, "stats": stats})
-    print(f"fresh: {looked} looked at, {len(new)} new, {valued} valued, {len(finds)} finds, {len(vague)} vague; median age {med}h; {calls} calls ({used + calls} today)")
+    print(f"fresh: {looked} looked at, {len(new)} new, {valued} valued, {len(finds)} finds, {len(vague)} vague; median age {med}h; {calls} calls ({used + calls} today); left out: {why}")
 
     # 4. phone alert, only for the well-supported ones
     top = [f for f in finds if f["tier"] <= 2 and f["gap"] >= 30]
