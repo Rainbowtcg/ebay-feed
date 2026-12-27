@@ -29,6 +29,12 @@ if len(sys.argv)>4:
     items+=[dict(x,shop=1) for x in st.get('items',[]) if x.get('available',True)]
     print('shops:',st.get('count'),'items;',', '.join(f"{x['shop']} {x['items']}"+(' ERROR' if x.get('error') else '') for x in st.get('shops',[])))
   except Exception as e: print('stores.json not used:',e)
+# photocheck.py read these listings' photos: a cheaper card than the title says is tagged like damage (hidden, one tap to show)
+try: PHOTO=json.load(open('photocheck.json',encoding='utf8')).get('items') or {}
+except Exception: PHOTO={}
+def photo_flag(r):
+  num=re.search(r"\S*\d\S*$",r.get('shows') or '')
+  return "damage: photo shows "+("reprint " if re.search("classic collection|celebration",r.get('set') or '',re.I) else "")+(num.group(0) if num else "another card")
 for it in items:
   t=it.get('title') or ''
   if MODERN.search(t) and not it.get('sealed') and not wanted(t) and not str(it.get('query') or '').startswith('+'): continue  # sealed ETBs/boxes: any year
@@ -40,6 +46,7 @@ for it in items:
   auc=1 if 'AUCTION' in (it.get('options') or []) else 0
   bo=1 if 'BEST_OFFER' in (it.get('options') or []) else 0
   if not it.get('flag') and unproven(it): it['flag']='slab?'
+  if (PHOTO.get(str(it['id'])) or {}).get('v')=='cheaper' and not it.get('flag'): it['flag']=photo_flag(PHOTO[str(it['id'])])
   if it.get('flag'): flags[str(it['id'])]=it['flag'][:40]
   rows.append([it['id'],t,round(p,2),round(post,2),it.get('country') or '',it.get('seller') or '',auc,bo,it.get('bids') or 0,(it.get('ends') or '')[:16]]+([it.get('url') or ''] if it.get('shop') else []))
 # pawn shops / general sellers buy slabs in rather than grading their own, so they're never tagged
