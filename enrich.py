@@ -884,6 +884,14 @@ def main():
             x["flag"], x["nm"] = CORR[m.group(1)], 0      # your condition call beats the title's
         elif not x.get("flag") and feedlib.unproven(x):
             x["flag"] = "slab?"      # says PSA etc., listed as not graded: no value, no highlights
+    # photocheck.py read the listing's photo: a cheaper version than the title claims is hidden and never a deal
+    PHOTO = load("photocheck.json", {}).get("items") or {}
+    for x in items:
+        r_ = PHOTO.get(str(x.get("id")))
+        if r_ and r_.get("v") == "cheaper" and not x.get("flag"):
+            num = re.search(r"\S*\d\S*$", r_.get("shows") or "")
+            x["flag"], x["nm"] = ("damage: photo shows " + ("reprint " if re.search("classic collection|celebration", r_.get("set") or "", re.I) else "")
+                                  + (num.group(0) if num else "another card"))[:40], 0
     ids = H.get("ids", {})
     had_before = any(r.get("f", today) < today for r in ids.values())
 
@@ -1462,6 +1470,16 @@ def main():
                       f"{' for %d' % b['n'] if b['n'] else ' (count not stated)'} · {b['tier']} · {b['lang']} · {b['cc']}, {b['seller']}"
                       f"{' · auction, %d bids' % b['bids'] if b['auc'] else ''}{' · new' if b['new'] else ''}"
                       f"{' · price drop' if b['drop'] else ''} — {b['t'][:80]} {b['url']}")
+        md.append("")
+    # listings whose photo shows a dearer card than the title or price (photocheck.py); listed until they sell
+    found = [(r_, cur[i]) for i, r_ in PHOTO.items() if r_.get("v") == "dearer" and i in cur and not cur[i].get("flag", "").startswith("damage")]
+    if found:
+        found.sort(key=lambda q: -(q[0].get("lo") or 0) / max(q[0].get("p") or 1, 1))
+        md.append(f"## Photo finds — {len(found)} listings where the photo looks like a dearer card than the title")
+        md.append("Usually a vague or wrong auto-written title. Open the photos before buying: this can't see condition, 1st Edition stamps, reverse holo or fakes.")
+        for r_, x in found[:12]:
+            md.append(f"- A${r_.get('p') or 0:,.0f} {x.get('title', '')[:80]} ({x.get('country')}, {x.get('seller')}): photo looks like "
+                      f"{r_.get('shows')} ({r_.get('set')}), raw ~A${r_.get('lo') or 0:,} {x.get('url')}")
         md.append("")
     if gem_buys:
         md.append(f"## Gem buys — {len(gem_buys)} live NM raw copies at or under their max raw (weekly gem-rate list)")

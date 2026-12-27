@@ -24,10 +24,15 @@ jobs:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
         run: python photocheck.py --ids "$(grep -oE '^[0-9]{9,15}' photocheck_test.txt | paste -sd,)" 2>&1 | tee photocheck_test.log
+      - name: Full photo check
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+        run: python photocheck.py 2>&1 | tee photocheck_run.log
       - name: Save
         if: always()
         run: |
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
-          git add photocheck_test.json photocheck_test.log || true
+          git add photocheck_test.json photocheck_test.log photocheck_run.log photocheck.json photocheck.md || true
           git diff --cached --quiet || git commit -m "Photo check test"
           git pull --rebase -X theirs origin main && git push

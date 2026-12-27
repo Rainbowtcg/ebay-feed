@@ -562,6 +562,7 @@ def main():
                 "url": f"https://www.ebay.com.au/itm/{iid}", "query": q,
                 "nm": 1 if asp else 0,
                 "imgs": 1 + len(it.get("additionalImages") or []),   # 1 = a single photo: often a stock image
+                "img": (re.search(r"/images/g/([^/]+)/", (it.get("image") or {}).get("imageUrl") or "") or [None, ""])[1],   # main photo, for photocheck.py
                 "flag":"" if (is_sealed or is_lots) else flag_for(title, asp or is_trusted),
                 **({"lot": 1} if is_lots else {}),
                 **({"bulk": 1} if is_bulk else {}),

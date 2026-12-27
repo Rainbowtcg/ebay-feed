@@ -45,6 +45,9 @@ def norm_num(n):
     m = re.match(r"^0*(\d{1,3}[A-Z]?)/0*(\d{1,3})$", n)
     if m:
         return f"{m.group(1)}/{m.group(2)}"
+    m = re.match(r"^([A-Z]{1,3})0*(\d{1,3})/([A-Z]{1,3})0*(\d{1,3})$", n)      # Radiant Collection RC31/RC32, TG05/TG30
+    if m:
+        return f"{m.group(1)}{m.group(2)}/{m.group(3)}{m.group(4)}"
     m = re.match(r"^0*(\d{1,3})/([A-Z]{1,4}-?P)$", n)
     if m:
         code = m.group(2) if m.group(2).endswith("-P") else m.group(2)[:-1] + "-P"

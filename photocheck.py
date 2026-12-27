@@ -47,6 +47,7 @@ GENERIC = set("""pokemon card cards holo rare promo japanese english the of and 
 NUM = re.compile(r"\b([A-Z]{0,3}\d{1,3}[a-z]?)\s*/\s*([A-Z]{0,3}\d{1,3}|[A-Z]{1,4}-?P)\b", re.I)
 PROMO = re.compile(r"\b(SWSH|SVP?|MEP|SM|XY|BW|HGSS|DP)[\s#-]*0*\d{1,3}\b|\bRC\d|\b(TG|GG|SV)\d+/|\bno\.?\s*\d|#\s*\d", re.I)   # has a card number, just not x/y
 SLAB = re.compile(r"\b(PSA|CGC|BGS|SGC|TAG|ACE|CGA|OCE|graded)\b", re.I)
+SIDE_SET = re.compile(r"classic collection|celebration|world championship|prize pack|miscellaneous|deck exclusive|trick or trade", re.I)
 
 
 def load(f, d):
@@ -111,7 +112,7 @@ class Cards:
         if len(ids) > 1:          # same number in two sets (originals and reprints): the set the title names, else no reprint
             tl = norm(title).lower()
             named = [p for p in ids if self.setname(p) and self.setname(p) in tl]
-            ids = named or [p for p in ids if not re.search(r"classic collection|celebration", self.c[p]["set"], re.I)] or ids
+            ids = named or [p for p in ids if not SIDE_SET.search(self.c[p]["set"])] or ids
         return ids, nums
 
     def setname(self, p):
@@ -269,7 +270,7 @@ def check(photo, title, C, lang, word, claimed):
             "claimed_n": max([n for n, p, _ in res if p in claimed] or [0]), "note": note}
 
 
-def judge(r, C, claimed, landed, raw):
+def judge(r, C, claimed, landed, raw, lang="EN"):
     """(verdict, short reason)"""
     if not r:
         return "unsure", ""
@@ -278,18 +279,27 @@ def judge(r, C, claimed, landed, raw):
     ok = set(claimed)
     if r["shown"] in ok or any(C.c[p]["num"] == s["num"] and C.c[p]["set"] == s["set"] for p in ok):
         return "match", ""
+    same = lambda p: C.c[p]["num"] == s["num"] and set(C.c[p]["w"]) == set(s["w"])
+    if any(same(p) and C.c[p]["lang"] != s["lang"] for p in ok):
+        return "match", ""               # the Japanese or English twin of the same card
     if not r["sure"]:
         return "unsure", f"looks like {label}"
+    # versions the photo can't clearly rule out: judge by the least flattering of them
+    near = [r["shown"]] + [p for p, _, m in r["twins"] if abs(m) < 0.15 and p != r["shown"]]
+    lo, hi = min(C.c[p]["lo"] for p in near), max(C.c[p]["hi"] for p in near)
+    if any(p in ok or any(same(q) and C.c[q]["num"] == C.c[p]["num"] for q in ok) for p in near[1:]):
+        return "unsure", f"could be {label}"
+    foreign = s["lang"] != lang          # art shared across languages: prices don't carry over
     if claimed:
         if any(p in ok for p in r["alike"]):
             return "unsure", f"could be {label}"
         c = max(C.c[p]["hi"] for p in ok)
-        if s["hi"] <= 0.7 * c:
+        if hi <= 0.7 * c and not foreign:
             return "cheaper", label
-        if s["lo"] >= 1.4 * c and s["lo"] >= 20:
+        if lo >= 1.4 * c and lo >= 20 and landed and lo >= 1.3 * landed and raw and not foreign:
             return "dearer", label
         return "other", label
-    if raw and landed and s["lo"] >= 1.6 * landed and s["lo"] >= 25:
+    if raw and landed and lo >= 1.6 * landed and lo >= 25 and not foreign:
         return "dearer", label
     return "other", label
 
@@ -381,7 +391,7 @@ def main():
             if r and r["sure"]:
                 break
         p = land_aud(x)
-        verdict, label = judge(r, C, claimed, p, not SLAB.search(t))
+        verdict, label = judge(r, C, claimed, p, not SLAB.search(t), lang)
         s = C.c.get((r or {}).get("shown"))
         rec = {"day": str(today), "v": verdict, "why": why, "p": p}
         if s:
