@@ -1,0 +1,40 @@
+name: Photo naming test
+# Runs by hand, or when photoname.py changes: measures how often a card can be named from its photo alone.
+on:
+  workflow_dispatch: {}
+  push:
+    paths: ["photoname.py"]
+permissions:
+  contents: write
+concurrency:
+  group: photoname
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache/restore@v4
+        with:
+          path: photolib
+          key: photolib-v1-${{ github.run_id }}
+          restore-keys: photolib-v1-
+      - run: pip install -q numpy opencv-python-headless faiss-cpu
+      - name: Test
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+        run: python photoname.py --test
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: photolib
+          key: photolib-v1-${{ github.run_id }}
+      - name: Save
+        run: |
+          git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
+          git add photoname_test.json photoname_test.md; git commit -qm "Photo naming test" || exit 0
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 8; done; exit 1
