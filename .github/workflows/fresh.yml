@@ -10,7 +10,7 @@ on:
     workflows: ["eBay feed", "Shop scan"]
     types: [completed]
   push:
-    paths: ["fresh.py"]
+    paths: ["fresh.py", "auctions.py"]
 permissions:
   contents: write
   issues: write
@@ -43,7 +43,8 @@ jobs:
             start=$(date +%s)
             git pull -q --rebase -X theirs origin main || git rebase --abort || true
             timeout 900 python fresh.py || echo "::warning::look $look failed"
-            git add fresh.json fresh_log.json
+            if [ $(( look % 4 )) = 1 ]; then timeout 900 python auctions.py || echo "::warning::auction sweep failed"; fi   # every second hour
+            git add fresh.json fresh_log.json; [ -f auctions.json ] && git add auctions.json
             if ! git diff --cached --quiet; then
               git commit -qm "Just listed $(date -u +'%F %H:%M')"
               for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 8; done
