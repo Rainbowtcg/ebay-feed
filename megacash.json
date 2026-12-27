@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:00+00:00",
+ "generated": "2026-12-27T17:48+00:00",
  "usd_aud": 1.5336,
  "rate_source": "open.er-api.com",
  "lookups_this_run": 206,
@@ -256,12 +256,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=mewtwo+sm214+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mewtwo+sm214+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 93.72,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/920290199102",
-    "copies": 1
-   },
+   "live": null,
    "auction": false,
    "offers": true,
    "nocond": true,
@@ -502,7 +497,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+ex+%28114%2F119%29+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=gengar+ex+%28114%2F119%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 1154.7,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/168950598352",
+    "copies": 1
+   },
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -2660,7 +2660,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%288%2F64%2C008%2F64%29+-1st+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%288%2F64%2C008%2F64%29+-1st+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 119.0,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/307283462774",
+    "copies": 1
+   },
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -3110,9 +3115,9 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=rattata+%28128%2F165%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 79.98,
+    "aud": 86.79,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/307283734494",
+    "url": "https://www.ebay.com.au/itm/307354895761",
     "copies": 1
    },
    "auction": false,
@@ -3354,7 +3359,7 @@
     "aud": 799.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/960317347897",
-    "copies": 14
+    "copies": 15
    },
    "auction": false,
    "offers": false,
@@ -7181,9 +7186,9 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=espeon+ex+svp175+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 41.84,
+    "aud": 37.0,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/800840118806",
+    "url": "https://www.ebay.com.au/itm/820491257482",
     "copies": 1
    },
    "auction": false,
@@ -8033,7 +8038,7 @@
     "aud": 126.84,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/880211844231",
-    "copies": 1
+    "copies": 2
    },
    "auction": false,
    "offers": false,
@@ -8786,29 +8791,6 @@
    "gap": 1.42,
    "thin": false,
    "signal": "OVER-US"
-  },
-  {
-   "title": "PSA 9 - Topps Pokemon - Venusaur - E3",
-   "shop": "Mega Cash eBay",
-   "url": "https://www.ebay.com.au/itm/840045911395",
-   "listed": "2026-11-14",
-   "price": 75.0,
-   "post": 0.0,
-   "cost": 75.0,
-   "grader": "PSA",
-   "grade": "9",
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Topps+Venusaur+E3+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Topps+Venusaur+E3+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Topps+Venusaur+E3+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Topps+Venusaur+E3+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": true,
-   "signal": "UNPRICED",
-   "why": "topps card: not on PriceCharting's English/Japanese lists"
   },
   {
    "title": "Pokemon TCG - Espeon EX - 155 / 131 - Prismatic Evolutions",
@@ -13023,7 +13005,7 @@
     "aud": 144.99,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/960306798199",
-    "copies": 2
+    "copies": 3
    },
    "auction": false,
    "offers": false,
@@ -13266,7 +13248,7 @@
     "aud": 1963.86,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
-    "copies": 3
+    "copies": 4
    },
    "auction": false,
    "offers": false,
@@ -15940,10 +15922,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=haunter+fossil+no+93+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 159.7,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/168767032947",
-    "copies": 1
+    "aud": 79.85,
+    "country": "JP",
+    "url": "https://www.ebay.com.au/itm/801066375786",
+    "copies": 9
    },
    "auction": false,
    "offers": false,
@@ -18608,7 +18590,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=glalie+ex+%28156%2F162%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 42.98,
+    "aud": 41.98,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/377594393015",
     "copies": 3
@@ -20341,6 +20323,29 @@
    "why": "no value yet, will be looked up on a later run"
   },
   {
+   "title": "Pokemon- Vivid Voltage ETB Sword & Shield",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-vivid-voltage-etb-sword-shield-copy",
+   "listed": "",
+   "price": 239.0,
+   "post": 0.0,
+   "cost": 239.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Vivid+Voltage+ETB+Sword+%26+Shield+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Vivid+Voltage+ETB+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Vivid+Voltage+ETB+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Vivid+Voltage+ETB+Sword+%26+Shield+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no value yet, will be looked up on a later run"
+  },
+  {
    "title": "Pokemon - Mega Evolution Pitch Black ETB",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-mega-evolution-pitch-black-etb",
@@ -20379,29 +20384,6 @@
     "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolution+Pitch+ETB+-reverse&LH_LocatedIn=1&_salic=104",
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolution+Pitch+ETB+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolution+Pitch+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
-  },
-  {
-   "title": "Pokemon - Evolving Skies Pokemon Centre ETB (Ripped)",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-evolving-skies-pokemon-centre-etb-ripped",
-   "listed": "",
-   "price": 1399.0,
-   "post": 0.0,
-   "cost": 1399.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Evolving+Skies+Centre+ETB+Ripped+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Evolving+Skies+Centre+ETB+Ripped+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Evolving+Skies+Centre+ETB+Ripped+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Evolving+Skies+Centre+ETB+Ripped+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,
@@ -20588,6 +20570,29 @@
    "why": "no value yet, will be looked up on a later run"
   },
   {
+   "title": "Pokemon- Darkness Ablaze Booster Box- Sword & Shield",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-darkness-ablaze-booster-box-sword-shield-copy",
+   "listed": "",
+   "price": 499.0,
+   "post": 0.0,
+   "cost": 499.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Darkness+Ablaze+Booster+Box+Sword+%26+Shield+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Darkness+Ablaze+Booster+Box+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Darkness+Ablaze+Booster+Box+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Darkness+Ablaze+Booster+Box+Sword+%26+Shield+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no value yet, will be looked up on a later run"
+  },
+  {
    "title": "Pokemon- Scarlet & Violet Base booster box",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-scarlet-violet-base-booster-box",
@@ -20626,29 +20631,6 @@
    "signal": "FAIR",
    "psa8_net": null,
    "psa9_net": null
-  },
-  {
-   "title": "Pokemon- Darkness Ablaze Booster Box- Sword & Shield",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-darkness-ablaze-booster-box-sword-shield-copy",
-   "listed": "",
-   "price": 499.0,
-   "post": 0.0,
-   "cost": 499.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Darkness+Ablaze+Booster+Box+Sword+%26+Shield+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Darkness+Ablaze+Booster+Box+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Darkness+Ablaze+Booster+Box+Sword+%26+Shield+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Darkness+Ablaze+Booster+Box+Sword+%26+Shield+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
   },
   {
    "title": "Pokemon- VStar Universe Booster Box (JPN) s12a",
