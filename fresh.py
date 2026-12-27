@@ -42,6 +42,7 @@ SEARCHES = [("pokemon", "AU", PAGES_AU),
             ("pokemon japanese promo psa", "JP", 1), ("pokemon japanese \"old back\"", "JP", 1)]
 REPLAY = [("pokemon", "AU", 10), ("pokemon holo", "AU", 6), ("pokemon rare", "AU", 5), ("pokemon wotc", "AU", 3), ("old pokemon card", "AU", 3), ("vintage pokemon", "AU", 3),
           ("pokemon (charizard,blastoise,venusaur,pikachu,mewtwo,mew,lugia)", "AU", 4), ("pokemon ex holo", "AU", 3), SEARCHES[1], SEARCHES[2], SEARCHES[3]]
+DAMAGE = re.compile(r"\bcreas|\bdent(s|ed)?\b|\bbent\b|\btorn\b|\btear\b|water damage|(moderately|heavily|lightly) played|\bpoor\b", re.I)
 HAS_NUM = re.compile(r"\d+\s*/\s*[\da-z-]+|#\s?\d+|\bno\.?\s?\d+|\b(xy|bw|sm|swsh|dp|hgss)\s?\d{2,3}\b", re.I)
 Z = "%Y-%m-%dT%H:%M:%SZ"
 
@@ -257,7 +258,7 @@ def main():
             continue
         asp = es.aspects(page)
         cond = asp.get("card condition") or next((b for a, b in asp.items() if "condition" in a), "")
-        if raw and (PLAYED_CC.search(cond) and not RAW_OK.search(cond) or es.PLAYED.search(es.page_text(page))):
+        if raw and (PLAYED_CC.search(cond) and not RAW_OK.search(cond) or (DAMAGE if RAW_OK.search(cond) else es.PLAYED).search(es.page_text(page))):
             out("page says played")
             continue
         if es.REPRINT_SET.search(asp.get("set", "")) and not es.REPRINT_SET.search(t):

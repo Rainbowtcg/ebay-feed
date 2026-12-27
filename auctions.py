@@ -22,6 +22,8 @@ _sets = {re.sub(r"^[A-Za-z0-9 ]{2,6}\s*[-:]\s*", "", c[2]).lower() for c in load
 NEW_SETS = re.compile("|".join(re.escape(s) for s in sorted(_sets, key=len, reverse=True) if len(s) > 6) or "$^", re.I)
 NEW_CARD = re.compile(r"\bV\s+\d|\bV\b.{0,6}\d{3}/\d{3}|\bradiant\b(?! coll)|\bv-?union\b", re.I)
 SIDE = re.compile(r"prize pack|deck exclusive|professor program|championship|jumbo", re.I)       # prices of side printings, not of the card in the title
+# sellers' boilerplate trips the general played-words list, so when the condition field says Near Mint only plain damage counts
+DAMAGE = re.compile(r"\bcreas|\bdent(s|ed)?\b|\bbent\b|\btorn\b|\btear\b|water damage|(moderately|heavily|lightly) played|\bpoor\b", re.I)
 HAS_NUM = re.compile(r"\d+\s*/\s*[\da-z-]+|#\s?\d+|\bno\.?\s?\d+|\b(xy|bw|sm|swsh|dp|hgss)\s?\d{2,3}\b", re.I)
 
 
@@ -32,6 +34,26 @@ def page(tok, q, end, offset):
     r = urllib.request.Request(u, headers={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_AU", "X-EBAY-C-ENDUSERCTX": "contextualLocation=country=AU,zip=2000"})
     with urllib.request.urlopen(r, timeout=30) as h:
         return json.load(h)
+
+
+def look(pc, C, r, page):
+    """("yes" / "no" / "unsure", what the photo shows) for the card the title claims."""
+    lang = "JP" if JPT.search(r["t"]) else "EN"
+    word = C.subject(r["t"])
+    if not word:
+        return "unsure", ""
+    ids, _ = C.claimed(r["t"], lang, word)
+    im = pc.fetch(re.sub(r"/s-l\d+\.", "/s-l1600.", r["img"] or ""))
+    v = pc.check(im, r["t"], C, lang, word, ids) if im is not None else None
+    if not v:
+        return "unsure", ""
+    verdict, label = pc.judge(v, C, ids, r["bid"], True, lang, r["t"])
+    s = C.c[v["shown"]]
+    if verdict == "match":
+        return "yes", ""
+    if v["sure"] and (verdict in ("cheaper", "other") or pc.SIDE_SET.search(s["set"])):
+        return "no", f"{s['name']} {s['num']} ({s['set']})"
+    return "unsure", label
 
 
 def main():
@@ -137,7 +159,7 @@ def main():
                      "post": post, "cap": cap, "a7": round(a7 - now_at - ship) if raw and a7 else None, "a8": round(a8 - now_at - ship) if raw and a8 else None, "is": is_,
                      "tcg": 0 if c.get("checked") else 1, "thin": 1 if base_g(g) in thin else 0, "day": c.get("checked") or "", "sw": search_words(c), "raw": raw, "feed": 1 if es.keep(t) else 0})
     rows.sort(key=lambda r: -(r["cap"] - r["bid"]))
-    keep = []
+    keep, wrong = [], []
     for r in rows[:CHECKS]:
         cond, wat = "", None
         try:
@@ -145,7 +167,7 @@ def main():
             calls += 1
             asp = es.aspects(it)
             cond = asp.get("card condition") or next((b for a, b in asp.items() if "condition" in a), "")
-            if r["raw"] and (PLAYED_CC.search(cond) and not RAW_OK.search(cond) or es.PLAYED.search(es.page_text(it))):
+            if r["raw"] and (PLAYED_CC.search(cond) and not RAW_OK.search(cond) or (DAMAGE if RAW_OK.search(cond) else es.PLAYED).search(es.page_text(it))):
                 out("page says played")
                 continue
             if es.REPRINT_SET.search(asp.get("set", "")) and not es.REPRINT_SET.search(r["t"]):
@@ -154,6 +176,13 @@ def main():
         except Exception:
             pass
         pro, con = [], []
+        if r["raw"] and pc and C and not r["is"]:
+            seen = look(pc, C, r, it)
+            if seen[0] == "no":
+                out("photo shows another card: " + seen[1][:40])
+                wrong.append({"t": r["t"], "u": r["u"], "why": "photo shows " + seen[1], "bid": r["bid"]})
+                continue
+            (pro if seen[0] == "yes" else con).append("photo matches the card in the title" if seen[0] == "yes" else "photo check couldn't confirm the card")
         if r["raw"] and RAW_OK.search(cond):
             pro.append("eBay condition field says Near Mint")
         elif r["raw"]:
@@ -175,10 +204,11 @@ def main():
         if r["post"] in (None, ""):
             con.append("postage not shown")
         n = len([k for k in con if not k.startswith("postage")])
+        r.pop("img", None)
         r.update(pro=pro, con=con, look=advice(r["t"], r["g"]), tier=1 if not n else 2 if n == 1 else 3, pl=r["cap"], gap=0, resale=0, age=None)
         keep.append(r)
     keep.sort(key=lambda r: r["ends"])
-    save("auctions.json", {"at": now.strftime(Z), "looked": len(items), "why": why, "named": named, "items": keep})
+    save("auctions.json", {"at": now.strftime(Z), "looked": len(items), "why": why, "named": named, "items": keep, "wrong": wrong})
     print(f"auctions: {len(items)} looked at, {named} named from photos, {len(rows)} under their limit, {len(keep)} kept; {calls} calls; {why}")
 
 
