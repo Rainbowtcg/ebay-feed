@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T00:40+00:00",
+ "generated": "2026-12-27T07:26+00:00",
  "usd_aud": 1.5336,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 207,
+ "lookups_this_run": 212,
  "cards": [
   {
    "title": "PSA 10 Charizard GX - Black Star Promo #SM211 - Pokemon Hidden Fates Tins",
@@ -3913,27 +3913,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set-2/wartortle-w-stamp-63",
    "matched": "Wartortle [W Stamp] #63   Pokemon Base Set 2",
    "aud": {
-    "raw": 63,
+    "raw": 59,
     "g7": 64,
     "g8": 80,
-    "g9": 395,
-    "g95": 434,
+    "g9": 391,
+    "g95": 429,
     "g10": 8435
    },
    "basis": {
-    "n90": 12,
-    "last": "2026-12-10",
+    "n90": 13,
+    "last": "2026-12-25",
     "basis": "90-day NM median",
-    "pc_avg": 41.22,
+    "pc_avg": 38.51,
     "grade": "raw (NM)"
    },
-   "value": 117,
-   "landed": 156,
-   "gap": 0.29,
+   "value": 119,
+   "landed": 158,
+   "gap": 0.27,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -179,
-   "psa9_net": 68
+   "psa9_net": 65
   },
   {
    "title": "Pokemon - Magmar Black Star Promo 44",
@@ -3959,17 +3959,17 @@
    "matched": "Magmar #44   Pokemon Promo",
    "aud": {
     "raw": 49,
-    "g7": 31,
+    "g7": 30,
     "g8": 64,
-    "g9": 134,
+    "g9": 133,
     "g95": 147,
-    "g10": 275
+    "g10": 309
    },
    "basis": {
-    "n90": 27,
-    "last": "2026-12-18",
+    "n90": 30,
+    "last": "2026-12-26",
     "basis": "90-day NM median",
-    "pc_avg": 32.0,
+    "pc_avg": 31.99,
     "grade": "raw (NM)"
    },
    "value": 51,
@@ -4008,11 +4008,11 @@
     "g8": 136,
     "g9": 223,
     "g95": 245,
-    "g10": 919
+    "g10": 796
    },
    "basis": {
-    "n90": 23,
-    "last": "2026-12-15",
+    "n90": 21,
+    "last": "2026-12-26",
     "basis": "90-day NM median",
     "pc_avg": 92.87,
     "grade": "raw (NM)"
@@ -5034,18 +5034,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/gastly-reverse-holo-57",
    "matched": "Gastly [Reverse Holo] #57   Pokemon Skyridge",
    "aud": {
-    "raw": 230,
-    "g7": 317,
-    "g8": 398,
-    "g9": 662,
-    "g95": 728,
-    "g10": 15489
+    "raw": 265,
+    "g7": 455,
+    "g8": 507,
+    "g9": 637,
+    "g95": 701,
+    "g10": 13204
    },
    "basis": {
     "n90": 3,
-    "last": "2026-12-18",
+    "last": "2026-12-22",
     "basis": "90-day NM median",
-    "pc_avg": 149.98,
+    "pc_avg": 172.92,
     "grade": "raw (NM)"
    },
    "value": 304,
@@ -5053,7 +5053,7 @@
    "gap": 0.68,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -163,
+   "psa8_net": -151,
    "psa9_net": -2
   },
   {
@@ -16774,7 +16774,7 @@
     "aud": 119.77,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/880219339512",
-    "copies": 23
+    "copies": 22
    },
    "auction": false,
    "offers": false,
@@ -20633,17 +20633,17 @@
    "pc": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet/base-set-booster-box",
    "matched": "Base Set Booster Box   Pokemon Scarlet & Violet",
    "aud": {
-    "raw": 445
+    "raw": 358
    },
    "basis": {
     "n90": 60,
-    "last": "2026-12-18",
+    "last": "2026-12-27",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 290.0,
+    "pc_avg": 233.24,
     "grade": "raw (NM)"
    },
-   "value": 457,
-   "landed": 530,
+   "value": 460,
+   "landed": 534,
    "gap": -0.02,
    "thin": false,
    "signal": "FAIR",
