@@ -15,8 +15,9 @@ import ebay_search as es
 from bestbuys import JPT, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN, advice, load, num, odd_value, save, wrong_print
 from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 
-MAX_CALLS = int(os.environ.get("BINS_CALLS", "320"))
-CHECKS, PAGES = 110, 12
+MAX_CALLS = int(os.environ.get("BINS_CALLS", "900"))
+VER = 2                              # raise this to make the next look sweep again straight away
+CHECKS, PAGES = 500, 12      # most cheap ones turn out to be played on their own page, so read a lot of pages
 SETS = ['"base set"', "jungle,fossil", '"team rocket","legendary collection"', '"gym heroes","gym challenge"', '"neo genesis","neo discovery"', '"neo revelation","neo destiny"',
         "expedition,aquapolis,skyridge", '"ruby sapphire","ruby & sapphire",sandstorm,dragon', '"magma aqua","hidden legends","firered leafgreen",firered', '"rocket returns",deoxys,emerald',
         '"unseen forces","delta species","legend maker"', '"holon phantoms","crystal guardians","dragon frontiers","power keepers"', '"mysterious treasures","secret wonders","great encounters"',
@@ -39,7 +40,7 @@ def page(tok, q, offset):
 def main():
     now = datetime.now(timezone.utc)
     old = load("bins.json", {})
-    if old.get("at") and "--force" not in sys.argv and (now - datetime.fromisoformat(old["at"].replace("Z", "+00:00"))).total_seconds() < 20 * 3600:
+    if old.get("at") and "--force" not in sys.argv and (now - datetime.fromisoformat(old["at"].replace("Z", "+00:00"))).total_seconds() < 20 * 3600 and old.get("v") == VER:
         print("bins: done less than 20 hours ago")
         return
     tok = es.token(os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"])
@@ -78,7 +79,7 @@ def main():
         C = pc.Cards()
     except Exception as e:
         print("bins: no photo check:", str(e)[:100], file=sys.stderr)
-    why, rows = {}, []
+    why, rows, READ, bad = {}, [], old.get("read", {}), {}
 
     def out(k):
         why[k] = why.get(k, 0) + 1
@@ -125,8 +126,12 @@ def main():
             a7 = a8 = None                                  # a spread that wide is usually a mismatched value
         cheap = pl <= 0.8 * fair and fair - pl >= 20
         grade = a7 is not None and a8 is not None and a7 >= 0 and a8 >= 100
-        if pl < 0.35 * v:
-            out("far too cheap: nearly always the wrong card")
+        steep = pl < 0.35 * v                           # nearly always the wrong card: kept only if the photo proves the title
+        if steep and not raw:
+            out("slab far too cheap: wrong value")
+            continue
+        if READ.get(i) == round(pl):                    # its page was read before at this price and it was no good
+            out("page read before: played or wrong card")
             continue
         if not cheap and not grade:
             out("fair or dear")
@@ -134,13 +139,13 @@ def main():
         r = {"id": i, "t": t[:120], "u": f"https://www.ebay.com.au/itm/{i}", "cc": "AU", "s": (it.get("seller") or {}).get("username"), "fb": (it.get("seller") or {}).get("feedbackPercentage"),
              "g": g, "v": v, "lab": re.sub(r"\s+", " ", c["label"])[:80], "fair": round(fair), "pl": round(pl), "gap": round(fair - pl), "bid": price, "post": sh, "raw": raw,
              "a7": round(a7) if a7 is not None else None, "a8": round(a8) if a8 is not None else None, "bo": 1 if "BEST_OFFER" in (it.get("buyingOptions") or []) else 0,
-             "cheap": cheap, "grade": grade, "tcg": 0 if c.get("checked") else 1, "thin": 1 if base_g(g) in thin else 0, "vage": vage, "sw": search_words(c),
+             "steep": steep, "cheap": cheap, "grade": grade, "tcg": 0 if c.get("checked") else 1, "thin": 1 if base_g(g) in thin else 0, "vage": vage, "sw": search_words(c),
              "img": (it.get("image") or {}).get("imageUrl"), "made": it.get("itemCreationDate"), "known": 1 if i in H else 0,
              "twin": 1 if raw and any(CLASSIC.get(f"{int(a)}/{int(b)}", "\0") in t.lower() for a, b in re.findall(r"\b(\d{1,3})\s*/\s*(\d{2,3})\b", t)) else 0}
         r["score"] = max(fair - pl if cheap else 0, 0.35 * a8 + 0.65 * a7 if grade else 0) * (0.6 if r["tcg"] else 1) * (0.7 if r["thin"] else 1)
         rows.append(r)
     rows.sort(key=lambda r: -r["score"])
-    keep, wrong = [], []
+    keep, wrong, said = [], [], {}
     for r in rows[:CHECKS]:
         cond, it = "", {}
         try:
@@ -156,6 +161,8 @@ def main():
             continue
         if r["raw"] and (PLAYED_CC.search(cond) and not RAW_OK.search(cond) or (au.DAMAGE if RAW_OK.search(cond) else es.PLAYED).search(es.page_text(it))):
             out("page says played")
+            bad[r["id"]] = r["pl"]
+            said[cond[:40] or "nothing in the condition field"] = said.get(cond[:40] or "nothing in the condition field", 0) + 1
             continue
         if es.REPRINT_SET.search(asp.get("set", "")) and not es.REPRINT_SET.search(r["t"]):
             out("page says reprint set")
@@ -165,9 +172,18 @@ def main():
             seen = au.look(pc, C, r, it)
             if seen[0] == "no":
                 out("photo shows another card")
+                bad[r["id"]] = r["pl"]
                 wrong.append({"t": r["t"], "u": r["u"], "why": "photo shows " + seen[1]})
                 continue
+            if r["steep"] and seen[0] != "yes":
+                out("far too cheap and the photo doesn't prove it")
+                bad[r["id"]] = r["pl"]
+                continue
             (pro if seen[0] == "yes" else con).append("photo matches the card in the title" if seen[0] == "yes" else "photo check couldn't confirm the card")
+        if r["steep"]:
+            if not pc or not C:
+                continue
+            con.append("very cheap for this card: check for damage, a stamp or a fake")
         if r["raw"]:
             (pro if RAW_OK.search(cond) else con).append("eBay condition field says Near Mint" if RAW_OK.search(cond) else "no condition given: check the photos closely")
         if r["a7"] is not None:
@@ -196,7 +212,9 @@ def main():
         r.pop("img", None)
         r.update(pro=pro, con=con, look=advice(r["t"], r["g"]), tier=1 if not n else 2 if n == 1 else 3, resale=0, age=days)
         keep.append(r)
-    save("bins.json", {"at": now.strftime(au.Z), "looked": len(items), "why": why, "items": keep, "wrong": wrong})
+    READ = {i: p for i, p in {**READ, **bad}.items() if i in items}
+    print("bins: condition on the played ones:", sorted(said.items(), key=lambda x: -x[1])[:12])
+    save("bins.json", {"v": VER, "read": READ, "at": now.strftime(au.Z), "looked": len(items), "why": why, "items": keep, "wrong": wrong})
     print(f"bins: {len(items)} looked at, {len(rows)} worth a look, {len(keep)} kept, {sum(not r['known'] for r in keep)} never in the feed, {len(wrong)} wrong photo; {calls} calls; {why}")
 
 
