@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-27T16:47+00:00",
+ "generated": "2026-12-27T16:48+00:00",
  "count": 42788,
- "calls": 2071,
+ "calls": 2085,
  "partial": true,
- "searches_done": "360/362",
+ "searches_done": "362/362",
  "bad_lines": [],
  "query_stats": {
   "+pokemon (gengar,ゲンガー) (033/095,33/095,\"double blaze\")": {
@@ -4081,20 +4081,25 @@
    "ran": true
   },
   "+leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport": {
-   "returned": 0,
-   "new": 0,
+   "returned": 2,
+   "new": 2,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 2
+   },
+   "ran": true
   },
   "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport": {
-   "returned": 0,
-   "new": 0,
+   "returned": 11,
+   "new": 11,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 4,
+    "CN": 7
+   },
+   "ran": true
   }
  },
  "note": "Saved partway through today's run: searches not reached yet show yesterday's listings (stale=1).",
@@ -41542,8 +41547,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "Z1wAAeSwVSFrErrp",
+   "flag": "unverified"
   },
   {
    "id": "801076386041",
@@ -103675,8 +103680,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 5,
-   "flag": "unverified",
-   "stale": 1
+   "img": "kh8AAeSwUrdqeEAy",
+   "flag": "unverified"
   },
   {
    "id": "377405120319",
@@ -103699,8 +103704,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 5,
-   "flag": "unverified",
-   "stale": 1
+   "img": "db4AAeSwgsZqeD~d",
+   "flag": "unverified"
   },
   {
    "id": "117575481276",
@@ -108330,8 +108335,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "mLsAAeSwB9ZqzGDD",
+   "flag": "unverified"
   },
   {
    "id": "366615086381",
@@ -108353,8 +108358,8 @@
    "query": "+leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport",
    "nm": 0,
    "imgs": 1,
-   "flag": "unverified",
-   "stale": 1
+   "img": "NxYAAeSwqX5qhUtn",
+   "flag": "unverified"
   },
   {
    "id": "168289595377",
@@ -333720,8 +333725,8 @@
    "query": "+leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "peAAAeSwQntrKlB7",
+   "flag": "unverified"
   },
   {
    "id": "801037645770",
@@ -939542,8 +939547,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "QS4AAeSwrWdq7Vt8",
+   "flag": "unverified"
   },
   {
    "id": "920235794680",
@@ -940154,8 +940159,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "VNQAAeSwD-BqVcSn",
+   "flag": "unverified"
   },
   {
    "id": "366637019335",
@@ -940178,8 +940183,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "A~gAAeSwaclqk4gu",
+   "flag": "unverified"
   },
   {
    "id": "366518872610",
@@ -940202,8 +940207,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "OLIAAeSw0adqRwww",
+   "flag": "unverified"
   },
   {
    "id": "366899837546",
@@ -940249,8 +940254,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "~AcAAeSwxl5qr2O0",
+   "flag": "unverified"
   },
   {
    "id": "407458915138",
@@ -942890,8 +942895,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "W2MAAeSwupJrLcPA",
+   "flag": "unverified"
   },
   {
    "id": "900195653293",
@@ -942914,8 +942919,8 @@
    "query": "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport",
    "nm": 0,
    "imgs": 2,
-   "flag": "unverified",
-   "stale": 1
+   "img": "lbIAAeSwVZZrLccO",
+   "flag": "unverified"
   },
   {
    "id": "407364485672",
