@@ -1,9 +1,11 @@
 name: Just listed
-# Looks at brand-new eBay listings about every half hour (GitHub often starts these late), and after each eBay feed or shop scan.
+# Looks at brand-new eBay listings every half hour. GitHub's timer often starts runs hours late, so each run keeps looking for
+# about 5 hours. The eBay feed and shop scans (started on time by scheduled tasks) and the timer each queue the next one;
+# only one runs at a time and one waits.
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "11,41 * * * *"
+    - cron: "11 */2 * * *"
   workflow_run:
     workflows: ["eBay feed", "Shop scan"]
     types: [completed]
@@ -18,22 +20,27 @@ concurrency:
 jobs:
   fresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Look at the newest listings
+      - name: Look at the newest listings every half hour
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           GH_TOKEN: ${{ github.token }}
           ALERT_ISSUE: "1"
-        run: python fresh.py
-      - name: Save
         run: |
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
-          git add fresh.json fresh_log.json
-          git diff --cached --quiet && exit 0
-          git commit -qm "Just listed $(date -u +'%F %H:%M')"
-          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 8; done; exit 1
+          for look in $(seq 1 10); do
+            start=$(date +%s)
+            git pull -q --rebase -X theirs origin main || git rebase --abort || true
+            timeout 600 python fresh.py || echo "::warning::look $look failed"
+            git add fresh.json fresh_log.json
+            if ! git diff --cached --quiet; then
+              git commit -qm "Just listed $(date -u +'%F %H:%M')"
+              for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 8; done
+            fi
+            [ "$look" = 10 ] || sleep $(( 1800 - ($(date +%s) - start) > 60 ? 1800 - ($(date +%s) - start) : 60 ))
+          done

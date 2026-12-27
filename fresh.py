@@ -1,7 +1,7 @@
 """Just listed: watches brand-new eBay listings between the daily scans, for the "Just listed" tab of best.html.
 
 The daily scan sees a listing up to 24 hours after it goes up, and asks for a grade or Near Mint in the title. This looks at
-the newest listings about every half hour with a handful of calls:
+the newest listings every half hour (fresh.yml) with a handful of calls:
   - every new Pokemon single in Australia, whatever its title says, plus ones that never say "Pokemon" or misspell it
   - new graded and Near Mint copies from the hunted years in Japan
 Each is valued like the rest of the feed. One priced well under the fair price (see bestbuys.py) has its eBay page read,
