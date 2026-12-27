@@ -773,6 +773,10 @@ class TcgPrices:
         fits = []
         for name, gset, sub, aud, pid in rows:
             words = [w for w in re.findall(r"[a-z]{3,}", name.lower().replace("'", "")) if w not in self.GENERIC]
+            if "lvx" in words:           # TCGplayer writes "Palkia LVX"; sellers write LV.X, Lv X or LvX
+                if not re.search(r"\blv\.?\s*x\b", title, re.I):
+                    continue
+                words.remove("lvx")
             if not words or not all(w in tl.replace("'", "") for w in words):
                 continue
             s_ = sub.lower()

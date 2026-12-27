@@ -19,7 +19,7 @@ import sys
 import urllib.error
 from datetime import date, datetime, timedelta, timezone
 
-from enrich import (AU_RESALE, GRADE_COST, MODERN, PLAYED_T, SELL_KEEP, SKIP_CC, SLAB, SV_MEP, base_g, corrections,
+from enrich import (AU_RESALE, CLASSIC, GRADE_COST, MODERN, PLAYED_T, SELL_KEEP, SKIP_CC, SLAB, SV_MEP, base_g, corrections,
                     seller_type, stock_photos)
 from feedlib import land_aud, landed_aud, unproven
 
@@ -100,6 +100,8 @@ def wrong_print(r):
     if WARN_REPRINT.search(t) and r["v"] >= 100 and r["photo"] != "match" and (
             r["g"] == "Raw" or re.search(r"\b202[1-6]\b", t)) and r["pl"] < 0.7 * r["v"]:
         return True              # numbers reused by the 25th and 30th anniversary sets
+    if r["pl"] < 0.6 * r["v"] and any(CLASSIC.get(f"{int(p)}/{int(q)}", "\0") in t.lower() for p, q in re.findall(r"\b(\d{1,3})\s*/\s*(\d{2,3})\b", t)):
+        return True              # any card with a Celebrations or 30th Celebration twin, at far under the original's price
     if re.search(r"premium file", t, re.I) and not re.search(r"premium file", lab, re.I):
         return True              # Neo Premium File promos share No. numbers with dearer set cards
     if JP_NO.search(t + " " + lab) and re.search(r"\bpromo\b", t, re.I) and re.search(r"neo (genesis|discovery|revelation|destiny)", lab, re.I):
