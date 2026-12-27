@@ -28,7 +28,7 @@ from feedlib import land_aud, landed_aud
 FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "900"))
 PAGES_AU = 4                     # up to 800 newest Australian singles a run; stops at listings already looked at
 UNDER = 0.80                     # a find costs 80% or less of the fair price ...
-PHOTO_SECS = 300                 # time for naming cards from photos in one look
+PHOTO_SECS = int(os.environ.get("PHOTO_SECS", "300"))                 # time for naming cards from photos in one look
 MIN_SAVE = 20                    # ... and at least A$20 less
 CHECK_AT = [1, 3, 6, 12, 24, 48, 96]
 # eBay refuses searches over 100 characters, so names and years are split over several lines
@@ -40,6 +40,8 @@ SEARCHES = [("pokemon", "AU", PAGES_AU),
             ("pokemon psa (2007,2008,2009,2010,2011,2012,2013,2014,2015,2016)", "JP", 1),
             ("pokemon japanese \"near mint\" (1996,1997,1998,1999,2000,2001,2002,2003)", "JP", 1),
             ("pokemon japanese promo psa", "JP", 1), ("pokemon japanese \"old back\"", "JP", 1)]
+REPLAY = [("pokemon", "AU", 10), ("pokemon holo", "AU", 6), ("pokemon rare", "AU", 5), ("pokemon wotc", "AU", 3), ("old pokemon card", "AU", 3), ("vintage pokemon", "AU", 3),
+          ("pokemon (charizard,blastoise,venusaur,pikachu,mewtwo,mew,lugia)", "AU", 4), ("pokemon ex holo", "AU", 3), SEARCHES[1], SEARCHES[2], SEARCHES[3]]
 HAS_NUM = re.compile(r"\d+\s*/\s*[\da-z-]+|#\s?\d+|\bno\.?\s?\d+|\b(xy|bw|sm|swsh|dp|hgss)\s?\d{2,3}\b", re.I)
 Z = "%Y-%m-%dT%H:%M:%SZ"
 
@@ -151,8 +153,13 @@ def main():
 
     # 1. newest listings
     first_run = not st["seen"]
+    # "--replay": a field test over live Australian listings already seen; writes photoname_replay.json and nothing else
+    replay = "--replay" in sys.argv
+    if replay:
+        st["seen"] = {"x": "0"}
+        left[0] = 400
     new, looked = [], 0
-    for q, c, pages in SEARCHES:
+    for q, c, pages in (REPLAY if replay else SEARCHES):
         for pg in range(pages):
             if left[0] <= 5:
                 break
@@ -171,7 +178,7 @@ def main():
                 fresh += 1
                 new.append((i, it, c, q))
             looked += len(its)
-            if fresh < 0.25 * max(1, len(its)):
+            if fresh < 0.25 * max(1, len(its)) and not replay:
                 break
     V = Values(load("values.json", {"cards": []})["cards"])
     T = TcgPrices(load("tcg.json", {}))
@@ -281,6 +288,11 @@ def main():
 
     # 1b. titles with no card number: name the card from its photo (photoname.py) and price that
     named = by_photo(nameless, V, T, es, tok, call, left, finds, vague, out) if nameless else 0
+
+    if replay:
+        save("photoname_replay.json", {"at": now.strftime(Z), "new": len(new), "nameless": len(nameless), "named": named, "finds": finds, "vague": vague, "why": why})
+        print(f"replay: {len(new)} listings, {len(nameless)} without a number, {named} named, {len(finds)} finds, {len(vague)} for the photo list; {why}")
+        return
 
     # 2. how long did earlier finds last?
     for i, L in st["log"].items():
