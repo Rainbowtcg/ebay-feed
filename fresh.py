@@ -1,0 +1,239 @@
+"""Just listed: watches brand-new eBay listings between the daily scans, for the "Just listed" tab of best.html.
+
+The daily scan sees a listing up to 24 hours after it goes up, and asks for a grade or Near Mint in the title. This looks at
+the newest listings about every half hour with a handful of calls:
+  - every new Pokemon single in Australia, whatever its title says, plus ones that never say "Pokemon" or misspell it
+  - new graded and Near Mint copies from the hunted years in Japan
+Each is valued like the rest of the feed. One priced well under the fair price (see bestbuys.py) has its eBay page read,
+and is kept only if the condition field doesn't say played. New Australian listings from the hunted eras with no card number
+in the title can't be valued, so they go in a "look at the photo" list.
+Every find is looked at again after 1, 3, 6, 12, 24, 48 and 96 hours to learn how long good prices really last (fresh_log.json).
+Read only: it never bids, buys or contacts anyone. Uses at most FRESH_DAILY eBay calls a day.
+"""
+import json
+import os
+import re
+import statistics
+import subprocess
+import sys
+import time
+import urllib.error
+from datetime import datetime, timedelta, timezone
+
+import ebay_search as es
+from bestbuys import (JPT, MIN_VALUE, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN, advice, load, num, odd_value, save, wrong_print)
+from enrich import AU_RESALE, MODERN, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
+from feedlib import land_aud, landed_aud
+
+FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "900"))
+PAGES_AU = 4                     # up to 800 newest Australian singles a run; stops at listings already looked at
+UNDER = 0.80                     # a find costs 80% or less of the fair price ...
+MIN_SAVE = 20                    # ... and at least A$20 less
+CHECK_AT = [1, 3, 6, 12, 24, 48, 96]
+YEARS = "(1996,1997,1998,1999,2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016)"
+NAMES = "(charizard,blastoise,venusaur,pikachu,mewtwo,mew,lugia,umbreon,espeon,gengar,rayquaza,dragonite,gyarados,eevee,celebi,tyranitar)"
+SEARCHES = [("pokemon", "AU", PAGES_AU), (NAMES + " -pokemon -pokémon", "AU", 1), ("(pokeman,pokmon,pokemom,pokimon,pokémom,pocket monsters)", "AU", 1),
+            ("pokemon (psa,cgc,bgs) " + YEARS, "JP", 1), ("pokemon japanese (nm,\"near mint\") " + YEARS, "JP", 1), ("pokemon japanese promo psa", "JP", 1),
+            ("pokemon japanese \"old back\"", "JP", 1)]
+HAS_NUM = re.compile(r"\d+\s*/\s*[\da-z-]+|#\s?\d+|\bno\.?\s?\d+|\b(xy|bw|sm|swsh|dp|hgss)\s?\d{2,3}\b", re.I)
+Z = "%Y-%m-%dT%H:%M:%SZ"
+
+
+def ts(s):
+    try:
+        return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    except Exception:
+        return None
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    st = load("fresh_log.json", {"seen": {}, "log": {}, "days": {}, "runs": []})
+    quota_day = (now - timedelta(hours=8)).date().isoformat()          # eBay's daily count restarts at midnight Pacific
+    used = st["days"].get(quota_day, 0)
+    if used >= FRESH_DAILY:
+        print(f"fresh: {used} calls used today, resting")
+        return
+    left = [FRESH_DAILY - used]
+    tok = es.token(os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"])
+
+    def call(f, *a, **k):
+        left[0] -= 1
+        time.sleep(0.15)
+        return f(*a, **k)
+
+    # 1. newest listings
+    first_run = not st["seen"]
+    new, looked = [], 0
+    for q, c, pages in SEARCHES:
+        for pg in range(pages):
+            if left[0] <= 5:
+                break
+            try:
+                res = call(es.search, tok, q, c, offset=200 * pg, sort="newlyListed")
+            except Exception as e:
+                print("fresh: search failed", q[:40], c, e, file=sys.stderr)
+                break
+            its = res.get("itemSummaries") or []
+            fresh = 0
+            for it in its:
+                i = it.get("legacyItemId") or ((it.get("itemId") or "").split("|") + ["", ""])[1]
+                if not i or i in st["seen"]:
+                    continue
+                st["seen"][i] = now.strftime("%m%d")
+                fresh += 1
+                new.append((i, it, c, q))
+            looked += len(its)
+            if fresh < 0.25 * max(1, len(its)):
+                break
+    V = Values(load("values.json", {"cards": []})["cards"])
+    T = TcgPrices(load("tcg.json", {}))
+    book = {(r[0], r[1]): (r[5] or [0])[0] for r in load("prices.json", {"cards": []})["cards"]}
+    sus = {(c.get("label"), c.get("grade")) for c in load("values_suspect.json", {}).get("cards", [])}
+    today = now.date()
+    finds, vague, valued, ages = [], [], 0, []
+    for i, it, c, q in new:
+        t = it.get("title") or ""
+        made = ts(it.get("itemCreationDate"))
+        if made and made > now - timedelta(days=2):
+            ages.append((now - made).total_seconds() / 3600)
+        if es.reprint_hit(t) or es.JUNK.search(t) or MODERN.search(t) or SV_MEP.search(t) or es.keep_lot(t):
+            continue
+        opts = it.get("buyingOptions") or []
+        pr, sh = it.get("price") or {}, (it.get("shippingOptions") or [{}])[0].get("shippingCost") or {}
+        x = {"id": i, "title": t, "price": pr.get("value"), "currency": pr.get("currency"), "post": sh.get("value"), "postCurrency": sh.get("currency"),
+             "options": opts, "country": (it.get("itemLocation") or {}).get("country"), "seller": (it.get("seller") or {}).get("username"),
+             "feedback": (it.get("seller") or {}).get("feedbackPercentage")}
+        if "FIXED_PRICE" not in opts or it.get("itemGroupHref") or it.get("itemGroupType"):
+            continue
+        p = land_aud(x)
+        if not p:
+            continue
+        pl = landed_aud(x, p)
+        base = {"id": i, "t": t[:120], "u": f"https://www.ebay.com.au/itm/{i}", "pl": round(pl), "cc": x["country"], "s": x["seller"], "fb": x["feedback"],
+                "bo": 1 if "BEST_OFFER" in opts else 0, "made": (made or now).strftime(Z), "seen": now.strftime(Z)}
+        played = PLAYED_T.search(re.sub(r"\bHP\s?\d+|\d+\s?HP\b", "", t)) or es.PLAYED.search(t)
+        raw = not SLAB.search(t)
+        try:
+            val = with_tcg(V.find(t, raw), t, raw, T)
+        except Exception:
+            val = None
+        if not val:
+            if (c == "AU" and raw and not played and not HAS_NUM.search(t) and es.PAWN_ERA.search(t) and 5 <= pl <= 300
+                    and not first_run and not re.search(r"\b(proxy|custom|gold metal|sticker|energy|orica|choose|pick|select)\b", t, re.I)):
+                vague.append(dict(base, img=(re.search(r"/images/g/([^/]+)/", (it.get("image") or {}).get("imageUrl") or "") or [0, ""])[1]))
+            continue
+        valued += 1
+        card, g, v = val
+        lab = re.sub(r"\s+", " ", card["label"])[:80]
+        thin = base_g(g) in (card.get("thin") or [])
+        tcg_only = not card.get("checked")
+        try:
+            vage = (today - datetime.fromisoformat(card["checked"]).date()).days
+        except Exception:
+            vage = 0
+        f = AU_RESALE * (THIN if thin else 1) * (STALE if vage > STALE_DAYS else 1)
+        if tcg_only:
+            f *= 0.5 if JPT.search(t) or re.search("reverse", lab, re.I) else 0.8
+        nxt = book.get((lab, g))
+        fair = min(v * f, nxt) if nxt else v * f
+        r = {"t": t, "lab": lab, "v": v, "g": g, "photo": None, "pl": pl}
+        if (played and raw) or v < MIN_VALUE or pl < 0.3 * v or odd_value(card["g"], base_g(g)) or (card["label"], g) in sus or wrong_print(r):
+            continue
+        if pl > UNDER * fair or fair - pl < MIN_SAVE or left[0] <= 3:
+            continue
+        # the listing's own page: condition, and whether it's already gone
+        try:
+            page = call(es.get_item, tok, i)
+        except Exception:
+            continue
+        asp = es.aspects(page)
+        cond = asp.get("card condition") or next((b for a, b in asp.items() if "condition" in a), "")
+        if raw and (PLAYED_CC.search(cond) and not RAW_OK.search(cond) or es.PLAYED.search(es.page_text(page))):
+            continue
+        if es.REPRINT_SET.search(asp.get("set", "")) and not es.REPRINT_SET.search(t):
+            continue
+        pro, con = [], []
+        if nxt and pl < nxt:
+            pro.append(f"{round(100 * (1 - pl / nxt))}% under the cheapest other copy (A${nxt:,})")
+        if raw and RAW_OK.search(cond):
+            pro.append("eBay condition field says Near Mint")
+        elif raw:
+            con.append("no condition given: check the photos closely")
+        if not nxt:
+            con.append("no other live copy to compare with")
+        if thin:
+            con.append("value rests on few sales")
+        if tcg_only:
+            con.append("value is TCGplayer's alone and can run high: check sold copies")
+        if vage > STALE_DAYS:
+            con.append(f"value last checked {vage} days ago: look at recent sales")
+        if num(x["feedback"], 100) < 98:
+            con.append("seller has no feedback yet" if num(x["feedback"]) == 0 else f"seller feedback {x['feedback']}%")
+        if x["post"] in (None, ""):
+            con.append("postage not shown")
+        n = len([k for k in con if not k.startswith("postage")])
+        finds.append(dict(base, g=g, v=v, lab=lab, fair=round(fair), gap=round(fair - pl), sw=search_words(card), pro=pro, con=con, look=advice(t, g),
+                          resale=round(v * f / AU_RESALE * SELL_KEEP - pl), tier=1 if not n else 2 if n == 1 else 3,
+                          feed=1 if es.keep(t) else 0, words=1 if re.search("pok[eé]mon", t, re.I) else 0))
+
+    # 2. how long did earlier finds last?
+    for i, L in st["log"].items():
+        if L.get("gone") or L["n"] >= len(CHECK_AT) or left[0] <= 2:
+            continue
+        if (now - ts(L["seen"])).total_seconds() / 3600 < CHECK_AT[L["n"]]:
+            continue
+        try:
+            page = call(es.get_item, tok, i)
+            av = [a.get("estimatedAvailabilityStatus") for a in page.get("estimatedAvailabilities") or []]
+            gone = "OUT_OF_STOCK" in av
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                continue
+            gone = True
+        except Exception:
+            continue
+        while L["n"] < len(CHECK_AT) and (now - ts(L["seen"])).total_seconds() / 3600 >= CHECK_AT[L["n"]]:
+            L["n"] += 1
+        L["last"] = now.strftime(Z)
+        if gone:
+            L["gone"] = round((now - ts(L["made"])).total_seconds() / 3600, 1)
+    for f in finds:
+        st["log"].setdefault(f["id"], {"t": f["t"][:80], "made": f["made"], "seen": f["seen"], "pl": f["pl"], "fair": f["fair"], "cc": f["cc"], "tier": f["tier"],
+                                       "feed": f["feed"], "words": f["words"], "n": 0})
+
+    # 3. save: finds from the last 3 days, vague ones from the last 2
+    old = load("fresh.json", {"finds": [], "vague": []})
+    have = {f["id"] for f in finds}
+    keep = [f for f in old["finds"] if f["id"] not in have and ts(f["seen"]) > now - timedelta(days=3)]
+    allf = sorted(finds + keep, key=lambda f: f["seen"], reverse=True)
+    for f in allf:
+        f["gone"] = st["log"].get(f["id"], {}).get("gone")
+    vg = (sorted(vague, key=lambda f: f["pl"]) + [f for f in old["vague"] if ts(f["seen"]) > now - timedelta(days=2)])[:80]
+    calls = FRESH_DAILY - used - left[0]
+    st["days"] = {k: v for k, v in {**st["days"], quota_day: used + calls}.items() if k >= (now - timedelta(days=10)).date().isoformat()}
+    ok = {(now - timedelta(days=d)).strftime("%m%d") for d in range(8)}
+    st["seen"] = {k: v for k, v in st["seen"].items() if v in ok}
+    st["log"] = {k: v for k, v in st["log"].items() if ts(v["seen"]) > now - timedelta(days=45)}
+    med = round(statistics.median(ages), 1) if ages else None
+    st["runs"] = (st["runs"] + [{"at": now.strftime(Z), "new": len(new), "valued": valued, "finds": len(finds), "calls": calls, "age": med}])[-400:]
+    done = [L for L in st["log"].values() if L.get("gone") or L["n"] >= 5]
+    stats = {"followed": len(done), "gone24": sum(1 for L in done if L.get("gone") and L["gone"] <= 24), "runs24": sum(ts(r["at"]) > now - timedelta(days=1) for r in st["runs"]),
+             "new24": sum(r["new"] for r in st["runs"] if ts(r["at"]) > now - timedelta(days=1))}
+    save("fresh_log.json", st)
+    save("fresh.json", {"at": now.strftime(Z), "finds": allf[:60], "vague": vg, "stats": stats})
+    print(f"fresh: {looked} looked at, {len(new)} new, {valued} valued, {len(finds)} finds, {len(vague)} vague; median age {med}h; {calls} calls ({used + calls} today)")
+
+    # 4. phone alert, only for the well-supported ones
+    top = [f for f in finds if f["tier"] <= 2 and f["gap"] >= 30]
+    if top and os.environ.get("ALERT_ISSUE") == "1" and not first_run:
+        who = os.environ.get("ALERT_MENTION", "Rainbowtcg")
+        body = f"@{who} Just listed, well under the fair price. Check the photos and sold prices first.\n\n" + "\n".join(
+            f"- **A${f['pl']:,}** delivered, A${f['gap']:,} under a A${f['fair']:,} fair price: {f['t']} ({f['g']}, {f['cc']}, {f['s']})  \n"
+            f"  careful: {'; '.join(f['con']) or 'nothing found'}  \n  {f['u']}" for f in top[:8])
+        r = subprocess.run(["gh", "issue", "create", "--title", f"Just listed: {len(top)} under fair price", "--body", body], capture_output=True, text=True, timeout=120)
+        print(r.stdout.strip() or r.stderr.strip())
+
+
+if __name__ == "__main__":
+    main()

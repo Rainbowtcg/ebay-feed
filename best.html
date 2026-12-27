@@ -42,9 +42,9 @@
 {
 const $=i=>document.getElementById(i), E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const A=n=>(n<0?"−":"")+"A$"+Math.abs(Math.round(n)).toLocaleString("en-AU"), U=u=>/^https:\/\//.test(u||"")?E(u):"#";
-const TABS=[["buys","Best buys"],["offers","Make an offer"],["auctions","Auctions"],["bundles","One seller"],["niche","Niche"],["prices","Price book"],["guide","Know-how"]];
+const TABS=[["fresh","Just listed"],["buys","Best buys"],["offers","Make an offer"],["auctions","Auctions"],["bundles","One seller"],["niche","Niche"],["prices","Price book"],["guide","Know-how"]];
 const TIER={1:"Strong: nothing against it found",2:"Good: one thing to check",3:"Check first"};
-let D=null,P=null,tab=location.hash.slice(1),big=false,au=false,shown=60,q="",set="",sort="deal";
+let D=null,P=null,F=null,tab=location.hash.slice(1),big=false,au=false,shown=60,q="",set="",sort="deal";
 if(!TABS.some(t=>t[0]===tab)) tab="buys";
 const S=(w,x)=>"https://www.ebay.com.au/sch/i.html?_nkw="+encodeURIComponent(w)+x;
 const links=o=>{const w=(o.sw||o.t)+(o.g&&o.g!=="Raw"?" "+o.g.replace(/\s*\(.*/,""):"");
@@ -54,13 +54,18 @@ function card(o,nums){
   const list=(a,c)=>(a||[]).map(x=>`<li class="${c}">${E(x)}</li>`).join("");
   return `<div class="it">${o.tier?`<span class="tier t${o.tier}">${TIER[o.tier]}</span>`:""}<h3><a href="${U(o.u)}">${E(o.t)}</a></h3>
   <div class="nums">${nums.map(n=>`<span><b>${n[0]}</b>${n[1]}</span>`).join("")}</div>
-  <div class="dim">${E([o.g,o.cc,o.s,o.bo?"takes offers":"",o.age>0?"first seen "+o.age+" day"+(o.age>1?"s":"")+" ago":"new today"].filter(Boolean).join(" · "))}</div>
+  <div class="dim">${E([o.g,o.cc,o.s,o.bo?"takes offers":"",o.age===null?"":o.age>0?"first seen "+o.age+" day"+(o.age>1?"s":"")+" ago":"new today"].filter(Boolean).join(" · "))}</div>
   ${o.pro||o.con?`<ul>${list(o.pro,"pro")}${list(o.con,"con")}</ul>`:""}
   ${o.look?`<details><summary>Before you pay</summary><ul>${o.look.map(x=>`<li>${E(x)}</li>`).join("")}</ul>${o.lab?`<div class="dim">Priced as: ${E(o.lab)}. Sold value ${A(o.v)}. Reselling after fees: ${o.resale>=0?"+":""}${A(o.resale)}.</div>`:""}</details>`:""}${links(o)}</div>`;}
 const base=o=>[[A(o.pl),"delivered"],...(o.fair?[[A(o.fair),"fair price"],[A(o.gap),o.gap>=0?"under fair":"over fair"]]:[])];
 const keep=a=>a.filter(o=>(big||o.pl<=1000)&&(!au||["AU","NZ"].includes(o.cc)));
 const cap=(a,f)=>a.length?a.map(f).join(""):`<p>Nothing passes the checks right now with these settings.</p>`;
 const V={
+ fresh:()=>{ if(!F) return "<p>The first look at new listings hasn't run yet.</p>"; const h=s=>{const n=(Date.now()-new Date(s))/36e5;return n<1?Math.max(1,Math.round(n*60))+" min ago":n<48?Math.round(n)+" h ago":Math.round(n/24)+" days ago";};
+  const f=keep(F.finds), live=f.filter(o=>!o.gone), gone=f.filter(o=>o.gone);
+  return `<p>New listings well under the fair price, newest first. Checked about every half hour when GitHub runs on time. Last look: ${when(F.at)}.</p>`+cap(live,o=>card({...o,age:null},[...base(o),[h(o.made),"listed"]]))
+  +(gone.length?`<h2>Already gone</h2><ul>${gone.map(o=>`<li>${E(o.t)}: ${A(o.pl)}, fair ${A(o.fair)}. Gone within ${o.gone} hours of listing.</li>`).join("")}</ul>`:"")
+  +`<h2>Look at the photo</h2><p>New Australian listings from the older eras with no card number in the title, so they can't be valued automatically. Other buyers' searches struggle with them too. Cheapest first within each look.</p><ul>${F.vague.filter(o=>big||o.pl<=1000).map(o=>`<li><a href="${U(o.u)}">${E(o.t)}</a>: ${A(o.pl)}, ${h(o.made)}</li>`).join("")||"<li>None right now.</li>"}</ul>`; },
  buys:()=>`<p>Fixed prices that beat both what the card sells for and the next-cheapest live copy. The best-supported come first.</p>`+cap(keep(D.buys).sort((a,b)=>a.tier-b.tier),o=>card(o,base(o)))+(D.dropped.length?`<h2>Dropped after reading the listing</h2><ul>${D.dropped.map(d=>`<li><a href="${U(d.u)}">${E(d.t)}</a>: ${E(d.why)}</li>`).join("")}</ul>`:""),
  offers:()=>`<p>Listings that take offers and have either been cut or sat for two weeks. The offer is the most to pay, before postage. Start lower.</p>`+cap(keep(D.offers),o=>card(o,[[A(o.offer),"offer up to"],[A(o.ask),"asking ("+o.pct+"%)"],[A(o.fair),"fair price"]])),
  auctions:()=>`<p>Ending within three and a half days. The top bid is an automatic guide, before postage. Use a lower limit if you've been given one.</p>`+cap(D.auctions.filter(o=>new Date(o.ends)>new Date()&&(big||o.cap<=1000)&&(!au||o.cc==="AU")),o=>card(o,[[A(o.cap),"top bid"],[A(o.bid),o.bids+" bid"+(o.bids===1?"":"s")+" at last check"],[when(o.ends),"ends, Sydney"]])),
@@ -92,7 +97,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b|
   if(b.dataset.t){tab=b.dataset.t;history.replaceState(null,"","#"+tab);shown=60;scrollTo(0,0);} else if(b.id==="au")au=!au; else if(b.id==="big")big=!big; else if(b.id==="more"){shown+=100;draw(1);return;} draw();});
 document.addEventListener("input",e=>{ if(e.target.id==="q"){q=e.target.value;shown=60;draw(1);} });
 document.addEventListener("change",e=>{ if(e.target.id==="set"){set=e.target.value;shown=60;draw(1);} if(e.target.id==="sort"){sort=e.target.value;draw(1);} });
-fetch("best.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;$("when").textContent=`Updated ${when(j.at)} · ${j.counts.looked.toLocaleString()} valued listings compared · ${j.counts.checked} of the best buys checked on eBay`;draw();}).catch(()=>{$("when").textContent="The list didn't load. Try again shortly.";});
+Promise.all([fetch("best.json?"+Date.now()).then(r=>r.json()),fetch("fresh.json?"+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([j,f])=>{D=j;F=f;$("when").textContent=`Updated ${when(j.at)} · ${j.counts.looked.toLocaleString()} valued listings compared · ${j.counts.checked} of the best buys checked on eBay`;draw();}).catch(()=>{$("when").textContent="The list didn't load. Try again shortly.";});
 }
 </script>
 </body>
