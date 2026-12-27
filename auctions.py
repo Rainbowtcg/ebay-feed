@@ -16,6 +16,8 @@ from bestbuys import JPT, PLAYED_CC, RAW_OK, THIN, advice, load, num, odd_value,
 from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 
 HOURS, PAGES, CHECKS = 96, 40, 60
+FAR, FAR_EVERY, NB_CHECKS = 240, 11, 60      # auctions nobody has bid on: up to 10 days ahead, that longer look every 11 hours
+NB_AT = 0.9                                  # an opening bid at or under 90% of the cautious value, delivered
 Z = "%Y-%m-%dT%H:%M:%SZ"
 # set names from 2017 on ("White Flare", "Evolving Skies"): sellers often give only the name, and the numbers collide with old cards
 _sets = {re.sub(r"^[A-Za-z0-9 ]{2,6}\s*[-:]\s*", "", c[2]).lower() for c in load("tcg.json", {}).get("cards", []) if re.match(r"(ME|SV|SWSH|SM)\w*\s*[-:]", c[2])}
@@ -27,8 +29,8 @@ DAMAGE = re.compile(r"\bcreas|\bdent(s|ed)?\b|\bbent\b|\btorn\b|\btear\b|water d
 HAS_NUM = re.compile(r"\d+\s*/\s*[\da-z-]+|#\s?\d+|\bno\.?\s?\d+|\b(xy|bw|sm|swsh|dp|hgss)\s?\d{2,3}\b", re.I)
 
 
-def page(tok, q, end, offset):
-    f = f"itemLocationCountry:AU,buyingOptions:{{AUCTION}},itemEndDate:[..{end}]"
+def page(tok, q, start, end, offset):
+    f = f"itemLocationCountry:AU,buyingOptions:{{AUCTION}},itemEndDate:[{start}..{end}]"
     u = es.API + "/buy/browse/v1/item_summary/search?" + urllib.parse.urlencode({"q": q, "limit": "200", "offset": str(offset), "sort": "endingSoonest",
                                                                                  "category_ids": es.CATEGORY, "filter": f})
     r = urllib.request.Request(u, headers={"Authorization": "Bearer " + tok, "X-EBAY-C-MARKETPLACE-ID": "EBAY_AU", "X-EBAY-C-ENDUSERCTX": "contextualLocation=country=AU,zip=2000"})
@@ -61,10 +63,14 @@ def main():
     end = (now + timedelta(hours=HOURS)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     tok = es.token(os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"])
     items, calls = {}, 0
-    for q in ("pokemon", "(charizard,pikachu,mewtwo,lugia,umbreon,gengar,rayquaza,dragonite) -pokemon -pokémon"):
+    old = load("auctions.json", {})
+    far = (now - (datetime.fromisoformat(old["far_at"].replace("Z", "+00:00")) if old.get("far_at") else now - timedelta(days=9))).total_seconds() / 3600 >= FAR_EVERY
+    iso = lambda h: (now + timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    windows = [("", end)] + ([(end, iso((HOURS + FAR) / 2)), (iso((HOURS + FAR) / 2), iso(FAR))] if far else [])   # eBay pages through 10,000 at most
+    for start, end_, q in [(a, b, q) for a, b in windows for q in ("pokemon", "(charizard,pikachu,mewtwo,lugia,umbreon,gengar,rayquaza,dragonite) -pokemon -pokémon")]:
         for k in range(PAGES):
             try:
-                res = page(tok, q, end, 200 * k)
+                res = page(tok, q, start, end_, 200 * k)
             except Exception as e:
                 print("auctions: search failed", q[:30], e, file=sys.stderr)
                 break
@@ -75,7 +81,7 @@ def main():
                 if i:
                     items[i] = it
             if k == 0:
-                print("auctions:", q[:40], res.get("total"), "live")
+                print("auctions:", q[:40], start[:10] or "now", "to", end_[:10], res.get("total"), "live")
             if len(its) < 200:
                 break
             time.sleep(0.15)
@@ -150,23 +156,32 @@ def main():
             cap = max(cap, min(a7, fair))
         ship = num(post) if post not in (None, "") else 10
         cap = int((cap - ship) // 5 * 5)
-        if cap < 15 or now_at > 0.8 * cap or cap - now_at < 10:
-            out("bid already near its limit")
+        soon = (it.get("itemEndDate") or "") <= end
+        under = soon and not (cap < 15 or now_at > 0.8 * cap or cap - now_at < 10)
+        nobid = not it.get("bidCount") and now_at + ship <= NB_AT * fair and fair >= 25
+        if not under and not nobid:
+            out("bid already near its limit" if soon else "has bids or opens too high")
             continue
         twin = raw and any(CLASSIC.get(f"{int(a)}/{int(b)}", "\0") in tt.lower() for a, b in re.findall(r"\b(\d{1,3})\s*/\s*(\d{2,3})\b", tt))
-        rows.append({"twin": 1 if twin else 0, "img": it.get("image", {}).get("imageUrl"), "id": i, "t": t[:120], "u": f"https://www.ebay.com.au/itm/{i}", "cc": "AU", "s": (it.get("seller") or {}).get("username"), "fb": (it.get("seller") or {}).get("feedbackPercentage"),
+        rows.append({"under": under, "nobid": nobid, "open": round(now_at + ship), "twin": 1 if twin else 0, "img": it.get("image", {}).get("imageUrl"), "id": i, "t": t[:120], "u": f"https://www.ebay.com.au/itm/{i}", "cc": "AU", "s": (it.get("seller") or {}).get("username"), "fb": (it.get("seller") or {}).get("feedbackPercentage"),
                      "g": g, "v": v, "lab": re.sub(r"\s+", " ", c["label"])[:80], "fair": round(fair), "bid": now_at, "bids": it.get("bidCount") or 0, "ends": it.get("itemEndDate"),
                      "post": post, "cap": cap, "a7": round(a7 - now_at - ship) if raw and a7 else None, "a8": round(a8 - now_at - ship) if raw and a8 else None, "is": is_,
                      "tcg": 0 if c.get("checked") else 1, "thin": 1 if base_g(g) in thin else 0, "day": c.get("checked") or "", "sw": search_words(c), "raw": raw, "feed": 1 if es.keep(t) else 0})
     rows.sort(key=lambda r: -(r["cap"] - r["bid"]))
+    rows = [r for r in rows if r["under"]][:CHECKS] + sorted((r for r in rows if not r["under"]), key=lambda r: -(r["fair"] - r["open"]))[:NB_CHECKS]
     keep, wrong = [], []
-    for r in rows[:CHECKS]:
+    for r in rows:
         cond, wat = "", None
         try:
             it = es.get_item(tok, r["id"])
             calls += 1
             asp = es.aspects(it)
             cond = asp.get("card condition") or next((b for a, b in asp.items() if "condition" in a), "")
+            if r["nobid"] and it.get("bidCount"):
+                r["nobid"], r["bids"] = False, it["bidCount"]
+                if not r["under"]:
+                    out("has a bid now")
+                    continue
             if r["raw"] and (PLAYED_CC.search(cond) and not RAW_OK.search(cond) or (DAMAGE if RAW_OK.search(cond) else es.PLAYED).search(es.page_text(it))):
                 out("page says played")
                 continue
@@ -205,11 +220,17 @@ def main():
             con.append("postage not shown")
         n = len([k for k in con if not k.startswith("postage")])
         r.pop("img", None)
-        r.update(pro=pro, con=con, look=advice(r["t"], r["g"]), tier=1 if not n else 2 if n == 1 else 3, pl=r["cap"], gap=0, resale=0, age=None)
+        r.update(pro=pro, con=con, look=advice(r["t"], r["g"]), tier=1 if not n else 2 if n == 1 else 3, pl=r["cap"], gap=r["fair"] - r["open"], resale=0, age=None)
         keep.append(r)
     keep.sort(key=lambda r: r["ends"])
-    save("auctions.json", {"at": now.strftime(Z), "looked": len(items), "why": why, "named": named, "items": keep, "wrong": wrong})
-    print(f"auctions: {len(items)} looked at, {named} named from photos, {len(rows)} under their limit, {len(keep)} kept; {calls} calls; {why}")
+    nob = [r for r in keep if r["nobid"]]
+    if not far:                 # the days beyond four are only read every 11 hours: carry those over until then
+        have = {r["id"] for r in nob}
+        nob += [r for r in old.get("nobid", []) if r["id"] not in have and r["ends"] > end]
+    nob.sort(key=lambda r: -r["gap"] / max(r["fair"], 1))
+    keep = [r for r in keep if r["under"]]
+    save("auctions.json", {"far_at": now.strftime(Z) if far else old.get("far_at", ""), "nobid": nob[:60], "at": now.strftime(Z), "looked": len(items), "why": why, "named": named, "items": keep, "wrong": wrong})
+    print(f"auctions: {len(items)} looked at, {named} named from photos, {len(rows)} under their limit, {len(keep)} kept, {len(nob)} with no bids; {calls} calls; {why}")
 
 
 if __name__ == "__main__":
