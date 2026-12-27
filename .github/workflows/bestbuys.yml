@@ -30,4 +30,5 @@ jobs:
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
           git add best.json best.md best_check.json prices.json feed.js feed-lite.js digest.json digest.md history.json
           git diff --cached --quiet || git commit -m "Best buys $(date -u +%F)"
-          git stash -q || true; git pull --rebase -X theirs origin main && git push
+          git stash -q || true
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep $((i * 7)); done; echo "::error::not saved"; exit 1

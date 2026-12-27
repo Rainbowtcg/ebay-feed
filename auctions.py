@@ -13,10 +13,15 @@ from datetime import datetime, timedelta, timezone
 
 import ebay_search as es
 from bestbuys import JPT, PLAYED_CC, RAW_OK, THIN, advice, load, num, odd_value, save, wrong_print
-from enrich import AU_GRADER, AU_RESALE, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
+from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 
 HOURS, PAGES, CHECKS = 96, 40, 60
 Z = "%Y-%m-%dT%H:%M:%SZ"
+# set names from 2017 on ("White Flare", "Evolving Skies"): sellers often give only the name, and the numbers collide with old cards
+_sets = {re.sub(r"^[A-Za-z0-9 ]{2,6}\s*[-:]\s*", "", c[2]).lower() for c in load("tcg.json", {}).get("cards", []) if re.match(r"(ME|SV|SWSH|SM)\w*\s*[-:]", c[2])}
+NEW_SETS = re.compile("|".join(re.escape(s) for s in sorted(_sets, key=len, reverse=True) if len(s) > 6) or "$^", re.I)
+NEW_CARD = re.compile(r"\bV\s+\d|\bV\b.{0,6}\d{3}/\d{3}|\bradiant\b(?! coll)|\bv-?union\b", re.I)
+SIDE = re.compile(r"prize pack|deck exclusive|professor program|championship|jumbo", re.I)       # prices of side printings, not of the card in the title
 HAS_NUM = re.compile(r"\d+\s*/\s*[\da-z-]+|#\s?\d+|\bno\.?\s?\d+|\b(xy|bw|sm|swsh|dp|hgss)\s?\d{2,3}\b", re.I)
 
 
@@ -71,7 +76,7 @@ def main():
         if es.reprint_hit(t) or es.JUNK.search(t):
             out("reprint, lot or pick-your-own")
             continue
-        if MODERN.search(t) or SV_MEP.search(t):
+        if MODERN.search(t) or SV_MEP.search(t) or NEW_SETS.search(t) or NEW_CARD.search(t):
             out("modern")
             continue
         if OTHER_SLAB.search(t) or AU_GRADER.search(t):
@@ -105,6 +110,9 @@ def main():
             continue
         c, g, v = val
         gv, thin = c["g"], c.get("thin") or []
+        if SIDE.search(c["label"]):
+            out("only a side printing's price on file")
+            continue
         if odd_value(gv, base_g(g)) or (c["label"], g) in sus or v < 30 or wrong_print({"t": tt, "lab": c["label"], "v": v, "g": g, "photo": None, "pl": v}):
             out("cheap card or doubtful value")
             continue
@@ -123,7 +131,8 @@ def main():
         if cap < 15 or now_at > 0.8 * cap or cap - now_at < 10:
             out("bid already near its limit")
             continue
-        rows.append({"id": i, "t": t[:120], "u": f"https://www.ebay.com.au/itm/{i}", "cc": "AU", "s": (it.get("seller") or {}).get("username"), "fb": (it.get("seller") or {}).get("feedbackPercentage"),
+        twin = raw and any(CLASSIC.get(f"{int(a)}/{int(b)}", "\0") in tt.lower() for a, b in re.findall(r"\b(\d{1,3})\s*/\s*(\d{2,3})\b", tt))
+        rows.append({"twin": 1 if twin else 0, "img": it.get("image", {}).get("imageUrl"), "id": i, "t": t[:120], "u": f"https://www.ebay.com.au/itm/{i}", "cc": "AU", "s": (it.get("seller") or {}).get("username"), "fb": (it.get("seller") or {}).get("feedbackPercentage"),
                      "g": g, "v": v, "lab": re.sub(r"\s+", " ", c["label"])[:80], "fair": round(fair), "bid": now_at, "bids": it.get("bidCount") or 0, "ends": it.get("itemEndDate"),
                      "post": post, "cap": cap, "a7": round(a7 - now_at - ship) if raw and a7 else None, "a8": round(a8 - now_at - ship) if raw and a8 else None, "is": is_,
                      "tcg": 0 if c.get("checked") else 1, "thin": 1 if base_g(g) in thin else 0, "day": c.get("checked") or "", "sw": search_words(c), "raw": raw, "feed": 1 if es.keep(t) else 0})
@@ -153,6 +162,8 @@ def main():
             pro.append(f"graded from today's bid, after costs: PSA 7 {'+' if r['a7'] >= 0 else '−'}A${abs(r['a7']):,}, PSA 8 {'+' if (r['a8'] or 0) >= 0 else '−'}A${abs(r['a8'] or 0):,}")
         if not r["feed"]:
             pro.append("the title gives no grade or Near Mint, so narrower searches miss it")
+        if r["twin"]:
+            con.append("an anniversary reprint shares this number: look for a 25 or 30 stamp beside the picture")
         if r["is"]:
             con.append(f"named from its photo as {r['is']}: check the number on the card")
         if r["tcg"]:

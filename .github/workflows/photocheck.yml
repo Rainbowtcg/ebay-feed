@@ -35,4 +35,4 @@ jobs:
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
           git add photocheck_test.json photocheck.json photocheck.md || true
           git diff --cached --quiet || git commit -m "Photo check test"
-          git pull --rebase -X theirs origin main && git push
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep $((i * 7)); done; echo "::error::not saved"; exit 1
