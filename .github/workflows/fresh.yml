@@ -25,6 +25,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
+      - uses: actions/cache/restore@v4      # the card picture library (photoname.py); it is rebuilt if missing
+        with:
+          path: photolib
+          key: photolib-v1-${{ github.run_id }}
+          restore-keys: photolib-v1-
+      - run: pip install -q numpy opencv-python-headless faiss-cpu
       - name: Look at the newest listings every half hour
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
@@ -36,7 +42,7 @@ jobs:
           for look in $(seq 1 10); do
             start=$(date +%s)
             git pull -q --rebase -X theirs origin main || git rebase --abort || true
-            timeout 600 python fresh.py || echo "::warning::look $look failed"
+            timeout 900 python fresh.py || echo "::warning::look $look failed"
             git add fresh.json fresh_log.json
             if ! git diff --cached --quiet; then
               git commit -qm "Just listed $(date -u +'%F %H:%M')"
@@ -44,3 +50,8 @@ jobs:
             fi
             [ "$look" = 10 ] || sleep $(( 1800 - ($(date +%s) - start) > 60 ? 1800 - ($(date +%s) - start) : 60 ))
           done
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: photolib
+          key: photolib-v1-${{ github.run_id }}

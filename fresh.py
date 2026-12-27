@@ -28,6 +28,7 @@ from feedlib import land_aud, landed_aud
 FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "900"))
 PAGES_AU = 4                     # up to 800 newest Australian singles a run; stops at listings already looked at
 UNDER = 0.80                     # a find costs 80% or less of the fair price ...
+PHOTO_SECS = 300                 # time for naming cards from photos in one look
 MIN_SAVE = 20                    # ... and at least A$20 less
 CHECK_AT = [1, 3, 6, 12, 24, 48, 96]
 # eBay refuses searches over 100 characters, so names and years are split over several lines
@@ -48,6 +49,88 @@ def ts(s):
         return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
     except Exception:
         return None
+
+
+def by_photo(rows, V, T, es, tok, call, left, finds, vague, out):
+    """Names each card from its photo and prices the least flattering version it could be. Adds to finds or the photo list."""
+    try:
+        import photocheck as pc
+        import photoname as pn
+        C = pc.Cards()
+        lib = pn.Lib(C)
+    except Exception as e:
+        print("fresh: photo naming not available:", str(e)[:120], file=sys.stderr)
+        C = lib = None
+    t0, named = time.time(), 0
+    for b, x in rows:
+        t = b["t"]
+        g = v = None
+        if lib and time.time() - t0 < PHOTO_SECS:
+            im = pc.fetch(f"https://i.ebayimg.com/images/g/{b['img']}/s-l1600.jpg")
+            g = lib.name(im) if im is not None else None
+            told = {w for w in re.findall(r"[a-z]{3,}", pc.plain(t)) if w in C.by_word}
+            if g and told:
+                if not told & set(g["words"]):
+                    g = None             # the title names another Pokemon: don't trust the photo guess
+                elif not g["sure"] and g["n"] < 20:
+                    g = None
+            elif g and not (g["n"] >= 60 and g["n"] >= 2.5 * max(g["next"], 10)):
+                g = None                 # nothing in the title backs it up, so it has to be clear-cut
+            if g:
+                v = pc.check(im, t, C, "JP" if JPT.search(t) else "EN", g["word"], [])
+        if not v:
+            if es.PAWN_ERA.search(t):
+                page_ok(b, es, tok, call, left) and vague.append(b)
+            else:
+                out("no number, photo not recognised")
+            continue
+        named += 1
+        s = C.c[v["shown"]]
+        near = [v["shown"]] + [p for p, _, m in v["twins"] if abs(m) < 0.15 and p != v["shown"]]
+        lo, hi = min(C.c[p]["lo"] for p in near), max(C.c[p]["hi"] for p in near)
+        b["is"] = f"{s['name']} {s['num']} ({s['set']})"[:90]
+        jp = bool(JPT.search(t)) or s["lang"] == "JP"
+        b["lo"], b["hi"] = lo, hi
+        val = None
+        try:
+            val = with_tcg(V.find(f"Pokemon {s['name']} {s['num']} {s['set']} near mint" + (" Japanese" if jp else ""), True), "", False, T)
+        except Exception:
+            pass
+        worth = min(lo, val[2]) if val and val[1] == "Raw" else lo
+        fair = worth * AU_RESALE * (0.5 if jp else 0.8)
+        if v["sure"] and worth >= MIN_VALUE and b["pl"] <= UNDER * fair and fair - b["pl"] >= MIN_SAVE:
+            cond = page_ok(b, es, tok, call, left)
+            if not cond:
+                out("page says played")
+                continue
+            con = ["named from its photo: check the number at the bottom of the card, and that it isn't a reprint"]
+            if not b.get("nm"):
+                con.append("no condition given: check the photos closely")
+            if num(x["feedback"], 100) < 98:
+                con.append("seller has no feedback yet" if num(x["feedback"]) == 0 else f"seller feedback {x['feedback']}%")
+            finds.append(dict(b, g="Raw", v=round(worth), lab=b["is"], fair=round(fair), gap=round(fair - b["pl"]), sw=f"{s['name']} {s['num']}", con=con,
+                              pro=["the title doesn't say which card it is, so other buyers may miss it"], look=advice(t + " " + s["num"], "Raw"),
+                              resale=round(worth * SELL_KEEP - b["pl"]), tier=2 if len(con) == 1 else 3, feed=0, photo=1,
+                              words=1 if re.search("pok[eé]mon", t, re.I) else 0))
+        elif hi >= 25 and b["pl"] <= hi:
+            page_ok(b, es, tok, call, left) and vague.append(b)
+        else:
+            out("named from photo, not under its price")
+    print(f"fresh: {len(rows)} titles without a number, {named} named from the photo, {time.time() - t0:.0f}s")
+    return named
+
+
+def page_ok(b, es, tok, call, left):
+    """Reads the listing's condition field. False when it says played."""
+    if left[0] <= 40:
+        return True
+    try:
+        asp = es.aspects(call(es.get_item, tok, b["id"]))
+    except Exception:
+        return True
+    cond = asp.get("card condition") or next((v for k, v in asp.items() if "condition" in k), "")
+    b["nm"] = 1 if RAW_OK.search(cond) else 0
+    return not (PLAYED_CC.search(cond) and not RAW_OK.search(cond))
 
 
 def main():
@@ -95,7 +178,7 @@ def main():
     book = {(r[0], r[1]): (r[5] or [0])[0] for r in load("prices.json", {"cards": []})["cards"]}
     sus = {(c.get("label"), c.get("grade")) for c in load("values_suspect.json", {}).get("cards", [])}
     today = now.date()
-    finds, vague, valued, ages, why = [], [], 0, [], {}
+    finds, vague, valued, ages, why, nameless = [], [], 0, [], {}, []
 
     def out(k):
         why[k] = why.get(k, 0) + 1
@@ -131,19 +214,11 @@ def main():
         except Exception:
             val = None
         if not val:
-            if (c == "AU" and raw and not played and not HAS_NUM.search(t) and es.PAWN_ERA.search(t) and 5 <= pl <= 300
-                    and not first_run and not re.search(r"\bm\d\b|\bme:|mega evolution|\(rr\)|double rare|storm emeralda", t, re.I)
-                    and not re.search(r"\b(proxy|custom|gold metal|sticker|energy|orica|choose|pick|select)\b", t, re.I)):
-                try:
-                    page = call(es.get_item, tok, i) if left[0] > 40 else {}
-                except Exception:
-                    page = {}
-                asp = es.aspects(page)
-                cond = asp.get("card condition") or next((b for a, b in asp.items() if "condition" in a), "")
-                if PLAYED_CC.search(cond) and not RAW_OK.search(cond):
-                    out("page says played")
-                    continue
-                vague.append(dict(base, nm=1 if RAW_OK.search(cond) else 0, img=(re.search(r"/images/g/([^/]+)/", (it.get("image") or {}).get("imageUrl") or "") or [0, ""])[1]))
+            img = (re.search(r"/images/g/([^/]+)/", (it.get("image") or {}).get("imageUrl") or "") or [0, ""])[1]
+            if (c == "AU" and raw and not played and not HAS_NUM.search(t) and 5 <= pl <= 400 and not first_run and img
+                    and not re.search(r"\bm\d\b|\bme:|mega evolution|\(rr\)|double rare|storm emeralda|\b(vstar|vmax|sir|sar)\b", t, re.I)
+                    and not re.search(r"\b(proxy|custom|gold metal|sticker|energy|orica|choose|pick|select|digimon|yu-?gi-?oh|magic|one piece|lorcana)\b", t, re.I)):
+                nameless.append((dict(base, img=img), x))
             else:
                 out("no value on file")
             continue
@@ -204,6 +279,9 @@ def main():
                           resale=round(v * f / AU_RESALE * SELL_KEEP - pl), tier=1 if not n else 2 if n == 1 else 3,
                           feed=1 if es.keep(t) else 0, words=1 if re.search("pok[eé]mon", t, re.I) else 0))
 
+    # 1b. titles with no card number: name the card from its photo (photoname.py) and price that
+    named = by_photo(nameless, V, T, es, tok, call, left, finds, vague, out) if nameless else 0
+
     # 2. how long did earlier finds last?
     for i, L in st["log"].items():
         if L.get("gone") or L["n"] >= len(CHECK_AT) or left[0] <= 2:
@@ -243,7 +321,7 @@ def main():
     st["seen"] = {k: v for k, v in st["seen"].items() if v in ok}
     st["log"] = {k: v for k, v in st["log"].items() if ts(v["seen"]) > now - timedelta(days=45)}
     med = round(statistics.median(ages), 1) if ages else None
-    st["runs"] = (st["runs"] + [{"at": now.strftime(Z), "new": len(new), "valued": valued, "finds": len(finds), "calls": calls, "age": med}])[-400:]
+    st["runs"] = (st["runs"] + [{"at": now.strftime(Z), "new": len(new), "valued": valued, "finds": len(finds), "named": named, "calls": calls, "age": med}])[-400:]
     done = [L for L in st["log"].values() if L.get("gone") or L["n"] >= 5]
     stats = {"followed": len(done), "gone24": sum(1 for L in done if L.get("gone") and L["gone"] <= 24), "runs24": sum(ts(r["at"]) > now - timedelta(days=1) for r in st["runs"]),
              "new24": sum(r["new"] for r in st["runs"] if ts(r["at"]) > now - timedelta(days=1))}
