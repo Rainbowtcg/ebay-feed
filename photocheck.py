@@ -47,7 +47,7 @@ GENERIC = set("""pokemon card cards holo rare promo japanese english the of and 
 NUM = re.compile(r"\b([A-Z]{0,3}\d{1,3}[a-z]?)\s*/\s*([A-Z]{0,3}\d{1,3}|[A-Z]{1,4}-?P)\b", re.I)
 PROMO = re.compile(r"\b(SWSH|SVP?|MEP|SM|XY|BW|HGSS|DP)[\s#-]*0*\d{1,3}\b|\bRC\d|\b(TG|GG|SV)\d+/|\bno\.?\s*\d|#\s*\d", re.I)   # has a card number, just not x/y
 SLAB = re.compile(r"\b(PSA|CGC|BGS|SGC|TAG|ACE|CGA|OCE|graded)\b", re.I)
-SIDE_SET = re.compile(r"classic collection|celebration|world championship|prize pack|miscellaneous|deck exclusive|trick or trade", re.I)
+SIDE_SET = re.compile(r"classic collection|celebration|world championship|prize pack|miscellaneous|deck exclusive|trick or trade|tcg classic", re.I)
 
 
 def load(f, d):
@@ -270,7 +270,7 @@ def check(photo, title, C, lang, word, claimed):
             "claimed_n": max([n for n, p, _ in res if p in claimed] or [0]), "note": note}
 
 
-def judge(r, C, claimed, landed, raw, lang="EN"):
+def judge(r, C, claimed, landed, raw, lang="EN", title=""):
     """(verdict, short reason)"""
     if not r:
         return "unsure", ""
@@ -278,6 +278,10 @@ def judge(r, C, claimed, landed, raw, lang="EN"):
     label = f"{s['name']} {s['num']}".strip()
     ok = set(claimed)
     if r["shown"] in ok or any(C.c[p]["num"] == s["num"] and C.c[p]["set"] == s["set"] for p in ok):
+        return "match", ""
+    # the title already has the right promo code or number (DP33, XY80): priced low, not mislabelled
+    code = re.match(r"^([A-Z]*)0*(\d+)", s["num"])
+    if not claimed and code and re.search(rf"(?<![A-Za-z0-9]){code.group(1)}[\s#-]*0*{code.group(2)}(?!\d)", title, re.I):
         return "match", ""
     same = lambda p: C.c[p]["num"] == s["num"] and set(C.c[p]["w"]) == set(s["w"])
     if any(same(p) and C.c[p]["lang"] != s["lang"] for p in ok):
@@ -289,7 +293,7 @@ def judge(r, C, claimed, landed, raw, lang="EN"):
     lo, hi = min(C.c[p]["lo"] for p in near), max(C.c[p]["hi"] for p in near)
     if any(p in ok or any(same(q) and C.c[q]["num"] == C.c[p]["num"] for q in ok) for p in near[1:]):
         return "unsure", f"could be {label}"
-    foreign = s["lang"] != lang          # art shared across languages: prices don't carry over
+    foreign = s["lang"] != lang or bool(SIDE_SET.search(s["set"])) and not (claimed and hi < max(C.c[p]["hi"] for p in ok))          # art shared across languages: prices don't carry over
     if claimed:
         if any(p in ok for p in r["alike"]):
             return "unsure", f"could be {label}"
@@ -299,7 +303,7 @@ def judge(r, C, claimed, landed, raw, lang="EN"):
         if lo >= 1.4 * c and lo >= 20 and landed and lo >= 1.3 * landed and raw and not foreign:
             return "dearer", label
         return "other", label
-    if raw and landed and lo >= 1.6 * landed and lo >= 25 and not foreign:
+    if raw and landed and lo >= 1.35 * landed and lo >= 25 and not foreign:
         return "dearer", label
     return "other", label
 
@@ -336,7 +340,14 @@ def queue(L, C, V, T, seen):
     a, b, c = ([r for r in out if r[0] == k] for k in (0, 1, 2))
     n = PHOTO_MAX
     pick = a[:n // 2] + b[:n // 4]
-    return (pick + c[:n - len(pick)]), (len(a), len(b), len(c))
+    pick += c[:n - len(pick)]
+    # take turns between the kinds, so a run that hits its time limit has still read some of each
+    turn = {}
+    order = []
+    for r in pick:
+        turn[r[0]] = turn.get(r[0], 0) + 1
+        order.append((turn[r[0]], r[0], r))
+    return [r for *_, r in sorted(order, key=lambda q: q[:2])], (len(a), len(b), len(c))
 
 
 def main():
@@ -391,7 +402,7 @@ def main():
             if r and r["sure"]:
                 break
         p = land_aud(x)
-        verdict, label = judge(r, C, claimed, p, not SLAB.search(t), lang)
+        verdict, label = judge(r, C, claimed, p, not SLAB.search(t), lang, t)
         s = C.c.get((r or {}).get("shown"))
         rec = {"day": str(today), "v": verdict, "why": why, "p": p}
         if s:
