@@ -417,6 +417,11 @@ def vkey(val):
     return (c.get("tcg") or c.get("id") or c["label"], g)
 
 
+def names_in(words, tl):
+    """Every name word is in the title. A one-letter name (the Supporter N) must stand alone, or it matches any title with that letter."""
+    return all(re.search(rf"(?<![a-z0-9']){re.escape(w)}(?![a-z0-9'])", tl) if len(w) == 1 else w in tl for w in words)
+
+
 class Values:
     def __init__(self, cards):
         self.by = {}
@@ -480,7 +485,7 @@ class Values:
                     continue
                 if c["keys"] and not any(k in neo_n(tl) for k in c["keys"]):
                     continue
-                if not all(w in tl for w in c["words"]) or c["first"] != first or c["rev"] != rev or c["sl"] != sl:
+                if not names_in(c["words"], tl) or c["first"] != first or c["rev"] != rev or c["sl"] != sl:
                     continue
                 if pre_of(title) != pre_of(c["label"]):
                     continue
@@ -522,7 +527,7 @@ class Values:
                     continue
                 if c["keys"] and not any(k in neo_n(tl) for k in c["keys"]):
                     continue
-                if not all(w in tl for w in c["words"]):
+                if not names_in(c["words"], tl):
                     continue
                 if c["first"] != first or c["rev"] != rev or c["sl"] != sl:
                     continue
