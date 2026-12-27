@@ -5,7 +5,7 @@ Each card gets PriceCharting's current sold-price averages (Ungraded, Grade 7, 8
 the PriceCharting card it matched (so a wrong match is easy to spot), and today's US$→A$ rate.
 Read-only: one page per card, politely spaced. Failures are listed in guide.json "errors" rather than stopping the run.
 """
-import html as H, json, os, re, time, urllib.error, urllib.parse, urllib.request
+import html as H, json, os, re, tempfile, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -22,13 +22,29 @@ class Blocked(Exception):
     "not found": the card keeps its old value and is looked up again on a later run."""
 
 
+REST_AFTER, REST_HOURS = 15, 3
+REST_FILE = os.path.join(tempfile.gettempdir(), "pricecharting_rest")
+_refused = 0
+
+
 def get(url):
+    global _refused
+    pc = url.startswith(BASE)
+    if pc and os.path.exists(REST_FILE) and time.time() - os.path.getmtime(REST_FILE) < REST_HOURS * 3600:
+        raise Blocked("PriceCharting is refusing lookups; left alone for the rest of this run")
     req = urllib.request.Request(url, headers=UA)
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            return r.geturl(), r.read().decode("utf-8", "replace")
+            out = r.geturl(), r.read().decode("utf-8", "replace")
+        if pc:
+            _refused = 0
+        return out
     except urllib.error.HTTPError as e:
         if e.code in (403, 429):
+            if pc:
+                _refused += 1
+                if _refused >= REST_AFTER:
+                    open(REST_FILE, "w").close()
             raise Blocked(f"PriceCharting refused the lookup ({e.code}); will retry") from e
         raise
 

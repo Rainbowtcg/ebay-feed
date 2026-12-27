@@ -474,7 +474,7 @@ def push_checkpoint(label):
             return
         git("commit", "-m", f"eBay feed {datetime.now(timezone.utc):%Y-%m-%d} (saved partway: {label})")
         for _ in range(3):
-            if git("pull", "--rebase", "-X", "theirs", "origin", "main").returncode == 0 and git("push").returncode == 0:
+            if git("pull", "--rebase", "--autostash", "-X", "theirs", "origin", "main").returncode == 0 and git("push").returncode == 0:
                 print(f"checkpoint pushed: {label}")
                 return
             time.sleep(10)

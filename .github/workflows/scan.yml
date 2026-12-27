@@ -8,7 +8,9 @@ on:
     - cron: "17 10 * * *"   # 9:17 pm
     - cron: "17 11 * * *"   # 10:17 pm
     - cron: "17 17 * * *"   # 4:17 am: last fallback
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force: {description: "Search again even if a full search finished in the last 6 hours", type: boolean, default: false}
 permissions:
   contents: write
   issues: write             # phone alerts are posted as a GitHub issue
@@ -35,17 +37,22 @@ jobs:
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import json, os
           from datetime import datetime, timezone
-          if os.environ.get("EV") != "schedule":
+          if os.environ.get("FORCE") == "true":
               print("go=true"); raise SystemExit
+          limit = 16 if os.environ.get("EV") == "schedule" else 6
           try:
-              g = json.load(open("listings.json", encoding="utf-8")).get("generated", "")
+              d = json.load(open("listings.json", encoding="utf-8"))
+              g = d.get("generated", "")
               age = (datetime.now(timezone.utc) - datetime.fromisoformat(str(g).replace("Z", "+00:00"))).total_seconds() / 3600
           except Exception:
               age = 999
-          print("go=" + ("false" if age < 16 else "true"))
+          done, _, total = str(d.get("searches_done", "")).partition("/") if age < 999 else ("0", "", "0")
+          full = done == total and not d.get("partial") if age < 999 else False    # a cut-off or failed search never blocks the next one
+          print("go=" + ("false" if age < limit and full else "true"))
           EOF
         env:
           EV: ${{ github.event_name }}
+          FORCE: ${{ inputs.force }}
   scan:
     needs: gate
     if: needs.gate.outputs.go == 'true'

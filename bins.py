@@ -90,6 +90,7 @@ def main():
     except Exception as e:
         print("bins: no photo check:", str(e)[:100], file=sys.stderr)
     CORR = corrections()
+    blind = []                                           # cards we have no price for, to see what values to add next
     why, rows, READ, bad = {}, [], old.get("read", {}), {}
 
     def out(k):
@@ -115,6 +116,9 @@ def main():
             val = None
         if not val:
             out("no value on file")
+            p = num((it.get("price") or {}).get("value"))
+            if raw and p >= 30:
+                blind.append([round(p), t[:110], i])
             continue
         c, g, v = val
         gv, thin = c["g"], c.get("thin") or []
@@ -230,6 +234,7 @@ def main():
         keep.append(r)
     READ = {i: p for i, p in {**READ, **bad}.items() if i in items}
     print("bins: condition on the played ones:", sorted(said.items(), key=lambda x: -x[1])[:12])
+    save("bins_unpriced.json", sorted(blind, reverse=True)[:4000])
     save("bins.json", {"v": VER, "read": READ, "at": now.strftime(au.Z), "looked": len(items), "why": why, "items": keep, "wrong": wrong})
     print(f"bins: {len(items)} looked at, {len(rows)} worth a look, {len(keep)} kept, {sum(not r['known'] for r in keep)} never in the feed, {len(wrong)} wrong photo; {calls} calls; {why}")
 

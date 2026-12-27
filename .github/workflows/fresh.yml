@@ -45,7 +45,8 @@ jobs:
             timeout 900 python fresh.py || echo "::warning::look $look failed"
             if [ $(( look % 5 )) = 1 ]; then timeout 900 python auctions.py || echo "::warning::auction sweep failed"; fi   # every two and a half hours
             timeout 1500 python bins.py || echo "::warning::Buy It Now sweep failed"   # once a day, skips itself otherwise
-            git add fresh.json fresh_log.json; for f in auctions.json bins.json; do [ -f $f ] && git add $f; done
+            python sweepalert.py || echo "::warning::sweep alert failed"
+            git add fresh.json fresh_log.json; for f in auctions.json bins.json bins_unpriced.json sweeps_seen.json; do [ -f $f ] && git add $f; done
             if ! git diff --cached --quiet; then
               git commit -qm "Just listed $(date -u +'%F %H:%M')"
               for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 8; done
