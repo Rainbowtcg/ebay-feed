@@ -13,10 +13,12 @@ from datetime import datetime, timedelta, timezone
 import auctions as au
 import ebay_search as es
 from bestbuys import JPT, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN, advice, load, num, odd_value, save, wrong_print
-from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
+from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, corrections, search_words, with_tcg
 
 MAX_CALLS = int(os.environ.get("BINS_CALLS", "900"))
-VER = 2                              # raise this to make the next look sweep again straight away
+WORLDS = re.compile(r"world\s*(series|championship)|\bWCD\b|championship deck", re.I)     # tournament deck copies: a different back, worth little
+OTHER_LANG = re.compile(r"\b(portuguese|russian|italian|german|french|spanish|dutch|polish|korean|chinese) (card|version|language|edition|print)|\bpt\.\s?nm\b", re.I)
+VER = 3                              # raise this to make the next look sweep again straight away
 CHECKS, PAGES = 500, 12      # most cheap ones turn out to be played on their own page, so read a lot of pages
 SETS = ['"base set"', "jungle,fossil", '"team rocket","legendary collection"', '"gym heroes","gym challenge"', '"neo genesis","neo discovery"', '"neo revelation","neo destiny"',
         "expedition,aquapolis,skyridge", '"ruby sapphire","ruby & sapphire",sandstorm,dragon', '"magma aqua","hidden legends","firered leafgreen",firered', '"rocket returns",deoxys,emerald',
@@ -79,13 +81,14 @@ def main():
         C = pc.Cards()
     except Exception as e:
         print("bins: no photo check:", str(e)[:100], file=sys.stderr)
+    CORR = corrections()
     why, rows, READ, bad = {}, [], old.get("read", {}), {}
 
     def out(k):
         why[k] = why.get(k, 0) + 1
     for i, it in items.items():
         t = it.get("title") or ""
-        if es.reprint_hit(t) or es.JUNK.search(t) or it.get("itemGroupHref") or it.get("itemGroupType"):
+        if (CORR.get(i) or "") or WORLDS.search(t) or es.reprint_hit(t) or es.JUNK.search(t) or it.get("itemGroupHref") or it.get("itemGroupType"):
             out("reprint, lot or several options")
             continue
         if MODERN.search(t) or SV_MEP.search(t) or au.NEW_SETS.search(t) or au.NEW_CARD.search(t):
@@ -163,6 +166,11 @@ def main():
             out("page says played")
             bad[r["id"]] = r["pl"]
             said[cond[:40] or "nothing in the condition field"] = said.get(cond[:40] or "nothing in the condition field", 0) + 1
+            continue
+        lang = asp.get("language") or ""
+        if lang and not re.search("english|japanese", lang, re.I) or OTHER_LANG.search(es.page_text(it)):
+            out("another language: worth less than the English card")
+            bad[r["id"]] = r["pl"]
             continue
         if es.REPRINT_SET.search(asp.get("set", "")) and not es.REPRINT_SET.search(r["t"]):
             out("page says reprint set")

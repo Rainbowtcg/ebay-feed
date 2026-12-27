@@ -189,7 +189,7 @@ STOP = set(("pokemon pokémon card cards tcg japanese japan english psa cgc bgs 
             "phantoms delta species pocket monsters wotc vintage black star secret full art reverse first ultra super from with and for new "
             "lp mp hp near-mint condition grade free post shipping ship rank stamp stamped mirror sealed lot vs").split())
 JPRX = re.compile(r"japan|\bjpn?\b|日本|ポケモン", re.I)
-LANGS = [("XX", re.compile(r"\b(spanish|espa[nñ]ol|german|deutsch|french|fran[cç]ais|\bvf\b|italian|italiano|portuguese|portugu[eê]s|brazilian|dutch|polish|thai|indonesian)\b", re.I)),
+LANGS = [("XX", re.compile(r"\bpt\.\s?nm\b|\bnm\s?pt\b\.?|\b(russian|spanish|espa[nñ]ol|german|deutsch|french|fran[cç]ais|\bvf\b|italian|italiano|portuguese|portugu[eê]s|brazilian|dutch|polish|thai|indonesian)\b", re.I)),
          ("KR", re.compile(r"korean|\bkor\b|한국|포켓몬", re.I)), ("CN", re.compile(r"chinese|\bs-chinese|\bt-chinese|中文|简体|繁體", re.I)),
          ("JP", JPRX)]
 
