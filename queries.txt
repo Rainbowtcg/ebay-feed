@@ -456,6 +456,18 @@ pokemon (sir,sar) (cards,pcs) (lot,bundle,bulk) -mystery -repack @bulk @c=AU,JP
 pokemon (ir,"illustration rare") (lot,bundle,bulk,collection,x5,x10,x20,x50) -mystery -repack @bulk @c=AU,NZ,JP
 pokemon (ar,"art rare") (lot,bundle,bulk,collection,x5,x10,x20,x50,まとめ) japanese -mystery -repack @bulk @c=AU,JP,HK
 
+# ---------- Niche corners ----------
+# Printings most searches miss: factory errors, 1995-1999 Japanese cards sold outside packs, consecutive slab numbers,
+# Tomokazu Komiya's art, prerelease and staff stamps (added 27 Dec 2026). best.html groups and explains them.
+pokemon ("no symbol","no rarity","missing symbol") (psa,cgc,"near mint",nm) @c=AU,JP @nonm
+pokemon (misprint,"error card","grey stamp","ghost stamp","d edition",crimped) (wotc,1999,2000,2001,2002,2003,psa,cgc) @c=AU,JP
+pokemon japanese (carddass,topsun,bandai) (psa,"near mint") @c=AU,JP @nonm
+pokemon japanese ("gift set","quick starter","intro pack","squirtle deck","bulbasaur deck") (psa,"near mint",nm) @c=AU,JP @nonm
+pokemon japanese vending (series,sheet) ("near mint",nm,psa) @c=AU,JP @nonm
+pokemon (psa,cgc) (sequential,consecutive) (1996,1997,1998,1999,2000,2001,2002,2003,holo) @c=AU,JP @nonm
+pokemon komiya (psa,cgc,"near mint",nm) @c=AU,JP @nonm
+pokemon (prerelease,"pre-release",staff) (stamped,stamp,promo,holo) (psa,cgc,"near mint",nm) @c=AU,JP @nonm
+
 # ---------- Under-labelled ----------
 # Single cards whose title never says "Pokemon", so most buyers' searches miss them (single-cards category only).
 (charizard,blastoise,venusaur,lugia,umbreon,espeon,rayquaza,gengar,dragonite,mewtwo) holo (1999,2000,wotc,"1st edition",shadowless,neo,"gold star",psa,"near mint") -pokemon -pokémon @c=AU,NZ,JP

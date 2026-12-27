@@ -1,0 +1,33 @@
+name: Best buys test
+# Runs by hand, or when bestbuys.py changes: rebuilds the shortlist from the saved listings and reads the finalists' eBay pages.
+# Every eBay feed and shop scan runs it too.
+on:
+  workflow_dispatch: {}
+  push:
+    paths: ["bestbuys.py"]
+permissions:
+  contents: write
+concurrency:
+  group: feed-data
+  cancel-in-progress: false
+jobs:
+  best:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python enrich.py
+      - name: Shortlist and live check
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+        run: python bestbuys.py
+      - run: python enrich.py && python build_feed.py listings.json feed.js - stores.json
+      - name: Save
+        run: |
+          git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
+          git add best.json best.md best_check.json prices.json feed.js feed-lite.js digest.json digest.md history.json
+          git diff --cached --quiet || git commit -m "Best buys $(date -u +%F)"
+          git stash -q || true; git pull --rebase -X theirs origin main && git push

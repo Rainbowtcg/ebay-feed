@@ -27,7 +27,7 @@ from megacash_prices import card_of  # noqa: E402
 from feedlib import grade_of, lang_of, land_aud, norm, REPRINT, fix_spelling  # noqa: E402
 from enrich import Values, MODERN, NEWER, SV_MEP, SKIP_CC, FIRST, REV, PRE, ODD, NOSYM  # noqa: E402
 
-GROW_MAX = int(os.environ.get("GROW_MAX", "400"))
+GROW_MAX = int(os.environ.get("GROW_MAX", "150"))   # was 400: new cards were using up lookups the existing values needed
 GROW_SECS = int(os.environ.get("GROW_SECS", str(21 * 60)))   # stop before the workflow's 25-minute step limit
 RETRY_DAYS = 14
 MIN_PRICE = 30                       # A$: cheaper cards aren't worth a lookup

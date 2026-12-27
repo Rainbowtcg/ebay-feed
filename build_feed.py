@@ -32,6 +32,8 @@ if len(sys.argv)>4:
 # photocheck.py read these listings' photos: a cheaper card than the title says is tagged like damage (hidden, one tap to show)
 try: PHOTO=json.load(open('photocheck.json',encoding='utf8')).get('items') or {}
 except Exception: PHOTO={}
+try: CHECKED={k:v.get('cc') or 'played' for k,v in json.load(open('best_check.json',encoding='utf8')).items() if v.get('bad')}
+except Exception: CHECKED={}
 def photo_flag(r):
   num=re.search(r"\S*\d\S*$",r.get('shows') or '')
   return "damage: photo shows "+("reprint " if re.search("classic collection|celebration",r.get('set') or '',re.I) else "")+(num.group(0) if num else "another card")
@@ -47,6 +49,7 @@ for it in items:
   bo=1 if 'BEST_OFFER' in (it.get('options') or []) else 0
   if not it.get('flag') and unproven(it): it['flag']='slab?'
   if (PHOTO.get(str(it['id'])) or {}).get('v')=='cheaper' and not it.get('flag'): it['flag']=photo_flag(PHOTO[str(it['id'])])
+  if str(it['id']) in CHECKED and not it.get('flag'): it['flag']='damage: '+CHECKED[str(it['id'])].lower()   # its eBay page says played
   if it.get('flag'): flags[str(it['id'])]=it['flag'][:40]
   rows.append([it['id'],t,round(p,2),round(post,2),it.get('country') or '',it.get('seller') or '',auc,bo,it.get('bids') or 0,(it.get('ends') or '')[:16]]+([it.get('url') or ''] if it.get('shop') else []))
 # pawn shops / general sellers buy slabs in rather than grading their own, so they're never tagged

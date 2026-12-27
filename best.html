@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Best buys · Vintage Slab Finder</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --dim:#9aa4b0; --acc:#58a6ff; --good:#56d364; --warn:#e3b341; }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:env(safe-area-inset-top) 0 50px; }
+  main,header { max-width:820px; margin:auto; padding:0 12px; }
+  header { padding-top:14px; } h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:17px; margin:20px 0 4px; }
+  a { color:var(--acc); } .dim { color:var(--dim); font-size:13px; } p { margin:4px 0 10px; }
+  .tabs { display:flex; gap:6px; overflow-x:auto; padding:10px 0; position:sticky; top:0; background:var(--bg); z-index:2; }
+  button,select,input { font:inherit; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:10px; min-height:44px; padding:0 13px; }
+  button { white-space:nowrap; flex:none; cursor:pointer; } button[aria-pressed=true] { background:var(--acc); color:#0d1117; font-weight:600; border-color:var(--acc); }
+  input[type=search] { width:100%; font-size:16px; } select { font-size:16px; max-width:100%; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0; }
+  .it { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin:10px 0; }
+  .it h3 { font-size:15px; line-height:1.35; margin:0 0 6px; overflow-wrap:anywhere; } .it h3 a { text-decoration:none; }
+  .nums { display:flex; flex-wrap:wrap; gap:4px 16px; margin:4px 0 6px; } .nums b { font-size:18px; display:block; } .nums span { font-size:13px; color:var(--dim); }
+  .tier { display:inline-block; font-size:13px; font-weight:600; border-radius:6px; padding:1px 8px; margin-bottom:6px; border:1px solid var(--line); }
+  .t1 { background:var(--good); color:#0d1117; border:0; } .t2 { color:var(--good); border-color:var(--good); } .t3 { color:var(--warn); border-color:var(--warn); }
+  ul { margin:4px 0; padding-left:20px; font-size:14px; } .pro::marker { color:var(--good); content:"+ "; } .con::marker { color:var(--warn); content:"! "; }
+  details { margin-top:6px; font-size:14px; } summary { cursor:pointer; min-height:32px; color:var(--acc); } .lk { display:flex; flex-wrap:wrap; gap:4px 14px; font-size:14px; margin-top:6px; } .lk a { padding:5px 0; }
+  table { width:100%; border-collapse:collapse; font-size:14px; } td,th { text-align:left; padding:8px 4px; border-top:1px solid var(--line); vertical-align:top; } td:first-child { overflow-wrap:anywhere; } th { color:var(--dim); font-weight:500; font-size:13px; }
+  :focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Best buys</h1>
+  <p class="dim"><a href="index.html">Finder</a> · <a href="gems.html">Gem buys</a> · <a href="jpshops.html">Japanese shops</a> · <a href="bulk.html">Bulk</a><br><span id="when">Loading…</span></p>
+</header>
+<main>
+  <div class="tabs" id="tabs" role="group" aria-label="Sections"></div>
+  <div id="bar" class="row"></div>
+  <div id="out" aria-live="polite"></div>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i), E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const A=n=>(n<0?"−":"")+"A$"+Math.abs(Math.round(n)).toLocaleString("en-AU"), U=u=>/^https:\/\//.test(u||"")?E(u):"#";
+const TABS=[["buys","Best buys"],["offers","Make an offer"],["auctions","Auctions"],["bundles","One seller"],["niche","Niche"],["prices","Price book"],["guide","Know-how"]];
+const TIER={1:"Strong: nothing against it found",2:"Good: one thing to check",3:"Check first"};
+let D=null,P=null,tab=location.hash.slice(1),big=false,au=false,shown=60,q="",set="",sort="deal";
+if(!TABS.some(t=>t[0]===tab)) tab="buys";
+const S=(w,x)=>"https://www.ebay.com.au/sch/i.html?_nkw="+encodeURIComponent(w)+x;
+const links=o=>{const w=(o.sw||o.t)+(o.g&&o.g!=="Raw"?" "+o.g.replace(/\s*\(.*/,""):"");
+  return `<div class="lk"><a href="${S(w,"&LH_PrefLoc=1")}">AU</a><a href="${S(w,"&LH_LocatedIn=1&_salic=104")}">JP</a><a href="${S(w,"&LH_LocatedIn=1&_salic=45")}">CN</a><a href="${S(w,"&LH_Sold=1&LH_Complete=1")}">Sold</a><a href="https://130point.com/sales/">130point</a></div>`;};
+const when=s=>new Date(s).toLocaleString("en-AU",{timeZone:"Australia/Sydney",weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+function card(o,nums){
+  const list=(a,c)=>(a||[]).map(x=>`<li class="${c}">${E(x)}</li>`).join("");
+  return `<div class="it">${o.tier?`<span class="tier t${o.tier}">${TIER[o.tier]}</span>`:""}<h3><a href="${U(o.u)}">${E(o.t)}</a></h3>
+  <div class="nums">${nums.map(n=>`<span><b>${n[0]}</b>${n[1]}</span>`).join("")}</div>
+  <div class="dim">${E([o.g,o.cc,o.s,o.bo?"takes offers":"",o.age>0?"first seen "+o.age+" day"+(o.age>1?"s":"")+" ago":"new today"].filter(Boolean).join(" · "))}</div>
+  ${o.pro||o.con?`<ul>${list(o.pro,"pro")}${list(o.con,"con")}</ul>`:""}
+  ${o.look?`<details><summary>Before you pay</summary><ul>${o.look.map(x=>`<li>${E(x)}</li>`).join("")}</ul>${o.lab?`<div class="dim">Priced as: ${E(o.lab)}. Sold value ${A(o.v)}. Reselling after fees: ${o.resale>=0?"+":""}${A(o.resale)}.</div>`:""}</details>`:""}${links(o)}</div>`;}
+const base=o=>[[A(o.pl),"delivered"],...(o.fair?[[A(o.fair),"fair price"],[A(o.gap),o.gap>=0?"under fair":"over fair"]]:[])];
+const keep=a=>a.filter(o=>(big||o.pl<=1000)&&(!au||["AU","NZ"].includes(o.cc)));
+const cap=(a,f)=>a.length?a.map(f).join(""):`<p>Nothing passes the checks right now with these settings.</p>`;
+const V={
+ buys:()=>`<p>Fixed prices that beat both what the card sells for and the next-cheapest live copy. The best-supported come first.</p>`+cap(keep(D.buys).sort((a,b)=>a.tier-b.tier),o=>card(o,base(o)))+(D.dropped.length?`<h2>Dropped after reading the listing</h2><ul>${D.dropped.map(d=>`<li><a href="${U(d.u)}">${E(d.t)}</a>: ${E(d.why)}</li>`).join("")}</ul>`:""),
+ offers:()=>`<p>Listings that take offers and have either been cut or sat for two weeks. The offer is the most to pay, before postage. Start lower.</p>`+cap(keep(D.offers),o=>card(o,[[A(o.offer),"offer up to"],[A(o.ask),"asking ("+o.pct+"%)"],[A(o.fair),"fair price"]])),
+ auctions:()=>`<p>Ending within three and a half days. The top bid is an automatic guide, before postage. Use a lower limit if you've been given one.</p>`+cap(D.auctions.filter(o=>new Date(o.ends)>new Date()&&(big||o.cap<=1000)&&(!au||o.cc==="AU")),o=>card(o,[[A(o.cap),"top bid"],[A(o.bid),o.bids+" bid"+(o.bids===1?"":"s")+" at last check"],[when(o.ends),"ends, Sydney"]])),
+ bundles:()=>`<p>Sellers with three or more cards at or under a fair price. Ask for combined postage, and a price for the lot.</p>`+cap(D.bundles.filter(b=>(!au||["AU","NZ"].includes(b.cc))),b=>`<div class="it"><h3><a href="https://www.ebay.com.au/sch/i.html?_ssn=${encodeURIComponent(b.s)}">${E(b.s)}</a> (${E(b.cc)})</h3><div class="nums"><span><b>${b.n}</b>cards</span><span><b>${A(b.sum)}</b>together</span><span><b>${A(b.fair)}</b>fair price</span>${b.post>=5?`<span><b>${A(b.post)}</b>postage to save</span>`:""}</div><ul>${b.cards.map(o=>`<li><a href="${U(o.u)}">${E(o.t)}</a>: ${A(o.pl)}, fair ${A(o.fair)}</li>`).join("")}</ul></div>`),
+ niche:()=>`<p>Corners most searches miss. Copies at or under a fair price come first, then Australian ones. No fair price means there's no sold value yet.</p>`+D.niche.map(n=>`<details class="it"><summary><b>${E(n.name)}</b> · ${n.live} live, ${n.au} in Australia</summary><p>${E(n.tip)}</p><ul>${n.items.filter(o=>(big||o.pl<=1000)&&(!au||["AU","NZ"].includes(o.cc))).map(o=>`<li><a href="${U(o.u)}">${E(o.t)}</a>: ${A(o.pl)} (${E(o.cc)})${o.fair?`, fair ${A(o.fair)}`:""}</li>`).join("")}</ul></details>`).join(""),
+ guide:()=>`<h2>How a listing earns its place</h2><p>The fair price is the lower of two numbers: 90% of the sold value in Australian dollars, and the next-cheapest live copy from another seller. Values resting on few sales or not checked for three weeks are marked down.</p>
+ <h2>What the hunts have taught us</h2><ul>
+ <li><b>Good prices go quickly.</b> In December 2026, half the listings under 70% of value were gone within a week. If one has sat for two weeks, look for the reason.</li>
+ <li><b>"Near Mint" in a title is a claim.</b> The condition field and the back photos count for more.</li>
+ <li><b>A number isn't a card.</b> Gengar 043/090 and Iron Bundle 071/066 each share a number with a far dearer card. Match the name, set and picture.</li>
+ <li><b>Old numbers get reprinted.</b> Base Charizard 4/102, Aquapolis Lugia 149/147 and Shining Celebi 106/105 all have anniversary versions with a stamp by the picture.</li>
+ <li><b>Japanese Neo promos look like set holos.</b> Premium File cards share the same No. as dearer set cards. The slab label must name the set.</li>
+ <li><b>Prices fall too.</b> Typhlosion No.157 in PSA 10 went from over US$1,000 in September to US$263–650 by December. Look at the last few sales, not the average.</li>
+ <li><b>Asking prices aren't values.</b> Japanese sellers often ask far more than cards sell for.</li>
+ <li><b>"Sold" isn't always final.</b> Some auctioned slabs come back within two weeks.</li>
+ <li><b>Offers:</b> two accepted ones we could see were 66% and 80% of the asking price.</li></ul>
+ <h2>Quick checks by type</h2>${D.niche.map(n=>`<p><b>${E(n.name)}.</b> ${E(n.tip)}</p>`).join("")}`,
+ prices:()=>{ if(!P){ fetch("prices.json").then(r=>r.json()).then(j=>{P=j.cards;draw();}).catch(()=>{$("out").textContent="The price book didn't load. Try again shortly.";}); return "<p>Loading the price book…</p>"; }
+  const w=q.toLowerCase().split(/\s+/).filter(Boolean);
+  let a=P.filter(r=>(!set||r[8]===set)&&w.every(x=>(r[0]+" "+r[1]+" "+r[8]).toLowerCase().includes(x))&&(!au||r[4])&&(big||(r[4]||r[5])[0]<=1000));
+  const ra=r=>((r[4]&&au?r[4]:r[5])[0]/r[2])+(r[3]?1:0); if(sort==="deal")a.sort((x,y)=>ra(x)-ra(y)); if(sort==="low")a.sort((x,y)=>x[5][0]-y[5][0]);
+  const lk=(z,o)=>z?`<a href="${U(/^http/.test(z[1])?z[1]:"https://www.ebay.com.au/itm/"+z[1])}">${A(z[0])}</a>${o?" "+E(z[2]):""}`:"–";
+  return `<p>The cheapest live copy of every card with a sold value. Pick a set to see what you could add to a collection. * means few sales or a doubtful value.</p><p class="dim">${a.length.toLocaleString()} cards and grades</p><table><thead><tr><th>Card</th><th>Sells for</th><th>Cheapest AU</th><th>Cheapest</th></tr></thead><tbody>${a.slice(0,shown).map(r=>`<tr><td>${E(r[0])}<br><span class="dim">${E(r[1])} · ${r[7]} live${r[6]?" · 30-day low "+A(r[6]):""}</span></td><td>${r[9]?`<a href="https://www.pricecharting.com${E(r[9])}">${A(r[2])}</a>`:A(r[2])}${r[3]?"*":""}</td><td>${lk(r[4])}</td><td>${lk(r[5],1)}</td></tr>`).join("")}</tbody></table>${a.length>shown?`<p><button id="more">Show more</button></p>`:""}`;}
+};
+function bar(){ $("tabs").innerHTML=TABS.map(t=>`<button data-t="${t[0]}" aria-pressed="${t[0]===tab}">${t[1]}</button>`).join("");
+  $("bar").innerHTML=tab==="guide"?"":`<button id="au" aria-pressed="${au}">Australia only</button><button id="big" aria-pressed="${big}">Include over A$1,000</button>`+(tab==="prices"&&P?`<input type="search" id="q" aria-label="Search cards" placeholder="Card, number, set or grade" value="${E(q)}"><select id="set" aria-label="Set"><option value="">All sets</option>${[...new Set(P.map(r=>r[8]).filter(Boolean))].sort().map(s=>`<option${s===set?" selected":""}>${E(s)}</option>`).join("")}</select><select id="sort" aria-label="Sort"><option value="deal">Best against value</option><option value="low"${sort==="low"?" selected":""}>Cheapest first</option></select>`:""); }
+function draw(keepBar){ if(!keepBar)bar(); $("out").innerHTML=V[tab](); }
+document.addEventListener("click",e=>{const b=e.target.closest("button"); if(!b||!D)return;
+  if(b.dataset.t){tab=b.dataset.t;history.replaceState(null,"","#"+tab);shown=60;scrollTo(0,0);} else if(b.id==="au")au=!au; else if(b.id==="big")big=!big; else if(b.id==="more"){shown+=100;draw(1);return;} draw();});
+document.addEventListener("input",e=>{ if(e.target.id==="q"){q=e.target.value;shown=60;draw(1);} });
+document.addEventListener("change",e=>{ if(e.target.id==="set"){set=e.target.value;shown=60;draw(1);} if(e.target.id==="sort"){sort=e.target.value;draw(1);} });
+fetch("best.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;$("when").textContent=`Updated ${when(j.at)} · ${j.counts.looked.toLocaleString()} valued listings compared · ${j.counts.checked} of the best buys checked on eBay`;draw();}).catch(()=>{$("when").textContent="The list didn't load. Try again shortly.";});
+}
+</script>
+</body>
+</html>

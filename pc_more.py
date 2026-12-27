@@ -275,6 +275,11 @@ def value(info, key, today=None):
     n = len(rows)
     if n >= MIN_SALES:
         med = statistics.median(r[1] for r in rows)
+        # a falling card: when the last few sales (3+ in 45 days) sit under the 90-day median, they are the price
+        # (Typhlosion No.157 PSA 10 made US$1,100+ in September and US$263-650 from November)
+        near = [r[1] for r in rows if r[0] >= (today - timedelta(days=45)).isoformat()]
+        if len(near) >= MIN_SALES and statistics.median(near) < med:
+            return statistics.median(near), {"n90": n, "last": last, "basis": "45-day median (falling)", "pc_avg": avg}
         return med, {"n90": n, "last": last, "basis": "90-day median", "pc_avg": avg}
     if not info["sales"]:
         return avg, {"n90": None, "last": None, "basis": "PriceCharting average (sales list not read)", "thin": avg is not None and key in MAIN.values()}

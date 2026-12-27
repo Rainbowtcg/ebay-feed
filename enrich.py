@@ -417,6 +417,18 @@ def vkey(val):
     return (c.get("tcg") or c.get("id") or c["label"], g)
 
 
+def several_cards(cs):
+    """True when a title matched different Pokemon at different numbers ("Groudon 184/XY-P Kyogre 177/XY-P"): a set of cards."""
+    seen = {}
+    for c in cs:
+        seen.setdefault(str(c.get("num")), []).append({w for w in c["words"] if len(w) > 2})
+    groups = [set.union(*v) for v in seen.values()]
+    return any(a and b and not (a & b) for i, a in enumerate(groups) for b in groups[i + 1:])
+
+
+BAD_COND = {}      # listing id -> the played condition its eBay page gives
+
+
 def names_in(words, tl):
     """Every name word is in the title. A one-letter name (the Supporter N) must stand alone, or it matches any title with that letter."""
     return all(re.search(rf"(?<![a-z0-9']){re.escape(w)}(?![a-z0-9'])", tl) if len(w) == 1 else w in tl for w in words)
@@ -496,7 +508,7 @@ class Values:
                 if not self._fits_set(title, c) or not self._same_set(title, c):
                     continue
                 best.append((self._score(tl, c), c))
-        return max(best, key=lambda b: b[0])[1] if best else None
+        return max(best, key=lambda b: (b[0], b[1].get("checked") or "", b[1]["label"]))[1] if best else None
 
     def find(self, title, nm=False):
         title = fix_spelling(title)
@@ -544,7 +556,10 @@ class Values:
                 best.append((self._score(tl, c), c))
         if not best:
             return None
-        c = max(best, key=lambda b: b[0])[1]
+        if several_cards([c for _, c in best]):
+            return None       # two or three different cards in one listing: one card's value says nothing about it
+        # the same card can be stored twice (No.103 and 103/128): the most recently checked price wins, the same one every run
+        c = max(best, key=lambda b: (b[0], b[1].get("checked") or "", b[1]["label"], b[1].get("id") or ""))[1]
         if label != gl:
             nxt = c["g"].get("PSA 10")
             if gl != "PSA 10" and nxt and c["g"][gl] >= 0.6 * nxt:
@@ -899,6 +914,13 @@ def main():
             num = re.search(r"\S*\d\S*$", r_.get("shows") or "")
             x["flag"], x["nm"] = ("damage: photo shows " + ("reprint " if re.search("classic collection|celebration", r_.get("set") or "", re.I) else "")
                                   + (num.group(0) if num else "another card"))[:40], 0
+    # bestbuys.py read these listings' eBay pages: played whatever the title says
+    for i_, c_ in load("best_check.json", {}).items():
+        if c_.get("bad"):
+            BAD_COND[i_] = c_.get("cc") or "played"
+    for x in items:
+        if not x.get("flag") and str(x.get("id")) in BAD_COND:
+            x["flag"], x["nm"] = ("damage: " + BAD_COND[str(x["id"])].lower())[:40], 0
     ids = H.get("ids", {})
     had_before = any(r.get("f", today) < today for r in ids.values())
 

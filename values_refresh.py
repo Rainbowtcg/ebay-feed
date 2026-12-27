@@ -62,9 +62,15 @@ def main():
     todo = [e for e in data["cards"] if e.get("lang") in ("EN", "JP") and AUTO_SRC.search(e.get("src", ""))
             and (e.get("checked", "") < stale or (e.get("id") in sus and e.get("checked", "") < today)
                  or ("PSA 6" not in e.get("g", {}) and e.get("checked", "") < today))]   # backfill PSA 4-6 once
-    todo.sort(key=lambda e: (e.get("id") not in sus, "PSA 6" in e.get("g", {}), e.get("checked", "")))  # suspect first, then backfill, then oldest
+    # PriceCharting only answers some lookups, so the cards about to be recommended (best.json) are read first
+    try:
+        best = json.load(open(os.path.join(HERE, "best.json"), encoding="utf-8"))
+        short = {re.sub(r"\s+", " ", b.get("lab") or "")[:80] for k in ("buys", "auctions", "offers") for b in best.get(k, [])}
+    except Exception:
+        short = set()
+    todo.sort(key=lambda e: (re.sub(r"\s+", " ", e["label"])[:80] not in short, e.get("id") not in sus, "PSA 6" in e.get("g", {}), e.get("checked", "")))  # shortlisted, suspect, then backfill, then oldest
     hand = [e["label"] for e in data["cards"] if e.get("id") in sus and not AUTO_SRC.search(e.get("src", ""))]
-    done, errors, checks, blocked = 0, [], [], 0
+    done, errors, checks, blocked, in_a_row = 0, [], [], 0, 0
     for e in todo[:MAX_REFRESH]:
         c = card_of(e)
         try:
@@ -72,6 +78,9 @@ def main():
             info = read_page(page)
         except Blocked:
             blocked += 1          # not the card's fault: leave "checked" alone so it is retried
+            in_a_row += 1
+            if in_a_row >= 15:
+                break             # the site has had enough for now: stop asking until the next run
             time.sleep(1.5)
             continue
         except Exception as ex:
@@ -79,6 +88,7 @@ def main():
             e["checked"] = today  # try again after STALE_DAYS, not every run
             time.sleep(1.5)
             continue
+        in_a_row = 0
         thin, new = [], {}
         for g, k in GRADES:
             usd, note = value(info, k)
