@@ -532,6 +532,8 @@ class Values:
                     continue  # promo / premium file / vending / deck printings are different cards from the set card
                 if bool(NOSYM.search(title)) != bool(NOSYM.search(c["label"])):
                     continue  # no-symbol / no-rarity printings are different cards (and values) from the normal one
+                if re.search(r"\bgl\b", tl) and re.search(r"lv\.?\s*x", c["label"], re.I) and not re.search(r"lv\.?\s*x", tl):
+                    continue  # Gengar GL 43/90 (Pt2) shares its number with Gengar LV.X 43/90 (Pt4), worth ten times more
                 if not self._fits_set(title, c) or not self._same_set(title, c):
                     continue  # same number, different set (Japanese No.229 Houndoom is in Neo 2 and Neo 3; CP5 vs Neo 3 1/36)
                 best.append((self._score(tl, c), c))
