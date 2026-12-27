@@ -21,6 +21,7 @@ import urllib.error
 from datetime import datetime, timedelta, timezone
 
 import ebay_search as es
+import quota
 from bestbuys import (JPT, MIN_VALUE, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN, advice, load, num, odd_value, save, wrong_print)
 from enrich import AU_RESALE, MODERN, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 from feedlib import land_aud, landed_aud
@@ -146,6 +147,9 @@ def main():
         return
     left = [FRESH_DAILY - used]
     tok = es.token(os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"])
+    if quota.spare(tok, "just listed", 40) < 40:
+        print("fresh: saving eBay calls for the morning feed, resting")
+        return
 
     def call(f, *a, **k):
         left[0] -= 1

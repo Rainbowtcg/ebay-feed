@@ -27,6 +27,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main             # not the commit it was queued on: an earlier run may have finished while this one waited
           sparse-checkout: |
             stores.json
           sparse-checkout-cone-mode: false
@@ -53,6 +54,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with: {ref: main}      # the latest results, not the commit it was queued on
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

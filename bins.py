@@ -12,14 +12,15 @@ from datetime import datetime, timedelta, timezone
 
 import auctions as au
 import ebay_search as es
+import quota
 from bestbuys import JPT, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN, advice, load, num, odd_value, save, wrong_print
 from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, corrections, search_words, with_tcg
 
-MAX_CALLS = int(os.environ.get("BINS_CALLS", "900"))
+MAX_CALLS = int(os.environ.get("BINS_CALLS", "600"))
 WORLDS = re.compile(r"world\s*(series|championship)|\bWCD\b|championship deck", re.I)     # tournament deck copies: a different back, worth little
 OTHER_LANG = re.compile(r"\b(portuguese|russian|italian|german|french|spanish|dutch|polish|korean|chinese) (card|version|language|edition|print)|\bpt\.\s?nm\b", re.I)
 VER = 3                              # raise this to make the next look sweep again straight away
-CHECKS, PAGES = 500, 12      # most cheap ones turn out to be played on their own page, so read a lot of pages
+CHECKS, PAGES = 200, 12      # most cheap ones turn out to be played on their own page, so read a lot of pages
 SETS = ['"base set"', "jungle,fossil", '"team rocket","legendary collection"', '"gym heroes","gym challenge"', '"neo genesis","neo discovery"', '"neo revelation","neo destiny"',
         "expedition,aquapolis,skyridge", '"ruby sapphire","ruby & sapphire",sandstorm,dragon', '"magma aqua","hidden legends","firered leafgreen",firered', '"rocket returns",deoxys,emerald',
         '"unseen forces","delta species","legend maker"', '"holon phantoms","crystal guardians","dragon frontiers","power keepers"', '"mysterious treasures","secret wonders","great encounters"',
@@ -46,18 +47,25 @@ def main():
         print("bins: done less than 20 hours ago")
         return
     tok = es.token(os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"])
+    MAX = min(MAX_CALLS, quota.spare(tok, "buy now", MAX_CALLS))
+    if MAX < 400:
+        print("bins: saving eBay calls for the morning feed, trying again later")
+        return
     items, calls, big = {}, 0, []
     # page 1 of every group, then page 2 and so on, so a call limit never leaves a set out altogether
     live = [f"pokemon ({s})" for s in SETS] + [f"pokemon japanese ({s})" for s in JP]
     assert all(len(q) <= 100 for q in live), [q for q in live if len(q) > 100]
     for k in range(PAGES):
         for q in list(live):
-            if calls >= MAX_CALLS - CHECKS:
+            if calls >= MAX - CHECKS:
                 break
             try:
                 res = page(tok, q, 200 * k)
             except Exception as e:
                 print("bins: search failed", q[:50], e, file=sys.stderr)
+                if getattr(e, "code", None) == 429:
+                    print("bins: eBay's daily calls ran out, keeping the last sweep")
+                    return
                 live.remove(q)
                 continue
             calls += 1

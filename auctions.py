@@ -12,6 +12,7 @@ import json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 import ebay_search as es
+import quota
 from bestbuys import JPT, PLAYED_CC, RAW_OK, THIN, advice, load, num, odd_value, save, wrong_print
 from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 
@@ -62,6 +63,9 @@ def main():
     now = datetime.now(timezone.utc)
     end = (now + timedelta(hours=HOURS)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     tok = es.token(os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"])
+    if quota.spare(tok, "auctions", 260) < 260:
+        print("auctions: saving eBay calls for the morning feed, skipped")
+        return
     items, calls = {}, 0
     old = load("auctions.json", {})
     far = (now - (datetime.fromisoformat(old["far_at"].replace("Z", "+00:00")) if old.get("far_at") else now - timedelta(days=9))).total_seconds() / 3600 >= FAR_EVERY
@@ -72,8 +76,8 @@ def main():
             try:
                 res = page(tok, q, start, end_, 200 * k)
             except Exception as e:
-                print("auctions: search failed", q[:30], e, file=sys.stderr)
-                break
+                print("auctions: search failed, keeping the last sweep", q[:30], e, file=sys.stderr)
+                return
             calls += 1
             its = res.get("itemSummaries") or []
             for it in its:
