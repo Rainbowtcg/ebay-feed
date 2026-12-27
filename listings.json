@@ -1,10 +1,25 @@
 {
- "generated": "2026-12-27T18:03+00:00",
+ "generated": "2026-12-27T18:04+00:00",
  "count": 56780,
  "calls": 0,
- "partial": true,
+ "damaged_flagged": 5525,
+ "unverified": 11854,
  "searches_done": "0/362",
+ "carried_over": 56780,
+ "budget_stop": false,
+ "quota_stop": true,
  "bad_lines": [],
+ "extra_pages": 0,
+ "extra_new": 0,
+ "rested": 0,
+ "pawn_sellers": [
+  "cashstop",
+  "longjettypawnbrokers",
+  "mega-cash",
+  "megacashselect",
+  "megacashsouthwindsor",
+  "theballaratpawnshop"
+ ],
  "query_stats": {
   "+pokemon (gengar,ゲンガー) (033/095,33/095,\"double blaze\")": {
    "returned": 0,
@@ -2903,7 +2918,7 @@
    "ran": false
   }
  },
- "note": "Saved partway through today's run: searches not reached yet show yesterday's listings (stale=1).",
+ "note": "Pre-filtered by title and eBay Card Condition. Cheap raw outliers had their item page read (checked=1); others still need a look before buying.",
  "items": [
   {
    "id": "128261806187",
