@@ -192,7 +192,7 @@ SET_PRE = re.compile(r"shining darkness|darkness,? and to light|challenge from t
 
 def pre_of(text):
     return {m.lower() for m in PRE.findall(SET_PRE.sub(" ", re.sub(r"light(ly)?[ -]?play(ed)?", "", text, flags=re.I)))}
-NOSYM = re.compile(r"no[- ]?(set[- ]?)?symbol|no[- ]?rarity|without (set )?symbol|missing (set )?symbol", re.I)  # Jungle no-symbol, JP no-rarity
+NOSYM = re.compile(r"no[- ]?((set|jungle)[- ]?)?symbol|no[- ]?rarity|(without|missing) ((set|jungle) )?symbol|symbol[- ]?less", re.I)  # Jungle no-symbol, JP no-rarity
 ODD = re.compile(r"premium file|vending|carddass|\bdeck\b|\bpromo\b|topsun|bandai|sticker|jumbo|oversized", re.I)
 SLAB = re.compile(r"\b(PSA|CGC|BGS|BECKETT|ACE|TAG|SGC)\b", re.I)
 REV = dict(VARIANTS)["rev"]
@@ -728,7 +728,7 @@ def bulk_lang(title, country):
 GEM_SETS = {"base-set": [102, "base"], "jungle": [64, "jungle"], "fossil": [62, "fossil"], "team-rocket": [82, "rocket"], "gym-heroes": [132, "heroes"], "gym-challenge": [132, "challenge"], "neo-genesis": [111, "genesis"], "neo-discovery": [75, "discovery"], "neo-revelation": [64, "revelation"], "neo-destiny": [105, "destiny"], "legendary-collection": [110, "legendary"], "expedition": [165, "expedition"], "aquapolis": [147, "aquapolis"], "skyridge": [144, "skyridge"], "ruby-&-sapphire": [109, "sapphire"], "sandstorm": [100, "sandstorm"], "dragon": [97, ""], "team-magma-&-team-aqua": [95, "magma"], "hidden-legends": [101, "hidden"], "fire-red-&-leaf-green": [112, "firered"], "team-rocket-returns": [109, "returns"], "deoxys": [107, ""], "emerald": [106, "emerald"], "unseen-forces": [115, "unseen"], "delta-species": [113, "delta"], "legend-maker": [92, "maker"], "holon-phantoms": [110, "holon"], "crystal-guardians": [100, "guardians"], "dragon-frontiers": [101, "frontiers"], "power-keepers": [108, "keepers"], "diamond-&-pearl": [130, ""], "mysterious-treasures": [123, "mysterious"], "secret-wonders": [132, "wonders"], "great-encounters": [106, "encounters"], "majestic-dawn": [100, "majestic"], "legends-awakened": [146, "awakened"], "stormfront": [100, "stormfront"], "platinum": [127, ""], "rising-rivals": [111, "rivals"], "supreme-victors": [147, "victors"], "arceus": [99, ""], "heartgold-&-soulsilver": [123, "heartgold"], "unleashed": [95, "unleashed"], "undaunted": [90, "undaunted"], "triumphant": [102, "triumphant"], "call-of-legends": [95, "call"], "black-&-white": [114, ""], "emerging-powers": [98, "emerging"], "noble-victories": [101, "noble"], "next-destinies": [99, "destinies"], "dark-explorers": [108, "explorers"], "dragons-exalted": [124, "exalted"], "dragon-vault": [20, "vault"], "boundaries-crossed": [149, "boundaries"], "plasma-storm": [135, ""], "plasma-freeze": [116, ""], "plasma-blast": [101, ""], "legendary-treasures": [113, ""], "xy": [146, ""], "flashfire": [106, "flashfire"], "furious-fists": [111, "furious"], "phantom-forces": [119, "phantom"], "primal-clash": [160, "primal"], "roaring-skies": [108, "roaring"], "ancient-origins": [98, "ancient"], "breakthrough": [162, "breakthrough"], "breakpoint": [122, "breakpoint"], "generations": [83, "generations"], "fates-collide": [124, "fates"], "steam-siege": [114, "steam"], "evolutions": [108, "evolutions"]}
 GEM_VARIANT = {"Reverse Holo": r"reverse|rev holo|\brh\b", "Shadowless": r"shadowless", "1st Edition": r"1st|first edition",
                "Toys R Us": r"toys|\btru\b", "Prerelease": r"prerelease|pre-release", "Prerelease Staff": r"staff",
-               "Gold Border": r"gold", "City Championships": r"championship", "Cosmos Holo": r"cosmos", "Destiny Deoxys": r"destiny"}
+               "No Symbol": NOSYM.pattern.lower(), "Gold Border": r"gold", "City Championships": r"championship", "Cosmos Holo": r"cosmos", "Destiny Deoxys": r"destiny"}
 GEM_WOTC = re.compile(r"^(base-set|jungle|fossil|team-rocket$|gym-|neo-|legendary-collection)")
 GEM_NOT_EN = re.compile(r"japanese|\bjpn?\b|korean|chinese|\bjapan\b|italian|german|french|spanish|portuguese", re.I)
 
@@ -862,6 +862,8 @@ class GemMatcher:
                     continue
                 if wotc and "Shadowless" not in variants and re.search("shadowless", tl):
                     continue
+                if "No Symbol" not in variants and NOSYM.search(tl):
+                    continue      # and the error card isn't the ordinary one
                 hits.append(path)
         hits = list(dict.fromkeys(hits))
         return hits[0] if len(hits) == 1 else None
@@ -918,6 +920,11 @@ def main():
             num = re.search(r"\S*\d\S*$", r_.get("shows") or "")
             x["flag"], x["nm"] = ("damage: photo shows " + ("reprint " if re.search("classic collection|celebration", r_.get("set") or "", re.I) else "")
                                   + (num.group(0) if num else "another card"))[:40], 0
+    # nosym.py looked for the set symbol in photos of Jungle holos: a "no symbol" title whose photo shows one is an ordinary card
+    NOSY = load("nosym.json", {}).get("items") or {}
+    for x in items:
+        if (NOSY.get(str(x.get("id"))) or {}).get("v") == "symbol" and NOSYM.search(x.get("title", "")) and not x.get("flag"):
+            x["flag"], x["nm"] = "damage: photo shows the set symbol", 0
     # bestbuys.py read these listings' eBay pages: played whatever the title says
     for i_, c_ in load("best_check.json", {}).items():
         if c_.get("bad"):
@@ -1035,6 +1042,7 @@ def main():
     X, digest = {}, {c: {"cat": c, "want": want_cat[c], "total": 0, "new": 0, "drops": 0, "relisted": 0, "under": 0, "hi": []} for c in cats}
     BULK = []       # modern SIR/SAR bundles, for bulk.html and the summary
     JP_STOCK = []   # Hareruya 2 / Card Rush rows with their value check, for jpshops.html (6 Dec 2026)
+    NOSY_FOUND = []  # Jungle holos with no set symbol in the photo and no mention of it in the title (nosym.py)
     GEM_LIVE = {}   # gem-rate target path -> its live Near Mint raw copies (for gems.html "Buy now" and the summary)
     digest["Other"] = {"cat": "Not in a category", "want": False, "total": 0, "new": 0, "drops": 0, "relisted": 0, "under": 0, "hi": []}
     for i, x in cur.items():
@@ -1311,6 +1319,10 @@ def main():
             d["new"] += bool(new)
             d["drops"] += bool(drop)
             d["hi"].append((0, -gp_net, pl, hi_entry(i, x, t, p, pl, gp_why, auc)))
+        ns, nv = NOSY.get(i) or {}, None
+        if ns.get("v") == "missing" and not ns.get("first") and not NOSYM.search(t) and x.get("country") not in SKIP_CC:
+            nv = V.find(t + " no symbol", x.get("nm") == 1)
+            NOSY_FOUND.append((pl, x, nv, val))      # played copies and dear slabs too: they're listed with their tag
         if x.get("country") in SKIP_CC or x.get("flag"):
             continue
         sealed = bool(sealed_kind(x))
@@ -1393,6 +1405,9 @@ def main():
                 elif signal and vs_next is not None and vs_next <= 1.0 and ask_ok:
                     reason, pri, score = (f"{signal}; no sold value yet — A${pl:,.0f} landed{gst}, the cheapest live copy "
                                           f"({ask_txt})"), 3, vs_next
+        if nv and not auc and pl <= UNDER_HI * nv[2]:
+            reason, pri, score = (f"the photo shows no Jungle set symbol and the title doesn't mention it: A${pl:,.0f} landed{gst} against A${nv[2]:,} for the "
+                                  f"no-symbol error ({nv[1]}). Check the photos"), 0, pl / nv[2]
         for c in ([c for c in cs if c not in (SLAB_CAT, GRADE_CAT, CRACK_CAT)] or ["Other"]):
             d = digest[c]
             d["total"] += 1
@@ -1513,6 +1528,15 @@ def main():
         for r_, x in found[:12]:
             md.append(f"- A${r_.get('p') or 0:,.0f} {x.get('title', '')[:80]} ({x.get('country')}, {x.get('seller')}): photo looks like "
                       f"{r_.get('shows')} ({r_.get('set')}), raw ~A${r_.get('lo') or 0:,} {x.get('url')}")
+        md.append("")
+    if NOSY_FOUND:
+        md.append(f"## Unlabelled no-symbol Jungle cards — {len(NOSY_FOUND)} listings where the photo shows no set symbol")
+        md.append("The title doesn't say it, so these stay priced as the ordinary card everywhere else. Open the photos and check the spot "
+                  "under the picture's bottom right corner before paying the error-card price.")
+        for pl_, x, n_, o_ in sorted(NOSY_FOUND, key=lambda q: q[0] / (q[2][2] if q[2] else 1e9)):
+            md.append(f"- A${pl_:,.0f}{' (auction)' if 'AUCTION' in (x.get('options') or []) else ''} {x.get('title', '')[:80]} ({x.get('country')}, {x.get('seller')}): "
+                      + (f"no-symbol value A${n_[2]:,} ({n_[1]})" if n_ else "no-symbol value not known for this grade")
+                      + (f", ordinary A${o_[2]:,}" if o_ else "") + (f" · {x['flag']}" if x.get("flag") else "") + f" {x.get('url')}")
         md.append("")
     if gem_buys:
         md.append(f"## Gem buys — {len(gem_buys)} live NM raw copies at or under their max raw (weekly gem-rate list)")
