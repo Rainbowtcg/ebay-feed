@@ -1,7 +1,7 @@
 """Just listed: watches brand-new eBay listings between the daily scans, for the "Just listed" tab of best.html.
 
 The daily scan sees a listing up to 24 hours after it goes up, and asks for a grade or Near Mint in the title. This looks at
-the newest listings every half hour (fresh.yml) with a handful of calls:
+the newest listings every half hour (fresh.yml) with a handful of calls, and at the newest Australian ones every 10 minutes (--quick):
   - every new Pokemon single in Australia, whatever its title says, plus ones that never say "Pokemon" or misspell it
   - new graded and Near Mint copies from the hunted years in Japan
 Each is valued like the rest of the feed. One priced well under the fair price (see bestbuys.py) has its eBay page read,
@@ -26,7 +26,7 @@ from bestbuys import (JPT, MIN_VALUE, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN
 from enrich import AU_RESALE, MODERN, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 from feedlib import land_aud, landed_aud
 
-FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "900"))
+FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "1100"))
 PAGES_AU = 4                     # up to 800 newest Australian singles a run; stops at listings already looked at
 UNDER = 0.80                     # a find costs 80% or less of the fair price ...
 PHOTO_SECS = int(os.environ.get("PHOTO_SECS", "300"))                 # time for naming cards from photos in one look
@@ -163,8 +163,9 @@ def main():
     if replay:
         st["seen"] = {"x": "0"}
         left[0] = 400
+    quick = "--quick" in sys.argv          # between the full looks: only the newest Australian singles, 1-2 calls
     new, looked = [], 0
-    for q, c, pages in (REPLAY if replay else SEARCHES):
+    for q, c, pages in (REPLAY if replay else SEARCHES[:1] if quick else SEARCHES):
         for pg in range(pages):
             if left[0] <= 5:
                 break

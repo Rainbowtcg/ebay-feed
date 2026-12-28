@@ -1,5 +1,5 @@
 name: Just listed
-# Looks at brand-new eBay listings every half hour. GitHub's timer often starts runs hours late, so each run keeps looking for
+# Looks at brand-new eBay listings every half hour, with a quick look every 10 minutes. GitHub's timer often starts runs hours late, so each run keeps looking for
 # about 5 hours. The eBay feed and shop scans (started on time by scheduled tasks) and the timer each queue the next one;
 # only one runs at a time and one waits.
 on:
@@ -39,19 +39,32 @@ jobs:
           ALERT_ISSUE: "1"
         run: |
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
-          for look in $(seq 1 10); do
-            start=$(date +%s)
-            git pull -q --rebase -X theirs origin main || git rebase --abort || true
-            timeout 900 python fresh.py || echo "::warning::look $look failed"
-            if [ $(( look % 5 )) = 1 ]; then timeout 900 python auctions.py || echo "::warning::auction sweep failed"; fi   # every two and a half hours
-            timeout 1500 python bins.py || echo "::warning::Buy It Now sweep failed"   # once a day, skips itself otherwise
-            python sweepalert.py || echo "::warning::sweep alert failed"
+          save() {
             git add fresh.json fresh_log.json; for f in auctions.json bins.json bins_unpriced.json sweeps_seen.json; do [ -f $f ] && git add $f; done
             if ! git diff --cached --quiet; then
               git commit -qm "Just listed $(date -u +'%F %H:%M')"
               for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 8; done
             fi
-            [ "$look" = 10 ] || sleep $(( 1800 - ($(date +%s) - start) > 60 ? 1800 - ($(date +%s) - start) : 60 ))
+          }
+          rest_until() { r=$(( $1 - $(date +%s) )); [ $r -gt 0 ] && sleep $r || true; }
+          for look in $(seq 1 10); do
+            start=$(date +%s)
+            git pull -q --rebase -X theirs origin main || git rebase --abort || true
+            timeout 900 python fresh.py || echo "::warning::look $look failed"
+            save      # finds go up straight away, before the slower sweeps
+            if [ $(( look % 5 )) = 1 ]; then timeout 900 python auctions.py || echo "::warning::auction sweep failed"; fi   # every two and a half hours
+            timeout 1500 python bins.py || echo "::warning::Buy It Now sweep failed"   # once a day, skips itself otherwise
+            python sweepalert.py || echo "::warning::sweep alert failed"
+            save
+            [ "$look" = 10 ] && break
+            for q in 1 2; do      # quick looks at the newest Australian listings, 10 and 20 minutes in
+              [ $(date +%s) -gt $(( start + 600 * q + 300 )) ] && continue
+              rest_until $(( start + 600 * q ))
+              git pull -q --rebase -X theirs origin main || git rebase --abort || true
+              timeout 480 python fresh.py --quick || echo "::warning::quick look failed"
+              save
+            done
+            rest_until $(( start + 1800 ))
           done
       - uses: actions/cache/save@v4
         if: always()

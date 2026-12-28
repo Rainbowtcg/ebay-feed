@@ -484,6 +484,7 @@ def push_checkpoint(label):
 
 
 def main():
+    global SEARCH_MAX
     cid, secret = os.environ.get("EBAY_CLIENT_ID"), os.environ.get("EBAY_CLIENT_SECRET")
     if not cid or not secret:
         sys.exit("Set EBAY_CLIENT_ID and EBAY_CLIENT_SECRET (eBay production keys).")
@@ -505,6 +506,15 @@ def main():
     except Exception:
         prev_items = []
     tok = token(cid, secret)
+    try:                  # never spend the calls the just-listed watcher needs for the rest of eBay's day
+        import quota
+        n, reset = quota.left(tok)
+        if n is not None:
+            watch = min(400, round(quota.WATCH_HOUR * max(0, (reset - datetime.now(timezone.utc)).total_seconds() / 3600)))
+            SEARCH_MAX = min(SEARCH_MAX, max(0, n - DEEP_MAX - watch))
+            print(f"quota: {n} eBay calls left, {watch} kept for the just-listed watcher")
+    except Exception as e:
+        print("quota: not checked:", str(e)[:120], file=sys.stderr)
     pawns = pawn_sellers()
     trusted = trusted_sellers()
     print(f"pawn-shop sellers: {len(pawns)}; trusted sellers: {len(trusted)}; search budget {SEARCH_MAX} calls")

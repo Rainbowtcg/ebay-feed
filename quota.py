@@ -4,6 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 FEED_NEEDS = 3200          # one morning feed: about 2,900 calls, plus room to spare
 FLOOR = 250                # always left over for the shop scans' live checks
+WATCH_HOUR = 40            # calls an hour kept for the just-listed watcher until eBay's count restarts, so nothing else can blind it
 
 
 def left(tok):
@@ -32,6 +33,11 @@ def spare(tok, name, need):
         ran = d.get("calls") and datetime.fromisoformat(d["generated"].replace("Z", "+00:00")) >= reset - timedelta(hours=24)
     except Exception:
         ran = False
-    s = max(0, n - (FLOOR if ran else FEED_NEEDS))
+    keep = FLOOR if ran else FEED_NEEDS
+    if name == "just listed":
+        keep = 10 if ran else FEED_NEEDS           # the watcher may use its own share
+    else:
+        keep += round(WATCH_HOUR * max(0, (reset - datetime.now(timezone.utc)).total_seconds() / 3600))
+    s = max(0, n - keep)
     print(f"quota: {n} eBay calls left until {reset:%H:%M} UTC; {name} may use {s}, wants {need}")
     return s
