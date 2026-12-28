@@ -1,5 +1,5 @@
 # Best buys 2026-12-28
-12,654 valued listings compared; 0 finalists dropped after their eBay page was read.
+12,633 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$611 landed, fair price A$994 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: price · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
@@ -36,7 +36,6 @@
 - offer up to A$125 on A$133 (94%) — PSA 10 Celebi 009/185 Amazing Rare Vivid Voltage 2020 CRACKED CASE see photos (PSA 10, AU, davecollectsau) https://www.ebay.com.au/itm/860217515873
 
 ## Auctions ending soon
-- top bid A$150 before postage, now A$118 with 16 bids — Pikachu #XY95 Holo Pokemon Black Star Promo XY95 NM (Raw, AU) ends 2026-12-28T02:11:07.000Z https://www.ebay.com.au/itm/820507115601
 - top bid A$100 before postage, now A$33 with 11 bids — Pokemon PSA 8 Shibuya's Pikachu Promo 2019 002/S-P PC Shibuya Opening Japanese (PSA 8, CN) ends 2026-12-29T01:00:54.000Z https://www.ebay.com.au/itm/801083685186
 - top bid A$420 before postage, now A$161 with 13 bids — 1998 Pokemon TCG Japanese Mewtwo Vending Series 3 #150 PSA 9 EC56 (PSA 9, CN) ends 2026-12-29T01:04:03.000Z https://www.ebay.com.au/itm/407453349963
 - top bid A$95 before postage, now A$78 with 8 bids — 1998 Pokemon Pocket Monsters Japanese Gym Rocket's Moltres #146 Holo PSA 9 EC56 (PSA 9, CN) ends 2026-12-29T01:30:36.000Z https://www.ebay.com.au/itm/407453386935
@@ -56,6 +55,7 @@
 - top bid A$380 before postage, now A$16 with 8 bids — 2010 Pokemon Japanese Celebi Clash Summit 1st ED. L3 #037/080 Holo PSA 10 EC56 (PSA 10, CN) ends 2026-12-30T03:59:11.000Z https://www.ebay.com.au/itm/407455504090
 - top bid A$180 before postage, now A$100 with 12 bids — Mega Rayquaza EX 138/103 Roaring Skies Secret Rare Full Art Holo English Pokemon (Raw, AU) ends 2026-12-30T09:36:01.000Z https://www.ebay.com.au/itm/237269097606
 - top bid A$115 before postage, now A$77 with 6 bids — 2005 Pokemon CLEFFA #21/115 Ex Unseen Forces Stamped Reverse Holo Rare English (Raw, SG) ends 2026-12-31T02:43:01.000Z https://www.ebay.com.au/itm/307347677850
+- top bid A$150 before postage, now A$20 with 4 bids — Darkrai LV.X DP19 Diamond & Pearl Promos Holo Black Star Promo - Pokemon TCG (Raw, AU) ends 2026-12-31T09:45:00.000Z https://www.ebay.com.au/itm/198885490152
 
 ## Several fair cards from one seller
 - katanacards (JP): 4 cards, A$610 landed against A$750 fair price
