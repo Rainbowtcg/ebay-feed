@@ -95,9 +95,30 @@ def odd_value(g, grade):
     return False
 
 
+MODERN_SUFFIX = r"[\s-]*(?:(?:&|and)\s\w+[\s-]*)?(gx|ex|v-?max|v-?star|v-?union|v)\b"
+OLD_SET = re.compile(r"base set|jungle|fossil|rocket gang|gym |neo (genesis|discovery|revelation|destiny)|expedition|aquapolis|skyridge|town on no map|"
+                     r"wind from the sea|split earth|mysterious mountains|reviving legends|carddass|vending", re.I)
+
+
+def other_era(t, lab):
+    """A modern GX/EX/V card, or a card dated 2012 or later in the title, priced as an old card that shares its number
+    (Espeon GX 024 of 2016 was priced as the 2001 Reviving Legends Espeon 024)."""
+    if re.search(r"-P\b|\b(xy|sm|sword|scarlet)[^#]*base set|celebrations|anniversary|classic", lab, re.I) or not (OLD_SET.search(lab) or re.search(r"\bNo\.\s*\d", lab)):
+        return False
+    m = re.match(r"(?:japanese |chinese |1st edition )*(.*?)\s*(?:\[|#|\(|\d+/|no\.|$)", lab, re.I)
+    for w in {w for w in re.findall(r"[a-z\u00e9'.-]{3,}", (m.group(1) if m else lab).lower())} - {"set", "the", "neo", "base", "gym", "promo", "dark", "light", "mega"}:
+        k = re.search(r"\b" + re.escape(w) + MODERN_SUFFIX, t, re.I)
+        if k and not re.search(r"\b(gx|ex|v|v-?max|v-?star|v-?union)\b", lab, re.I) and not re.search(r"\bex[\s+/-]*(mint|nm|mt|vg)|condition ex", t, re.I):
+            return True
+    y = re.findall(r"\b(19[89]\d|20[0-2]\d)\b", t)
+    return bool(y and min(map(int, y)) >= 2012 and OLD_SET.search(lab) and not re.search("celebrations|anniversary|classic", t, re.I))
+
+
 def wrong_print(r):
     """The title points at a cheaper printing than the one it was priced as."""
     t, lab = r["t"], r["lab"]
+    if other_era(t, lab):
+        return True
     if WARN_REPRINT.search(t) and r["v"] >= 100 and r["photo"] != "match" and (
             r["g"] == "Raw" or re.search(r"\b202[1-6]\b", t)) and r["pl"] < 0.7 * r["v"]:
         return True              # numbers reused by the 25th and 30th anniversary sets
