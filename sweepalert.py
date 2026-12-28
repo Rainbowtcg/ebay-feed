@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 
 from bestbuys import load, save
 
-MIN_GAP, MAX_PRICE = 50, 1000
+MIN_GAP, MAX_PRICE = 30, 1000
 
 
 def main():
