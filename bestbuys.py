@@ -33,6 +33,7 @@ MIN_GAP, MIN_VALUE = 20, 40       # A$ under the fair price / card value before 
 OFFER_AT = 0.85                   # aim to pay this share of the fair price
 OFFER_LOW = 0.65                  # offers under 65% of the asking price are rarely taken (accepted ones seen: 66% and 80%)
 AUC_HOURS, AUC_CAP = 84, 0.70     # auctions ending within 3.5 days; most to pay = 70% of the cautious value
+SIT_DAYS, SIT_LOW = 60, 0.55      # "sitting" tab: listed this long, and the most worth paying is at least this share of the asking price
 BUDGET = 1000                     # A$: the finder hides dearer slabs by default, so does this page
 JPT = re.compile(r"japan|\bjpn?\b|/[a-z]{1,4}-p\b", re.I)
 RAW_OK = re.compile(r"near mint|\bmint\b", re.I)
@@ -181,7 +182,8 @@ def main():
             lab, _, grade = (e[6] if len(e) > 6 else "").rpartition(" · ")
             auc = "AUCTION" in (x.get("options") or [])
             try:
-                age = (today - date.fromisoformat(h.get("f", today.isoformat()))).days
+                # eBay's own listing date where known, else the day the feed first saw it
+                age = (today - date.fromisoformat(min(d for d in (x.get("made"), (CHECK.get(i) or {}).get("made"), h.get("f"), today.isoformat()) if d))).days
             except Exception:
                 age = 0
             hours = None
@@ -260,6 +262,20 @@ def main():
             r["offer"], r["cut"], r["share"] = int(off // 5 * 5), cut, off / ask
             offers.append(r)
     offers.sort(key=lambda r: (r["cc"] not in ("AU", "NZ"), -(r["share"] + (0.1 if r["cut"] else 0)) * r["fair"] ** 0.25))
+    # listed two months or more and open to offers: nobody else is racing for these, so there's time to check photos and haggle
+    sit = []
+    for r in good:
+        ask = num(r["x"].get("price"))
+        if r["auc"] or r["shop"] or not r["bo"] or r["age"] < SIT_DAYS or r["cc"] not in ("AU", "NZ", "JP") or not ask:
+            continue
+        top = OFFER_AT * r["fair"] - max(r["pl"] - ask, 0)
+        if top >= SIT_LOW * ask and top >= 25:
+            r["cut"] = r["p"] < r["p0"] * 0.97
+            r["top"] = int(min(top, 0.95 * ask) // 5 * 5)
+            r["start"] = int(max(0.75 * r["top"], 0.5 * ask) // 5 * 5)
+            r["sshare"] = r["top"] / ask
+            sit.append(r)
+    sit.sort(key=lambda r: (r["cc"] not in ("AU", "NZ"), -(r["sshare"] + (0.15 if r["cut"] else 0) - (0.25 if r["thin"] or r["tcg"] else 0)) * r["fair"] ** 0.25))
     aucs = []
     for r in good:
         if r["auc"] and r["hours"] and r["hours"] <= AUC_HOURS and r["v"] >= 80 and r["g"] != "" and not (r["thin"] and r["next"] is None):
@@ -299,7 +315,7 @@ def main():
         fresh = (now - timedelta(hours=RECHECK_H)).strftime("%Y-%m-%dT%H:%MZ")
         # the daily summary's raw highlights get the same condition check with whatever calls are left
         hi = {str(h.get("id")) for c in load("digest.json", {}).get("categories", []) for h in c.get("hi", [])}
-        queue = [r for r in uniq(buys, 60, 25) + uniq(offers, 30, 10) + aucs[:30] + [r for r in rows if r["id"] in hi and r["g"] == "Raw"]
+        queue = [r for r in uniq(buys, 60, 25) + uniq(offers, 30, 10) + uniq(sit, 45, 5) + aucs[:30] + [r for r in rows if r["id"] in hi and r["g"] == "Raw"]
                  if not r["shop"] and (r["checked"] < fresh)]
         queue = list({r["id"]: r for r in queue}.values())
         for r in queue[:BEST_CHECKS] if tok else []:
@@ -324,6 +340,7 @@ def main():
             asp = aspects(it)
             cc = asp.get("card condition") or next((v for k, v in asp.items() if "condition" in k), "")
             rec["cc"] = r["cond"] = cc
+            rec["made"] = (it.get("itemCreationDate") or "")[:10]
             from_page += 1
             if r["g"] == "Raw" and cc and PLAYED_CC.search(cc) and not RAW_OK.search(cc):
                 rec["bad"] = 1
@@ -338,9 +355,10 @@ def main():
             CHECK[r["id"]] = rec
             r["checked"] = rec["at"]
     save("best_check.json", CHECK)
-    dropped = [r for r in buys + offers + aucs if r.get("drop")]
+    dropped = [r for r in buys + offers + sit + aucs if r.get("drop")]
     buys = [r for r in buys if not r.get("drop") and r["gap"] >= max(MIN_GAP, 0.12 * r["fair"])]
     offers = [r for r in offers if not r.get("drop")]
+    sit = [r for r in sit if not r.get("drop")]
     aucs = [r for r in aucs if not r.get("drop") and num(r["x"].get("price")) < 0.95 * r["cap"]]
 
     def entry(r):
@@ -390,6 +408,11 @@ def main():
 
     B = [entry(r) for r in uniq(buys, 60, 25)]
     O = [dict(entry(r), offer=r["offer"], ask=round(num(r["x"].get("price"))), pct=round(100 * r["offer"] / max(1, num(r["x"].get("price"))))) for r in uniq(offers, 40, 20)]
+    Z = [dict(entry(r), offer=r["top"], start=min(r["start"], r["top"]), ask=round(num(r["x"].get("price"))), pct=round(100 * r["sshare"])) for r in uniq(sit, 60, 10)]
+    for z in Z:
+        z["con"] = [c for c in z["con"] if not c.startswith("unsold for")]
+        serious = [c for c in z["con"] if not c.startswith("postage")]
+        z["tier"] = 1 if not serious else 2 if len(serious) == 1 else 3
     A = [dict(entry(r), cap=r["cap"], bid=round(num(r["x"].get("price")), 2), bids=r["x"].get("bids") or 0, ends=r["x"].get("ends")) for r in aucs[:50]]
 
     # several fair cards from one seller: one postage bill, and a reason to ask for a combined price
@@ -464,7 +487,7 @@ def main():
     gen = {"day": today.isoformat(), "at": now.strftime("%Y-%m-%dT%H:%MZ"), "ebay": L.get("generated")}
     counts = {"looked": len(rows), "listings": len(niche_pool), "checked": sum(1 for b in B if "eBay condition field says Near Mint" in b["pro"] or CHECK.get(b["id"])),
               "calls": calls, "dropped": len(dropped)}
-    save("best.json", {**gen, "counts": counts, "buys": B, "offers": O, "auctions": A, "bundles": Bn[:25], "niche": N,
+    save("best.json", {**gen, "counts": counts, "buys": B, "offers": O, "sitting": Z, "auctions": A, "bundles": Bn[:25], "niche": N,
                        "dropped": [{"t": r["t"][:90], "why": r["drop"], "u": r["url"]} for r in dropped if r["drop"] not in ("sold", "sold or ended")][:15]})
     save("prices.json", {**gen, "cards": PB})
 
@@ -476,6 +499,9 @@ def main():
     md.append("\n## Worth an offer")
     for b in [b for b in O if b["pl"] <= BUDGET][:15]:
         md.append(f"- offer up to {f(b['offer'])} on {f(b['ask'])} ({b['pct']}%) — {b['t']} ({b['g']}, {b['cc']}, {b['s']}) {b['u']}")
+    md.append(f"\n## Sitting {SIT_DAYS}+ days and open to offers")
+    for b in Z[:25]:
+        md.append(f"- start {f(b['start'])}, up to {f(b['offer'])} on {f(b['ask'])}, {b['age']} days — {b['t']} ({b['g']}, {b['cc']}, {b['s']}) · careful: {'; '.join(b['con']) or 'nothing found'} {b['u']}")
     md.append("\n## Auctions ending soon")
     for b in A[:20]:
         md.append(f"- top bid {f(b['cap'])} before postage, now {f(b['bid'])} with {b['bids']} bids — {b['t']} ({b['g']}, {b['cc']}) ends {b['ends']} {b['u']}")
@@ -483,7 +509,7 @@ def main():
     for b in Bn[:10]:
         md.append(f"- {b['s']} ({b['cc']}): {b['n']} cards, {f(b['sum'])} landed against {f(b['fair'])} fair price" + (f"; up to {f(b['post'])} postage saved if combined" if b["post"] >= 5 else ""))
     open(P("best.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
-    print(f"bestbuys: {len(rows)} valued rows, {len(B)} buys, {len(O)} offers, {len(A)} auctions, {len(Bn)} sellers, {len(PB)} price-book rows; {calls} calls, {len(dropped)} dropped")
+    print(f"bestbuys: {len(rows)} valued rows, {len(B)} buys, {len(O)} offers, {len(Z)} sitting, {len(A)} auctions, {len(Bn)} sellers, {len(PB)} price-book rows; {calls} calls, {len(dropped)} dropped")
 
 
 if __name__ == "__main__":

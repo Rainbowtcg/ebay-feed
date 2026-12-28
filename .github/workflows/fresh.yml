@@ -1,5 +1,5 @@
 name: Just listed
-# Looks at brand-new eBay listings every half hour, with a quick look every 10 minutes. GitHub's timer often starts runs hours late, so each run keeps looking for
+# Looks at brand-new eBay listings every half hour, with a quick look every 5 minutes. GitHub's timer often starts runs hours late, so each run keeps looking for
 # about 5 hours. The eBay feed and shop scans (started on time by scheduled tasks) and the timer each queue the next one;
 # only one runs at a time and one waits.
 on:
@@ -57,14 +57,13 @@ jobs:
             python sweepalert.py || echo "::warning::sweep alert failed"
             save
             [ "$look" = 10 ] && break
-            for q in 1 2; do      # quick looks at the newest Australian listings, 10 and 20 minutes in
-              [ $(date +%s) -gt $(( start + 600 * q + 300 )) ] && continue
-              rest_until $(( start + 600 * q ))
-              git pull -q --rebase -X theirs origin main || git rebase --abort || true
-              timeout 480 python fresh.py --quick || echo "::warning::quick look failed"
-              save
+            for q in 1 2 3 4 5; do      # quick looks at the newest Australian listings; saved with the next full look unless something turns up
+              [ $(date +%s) -gt $(( start + 300 * q + 200 )) ] && continue
+              rest_until $(( start + 300 * q ))
+              rm -f .found; timeout 280 python fresh.py --quick || echo "::warning::quick look failed"
+              [ -f .found ] && save; rm -f .found
             done
-            rest_until $(( start + 1800 ))
+            rest_until $(( start + 1800 )); save
           done
       - uses: actions/cache/save@v4
         if: always()

@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 FEED_NEEDS = 3200          # one morning feed: about 2,900 calls, plus room to spare
 FLOOR = 250                # always left over for the shop scans' live checks
-WATCH_HOUR = 40            # calls an hour kept for the just-listed watcher until eBay's count restarts, so nothing else can blind it
+WATCH_HOUR = 60            # calls an hour kept for the just-listed watcher until eBay's count restarts, so nothing else can blind it
 
 
 def left(tok):

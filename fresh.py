@@ -1,7 +1,7 @@
 """Just listed: watches brand-new eBay listings between the daily scans, for the "Just listed" tab of best.html.
 
 The daily scan sees a listing up to 24 hours after it goes up, and asks for a grade or Near Mint in the title. This looks at
-the newest listings every half hour (fresh.yml) with a handful of calls, and at the newest Australian ones every 10 minutes (--quick):
+the newest listings every half hour (fresh.yml) with a handful of calls, and at the newest Australian ones every 5 minutes (--quick):
   - every new Pokemon single in Australia, whatever its title says, plus ones that never say "Pokemon" or misspell it
   - new graded and Near Mint copies from the hunted years in Japan
 Each is valued like the rest of the feed. One priced well under the fair price (see bestbuys.py) has its eBay page read,
@@ -26,7 +26,7 @@ from bestbuys import (JPT, MIN_VALUE, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN
 from enrich import AU_RESALE, MODERN, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 from feedlib import land_aud, landed_aud
 
-FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "1100"))
+FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "1400"))
 PAGES_AU = 4                     # up to 800 newest Australian singles a run; stops at listings already looked at
 UNDER = 0.80                     # a find costs 80% or less of the fair price ...
 PHOTO_SECS = int(os.environ.get("PHOTO_SECS", "300"))                 # time for naming cards from photos in one look
@@ -347,14 +347,16 @@ def main():
     save("fresh.json", {"at": now.strftime(Z), "finds": allf[:60], "vague": vg, "stats": stats})
     print(f"fresh: {looked} looked at, {len(new)} new, {valued} valued, {len(finds)} finds, {len(vague)} vague; median age {med}h; {calls} calls ({used + calls} today); left out: {why}")
 
-    # 4. phone alert, only for the well-supported ones
-    top = [f for f in finds if f["tier"] <= 2 and f["gap"] >= 30]
+    # 4. phone alert, best-supported first; anything with more than one doubt says so
+    if finds:
+        open(".found", "w").close()          # tells fresh.yml to publish straight away
+    top = sorted([f for f in finds if f["gap"] >= (20 if f["tier"] <= 2 else 30) and f["pl"] <= 1500], key=lambda f: (f["tier"], -f["gap"]))
     if top and os.environ.get("ALERT_ISSUE") == "1" and not first_run:
         who = os.environ.get("ALERT_MENTION", "Rainbowtcg")
         body = f"@{who} Just listed, well under the fair price. Check the photos and sold prices first.\n\n" + "\n".join(
-            f"- **A${f['pl']:,}** delivered, A${f['gap']:,} under a A${f['fair']:,} fair price: {f['t']} ({f['g']}, {f['cc']}, {f['s']})  \n"
+            f"- {'' if f['tier'] <= 2 else 'CHECK THE VALUE FIRST: '}**A${f['pl']:,}** delivered, A${f['gap']:,} under a A${f['fair']:,} fair price: {f['t']} ({f['g']}, {f['cc']}, {f['s']})  \n"
             f"  careful: {'; '.join(f['con']) or 'nothing found'}  \n  {f['u']}" for f in top[:8])
-        r = subprocess.run(["gh", "issue", "create", "--title", f"Just listed: {len(top)} under fair price", "--body", body], capture_output=True, text=True, timeout=120)
+        r = subprocess.run(["gh", "issue", "create", "--title", (f"A${top[0]['pl']:,} (fair A${top[0]['fair']:,}): {top[0]['t'][:70]}" + (f" +{len(top) - 1} more" if len(top) > 1 else "")), "--body", body], capture_output=True, text=True, timeout=120)
         print(r.stdout.strip() or r.stderr.strip())
 
 
