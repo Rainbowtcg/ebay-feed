@@ -87485,6 +87485,37 @@
    "auto": 1
   },
   {
+   "id": "auto:JP:/game/pokemon-japanese-vending/kadabra-series-iii-yoshida-64",
+   "label": "Japanese Vending Kadabra [Series III Yoshida] #64   Pokemon Japanese Vending No.64",
+   "lang": "JP",
+   "num": "No.64",
+   "words": [
+    "kadabra"
+   ],
+   "keys": [
+    "vending"
+   ],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 38,
+    "PSA 7": 68,
+    "PSA 8": 84,
+    "PSA 9": 244,
+    "PSA 10": 973
+   },
+   "src": "PriceCharting 2026-12-15 (guide values)",
+   "pc": "/game/pokemon-japanese-vending/kadabra-series-iii-yoshida-64",
+   "checked": "2026-12-15",
+   "thin": [
+    "Raw",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "auto": 1
+  },
+  {
    "id": "auto:JP:/game/pokemon-japanese-vending/tauros-series-iii-128",
    "label": "Japanese Vending Tauros [Series III] #128   Pokemon Japanese Vending No.128",
    "lang": "JP",

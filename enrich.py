@@ -434,6 +434,10 @@ def names_in(words, tl):
     return all(re.search(rf"(?<![a-z0-9']){re.escape(w)}(?![a-z0-9'])", tl) if len(w) == 1 else w in tl for w in words)
 
 
+# (end of the PriceCharting address, artist who tells the pair apart, True for the dearer card)
+TWIN_ART = [("/kadabra-series-iii-64", "tanaka", True), ("/kadabra-series-iii-yoshida-64", "tanaka", False)]
+
+
 class Values:
     def __init__(self, cards):
         self.by = {}
@@ -479,6 +483,16 @@ class Values:
         return not (a and b and a != b)
 
     @staticmethod
+    def _same_art(tl, c):
+        """Two different cards with the same name, number and set, told apart only by artist (Vending Series 3 Kadabra
+        No.064: Miki Tanaka's sells for about twice Shin-ichi Yoshida's). The dearer one's price is used only when the
+        title names its artist; a title that names nobody gets the cheaper one's."""
+        for path, artist, dearer in TWIN_ART:
+            if (c.get("pc") or "").endswith(path):
+                return (artist in tl) == dearer
+        return True
+
+    @staticmethod
     def _score(tl, c):
         """How specifically the title names this card's set: longest matching key wins."""
         tl = neo_n(tl)
@@ -505,7 +519,7 @@ class Values:
                     continue
                 if bool(NOSYM.search(title)) != bool(NOSYM.search(c["label"])):
                     continue
-                if not self._fits_set(title, c) or not self._same_set(title, c):
+                if not self._fits_set(title, c) or not self._same_set(title, c) or not self._same_art(tl, c):
                     continue
                 best.append((self._score(tl, c), c))
         return max(best, key=lambda b: (b[0], b[1].get("checked") or "", b[1]["label"]))[1] if best else None
@@ -551,7 +565,7 @@ class Values:
                     continue  # no-symbol / no-rarity printings are different cards (and values) from the normal one
                 if re.search(r"\bgl\b", tl) and re.search(r"lv\.?\s*x", c["label"], re.I) and not re.search(r"lv\.?\s*x", tl):
                     continue  # Gengar GL 43/90 (Pt2) shares its number with Gengar LV.X 43/90 (Pt4), worth ten times more
-                if not self._fits_set(title, c) or not self._same_set(title, c):
+                if not self._fits_set(title, c) or not self._same_set(title, c) or not self._same_art(tl, c):
                     continue  # same number, different set (Japanese No.229 Houndoom is in Neo 2 and Neo 3; CP5 vs Neo 3 1/36)
                 best.append((self._score(tl, c), c))
         if not best:
