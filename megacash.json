@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T07:24+00:00",
+ "generated": "2026-12-28T14:18+00:00",
  "usd_aud": 1.5361,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 208,
+ "lookups_this_run": 207,
  "cards": [
   {
    "title": "PSA 10 Charizard GX - Black Star Promo #SM211 - Pokemon Hidden Fates Tins",
@@ -15872,18 +15872,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-svg-special-set/charmander-51",
    "matched": "Charmander #51   Pokemon Japanese SVG Special Set",
    "aud": {
-    "raw": 138,
+    "raw": 142,
     "g7": 69,
     "g8": 123,
     "g9": 135,
     "g95": 149,
-    "g10": 289
+    "g10": 284
    },
    "basis": {
-    "n90": 27,
-    "last": "2026-12-13",
+    "n90": 30,
+    "last": "2026-12-27",
     "basis": "45-day median (falling)",
-    "pc_avg": 188.4,
+    "pc_avg": 184.88,
     "grade": "PSA 10"
    },
    "value": 280,
@@ -16789,7 +16789,7 @@
     "aud": 147.13,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/407441537697",
-    "copies": 21
+    "copies": 20
    },
    "auction": false,
    "offers": false,
@@ -18185,21 +18185,21 @@
    "aud": {
     "raw": 108,
     "g7": 31,
-    "g8": 108,
-    "g9": 115,
+    "g8": 111,
+    "g9": 114,
     "g95": 130,
-    "g10": 325
+    "g10": 337
    },
    "basis": {
     "n90": 30,
-    "last": "2026-12-21",
+    "last": "2026-12-26",
     "basis": "90-day median",
-    "pc_avg": 211.73,
+    "pc_avg": 219.5,
     "grade": "PSA 10"
    },
-   "value": 307,
-   "landed": 387,
-   "gap": 0.4,
+   "value": 337,
+   "landed": 420,
+   "gap": 0.28,
    "thin": false,
    "signal": "OVER"
   },
@@ -19585,12 +19585,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-battle-styles/rapid-strike-urshifu-vmax-170",
    "matched": "Rapid Strike Urshifu VMAX #170   Pokemon Battle Styles",
    "aud": {
-    "raw": 91,
+    "raw": 88,
     "g7": 78,
     "g8": 92,
     "g9": 101,
     "g95": 131,
-    "g10": 232
+    "g10": 244
    },
    "basis": {
     "grade": "BGS 10",
@@ -20453,29 +20453,6 @@
     "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolution+Pitch+ETB+-reverse&LH_LocatedIn=1&_salic=104",
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolution+Pitch+ETB+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolution+Pitch+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
-  },
-  {
-   "title": "Pokemon- Mega Evolutions ETB- Gardevoir - Mega Evolutions",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-mega-evolutions-etb-gardevoir-mega-evolutions",
-   "listed": "",
-   "price": 219.0,
-   "post": 0.0,
-   "cost": 219.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+ETB+Gardevoir+Mega+Evolutions+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+ETB+Gardevoir+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+ETB+Gardevoir+Mega+Evolutions+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Mega+Evolutions+ETB+Gardevoir+Mega+Evolutions+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,

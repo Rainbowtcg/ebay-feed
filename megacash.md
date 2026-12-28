@@ -1,15 +1,18 @@
 # Shop pricer 2026-12-28
 US$1 = A$1.5361. Value = median of the last 90 days' sales at the card's grade (raw = NM), or PriceCharting's average marked ⚠️THIN when there were under 3 sales. Cost = shop price + post. Graded net = value x 0.90 (Australian resale) less eBay fees, minus A$90 all-in grading.
 
-## Mega Cash movement, last 7 days: 1 price cuts, 6 sold or removed
+## Mega Cash movement, last 7 days: 1 price cuts, 9 sold or removed
 - ⬇️ -38% **A$499** (was A$799) [Pokemon- Ditto ( Charmander ) 012/086 - PSA 9 (JPN)](https://megacash.com.au/products/pokemon-ditto-charmander-012-086-psa-9-jpn) · listed 2026-10-23
 - ✔️ gone: Pokémon - Evolving Skies Pokémon Centre ETB (Ripped) · last A$1399 · listed 
+- ✔️ gone: Pokémon- Poliwrath H24/H32 Skyridge · last A$389 · listed 2026-11-06
 - ✔️ gone: Pokémon - Dragonair 181/165 S&V 151 PSA 10 · last A$329 · listed 2026-12-21
 - ✔️ gone: Pokémon - Charmander 46/102 1ST Edition Base Set · last A$289 · listed 2026-11-30
 - ✔️ gone: Pokémon - Pikachu 016/128 Expedition 1ST Edition PSA 9 (JPN) · last A$269 · listed 2026-11-09
+- ✔️ gone: Pokémon - Machamp 16/165 Holo Expedition · last A$239 · listed 2026-10-26
+- ✔️ gone: Pokémon - Mega Evolution Pitch Black ETB · last A$129 · listed 
 - ✔️ gone: Pokémon - Team Rocket’s Crobat Ex 242/182 Destined Rivals PSA 10 · last A$119 · listed 2026-12-19
 - ✔️ gone: Pokémon - PSA 10 Team Rocket’s Dugtrio 239/217 Ascended Heroes · last A$109 · listed 2026-12-19
-- 📦 stock lot 443774: 215 still listed (A$95,910), 0 gone
+- 📦 stock lot 443774: 213 still listed (A$95,282), 2 gone
 - 📦 stock lot 98243: 20 still listed (A$5,790), 0 gone
 - 📦 stock lot 448398: 15 still listed (A$4,525), 1 gone
 - 📦 stock lot 441303: 10 still listed (A$5,262), 0 gone
@@ -138,6 +141,6 @@ US$1 = A$1.5361. Value = median of the last 90 days' sales at the card's grade (
 ## Over (dearer than importing): 137 (0 new)
 - …137 older, in megacash.json
 
-## Unpriced (check by hand): 238 (1 new)
+## Unpriced (check by hand): 237 (1 new)
 - **A$200** [PSA 10 Charizard GX - Black Star Promo #SM211 - Pokemon Hidden Fates Tins](https://www.ebay.com.au/itm/840250088896) · PSA 10 · Mega Cash eBay (Best Offer) · no value yet, will be looked up on a later run
-- …237 older, in megacash.json
+- …236 older, in megacash.json
