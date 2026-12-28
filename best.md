@@ -1,5 +1,5 @@
 # Best buys 2026-12-28
-12,659 valued listings compared; 2 finalists dropped after their eBay page was read.
+12,654 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$611 landed, fair price A$994 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: price · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
@@ -14,6 +14,7 @@
 - A$489 landed, fair price A$556 (PSA 10) — PSA 10 Pikachu Holo 108/Sm-P Promo Gym Summer Festa 2017 Japanese POKEMON (AU, 2stackt) · for: 30% under the next-cheapest live copy (A$699); lowest price seen in 30 days · careful: unsold for 45+ days: look for the reason https://www.ebay.com.au/itm/407354360520
 - A$478 landed, fair price A$564 (Raw) — Pokemon M Gengar EX 121 Secret Rare 121/119 XY - Phantom Forces Holo (Full Art) (AU, ngr263) · for: photo matches the card; eBay condition field says Near Mint; lowest price seen in 30 days · careful: no other live copy to compare with; unsold for 49+ days: look for the reason; value is TCGplayer's alone and can run high: check sold copies; seller has no feedback yet; few or stock photos https://www.ebay.com.au/itm/128051717680
 - A$86 landed, fair price A$132 (Raw) — Machamp Holo 121/128 1st Edition e Series E1 Expedition Japanese Pokemon Rare (AU, deannnick) · for: 35% under the next-cheapest live copy (A$133); eBay condition field says Near Mint; lowest price seen in 30 days · careful: photo check couldn't confirm the card; unsold for 49+ days: look for the reason https://www.ebay.com.au/itm/285807092362
+- A$136 landed, fair price A$194 (Raw) — Pikachu 068/PCG-P Japanese Pokemon Card Meiji Promo NM (JP, wrmwch7) · for: 81% under the next-cheapest live copy (A$718) · careful: photo check couldn't confirm the card; condition field not read yet; unsold for 49+ days: look for the reason https://www.ebay.com.au/itm/920022119701
 - A$299 landed, fair price A$340 (Raw) — Pikachu 84/144 Skyridge Non Holo Pokemon Vintage 2003 (AU, cardbrothersemporium) · for: 32% under the next-cheapest live copy (A$437); photo matches the card; eBay condition field says Near Mint; lowest price seen in 30 days · careful: unsold for 49+ days: look for the reason; value is TCGplayer's alone and can run high: check sold copies https://www.ebay.com.au/itm/206589237355
 - A$166 landed, fair price A$196 (Raw) — PokePark's Munchlax Promo 040/PCG-P PCG-P Promotional cards Pokemon Japanese (JP, katanacards) · for: 47% under the next-cheapest live copy (A$315); eBay condition field says Near Mint; cut from A$183 · careful: photo check couldn't confirm the card; unsold for 50+ days: look for the reason; value last checked 25 days ago: look at recent sales https://www.ebay.com.au/itm/188309318463
 

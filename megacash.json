@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T17:48+00:00",
- "usd_aud": 1.5336,
+ "generated": "2026-12-28T00:54+00:00",
+ "usd_aud": 1.5361,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 206,
+ "lookups_this_run": 215,
  "cards": [
   {
    "title": "PSA 10 Charizard GX - Black Star Promo #SM211 - Pokemon Hidden Fates Tins",
@@ -286,11 +286,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-tag-all-stars/espeon-&-deoxys-gx-212",
    "matched": "Espeon & Deoxys GX #212   Pokemon Japanese Tag All Stars",
    "aud": {
-    "raw": 197,
+    "raw": 198,
     "g8": 42,
     "g9": 184,
-    "g95": 202,
-    "g10": 472
+    "g95": 203,
+    "g10": 473
    },
    "basis": {
     "n90": 2,
@@ -626,12 +626,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/alakazam-shadowless-1",
    "matched": "Alakazam [Shadowless] #1   Pokemon Base Set",
    "aud": {
-    "raw": 185,
-    "g7": 460,
-    "g8": 765,
-    "g9": 1394,
-    "g95": 2044,
-    "g10": 7778
+    "raw": 186,
+    "g7": 461,
+    "g8": 767,
+    "g9": 1396,
+    "g95": 2047,
+    "g10": 7791
    },
    "basis": {
     "n90": 13,
@@ -645,8 +645,8 @@
    "gap": -0.56,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 442,
-   "psa9_net": 1271
+   "psa8_net": 437,
+   "psa9_net": 1273
   },
   {
    "title": "Pokemon TCG - Dark Ivysaur - 002 - Trainer Magazine Japanese Promo",
@@ -759,11 +759,11 @@
    "matched": "Mega Gardevoir Ex #187   Pokemon Mega Evolution",
    "aud": {
     "raw": 207,
-    "g7": 202,
-    "g8": 253,
-    "g9": 279,
-    "g95": 544,
-    "g10": 886
+    "g7": 203,
+    "g8": 254,
+    "g9": 280,
+    "g95": 545,
+    "g10": 887
    },
    "basis": {
     "n90": 45,
@@ -773,11 +773,11 @@
     "grade": "raw (NM)"
    },
    "value": 210,
-   "landed": 258,
+   "landed": 259,
    "gap": 0.19,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -170,
+   "psa8_net": -169,
    "psa9_net": -122
   },
   {
@@ -810,10 +810,10 @@
    "aud": {
     "raw": 31,
     "g7": 94,
-    "g8": 181,
-    "g9": 268,
-    "g95": 443,
-    "g10": 7116
+    "g8": 182,
+    "g9": 269,
+    "g95": 444,
+    "g10": 7127
    },
    "basis": {
     "n90": 13,
@@ -828,7 +828,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 15,
-   "psa9_net": 77
+   "psa9_net": 71
   },
   {
    "title": "Pokemon - Charizard 146/144 Skyridge Holo PSA 5",
@@ -996,12 +996,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-paldea-evolved/tyranitar-222",
    "matched": "Tyranitar #222   Pokemon Paldea Evolved",
    "aud": {
-    "raw": 90,
+    "raw": 91,
     "g7": 81,
     "g8": 93,
     "g9": 96,
     "g95": 138,
-    "g10": 1137
+    "g10": 1139
    },
    "basis": {
     "n90": 30,
@@ -1010,9 +1010,9 @@
     "pc_avg": 741.24,
     "grade": "PSA 10"
    },
-   "value": 1127,
-   "landed": 1289,
-   "gap": -0.01,
+   "value": 1129,
+   "landed": 1291,
+   "gap": -0.02,
    "thin": false,
    "signal": "FAIR"
   },
@@ -1076,8 +1076,8 @@
     "pc_avg": 259.88,
     "grade": "PSA 10"
    },
-   "value": 387,
-   "landed": 475,
+   "value": 388,
+   "landed": 476,
    "gap": 0.06,
    "thin": false,
    "signal": "OVER-US"
@@ -1410,11 +1410,11 @@
    "matched": "Blastoise #2   Pokemon Base Set",
    "aud": {
     "raw": 168,
-    "g7": 331,
-    "g8": 475,
-    "g9": 1296,
-    "g95": 1426,
-    "g10": 12154
+    "g7": 332,
+    "g8": 476,
+    "g9": 1298,
+    "g95": 1429,
+    "g10": 12174
    },
    "basis": {
     "n90": 8,
@@ -1423,13 +1423,13 @@
     "pc_avg": 109.43,
     "grade": "raw (NM)"
    },
-   "value": 326,
-   "landed": 386,
-   "gap": 0.11,
+   "value": 327,
+   "landed": 387,
+   "gap": 0.1,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -69,
-   "psa9_net": 546
+   "psa8_net": -68,
+   "psa9_net": 565
   },
   {
    "title": "Pokemon - Venusaur 15/102 Holo Shadowless Base Set",
@@ -1457,9 +1457,9 @@
     "raw": 108,
     "g7": 261,
     "g8": 369,
-    "g9": 746,
-    "g95": 820,
-    "g10": 4986
+    "g9": 748,
+    "g95": 822,
+    "g10": 4994
    },
    "basis": {
     "n90": 13,
@@ -1468,13 +1468,13 @@
     "pc_avg": 70.33,
     "grade": "raw (NM)"
    },
-   "value": 222,
-   "landed": 272,
-   "gap": 0.54,
+   "value": 223,
+   "landed": 273,
+   "gap": 0.53,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -89,
-   "psa9_net": 134
+   "psa8_net": -88,
+   "psa9_net": 135
   },
   {
    "title": "Pokemon - Champions Festival Worlds 2013 BW-P JPN",
@@ -1669,12 +1669,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/squirtle-132",
    "matched": "Squirtle #132   Pokemon Expedition",
    "aud": {
-    "raw": 64,
-    "g7": 176,
+    "raw": 65,
+    "g7": 177,
     "g8": 276,
     "g9": 447,
-    "g95": 491,
-    "g10": 2658
+    "g95": 492,
+    "g10": 2663
    },
    "basis": {
     "n90": 15,
@@ -1684,12 +1684,12 @@
     "grade": "raw (NM)"
    },
    "value": 83,
-   "landed": 118,
+   "landed": 119,
    "gap": 0.34,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": 15,
-   "psa9_net": 159
+   "psa9_net": 160
   },
   {
    "title": "Pokemon - Houndour 113/165 Rev Holo Expedition",
@@ -2150,8 +2150,8 @@
     "g7": 87,
     "g8": 171,
     "g9": 350,
-    "g95": 385,
-    "g10": 2138
+    "g95": 386,
+    "g10": 2141
    },
    "basis": {
     "n90": 2,
@@ -2165,8 +2165,8 @@
    "gap": 0.83,
    "thin": true,
    "signal": "OVER",
-   "psa8_net": -71,
-   "psa9_net": 39
+   "psa8_net": -70,
+   "psa9_net": 40
   },
   {
    "title": "Pokemon - Blissey 6/147 Rev Holo Aquapolis",
@@ -2404,12 +2404,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/magikarp-118",
    "matched": "Magikarp #118   Pokemon Expedition",
    "aud": {
-    "raw": 49,
+    "raw": 50,
     "g7": 61,
     "g8": 104,
-    "g9": 285,
-    "g95": 314,
-    "g10": 1708
+    "g9": 286,
+    "g95": 315,
+    "g10": 1710
    },
    "basis": {
     "n90": 20,
@@ -2424,7 +2424,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -158,
-   "psa9_net": 32
+   "psa9_net": 33
   },
   {
    "title": "Pokemon - Lanturn 21/147 Rev Holo Aquapolis",
@@ -2548,9 +2548,9 @@
     "raw": 27,
     "g7": 61,
     "g8": 75,
-    "g9": 199,
-    "g95": 219,
-    "g10": 1330
+    "g9": 200,
+    "g95": 220,
+    "g10": 1332
    },
    "basis": {
     "n90": 22,
@@ -3042,8 +3042,8 @@
    "aud": {
     "raw": 65,
     "g7": 62,
-    "g8": 153,
-    "g9": 305,
+    "g8": 154,
+    "g9": 306,
     "g95": 336,
     "g10": 367
    },
@@ -3235,8 +3235,8 @@
     "g7": 55,
     "g8": 62,
     "g9": 141,
-    "g95": 159,
-    "g10": 1536
+    "g95": 160,
+    "g10": 1539
    },
    "basis": {
     "n90": 30,
@@ -3245,9 +3245,9 @@
     "pc_avg": 92.0,
     "grade": "PSA 9"
    },
-   "value": 110,
+   "value": 111,
    "landed": 171,
-   "gap": 1.1,
+   "gap": 1.08,
    "thin": false,
    "signal": "OVER"
   },
@@ -3300,7 +3300,7 @@
     "raw": 65,
     "g9": 72,
     "g95": 80,
-    "g10": 197
+    "g10": 198
    },
    "basis": {
     "n90": 3,
@@ -3309,7 +3309,7 @@
     "pc_avg": 128.73,
     "grade": "PSA 10"
    },
-   "value": 213,
+   "value": 214,
    "landed": 284,
    "gap": 0.08,
    "thin": false,
@@ -3370,8 +3370,8 @@
     "g7": 34,
     "g8": 61,
     "g9": 69,
-    "g95": 153,
-    "g10": 613
+    "g95": 154,
+    "g10": 614
    },
    "basis": {
     "n90": 3,
@@ -3380,9 +3380,9 @@
     "pc_avg": 399.86,
     "grade": "PSA 10"
    },
-   "value": 630,
-   "landed": 743,
-   "gap": 1.4,
+   "value": 631,
+   "landed": 744,
+   "gap": 1.39,
    "thin": false,
    "signal": "OVER"
   },
@@ -3474,12 +3474,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-intense-fight-in-the-destroyed-sky/charizard-92",
    "matched": "Charizard #92   Pokemon Japanese Intense Fight in the Destroyed Sky",
    "aud": {
-    "raw": 298,
-    "g7": 767,
-    "g8": 919,
-    "g9": 1451,
-    "g95": 2133,
-    "g10": 9355
+    "raw": 299,
+    "g7": 768,
+    "g8": 920,
+    "g9": 1453,
+    "g95": 2137,
+    "g10": 9370
    },
    "basis": {
     "n90": 5,
@@ -3488,13 +3488,13 @@
     "pc_avg": 194.43,
     "grade": "raw (NM)"
    },
-   "value": 538,
-   "landed": 620,
+   "value": 539,
+   "landed": 621,
    "gap": -0.33,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 329,
-   "psa9_net": 588
+   "psa8_net": 330,
+   "psa9_net": 589
   },
   {
    "title": "Pokemon - Tyrogue 63/147 Rev Holo Aquapolis",
@@ -3520,11 +3520,11 @@
    "matched": "Tyrogue [Reverse Holo] #63   Pokemon Aquapolis",
    "aud": {
     "raw": 92,
-    "g7": 150,
+    "g7": 151,
     "g8": 188,
-    "g9": 544,
-    "g95": 600,
-    "g10": 6058
+    "g9": 545,
+    "g95": 601,
+    "g10": 6068
    },
    "basis": {
     "n90": 9,
@@ -3533,13 +3533,13 @@
     "pc_avg": 60.0,
     "grade": "raw (NM)"
    },
-   "value": 130,
+   "value": 131,
    "landed": 171,
-   "gap": 0.24,
+   "gap": 0.23,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -104,
-   "psa9_net": 175
+   "psa9_net": 176
   },
   {
    "title": "Pokemon - Butterfree 38/165 Rev Holo Expedition",
@@ -3567,9 +3567,9 @@
     "raw": 85,
     "g7": 129,
     "g8": 170,
-    "g9": 426,
-    "g95": 469,
-    "g10": 1850
+    "g9": 427,
+    "g95": 470,
+    "g10": 1853
    },
    "basis": {
     "n90": 8,
@@ -3584,7 +3584,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -114,
-   "psa9_net": 140
+   "psa9_net": 141
   },
   {
    "title": "Pokemon - Mr . Mime 95A/147 Rev Holo Aquapolis",
@@ -3617,8 +3617,8 @@
     "raw": 77,
     "g7": 31,
     "g8": 38,
-    "g9": 648,
-    "g95": 713
+    "g9": 649,
+    "g95": 714
    },
    "basis": {
     "n90": 7,
@@ -3633,7 +3633,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -157,
-   "psa9_net": 320
+   "psa9_net": 321
   },
   {
    "title": "2019 Pokemon JPN S&M Remix Bout #016 Blastoise Piplup GX Tag Team PSA 10",
@@ -3691,7 +3691,7 @@
     "g8": 21,
     "g9": 36,
     "g95": 40,
-    "g10": 78
+    "g10": 79
    },
    "basis": {
     "n90": 30,
@@ -3733,7 +3733,7 @@
     "g7": 12,
     "g8": 19,
     "g9": 20,
-    "g95": 21,
+    "g95": 22,
     "g10": 66
    },
    "basis": {
@@ -3744,7 +3744,7 @@
     "grade": "PSA 10"
    },
    "value": 69,
-   "landed": 125,
+   "landed": 126,
    "gap": 0.17,
    "thin": false,
    "signal": "OVER-US"
@@ -3805,11 +3805,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-ash-vs-rocket-deck-kit/rowlet-1",
    "matched": "Rowlet #1   Pokemon Japanese Ash vs Rocket Deck Kit",
    "aud": {
-    "raw": 153,
+    "raw": 154,
     "g8": 123,
     "g9": 143,
     "g95": 158,
-    "g10": 391
+    "g10": 392
    },
    "basis": {
     "n90": 10,
@@ -3896,11 +3896,11 @@
    "matched": "Wartortle [W Stamp] #63   Pokemon Base Set 2",
    "aud": {
     "raw": 59,
-    "g7": 64,
+    "g7": 65,
     "g8": 80,
     "g9": 391,
-    "g95": 429,
-    "g10": 8435
+    "g95": 430,
+    "g10": 8449
    },
    "basis": {
     "n90": 13,
@@ -3914,8 +3914,8 @@
    "gap": 0.27,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -179,
-   "psa9_net": 65
+   "psa8_net": -178,
+   "psa9_net": 66
   },
   {
    "title": "Pokemon - Magmar Black Star Promo 44",
@@ -3941,9 +3941,9 @@
    "matched": "Magmar #44   Pokemon Promo",
    "aud": {
     "raw": 49,
-    "g7": 30,
+    "g7": 31,
     "g8": 64,
-    "g9": 133,
+    "g9": 134,
     "g95": 147,
     "g10": 309
    },
@@ -3985,12 +3985,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-promo/articuno-48",
    "matched": "Articuno #48   Pokemon Promo",
    "aud": {
-    "raw": 142,
+    "raw": 143,
     "g7": 77,
-    "g8": 136,
+    "g8": 137,
     "g9": 223,
-    "g95": 245,
-    "g10": 796
+    "g95": 246,
+    "g10": 797
    },
    "basis": {
     "n90": 21,
@@ -4005,7 +4005,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -179,
-   "psa9_net": -133
+   "psa9_net": -132
   },
   {
    "title": "Pokemon - Nidoqueen 22/144 Rev Holo Skyridge",
@@ -4032,10 +4032,10 @@
    "aud": {
     "raw": 114,
     "g7": 144,
-    "g8": 179,
+    "g8": 180,
     "g9": 485,
-    "g95": 534,
-    "g10": 2224
+    "g95": 535,
+    "g10": 2227
    },
    "basis": {
     "n90": 4,
@@ -4044,13 +4044,13 @@
     "pc_avg": 74.03,
     "grade": "raw (NM)"
    },
-   "value": 157,
+   "value": 158,
    "landed": 201,
    "gap": 0.15,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -120,
-   "psa9_net": 134
+   "psa8_net": -119,
+   "psa9_net": 135
   },
   {
    "title": "Pokemon - Starmie 30/144 Skyridge",
@@ -4080,7 +4080,7 @@
     "g8": 100,
     "g9": 169,
     "g95": 186,
-    "g10": 736
+    "g10": 737
    },
    "basis": {
     "n90": 3,
@@ -4089,9 +4089,9 @@
     "pc_avg": 51.75,
     "grade": "raw (NM)"
    },
-   "value": 107,
+   "value": 108,
    "landed": 146,
-   "gap": 0.5,
+   "gap": 0.49,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -173,
@@ -4122,10 +4122,10 @@
    "aud": {
     "raw": 73,
     "g7": 153,
-    "g8": 365,
-    "g9": 601,
-    "g95": 661,
-    "g10": 6173
+    "g8": 366,
+    "g9": 602,
+    "g95": 662,
+    "g10": 6183
    },
    "basis": {
     "n90": 13,
@@ -4134,13 +4134,13 @@
     "pc_avg": 47.5,
     "grade": "raw (NM)"
    },
-   "value": 130,
+   "value": 131,
    "landed": 171,
-   "gap": 0.16,
+   "gap": 0.15,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": 45,
-   "psa9_net": 238
+   "psa9_net": 239
   },
   {
    "title": "Pokemon - Blastoise 37/165 Expedition",
@@ -4166,11 +4166,11 @@
    "matched": "Blastoise #37   Pokemon Expedition",
    "aud": {
     "raw": 124,
-    "g7": 133,
+    "g7": 134,
     "g8": 241,
-    "g9": 430,
-    "g95": 474,
-    "g10": 1350
+    "g9": 431,
+    "g95": 475,
+    "g10": 1352
    },
    "basis": {
     "n90": 5,
@@ -4185,7 +4185,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -59,
-   "psa9_net": 97
+   "psa9_net": 89
   },
   {
    "title": "Pokemon - Pikachu 124/165 Expedition",
@@ -4213,9 +4213,9 @@
     "raw": 27,
     "g7": 61,
     "g8": 75,
-    "g9": 199,
-    "g95": 219,
-    "g10": 1330
+    "g9": 200,
+    "g95": 220,
+    "g10": 1332
    },
    "basis": {
     "n90": 22,
@@ -4261,11 +4261,11 @@
    "matched": "Jirachi #XY112   Pokemon Promo",
    "aud": {
     "raw": 115,
-    "g7": 130,
+    "g7": 131,
     "g8": 193,
-    "g9": 581,
-    "g95": 640,
-    "g10": 11502
+    "g9": 582,
+    "g95": 641,
+    "g10": 11521
    },
    "basis": {
     "n90": 19,
@@ -4274,13 +4274,13 @@
     "pc_avg": 75.0,
     "grade": "raw (NM)"
    },
-   "value": 153,
+   "value": 154,
    "landed": 196,
-   "gap": -0.27,
+   "gap": -0.28,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -30,
-   "psa9_net": 317
+   "psa9_net": 306
   },
   {
    "title": "Pokemon - Rockets Meowth 059/084 Rockets Gang Strikes Back PSA 10",
@@ -4448,7 +4448,7 @@
     "g8": 59,
     "g9": 60,
     "g95": 66,
-    "g10": 460
+    "g10": 461
    },
    "basis": {
     "n90": 3,
@@ -4457,7 +4457,7 @@
     "pc_avg": 300.0,
     "grade": "PSA 10"
    },
-   "value": 460,
+   "value": 461,
    "landed": 556,
    "gap": 0.22,
    "thin": false,
@@ -4557,21 +4557,21 @@
    "aud": {
     "raw": 202,
     "g7": 283,
-    "g8": 383,
-    "g9": 715,
-    "g95": 787,
-    "g10": 847
+    "g8": 384,
+    "g9": 717,
+    "g95": 788,
+    "g10": 848
    },
    "basis": {
-    "n90": 6,
+    "n90": 5,
     "last": "2026-11-23",
     "basis": "90-day median",
     "pc_avg": 250.0,
     "grade": "PSA 8"
    },
-   "value": 422,
-   "landed": 513,
-   "gap": -0.12,
+   "value": 384,
+   "landed": 472,
+   "gap": -0.03,
    "thin": false,
    "signal": "FAIR"
   },
@@ -4668,8 +4668,8 @@
     "g7": 55,
     "g8": 62,
     "g9": 141,
-    "g95": 159,
-    "g10": 1536
+    "g95": 160,
+    "g10": 1539
    },
    "basis": {
     "n90": 30,
@@ -4678,9 +4678,9 @@
     "pc_avg": 92.0,
     "grade": "PSA 9"
    },
-   "value": 110,
+   "value": 111,
    "landed": 171,
-   "gap": 1.1,
+   "gap": 1.08,
    "thin": false,
    "signal": "OVER"
   },
@@ -4831,8 +4831,8 @@
     "g7": 129,
     "g8": 221,
     "g9": 340,
-    "g95": 932,
-    "g10": 2384
+    "g95": 934,
+    "g10": 2388
    },
    "basis": {
     "n90": 16,
@@ -4847,7 +4847,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -64,
-   "psa9_net": 38
+   "psa9_net": 30
   },
   {
    "title": "Pokemon - Snorlax Holo 11/64 Jungle PSA 6",
@@ -4873,11 +4873,11 @@
    "matched": "Snorlax #11   Pokemon Jungle",
    "aud": {
     "raw": 108,
-    "g7": 215,
-    "g8": 391,
-    "g9": 600,
-    "g95": 641,
-    "g10": 27945
+    "g7": 216,
+    "g8": 392,
+    "g9": 601,
+    "g95": 642,
+    "g10": 27991
    },
    "basis": {
     "grade": "PSA 6",
@@ -4972,11 +4972,11 @@
    "matched": "Pikachu #115   Pokemon Black & White",
    "aud": {
     "raw": 126,
-    "g7": 274,
-    "g8": 373,
-    "g9": 767,
-    "g95": 843,
-    "g10": 9232
+    "g7": 275,
+    "g8": 374,
+    "g9": 768,
+    "g95": 845,
+    "g10": 9247
    },
    "basis": {
     "n90": 3,
@@ -4985,13 +4985,13 @@
     "pc_avg": 81.86,
     "grade": "raw (NM)"
    },
-   "value": 199,
+   "value": 200,
    "landed": 247,
-   "gap": 0.26,
+   "gap": 0.25,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -33,
-   "psa9_net": 188
+   "psa8_net": -32,
+   "psa9_net": 189
   },
   {
    "title": "Pokemon - Gastly 57/144 Rev Holo Skyridge",
@@ -5016,12 +5016,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/gastly-reverse-holo-57",
    "matched": "Gastly [Reverse Holo] #57   Pokemon Skyridge",
    "aud": {
-    "raw": 265,
-    "g7": 455,
-    "g8": 507,
-    "g9": 637,
-    "g95": 701,
-    "g10": 13204
+    "raw": 266,
+    "g7": 456,
+    "g8": 508,
+    "g9": 638,
+    "g95": 702,
+    "g10": 13225
    },
    "basis": {
     "n90": 3,
@@ -5035,8 +5035,8 @@
    "gap": 0.68,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -175,
-   "psa9_net": -2
+   "psa8_net": -174,
+   "psa9_net": -1
   },
   {
    "title": "Pokemon - Venusaur Holo Black Star Promo #13 PSA 6",
@@ -5139,8 +5139,8 @@
     "g7": 77,
     "g8": 90,
     "g9": 136,
-    "g95": 192,
-    "g10": 575
+    "g95": 193,
+    "g10": 576
    },
    "basis": {
     "n90": 30,
@@ -5252,17 +5252,17 @@
     "g10": 113
    },
    "basis": {
-    "n90": 4,
+    "n90": 3,
     "last": "2026-11-29",
     "basis": "90-day median",
     "pc_avg": 73.82,
     "grade": "PSA 10"
    },
-   "value": 126,
-   "landed": 188,
-   "gap": 0.04,
+   "value": 135,
+   "landed": 199,
+   "gap": -0.03,
    "thin": false,
-   "signal": "OVER-US"
+   "signal": "FAIR"
   },
   {
    "title": "Pokemon - Rayquaza 015/052 (JPN)",
@@ -5288,11 +5288,11 @@
    "matched": "Rayquaza #15   Pokemon Japanese Holon Phantom",
    "aud": {
     "raw": 283,
-    "g7": 753,
-    "g8": 791,
-    "g9": 1569,
-    "g95": 1727,
-    "g10": 11001
+    "g7": 750,
+    "g8": 792,
+    "g9": 1607,
+    "g95": 1768,
+    "g10": 11009
    },
    "basis": {
     "n90": 3,
@@ -5301,13 +5301,13 @@
     "pc_avg": 184.26,
     "grade": "raw (NM)"
    },
-   "value": 368,
+   "value": 369,
    "landed": 433,
-   "gap": -0.15,
+   "gap": -0.16,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 218,
-   "psa9_net": 827
+   "psa8_net": 219,
+   "psa9_net": 829
   },
   {
    "title": "Pokemon - Rayquaza Promo 144/BW-P (JPN) Sealed",
@@ -5368,23 +5368,23 @@
    "matched": "Pikachu [General Mills 2017] #SM86   Pokemon Promo",
    "aud": {
     "raw": 71,
-    "g8": 460,
-    "g9": 1764,
-    "g95": 1940,
-    "g10": 2760
+    "g8": 461,
+    "g9": 1767,
+    "g95": 1943,
+    "g10": 2765
    },
    "basis": {
-    "n90": 4,
+    "n90": 3,
     "last": "2026-12-10",
     "basis": "90-day median",
     "pc_avg": 300.05,
     "grade": "PSA 8"
    },
-   "value": 462,
-   "landed": 558,
-   "gap": 0.32,
+   "value": 614,
+   "landed": 725,
+   "gap": -0.0,
    "thin": false,
-   "signal": "OVER"
+   "signal": "FAIR"
   },
   {
    "title": "Pokemon - Metagross Ex 95/108 Ex Power Keepers PSA 1",
@@ -5411,10 +5411,10 @@
    "aud": {
     "raw": 116,
     "g7": 252,
-    "g8": 518,
-    "g9": 1089,
-    "g95": 1198,
-    "g10": 9202
+    "g8": 519,
+    "g9": 1091,
+    "g95": 1200,
+    "g10": 9217
    },
    "basis": {
     "grade": "PSA 1",
@@ -5454,9 +5454,9 @@
     "raw": 33,
     "g7": 61,
     "g8": 77,
-    "g9": 164,
+    "g9": 165,
     "g95": 173,
-    "g10": 1702
+    "g10": 1705
    },
    "basis": {
     "n90": 8,
@@ -5498,11 +5498,11 @@
     "g7": 80,
     "g8": 106,
     "g9": 215,
-    "g95": 236,
-    "g10": 1360
+    "g95": 237,
+    "g10": 1363
    },
    "basis": {
-    "n90": 22,
+    "n90": 20,
     "last": "2026-12-15",
     "basis": "45-day median (falling)",
     "pc_avg": 69.19,
@@ -5580,12 +5580,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/typhlosion-reverse-holo-64",
    "matched": "Typhlosion [Reverse Holo] #64   Pokemon Expedition",
    "aud": {
-    "raw": 153,
+    "raw": 154,
     "g7": 104,
-    "g8": 275,
-    "g9": 941,
-    "g95": 1035,
-    "g10": 5350
+    "g8": 276,
+    "g9": 942,
+    "g95": 1037,
+    "g10": 5358
    },
    "basis": {
     "n90": 3,
@@ -5595,12 +5595,12 @@
     "grade": "raw (NM)"
    },
    "value": 207,
-   "landed": 255,
+   "landed": 256,
    "gap": 0.99,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -245,
-   "psa9_net": 207
+   "psa9_net": 209
   },
   {
    "title": "Pokemon - Golbat 60/144 Rev Holo Skyridge",
@@ -5625,12 +5625,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/golbat-reverse-holo-60",
    "matched": "Golbat [Reverse Holo] #60   Pokemon Skyridge",
    "aud": {
-    "raw": 341,
+    "raw": 342,
     "g7": 311,
-    "g8": 530,
-    "g9": 822,
-    "g95": 905,
-    "g10": 4164
+    "g8": 531,
+    "g9": 823,
+    "g95": 906,
+    "g10": 4171
    },
    "basis": {
     "n90": 3,
@@ -5639,13 +5639,13 @@
     "pc_avg": 222.66,
     "grade": "raw (NM)"
    },
-   "value": 368,
-   "landed": 432,
-   "gap": 0.04,
+   "value": 369,
+   "landed": 433,
+   "gap": 0.03,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -56,
-   "psa9_net": 277
+   "psa8_net": -55,
+   "psa9_net": 278
   },
   {
    "title": "Pokemon - Typhlosion 65/165 Rev Holo Expedition",
@@ -5673,9 +5673,9 @@
     "raw": 90,
     "g7": 191,
     "g8": 192,
-    "g9": 581,
-    "g95": 640,
-    "g10": 4754
+    "g9": 582,
+    "g95": 641,
+    "g10": 4762
    },
    "basis": {
     "n90": 10,
@@ -5690,7 +5690,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -162,
-   "psa9_net": 79
+   "psa9_net": 80
   },
   {
    "title": "Pokemon - Vulpix 116/147 Rev Holo Aquapolis",
@@ -5722,10 +5722,10 @@
    "aud": {
     "raw": 138,
     "g7": 245,
-    "g8": 339,
+    "g8": 340,
     "g9": 366,
     "g95": 402,
-    "g10": 7208
+    "g10": 7220
    },
    "basis": {
     "n90": 9,
@@ -5740,7 +5740,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -125,
-   "psa9_net": -105
+   "psa9_net": -104
   },
   {
    "title": "Pokemon- Venusaur 67/165 Rev Holo Expedition",
@@ -5766,11 +5766,11 @@
    "matched": "Venusaur [Reverse Holo] #67   Pokemon Expedition",
    "aud": {
     "raw": 153,
-    "g7": 199,
-    "g8": 346,
-    "g9": 843,
-    "g95": 928,
-    "g10": 6531
+    "g7": 200,
+    "g8": 347,
+    "g9": 845,
+    "g95": 929,
+    "g10": 6542
    },
    "basis": {
     "n90": 9,
@@ -5779,13 +5779,13 @@
     "pc_avg": 99.5,
     "grade": "raw (NM)"
    },
-   "value": 245,
-   "landed": 297,
-   "gap": 0.19,
+   "value": 246,
+   "landed": 298,
+   "gap": 0.18,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -110,
-   "psa9_net": 279
+   "psa9_net": 281
   },
   {
    "title": "Pokemon - Venusaur 68/165 Rev Holo Expedition",
@@ -5810,12 +5810,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-68",
    "matched": "Venusaur [Reverse Holo] #68   Pokemon Expedition",
    "aud": {
-    "raw": 127,
-    "g7": 173,
-    "g8": 264,
-    "g9": 939,
-    "g95": 1034,
-    "g10": 6437
+    "raw": 128,
+    "g7": 174,
+    "g8": 265,
+    "g9": 941,
+    "g95": 1035,
+    "g10": 6447
    },
    "basis": {
     "n90": 10,
@@ -5829,8 +5829,8 @@
    "gap": 0.7,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -101,
-   "psa9_net": 259
+   "psa8_net": -100,
+   "psa9_net": 260
   },
   {
    "title": "Pokemon - Arcanine 2/147 Aquapolis",
@@ -5855,7 +5855,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/arcanine-2",
    "matched": "Arcanine #2   Pokemon Aquapolis",
    "aud": {
-    "raw": 179,
+    "raw": 180,
     "g7": 140,
     "g8": 285,
     "g9": 313,
@@ -5901,11 +5901,11 @@
    "matched": "Cyndaquil [Reverse Holo] #104   Pokemon Expedition",
    "aud": {
     "raw": 111,
-    "g7": 165,
+    "g7": 166,
     "g8": 327,
-    "g9": 695,
-    "g95": 765,
-    "g10": 6448
+    "g9": 696,
+    "g95": 767,
+    "g10": 6459
    },
    "basis": {
     "n90": 13,
@@ -5920,7 +5920,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -94,
-   "psa9_net": 193
+   "psa9_net": 194
   },
   {
    "title": "Pokemon- Venusaur 30/165 Rev Holo Expedition",
@@ -5947,10 +5947,10 @@
    "aud": {
     "raw": 142,
     "g7": 168,
-    "g8": 291,
-    "g9": 767,
-    "g95": 843,
-    "g10": 6926
+    "g8": 292,
+    "g9": 768,
+    "g95": 845,
+    "g10": 6937
    },
    "basis": {
     "n90": 4,
@@ -5964,8 +5964,8 @@
    "gap": 0.74,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -127,
-   "psa9_net": 269
+   "psa8_net": -126,
+   "psa9_net": 279
   },
   {
    "title": "Pokemon - Vulpix 116/147 Rev Holo Aquapolis",
@@ -5997,10 +5997,10 @@
    "aud": {
     "raw": 138,
     "g7": 245,
-    "g8": 339,
+    "g8": 340,
     "g9": 366,
     "g95": 402,
-    "g10": 7208
+    "g10": 7220
    },
    "basis": {
     "n90": 9,
@@ -6015,7 +6015,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -75,
-   "psa9_net": -55
+   "psa9_net": -54
   },
   {
    "title": "Pokemon - Magneton 20/144 Rev Holo Skyridge",
@@ -6048,9 +6048,9 @@
     "raw": 78,
     "g7": 60,
     "g8": 76,
-    "g9": 459,
+    "g9": 460,
     "g95": 505,
-    "g10": 2876
+    "g10": 2880
    },
    "basis": {
     "n90": 4,
@@ -6065,7 +6065,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -272,
-   "psa9_net": 195
+   "psa9_net": 196
   },
   {
    "title": "Pokemon - Onix 98/147 Rev Holo Aquapolis",
@@ -6094,8 +6094,8 @@
     "g7": 76,
     "g8": 351,
     "g9": 425,
-    "g95": 626,
-    "g10": 7438
+    "g95": 627,
+    "g10": 7450
    },
    "basis": {
     "n90": 3,
@@ -6138,9 +6138,9 @@
     "raw": 124,
     "g7": 154,
     "g8": 157,
-    "g9": 607,
-    "g95": 667,
-    "g10": 5318
+    "g9": 608,
+    "g95": 668,
+    "g10": 5327
    },
    "basis": {
     "n90": 3,
@@ -6150,12 +6150,12 @@
     "grade": "raw (NM)"
    },
    "value": 230,
-   "landed": 280,
+   "landed": 281,
    "gap": 0.05,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -208,
-   "psa9_net": 269
+   "psa9_net": 270
   },
   {
    "title": "Pokemon - Cyndaquil 104/165 Rev Holo Expedition",
@@ -6181,11 +6181,11 @@
    "matched": "Cyndaquil [Reverse Holo] #104   Pokemon Expedition",
    "aud": {
     "raw": 111,
-    "g7": 165,
+    "g7": 166,
     "g8": 327,
-    "g9": 695,
-    "g95": 765,
-    "g10": 6448
+    "g9": 696,
+    "g95": 767,
+    "g10": 6459
    },
    "basis": {
     "n90": 13,
@@ -6200,7 +6200,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -74,
-   "psa9_net": 213
+   "psa9_net": 214
   },
   {
    "title": "Pokemon- Venusaur 67/165 Rev Holo Expedition",
@@ -6226,11 +6226,11 @@
    "matched": "Venusaur [Reverse Holo] #67   Pokemon Expedition",
    "aud": {
     "raw": 153,
-    "g7": 199,
-    "g8": 346,
-    "g9": 843,
-    "g95": 928,
-    "g10": 6531
+    "g7": 200,
+    "g8": 347,
+    "g9": 845,
+    "g95": 929,
+    "g10": 6542
    },
    "basis": {
     "n90": 9,
@@ -6239,13 +6239,13 @@
     "pc_avg": 99.5,
     "grade": "raw (NM)"
    },
-   "value": 245,
-   "landed": 297,
+   "value": 246,
+   "landed": 298,
    "gap": -0.06,
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -50,
-   "psa9_net": 339
+   "psa9_net": 341
   },
   {
    "title": "Pokemon- Venonat 112/144 Rev Holo Skyridge",
@@ -6272,10 +6272,10 @@
    "aud": {
     "raw": 146,
     "g7": 216,
-    "g8": 383,
+    "g8": 384,
     "g9": 462,
     "g95": 508,
-    "g10": 1223
+    "g10": 1225
    },
    "basis": {
     "n90": 2,
@@ -6289,8 +6289,8 @@
    "gap": 0.45,
    "thin": true,
    "signal": "OVER",
-   "psa8_net": -1,
-   "psa9_net": 65
+   "psa8_net": 0,
+   "psa9_net": 66
   },
   {
    "title": "Pokemon - Beedrill 5/144 Rev Holo Skyridge",
@@ -6324,8 +6324,8 @@
     "g7": 87,
     "g8": 171,
     "g9": 350,
-    "g95": 385,
-    "g10": 2138
+    "g95": 386,
+    "g10": 2141
    },
    "basis": {
     "n90": 2,
@@ -6339,8 +6339,8 @@
    "gap": 1.74,
    "thin": true,
    "signal": "OVER",
-   "psa8_net": -141,
-   "psa9_net": -31
+   "psa8_net": -140,
+   "psa9_net": -30
   },
   {
    "title": "Pokemon - Rapidash 31/147 Rev Holo Aquapolis",
@@ -6370,22 +6370,22 @@
     "g8": 156,
     "g9": 227,
     "g95": 250,
-    "g10": 3129
+    "g10": 3134
    },
    "basis": {
-    "n90": 5,
+    "n90": 4,
     "last": "2026-12-16",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 55.0,
     "grade": "raw (NM)"
    },
-   "value": 130,
+   "value": 131,
    "landed": 171,
-   "gap": 0.62,
+   "gap": 0.61,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -179,
-   "psa9_net": -124
+   "psa9_net": -123
   },
   {
    "title": "Pokemon - Cyndaquil 104/165 Rev Holo Expedition",
@@ -6411,11 +6411,11 @@
    "matched": "Cyndaquil [Reverse Holo] #104   Pokemon Expedition",
    "aud": {
     "raw": 111,
-    "g7": 165,
+    "g7": 166,
     "g8": 327,
-    "g9": 695,
-    "g95": 765,
-    "g10": 6448
+    "g9": 696,
+    "g95": 767,
+    "g10": 6459
    },
    "basis": {
     "n90": 13,
@@ -6430,7 +6430,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -44,
-   "psa9_net": 243
+   "psa9_net": 244
   },
   {
    "title": "Pokemon - Nidoran 81/144 Rev Holo Skyridge",
@@ -6456,11 +6456,11 @@
    "matched": "Nidoran [Reverse Holo] #81   Pokemon Skyridge",
    "aud": {
     "raw": 79,
-    "g7": 135,
+    "g7": 136,
     "g8": 230,
-    "g9": 582,
-    "g95": 641,
-    "g10": 2509
+    "g9": 583,
+    "g95": 642,
+    "g10": 2513
    },
    "basis": {
     "n90": 3,
@@ -6469,13 +6469,13 @@
     "pc_avg": 51.4,
     "grade": "raw (NM)"
    },
-   "value": 113,
-   "landed": 152,
-   "gap": 0.78,
+   "value": 114,
+   "landed": 153,
+   "gap": 0.76,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -111,
-   "psa9_net": 181
+   "psa9_net": 182
   },
   {
    "title": "Pokemon- Golem 14/165 Holo Expedition",
@@ -6538,7 +6538,7 @@
     "g8": 137,
     "g9": 422,
     "g95": 465,
-    "g10": 623
+    "g10": 624
    },
    "basis": {
     "n90": 7,
@@ -6553,7 +6553,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -184,
-   "psa9_net": 39
+   "psa9_net": 40
   },
   {
    "title": "Pokemon- Venusaur 30/165 Rev Holo Expedition",
@@ -6580,10 +6580,10 @@
    "aud": {
     "raw": 142,
     "g7": 168,
-    "g8": 291,
-    "g9": 767,
-    "g95": 843,
-    "g10": 6926
+    "g8": 292,
+    "g9": 768,
+    "g95": 845,
+    "g10": 6937
    },
    "basis": {
     "n90": 4,
@@ -6597,8 +6597,8 @@
    "gap": 0.33,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -67,
-   "psa9_net": 329
+   "psa8_net": -66,
+   "psa9_net": 339
   },
   {
    "title": "Pokemon- Tangela 112/147 Rev Holo Aquapolis",
@@ -6625,10 +6625,10 @@
    "aud": {
     "raw": 123,
     "g7": 123,
-    "g8": 153,
-    "g9": 383,
+    "g8": 154,
+    "g9": 384,
     "g95": 422,
-    "g10": 3229
+    "g10": 3234
    },
    "basis": {
     "n90": 10,
@@ -6637,13 +6637,13 @@
     "pc_avg": 80.0,
     "grade": "raw (NM)"
    },
-   "value": 153,
+   "value": 154,
    "landed": 196,
-   "gap": 0.25,
+   "gap": 0.24,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -161,
-   "psa9_net": 19
+   "psa9_net": 20
   },
   {
    "title": "Pokemon - Nidoqueen 22/144 Rev Holo Skyridge",
@@ -6670,10 +6670,10 @@
    "aud": {
     "raw": 114,
     "g7": 144,
-    "g8": 179,
+    "g8": 180,
     "g9": 485,
-    "g95": 534,
-    "g10": 2224
+    "g95": 535,
+    "g10": 2227
    },
    "basis": {
     "n90": 4,
@@ -6682,13 +6682,13 @@
     "pc_avg": 74.03,
     "grade": "raw (NM)"
    },
-   "value": 157,
+   "value": 158,
    "landed": 201,
    "gap": 0.15,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -120,
-   "psa9_net": 134
+   "psa8_net": -119,
+   "psa9_net": 135
   },
   {
    "title": "Pokemon - Houndour 86/147 Rev Holo Skyridge",
@@ -6751,9 +6751,9 @@
     "raw": 119,
     "g7": 54,
     "g8": 205,
-    "g9": 370,
-    "g95": 684,
-    "g10": 698
+    "g9": 371,
+    "g95": 685,
+    "g10": 700
    },
    "basis": {
     "n90": 1,
@@ -6768,7 +6768,7 @@
    "thin": true,
    "signal": "OVER",
    "psa8_net": -96,
-   "psa9_net": 45
+   "psa9_net": 46
   },
   {
    "title": "Pokemon - Bellossom 5/147 Rev Holo Aquapolis",
@@ -6798,7 +6798,7 @@
     "g8": 70,
     "g9": 230,
     "g95": 253,
-    "g10": 3067
+    "g10": 3072
    },
    "basis": {
     "n90": 4,
@@ -6808,7 +6808,7 @@
     "grade": "raw (NM)"
    },
    "value": 81,
-   "landed": 116,
+   "landed": 117,
    "gap": 1.11,
    "thin": false,
    "signal": "OVER",
@@ -6841,9 +6841,9 @@
     "raw": 40,
     "g7": 31,
     "g8": 133,
-    "g9": 176,
+    "g9": 177,
     "g95": 195,
-    "g10": 2614
+    "g10": 2618
    },
    "basis": {
     "n90": 4,
@@ -6853,7 +6853,7 @@
     "grade": "raw (NM)"
    },
    "value": 55,
-   "landed": 87,
+   "landed": 88,
    "gap": 1.93,
    "thin": false,
    "signal": "OVER",
@@ -6893,7 +6893,7 @@
     "g8": 88,
     "g9": 327,
     "g95": 359,
-    "g10": 2383
+    "g10": 2387
    },
    "basis": {
     "n90": 8,
@@ -6908,7 +6908,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -182,
-   "psa9_net": 59
+   "psa9_net": 39
   },
   {
    "title": "Pokemon - Victreebel 42/147 Rev Holo Aquapolis",
@@ -6936,9 +6936,9 @@
     "raw": 40,
     "g7": 31,
     "g8": 133,
-    "g9": 176,
+    "g9": 177,
     "g95": 195,
-    "g10": 2614
+    "g10": 2618
    },
    "basis": {
     "n90": 4,
@@ -6948,7 +6948,7 @@
     "grade": "raw (NM)"
    },
    "value": 55,
-   "landed": 87,
+   "landed": 88,
    "gap": 1.93,
    "thin": false,
    "signal": "OVER",
@@ -6982,8 +6982,8 @@
     "g7": 106,
     "g8": 186,
     "g9": 374,
-    "g95": 411,
-    "g10": 4371
+    "g95": 412,
+    "g10": 4378
    },
    "basis": {
     "n90": 4,
@@ -6992,13 +6992,13 @@
     "pc_avg": 66.38,
     "grade": "raw (NM)"
    },
-   "value": 137,
+   "value": 138,
    "landed": 179,
-   "gap": 0.18,
+   "gap": 0.17,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -93,
-   "psa9_net": 86
+   "psa9_net": 87
   },
   {
    "title": "Pokemon - Zubat 117/144 Rev Holo Skyridge",
@@ -7026,9 +7026,9 @@
     "raw": 101,
     "g7": 132,
     "g8": 220,
-    "g9": 489,
-    "g95": 538,
-    "g10": 1503
+    "g9": 490,
+    "g95": 539,
+    "g10": 1506
    },
    "basis": {
     "n90": 5,
@@ -7042,8 +7042,8 @@
    "gap": 0.39,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -79,
-   "psa9_net": 124
+   "psa8_net": -78,
+   "psa9_net": 140
   },
   {
    "title": "Pokemon - Weedle 114/144 Rev Holo Skyridge",
@@ -7070,10 +7070,10 @@
    "aud": {
     "raw": 138,
     "g7": 24,
-    "g8": 383,
-    "g9": 399,
+    "g8": 384,
+    "g9": 400,
     "g95": 439,
-    "g10": 4601
+    "g10": 4608
    },
    "basis": {
     "n90": 3,
@@ -7087,8 +7087,8 @@
    "gap": -0.3,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 49,
-   "psa9_net": 77
+   "psa8_net": 50,
+   "psa9_net": 124
   },
   {
    "title": "Pokemon - Cyndaquil 105/165 Rev Holo Expedition",
@@ -7115,10 +7115,10 @@
    "aud": {
     "raw": 93,
     "g7": 154,
-    "g8": 376,
-    "g9": 856,
-    "g95": 942,
-    "g10": 1879
+    "g8": 377,
+    "g9": 858,
+    "g95": 943,
+    "g10": 1882
    },
    "basis": {
     "n90": 4,
@@ -7132,8 +7132,8 @@
    "gap": -0.02,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 36,
-   "psa9_net": 465
+   "psa8_net": 37,
+   "psa9_net": 466
   },
   {
    "title": "Pokemon - Magby 17/165 Holo Expedition",
@@ -7222,7 +7222,7 @@
     "raw": 65,
     "g9": 72,
     "g95": 80,
-    "g10": 197
+    "g10": 198
    },
    "basis": {
     "n90": 8,
@@ -7231,13 +7231,13 @@
     "pc_avg": 42.34,
     "grade": "raw (NM)"
    },
-   "value": 110,
+   "value": 111,
    "landed": 149,
    "gap": -0.54,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": null,
-   "psa9_net": -85
+   "psa9_net": -84
   },
   {
    "title": "Pokemon Golduck 50B/147 Rev Holo Aquapolis",
@@ -7266,8 +7266,8 @@
     "g7": 60,
     "g8": 74,
     "g9": 307,
-    "g95": 337,
-    "g10": 3053
+    "g95": 338,
+    "g10": 3058
    },
    "basis": {
     "n90": 4,
@@ -7282,7 +7282,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -393,
-   "psa9_net": -211
+   "psa9_net": -210
   },
   {
    "title": "Pokemon - Slowking 34/147 Rev Holo Skyridge",
@@ -7340,9 +7340,9 @@
     "raw": 126,
     "g7": 124,
     "g8": 401,
-    "g9": 889,
-    "g95": 978,
-    "g10": 4723
+    "g9": 891,
+    "g95": 980,
+    "g10": 4731
    },
    "basis": {
     "n90": 9,
@@ -7356,8 +7356,8 @@
    "gap": 0.31,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 96,
-   "psa9_net": 486
+   "psa8_net": 97,
+   "psa9_net": 487
   },
   {
    "title": "Pokemon - Omastar 23/144 Rev Holo Skyridge",
@@ -7385,9 +7385,9 @@
     "raw": 116,
     "g7": 84,
     "g8": 273,
-    "g9": 304,
-    "g95": 535,
-    "g10": 1434
+    "g9": 305,
+    "g95": 536,
+    "g10": 1436
    },
    "basis": {
     "n90": 6,
@@ -7401,8 +7401,8 @@
    "gap": 0.22,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -152,
-   "psa9_net": -143
+   "psa8_net": -151,
+   "psa9_net": -142
   },
   {
    "title": "Pokemon - Wobbuffet 45/144 Rev Holo Skyridge",
@@ -7432,12 +7432,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/wobbuffet-reverse-holo-45",
    "matched": "Wobbuffet [Reverse Holo] #45   Pokemon Skyridge",
    "aud": {
-    "raw": 107,
-    "g7": 229,
-    "g8": 410,
-    "g9": 514,
-    "g95": 503,
-    "g10": 514
+    "raw": 108,
+    "g7": 230,
+    "g8": 411,
+    "g9": 515,
+    "g95": 504,
+    "g10": 515
    },
    "basis": {
     "n90": 7,
@@ -7446,13 +7446,13 @@
     "pc_avg": 70.0,
     "grade": "raw (NM)"
    },
-   "value": 107,
+   "value": 108,
    "landed": 146,
-   "gap": 1.72,
+   "gap": 1.69,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -60,
-   "psa9_net": -22
+   "psa8_net": -59,
+   "psa9_net": -21
   },
   {
    "title": "Pokemon - Wobbuffet 45/144 Rev Holo Skyridge",
@@ -7482,12 +7482,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/wobbuffet-reverse-holo-45",
    "matched": "Wobbuffet [Reverse Holo] #45   Pokemon Skyridge",
    "aud": {
-    "raw": 107,
-    "g7": 229,
-    "g8": 410,
-    "g9": 514,
-    "g95": 503,
-    "g10": 514
+    "raw": 108,
+    "g7": 230,
+    "g8": 411,
+    "g9": 515,
+    "g95": 504,
+    "g10": 515
    },
    "basis": {
     "n90": 7,
@@ -7496,13 +7496,13 @@
     "pc_avg": 70.0,
     "grade": "raw (NM)"
    },
-   "value": 107,
+   "value": 108,
    "landed": 146,
-   "gap": 1.72,
+   "gap": 1.69,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -60,
-   "psa9_net": -22
+   "psa8_net": -59,
+   "psa9_net": -21
   },
   {
    "title": "Pokemon - Misdreavus 39/144 Rev Holo Skyridge",
@@ -7532,12 +7532,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/misdreavus-reverse-holo-39",
    "matched": "Misdreavus [Reverse Holo] #39   Pokemon Skyridge",
    "aud": {
-    "raw": 176,
+    "raw": 177,
     "g7": 150,
     "g8": 301,
-    "g9": 460,
-    "g95": 473,
-    "g10": 552
+    "g9": 461,
+    "g95": 474,
+    "g10": 553
    },
    "basis": {
     "n90": 3,
@@ -7551,8 +7551,8 @@
    "gap": 0.13,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -93,
-   "psa9_net": 9
+   "psa8_net": -92,
+   "psa9_net": 10
   },
   {
    "title": "Pokemon - Haunter 80/165 Rev Holo Expedition",
@@ -7579,10 +7579,10 @@
    "aud": {
     "raw": 150,
     "g7": 229,
-    "g8": 507,
-    "g9": 810,
-    "g95": 891,
-    "g10": 2359
+    "g8": 508,
+    "g9": 811,
+    "g95": 892,
+    "g10": 2363
    },
    "basis": {
     "n90": 11,
@@ -7592,12 +7592,12 @@
     "grade": "raw (NM)"
    },
    "value": 310,
-   "landed": 368,
+   "landed": 369,
    "gap": -0.16,
    "thin": false,
    "signal": "FAIR",
    "psa8_net": 195,
-   "psa9_net": 283
+   "psa9_net": 284
   },
   {
    "title": "Pokemon - Tentacruel 38/147 Rev Holo Aquapolis",
@@ -7627,7 +7627,7 @@
     "g8": 176,
     "g9": 288,
     "g95": 316,
-    "g10": 922
+    "g10": 923
    },
    "basis": {
     "n90": 4,
@@ -7637,11 +7637,11 @@
     "grade": "raw (NM)"
    },
    "value": 107,
-   "landed": 145,
+   "landed": 146,
    "gap": 0.69,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -134,
+   "psa8_net": -133,
    "psa9_net": -73
   },
   {
@@ -7672,27 +7672,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/starmie-reverse-holo-30",
    "matched": "Starmie [Reverse Holo] #30   Pokemon Skyridge",
    "aud": {
-    "raw": 165,
+    "raw": 169,
     "g7": 62,
-    "g8": 244,
+    "g8": 245,
     "g9": 502,
-    "g95": 589,
-    "g10": 601
+    "g95": 590,
+    "g10": 602
    },
    "basis": {
     "n90": 8,
     "last": "2026-12-16",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 107.62,
+    "pc_avg": 110.0,
     "grade": "raw (NM)"
    },
-   "value": 199,
+   "value": 200,
    "landed": 247,
    "gap": -0.09,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -1,
-   "psa9_net": 244
+   "psa8_net": -97,
+   "psa9_net": 227
   },
   {
    "title": "Pokemon - Lanturn 20/147 Rev Holo Aquapolis",
@@ -7725,9 +7725,9 @@
     "raw": 55,
     "g7": 80,
     "g8": 100,
-    "g9": 270,
+    "g9": 271,
     "g95": 298,
-    "g10": 1323
+    "g10": 1325
    },
    "basis": {
     "n90": 5,
@@ -7741,8 +7741,8 @@
    "gap": 1.01,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -183,
-   "psa9_net": -18
+   "psa8_net": -182,
+   "psa9_net": -17
   },
   {
    "title": "Pokemon - Kadabra 84/165 Rev Holo Expedition",
@@ -7774,10 +7774,10 @@
    "aud": {
     "raw": 122,
     "g7": 184,
-    "g8": 268,
-    "g9": 744,
-    "g95": 819,
-    "g10": 893
+    "g8": 269,
+    "g9": 745,
+    "g95": 820,
+    "g10": 894
    },
    "basis": {
     "n90": 13,
@@ -7787,12 +7787,12 @@
     "grade": "raw (NM)"
    },
    "value": 168,
-   "landed": 212,
+   "landed": 213,
    "gap": 0.02,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -9,
-   "psa9_net": 322
+   "psa8_net": -8,
+   "psa9_net": 323
   },
   {
    "title": "Pokemon - Kadabra 84/165 Rev Holo Expedition",
@@ -7824,10 +7824,10 @@
    "aud": {
     "raw": 122,
     "g7": 184,
-    "g8": 268,
-    "g9": 744,
-    "g95": 819,
-    "g10": 893
+    "g8": 269,
+    "g9": 745,
+    "g95": 820,
+    "g10": 894
    },
    "basis": {
     "n90": 13,
@@ -7837,12 +7837,12 @@
     "grade": "raw (NM)"
    },
    "value": 168,
-   "landed": 212,
+   "landed": 213,
    "gap": 0.02,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -9,
-   "psa9_net": 322
+   "psa8_net": -8,
+   "psa9_net": 323
   },
   {
    "title": "Pokemon - Aerodactyl 1/144 Skyridge",
@@ -7870,9 +7870,9 @@
     "raw": 66,
     "g7": 45,
     "g8": 146,
-    "g9": 230,
+    "g9": 231,
     "g95": 253,
-    "g10": 813
+    "g10": 814
    },
    "basis": {
     "n90": 8,
@@ -7887,7 +7887,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -128,
-   "psa9_net": -71
+   "psa9_net": -70
   },
   {
    "title": "Pokemon - Cloyster 8/165 Rev Holo Expedition",
@@ -7915,9 +7915,9 @@
     "raw": 99,
     "g7": 95,
     "g8": 117,
-    "g9": 347,
+    "g9": 348,
     "g95": 382,
-    "g10": 829
+    "g10": 830
    },
    "basis": {
     "n90": 8,
@@ -7926,13 +7926,13 @@
     "pc_avg": 64.54,
     "grade": "raw (NM)"
    },
-   "value": 119,
+   "value": 120,
    "landed": 159,
-   "gap": 0.27,
+   "gap": 0.26,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -150,
-   "psa9_net": 59
+   "psa8_net": -149,
+   "psa9_net": 60
   },
   {
    "title": "Pokemon - Misdreavus 39/144 Rev Holo Skyridge",
@@ -7962,12 +7962,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/misdreavus-reverse-holo-39",
    "matched": "Misdreavus [Reverse Holo] #39   Pokemon Skyridge",
    "aud": {
-    "raw": 176,
+    "raw": 177,
     "g7": 150,
     "g8": 301,
-    "g9": 460,
-    "g95": 473,
-    "g10": 552
+    "g9": 461,
+    "g95": 474,
+    "g10": 553
    },
    "basis": {
     "n90": 3,
@@ -7981,8 +7981,8 @@
    "gap": -0.39,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 27,
-   "psa9_net": 129
+   "psa8_net": 28,
+   "psa9_net": 130
   },
   {
    "title": "Pokemon- Crobat 4/64 Holo Neo Revelation",
@@ -8046,11 +8046,11 @@
    "matched": "Scyther [No Symbol] #10   Pokemon Jungle",
    "aud": {
     "raw": 54,
-    "g7": 129,
+    "g7": 130,
     "g8": 205,
-    "g9": 460,
-    "g95": 506,
-    "g10": 3106
+    "g9": 461,
+    "g95": 507,
+    "g10": 3111
    },
    "basis": {
     "n90": 3,
@@ -8060,12 +8060,12 @@
     "grade": "raw (NM)"
    },
    "value": 141,
-   "landed": 182,
+   "landed": 183,
    "gap": -0.35,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -26,
-   "psa9_net": 202
+   "psa9_net": 203
   },
   {
    "title": "Pokemon - Wooper 66/147 Rev Holo Aquapolis",
@@ -8090,12 +8090,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/wooper-reverse-holo-66",
    "matched": "Wooper [Reverse Holo] #66   Pokemon Aquapolis",
    "aud": {
-    "raw": 333,
+    "raw": 334,
     "g7": 113,
-    "g8": 605,
-    "g9": 897,
-    "g95": 988,
-    "g10": 23950
+    "g8": 606,
+    "g9": 899,
+    "g95": 989,
+    "g10": 23989
    },
    "basis": {
     "n90": 11,
@@ -8104,13 +8104,13 @@
     "pc_avg": 217.42,
     "grade": "raw (NM)"
    },
-   "value": 498,
-   "landed": 576,
-   "gap": -0.17,
+   "value": 499,
+   "landed": 577,
+   "gap": -0.18,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -18,
-   "psa9_net": 201
+   "psa8_net": -17,
+   "psa9_net": 203
   },
   {
    "title": "Pokemon - Articuno 4/144 Skyridge",
@@ -8136,11 +8136,11 @@
    "matched": "Articuno #4   Pokemon Skyridge",
    "aud": {
     "raw": 97,
-    "g7": 87,
+    "g7": 88,
     "g8": 110,
-    "g9": 796,
-    "g95": 876,
-    "g10": 2782
+    "g9": 797,
+    "g95": 877,
+    "g10": 2786
    },
    "basis": {
     "n90": 4,
@@ -8155,7 +8155,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -195,
-   "psa9_net": 360
+   "psa9_net": 361
   },
   {
    "title": "Pokemon - Blastoise 37/165 Expedition",
@@ -8181,11 +8181,11 @@
    "matched": "Blastoise #37   Pokemon Expedition",
    "aud": {
     "raw": 124,
-    "g7": 133,
+    "g7": 134,
     "g8": 241,
-    "g9": 430,
-    "g95": 474,
-    "g10": 1350
+    "g9": 431,
+    "g95": 475,
+    "g10": 1352
    },
    "basis": {
     "n90": 5,
@@ -8200,7 +8200,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -115,
-   "psa9_net": 41
+   "psa9_net": 33
   },
   {
    "title": "Pokemon - Feraligatr 47/165 Rev Holo Expedition",
@@ -8225,12 +8225,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/feraligatr-reverse-holo-47",
    "matched": "Feraligatr [Reverse Holo] #47   Pokemon Expedition",
    "aud": {
-    "raw": 153,
+    "raw": 154,
     "g7": 77,
     "g8": 373,
-    "g9": 793,
-    "g95": 873,
-    "g10": 4599
+    "g9": 794,
+    "g95": 874,
+    "g10": 4607
    },
    "basis": {
     "n90": 3,
@@ -8239,13 +8239,13 @@
     "pc_avg": 99.99,
     "grade": "raw (NM)"
    },
-   "value": 268,
+   "value": 269,
    "landed": 323,
    "gap": -0.4,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 108,
-   "psa9_net": 586
+   "psa8_net": 109,
+   "psa9_net": 587
   },
   {
    "title": "Pokemon - Poliwag 125/165 Rev Holo Expedition",
@@ -8273,9 +8273,9 @@
     "raw": 75,
     "g7": 37,
     "g8": 167,
-    "g9": 490,
-    "g95": 538,
-    "g10": 1687
+    "g9": 491,
+    "g95": 539,
+    "g10": 1690
    },
    "basis": {
     "n90": 4,
@@ -8289,7 +8289,7 @@
    "gap": 0.74,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -111,
+   "psa8_net": -100,
    "psa9_net": 153
   },
   {
@@ -8319,8 +8319,8 @@
     "g7": 89,
     "g8": 317,
     "g9": 411,
-    "g95": 452,
-    "g10": 1701
+    "g95": 453,
+    "g10": 1704
    },
    "basis": {
     "n90": 6,
@@ -8329,8 +8329,8 @@
     "pc_avg": 110.24,
     "grade": "raw (NM)"
    },
-   "value": 222,
-   "landed": 272,
+   "value": 223,
+   "landed": 273,
    "gap": -0.05,
    "thin": false,
    "signal": "FAIR",
@@ -8363,9 +8363,9 @@
     "raw": 55,
     "g7": 115,
     "g8": 139,
-    "g9": 203,
+    "g9": 204,
     "g95": 224,
-    "g10": 920
+    "g10": 922
    },
    "basis": {
     "n90": 4,
@@ -8410,7 +8410,7 @@
     "g8": 144,
     "g9": 234,
     "g95": 258,
-    "g10": 1074
+    "g10": 1075
    },
    "basis": {
     "n90": 2,
@@ -8452,7 +8452,7 @@
    "aud": {
     "raw": 82,
     "g8": 52,
-    "g9": 93,
+    "g9": 94,
     "g95": 103,
     "g10": 322
    },
@@ -8497,9 +8497,9 @@
     "raw": 82,
     "g7": 250,
     "g8": 505,
-    "g9": 1616,
-    "g95": 1777,
-    "g10": 3488
+    "g9": 1618,
+    "g95": 1780,
+    "g10": 3493
    },
    "basis": {
     "n90": 4,
@@ -8514,7 +8514,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": 175,
-   "psa9_net": 1100
+   "psa9_net": 1331
   },
   {
    "title": "2018 Pokemon TCG Sun And Moon Lost Thunder Kahili #210 PSA 10 Gem Mint",
@@ -8564,11 +8564,11 @@
    "matched": "Charizard #11   Pokemon Evolutions",
    "aud": {
     "raw": 115,
-    "g7": 140,
+    "g7": 141,
     "g8": 189,
-    "g9": 309,
-    "g95": 613,
-    "g10": 14297
+    "g9": 310,
+    "g95": 614,
+    "g10": 14321
    },
    "basis": {
     "n90": 20,
@@ -8583,7 +8583,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -239,
-   "psa9_net": -137
+   "psa9_net": -136
   },
   {
    "title": "PSA 10 - 2001 WOTC - Pokemon TCG League Promo - Neo Discovery",
@@ -8669,7 +8669,7 @@
     "g8": 31,
     "g9": 46,
     "g95": 51,
-    "g10": 241
+    "g10": 242
    },
    "basis": {
     "n90": 2,
@@ -8678,7 +8678,7 @@
     "thin": true,
     "grade": "PSA 10"
    },
-   "value": 241,
+   "value": 242,
    "landed": 315,
    "gap": 0.24,
    "thin": true,
@@ -8816,12 +8816,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/espeon-ex-155",
    "matched": "Espeon ex #155   Pokemon Prismatic Evolutions",
    "aud": {
-    "raw": 297,
+    "raw": 298,
     "g7": 215,
     "g8": 269,
     "g9": 288,
-    "g95": 550,
-    "g10": 1120
+    "g95": 551,
+    "g10": 1121
    },
    "basis": {
     "n90": 40,
@@ -8830,9 +8830,9 @@
     "pc_avg": 193.83,
     "grade": "raw (NM)"
    },
-   "value": 307,
-   "landed": 365,
-   "gap": 0.42,
+   "value": 308,
+   "landed": 366,
+   "gap": 0.41,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -330,
@@ -8889,7 +8889,7 @@
     "g8": 39,
     "g9": 69,
     "g95": 75,
-    "g10": 291
+    "g10": 292
    },
    "basis": {
     "n90": 36,
@@ -8949,7 +8949,7 @@
     "grade": "BGS 9.5"
    },
    "value": 69,
-   "landed": 125,
+   "landed": 126,
    "gap": 1.46,
    "thin": true,
    "signal": "OVER"
@@ -8986,8 +8986,8 @@
     "g7": 61,
     "g8": 74,
     "g9": 85,
-    "g95": 107,
-    "g10": 153
+    "g95": 108,
+    "g10": 154
    },
    "basis": {
     "n90": 4,
@@ -8997,7 +8997,7 @@
     "grade": "PSA 9"
    },
    "value": 69,
-   "landed": 125,
+   "landed": 126,
    "gap": 0.88,
    "thin": false,
    "signal": "OVER"
@@ -9061,11 +9061,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-arceus/raichu-prerelease-staff-27",
    "matched": "Raichu [Prerelease Staff] #27   Pokemon Arceus",
    "aud": {
-    "raw": 1534,
-    "g8": 586,
-    "g9": 1693,
-    "g95": 1862,
-    "g10": 14527
+    "raw": 1536,
+    "g8": 587,
+    "g9": 1696,
+    "g95": 1865,
+    "g10": 14550
    },
    "basis": {
     "n90": 0,
@@ -9074,13 +9074,13 @@
     "thin": true,
     "grade": "raw (NM)"
    },
-   "value": 1534,
-   "landed": 1714,
+   "value": 1536,
+   "landed": 1717,
    "gap": -0.8,
    "thin": true,
    "signal": "UNDER",
    "psa8_net": 69,
-   "psa9_net": 936
+   "psa9_net": 938
   },
   {
    "title": "Pokemon - Elekid King Of Hearts Gold Playing Cards PSA 10",
@@ -9335,27 +9335,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/meowth-reverse-holo-78",
    "matched": "Meowth [Reverse Holo] #78   Pokemon Skyridge",
    "aud": {
-    "raw": 479,
-    "g7": 599,
-    "g8": 930,
-    "g9": 1337,
-    "g95": 1471,
-    "g10": 10850
+    "raw": 480,
+    "g7": 600,
+    "g8": 932,
+    "g9": 1339,
+    "g95": 1473,
+    "g10": 10867
    },
    "basis": {
-    "n90": 3,
+    "n90": 2,
     "last": "2026-11-25",
-    "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 312.42,
+    "basis": "PriceCharting average (mixed condition)",
+    "thin": true,
     "grade": "raw (NM)"
    },
-   "value": 997,
-   "landed": 1124,
-   "gap": -0.36,
-   "thin": false,
-   "signal": "UNDER",
-   "psa8_net": 83,
-   "psa9_net": 228
+   "value": 480,
+   "landed": 555,
+   "gap": 0.34,
+   "thin": true,
+   "signal": "OVER",
+   "psa8_net": 84,
+   "psa9_net": 230
   },
   {
    "title": "Pokemon - Tyranitar 29/165 Rev Holo Expedition",
@@ -9381,11 +9381,11 @@
    "matched": "Tyranitar [Reverse Holo] #29   Pokemon Expedition",
    "aud": {
     "raw": 302,
-    "g7": 146,
-    "g8": 594,
-    "g9": 1130,
-    "g95": 1216,
-    "g10": 6870
+    "g7": 147,
+    "g8": 595,
+    "g9": 1132,
+    "g95": 1218,
+    "g10": 6881
    },
    "basis": {
     "n90": 4,
@@ -9394,13 +9394,13 @@
     "pc_avg": 196.84,
     "grade": "raw (NM)"
    },
-   "value": 314,
-   "landed": 373,
+   "value": 315,
+   "landed": 374,
    "gap": 0.53,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -28,
-   "psa9_net": 314
+   "psa8_net": -27,
+   "psa9_net": 266
   },
   {
    "title": "Pokemon - Gengar 5/62 Holo Fossil 1ST Edition Portuguese",
@@ -9448,12 +9448,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/raikou-reverse-holo-28",
    "matched": "Raikou [Reverse Holo] #28   Pokemon Skyridge",
    "aud": {
-    "raw": 307,
-    "g7": 110,
-    "g8": 137,
-    "g9": 765,
-    "g95": 842,
-    "g10": 3890
+    "raw": 308,
+    "g7": 111,
+    "g8": 138,
+    "g9": 767,
+    "g95": 843,
+    "g10": 3897
    },
    "basis": {
     "n90": 5,
@@ -9462,13 +9462,13 @@
     "pc_avg": 200.21,
     "grade": "raw (NM)"
    },
-   "value": 402,
+   "value": 403,
    "landed": 470,
    "gap": 0.02,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -393,
-   "psa9_net": 84
+   "psa9_net": 85
   },
   {
    "title": "Pokemon- Golduck 50A/147 Rev Holo Aquapolis",
@@ -9495,10 +9495,10 @@
    "aud": {
     "raw": 73,
     "g7": 72,
-    "g8": 204,
-    "g9": 591,
-    "g95": 650,
-    "g10": 920
+    "g8": 205,
+    "g9": 592,
+    "g95": 651,
+    "g10": 922
    },
    "basis": {
     "n90": 3,
@@ -9513,7 +9513,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -284,
-   "psa9_net": 12
+   "psa9_net": 13
   },
   {
    "title": "Pokemon- Golduck 50B/147 Rev Holo Aquapolis",
@@ -9542,8 +9542,8 @@
     "g7": 60,
     "g8": 74,
     "g9": 307,
-    "g95": 337,
-    "g10": 3053
+    "g95": 338,
+    "g10": 3058
    },
    "basis": {
     "n90": 4,
@@ -9558,7 +9558,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -393,
-   "psa9_net": -211
+   "psa9_net": -210
   },
   {
    "title": "Pokemon - Poilwhril 88/144 Rev Holo Skyridge",
@@ -9607,11 +9607,11 @@
    "matched": "Tyranitar #66   Pokemon Expedition",
    "aud": {
     "raw": 103,
-    "g7": 153,
+    "g7": 154,
     "g8": 195,
     "g9": 350,
-    "g95": 385,
-    "g10": 1617
+    "g95": 386,
+    "g10": 1620
    },
    "basis": {
     "n90": 10,
@@ -9625,8 +9625,8 @@
    "gap": 0.71,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -264,
-   "psa9_net": -84
+   "psa8_net": -263,
+   "psa9_net": -83
   },
   {
    "title": "Pokemon - Furret 48/147 Rev Holo Aquapolis",
@@ -9651,27 +9651,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/furret-reverse-holo-48",
    "matched": "Furret [Reverse Holo] #48   Pokemon Aquapolis",
    "aud": {
-    "raw": 156,
+    "raw": 157,
     "g7": 270,
     "g8": 337,
-    "g9": 341,
+    "g9": 342,
     "g95": 376,
-    "g10": 409
+    "g10": 410
    },
    "basis": {
-    "n90": 9,
+    "n90": 8,
     "last": "2026-12-12",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 102.0,
     "grade": "raw (NM)"
    },
-   "value": 184,
-   "landed": 230,
-   "gap": 0.69,
+   "value": 165,
+   "landed": 209,
+   "gap": 0.88,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -137,
-   "psa9_net": -134
+   "psa9_net": -133
   },
   {
    "title": "Pokemon - Delibird 49/144 Rev Holo Skyridge",
@@ -9701,12 +9701,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/delibird-reverse-holo-49",
    "matched": "Delibird [Reverse Holo] #49   Pokemon Skyridge",
    "aud": {
-    "raw": 141,
+    "raw": 142,
     "g7": 77,
     "g8": 334,
     "g9": 367,
-    "g95": 403,
-    "g10": 4641
+    "g95": 404,
+    "g10": 4648
    },
    "basis": {
     "n90": 3,
@@ -9720,7 +9720,7 @@
    "gap": 0.77,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -101,
+   "psa8_net": -100,
    "psa9_net": -114
   },
   {
@@ -9747,11 +9747,11 @@
    "matched": "Raichu [Reverse Holo] #61   Pokemon Expedition",
    "aud": {
     "raw": 145,
-    "g7": 300,
-    "g8": 331,
-    "g9": 1120,
-    "g95": 1231,
-    "g10": 6648
+    "g7": 301,
+    "g8": 332,
+    "g9": 1121,
+    "g95": 1233,
+    "g10": 6659
    },
    "basis": {
     "n90": 4,
@@ -9760,13 +9760,13 @@
     "pc_avg": 94.61,
     "grade": "raw (NM)"
    },
-   "value": 189,
+   "value": 190,
    "landed": 236,
-   "gap": 0.59,
+   "gap": 0.58,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -31,
-   "psa9_net": 705
+   "psa8_net": -30,
+   "psa9_net": 706
   },
   {
    "title": "Pokemon- Persian 42/144 Rev Holo Skyridge",
@@ -9797,11 +9797,11 @@
    "matched": "Persian [Reverse Holo] #42   Pokemon Skyridge",
    "aud": {
     "raw": 71,
-    "g7": 203,
+    "g7": 204,
     "g8": 312,
-    "g9": 368,
-    "g95": 464,
-    "g10": 657
+    "g9": 369,
+    "g95": 465,
+    "g10": 658
    },
    "basis": {
     "n90": 3,
@@ -9815,8 +9815,8 @@
    "gap": 1.22,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -81,
-   "psa9_net": -93
+   "psa8_net": -80,
+   "psa9_net": -92
   },
   {
    "title": "Pokemon - Tyranitar 40/147 Aquapolis",
@@ -9841,12 +9841,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/tyranitar-40",
    "matched": "Tyranitar #40   Pokemon Aquapolis",
    "aud": {
-    "raw": 141,
-    "g7": 222,
-    "g8": 278,
+    "raw": 142,
+    "g7": 223,
+    "g8": 279,
     "g9": 459,
     "g95": 505,
-    "g10": 1135
+    "g10": 1137
    },
    "basis": {
     "n90": 6,
@@ -9861,7 +9861,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -163,
-   "psa9_net": 42
+   "psa9_net": 43
   },
   {
    "title": "Pokemon- Murkrow 79/144 Rev Holo Skyridge",
@@ -9888,10 +9888,10 @@
    "aud": {
     "raw": 216,
     "g7": 98,
-    "g8": 300,
-    "g9": 389,
-    "g95": 428,
-    "g10": 1960
+    "g8": 301,
+    "g9": 390,
+    "g95": 429,
+    "g10": 1963
    },
    "basis": {
     "n90": 8,
@@ -9901,11 +9901,11 @@
     "grade": "raw (NM)"
    },
    "value": 261,
-   "landed": 314,
+   "landed": 315,
    "gap": 0.08,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -128,
+   "psa8_net": -127,
    "psa9_net": -66
   },
   {
@@ -9931,12 +9931,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/pichu-reverse-holo-22",
    "matched": "Pichu [Reverse Holo] #22   Pokemon Expedition",
    "aud": {
-    "raw": 220,
+    "raw": 221,
     "g7": 56,
-    "g8": 592,
-    "g9": 1044,
-    "g95": 1149,
-    "g10": 9231
+    "g8": 593,
+    "g9": 1046,
+    "g95": 1151,
+    "g10": 9246
    },
    "basis": {
     "n90": 8,
@@ -9950,8 +9950,8 @@
    "gap": -0.08,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 164,
-   "psa9_net": 447
+   "psa8_net": 165,
+   "psa9_net": 448
   },
   {
    "title": "Pokemon- Cyndaquil 104/165 Rev Holo Expedition",
@@ -9977,11 +9977,11 @@
    "matched": "Cyndaquil [Reverse Holo] #104   Pokemon Expedition",
    "aud": {
     "raw": 111,
-    "g7": 165,
+    "g7": 166,
     "g8": 327,
-    "g9": 695,
-    "g95": 765,
-    "g10": 6448
+    "g9": 696,
+    "g95": 767,
+    "g10": 6459
    },
    "basis": {
     "n90": 13,
@@ -9996,7 +9996,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -94,
-   "psa9_net": 193
+   "psa9_net": 194
   },
   {
    "title": "Pokemon- Persian 42/144 Rev Holo Skyridge",
@@ -10027,11 +10027,11 @@
    "matched": "Persian [Reverse Holo] #42   Pokemon Skyridge",
    "aud": {
     "raw": 71,
-    "g7": 203,
+    "g7": 204,
     "g8": 312,
-    "g9": 368,
-    "g95": 464,
-    "g10": 657
+    "g9": 369,
+    "g95": 465,
+    "g10": 658
    },
    "basis": {
     "n90": 3,
@@ -10045,8 +10045,8 @@
    "gap": 0.99,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -51,
-   "psa9_net": -63
+   "psa8_net": -50,
+   "psa9_net": -62
   },
   {
    "title": "Pokemon- Ursaring 110/144 Rev Holo Skyridge",
@@ -10071,12 +10071,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/ursaring-reverse-holo-110",
    "matched": "Ursaring [Reverse Holo] #110   Pokemon Skyridge",
    "aud": {
-    "raw": 236,
-    "g7": 205,
-    "g8": 426,
-    "g9": 877,
-    "g95": 1534,
-    "g10": 6729
+    "raw": 237,
+    "g7": 206,
+    "g8": 427,
+    "g9": 879,
+    "g95": 1536,
+    "g10": 6740
    },
    "basis": {
     "n90": 9,
@@ -10085,13 +10085,13 @@
     "pc_avg": 153.97,
     "grade": "raw (NM)"
    },
-   "value": 383,
-   "landed": 449,
+   "value": 384,
+   "landed": 450,
    "gap": -0.32,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": 13,
-   "psa9_net": 524
+   "psa9_net": 526
   },
   {
    "title": "Pokemon - Seel 95/144 Rev Holo Skyridge",
@@ -10116,12 +10116,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/seel-reverse-holo-95",
    "matched": "Seel [Reverse Holo] #95   Pokemon Skyridge",
    "aud": {
-    "raw": 107,
+    "raw": 108,
     "g7": 246,
     "g8": 306,
     "g9": 439,
-    "g95": 555,
-    "g10": 3454
+    "g95": 556,
+    "g10": 3460
    },
    "basis": {
     "n90": 7,
@@ -10130,13 +10130,13 @@
     "pc_avg": 69.99,
     "grade": "raw (NM)"
    },
-   "value": 108,
+   "value": 109,
    "landed": 147,
-   "gap": 1.42,
+   "gap": 1.39,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -111,
-   "psa9_net": 3
+   "psa8_net": -110,
+   "psa9_net": 4
   },
   {
    "title": "Pokemon - Dragonair 75/165 Rev Holo Expedition",
@@ -10164,9 +10164,9 @@
     "raw": 123,
     "g7": 107,
     "g8": 276,
-    "g9": 796,
-    "g95": 876,
-    "g10": 955
+    "g9": 798,
+    "g95": 877,
+    "g10": 957
    },
    "basis": {
     "n90": 11,
@@ -10181,7 +10181,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -115,
-   "psa9_net": 299
+   "psa9_net": 300
   },
   {
    "title": "Pokemon- Meowth 121/165 Rev Holo Expedition",
@@ -10207,11 +10207,11 @@
    "matched": "Meowth [Reverse Holo] #121   Pokemon Expedition",
    "aud": {
     "raw": 96,
-    "g7": 337,
-    "g8": 439,
-    "g9": 843,
-    "g95": 928,
-    "g10": 4984
+    "g7": 338,
+    "g8": 440,
+    "g9": 845,
+    "g95": 929,
+    "g10": 4992
    },
    "basis": {
     "n90": 17,
@@ -10225,8 +10225,8 @@
    "gap": 1.51,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 21,
-   "psa9_net": 339
+   "psa8_net": 22,
+   "psa9_net": 341
   },
   {
    "title": "Pokemon - Tyranitar 40/147 Aquapolis",
@@ -10251,12 +10251,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/tyranitar-40",
    "matched": "Tyranitar #40   Pokemon Aquapolis",
    "aud": {
-    "raw": 141,
-    "g7": 222,
-    "g8": 278,
+    "raw": 142,
+    "g7": 223,
+    "g8": 279,
     "g9": 459,
     "g95": 505,
-    "g10": 1135
+    "g10": 1137
    },
    "basis": {
     "n90": 6,
@@ -10271,7 +10271,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -103,
-   "psa9_net": 102
+   "psa9_net": 103
   },
   {
    "title": "Pokemon - Politoed 25/144 Rev Holo Skyridge",
@@ -10304,9 +10304,9 @@
     "raw": 118,
     "g7": 50,
     "g8": 300,
-    "g9": 748,
-    "g95": 824,
-    "g10": 2232
+    "g9": 750,
+    "g95": 825,
+    "g10": 2235
    },
    "basis": {
     "n90": 3,
@@ -10321,7 +10321,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -76,
-   "psa9_net": 491
+   "psa9_net": 492
   },
   {
    "title": "Pokemon - Kangaskhan 88/147 Rev Holo Aquapolis",
@@ -10353,10 +10353,10 @@
    "aud": {
     "raw": 85,
     "g7": 307,
-    "g8": 383,
+    "g8": 384,
     "g9": 389,
-    "g95": 428,
-    "g10": 2909
+    "g95": 429,
+    "g10": 2914
    },
    "basis": {
     "n90": 10,
@@ -10370,8 +10370,8 @@
    "gap": 0.12,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -1,
-   "psa9_net": 3
+   "psa8_net": 0,
+   "psa9_net": 4
   },
   {
    "title": "Pokemon - Seel 95/144 Rev Holo Skyridge",
@@ -10396,12 +10396,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/seel-reverse-holo-95",
    "matched": "Seel [Reverse Holo] #95   Pokemon Skyridge",
    "aud": {
-    "raw": 107,
+    "raw": 108,
     "g7": 246,
     "g8": 306,
     "g9": 439,
-    "g95": 555,
-    "g10": 3454
+    "g95": 556,
+    "g10": 3460
    },
    "basis": {
     "n90": 7,
@@ -10410,13 +10410,13 @@
     "pc_avg": 69.99,
     "grade": "raw (NM)"
    },
-   "value": 108,
+   "value": 109,
    "landed": 147,
-   "gap": 0.95,
+   "gap": 0.94,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -61,
-   "psa9_net": 53
+   "psa8_net": -60,
+   "psa9_net": 54
   },
   {
    "title": "Pokemon- Staryu 104/144 Rev Holo Skyridge",
@@ -10442,11 +10442,11 @@
    "matched": "Staryu [Reverse Holo] #104   Pokemon Skyridge",
    "aud": {
     "raw": 133,
-    "g7": 158,
-    "g8": 383,
-    "g9": 451,
-    "g95": 497,
-    "g10": 613
+    "g7": 159,
+    "g8": 384,
+    "g9": 452,
+    "g95": 498,
+    "g10": 614
    },
    "basis": {
     "n90": 5,
@@ -10460,8 +10460,8 @@
    "gap": 0.25,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -1,
-   "psa9_net": 59
+   "psa8_net": 0,
+   "psa9_net": 60
   },
   {
    "title": "Pokemon - Electrode 36/144 Rev Holo Skyridge",
@@ -10487,11 +10487,11 @@
    "matched": "Electrode [Reverse Holo] #36   Pokemon Skyridge",
    "aud": {
     "raw": 84,
-    "g7": 268,
-    "g8": 370,
-    "g9": 729,
-    "g95": 802,
-    "g10": 1088
+    "g7": 269,
+    "g8": 371,
+    "g9": 730,
+    "g95": 803,
+    "g10": 1090
    },
    "basis": {
     "n90": 3,
@@ -10506,7 +10506,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -35,
-   "psa9_net": 206
+   "psa9_net": 207
   },
   {
    "title": "Pokemon- Mantine 77/144 Rev Holo Skyridge",
@@ -10533,9 +10533,9 @@
    "aud": {
     "raw": 137,
     "g8": 285,
-    "g9": 383,
+    "g9": 384,
     "g95": 422,
-    "g10": 2259
+    "g10": 2263
    },
    "basis": {
     "n90": 4,
@@ -10545,12 +10545,12 @@
     "grade": "raw (NM)"
    },
    "value": 150,
-   "landed": 192,
+   "landed": 193,
    "gap": 0.34,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -68,
-   "psa9_net": 69
+   "psa9_net": 70
   },
   {
    "title": "Pokemon- Kingdra 19/147 Rev Holo Aquapolis",
@@ -10576,11 +10576,11 @@
    "matched": "Kingdra [Reverse Holo] #19   Pokemon Aquapolis",
    "aud": {
     "raw": 85,
-    "g7": 153,
+    "g7": 154,
     "g8": 193,
-    "g9": 460,
-    "g95": 484,
-    "g10": 1380
+    "g9": 461,
+    "g95": 485,
+    "g10": 1382
    },
    "basis": {
     "n90": 3,
@@ -10589,13 +10589,13 @@
     "pc_avg": 55.52,
     "grade": "raw (NM)"
    },
-   "value": 130,
+   "value": 131,
    "landed": 171,
-   "gap": 0.47,
+   "gap": 0.46,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -130,
-   "psa9_net": 79
+   "psa9_net": 80
   },
   {
    "title": "Pokemon - Lanturn 20/147 Rev Holo Aquapolis",
@@ -10628,9 +10628,9 @@
     "raw": 55,
     "g7": 80,
     "g8": 100,
-    "g9": 270,
+    "g9": 271,
     "g95": 298,
-    "g10": 1323
+    "g10": 1325
    },
    "basis": {
     "n90": 5,
@@ -10644,8 +10644,8 @@
    "gap": 1.01,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -183,
-   "psa9_net": -18
+   "psa8_net": -182,
+   "psa9_net": -17
   },
   {
    "title": "Pokemon - Horsea 84/147 Rev Holo Aquapolis",
@@ -10675,7 +10675,7 @@
     "g8": 262,
     "g9": 459,
     "g95": 505,
-    "g10": 659
+    "g10": 660
    },
    "basis": {
     "n90": 10,
@@ -10690,7 +10690,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -46,
-   "psa9_net": 108
+   "psa9_net": 109
   },
   {
    "title": "Pokemon - Swinub 107/144 Skyridge",
@@ -10718,9 +10718,9 @@
     "raw": 107,
     "g7": 23,
     "g8": 71,
-    "g9": 229,
+    "g9": 230,
     "g95": 253,
-    "g10": 690
+    "g10": 691
    },
    "basis": {
     "n90": 10,
@@ -10760,18 +10760,18 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/elekid-reverse-holo-9",
    "matched": "Elekid [Reverse Holo] #9   Pokemon Aquapolis",
    "aud": {
-    "raw": 55,
-    "g7": 107,
+    "raw": 54,
+    "g7": 108,
     "g8": 175,
     "g9": 265,
-    "g95": 291,
-    "g10": 3939
+    "g95": 292,
+    "g10": 3946
    },
    "basis": {
     "n90": 5,
-    "last": "2026-12-09",
+    "last": "2026-12-25",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 35.97,
+    "pc_avg": 35.17,
     "grade": "raw (NM)"
    },
    "value": 58,
@@ -10851,12 +10851,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/magikarp-118",
    "matched": "Magikarp #118   Pokemon Expedition",
    "aud": {
-    "raw": 49,
+    "raw": 50,
     "g7": 61,
     "g8": 104,
-    "g9": 285,
-    "g95": 314,
-    "g10": 1708
+    "g9": 286,
+    "g95": 315,
+    "g10": 1710
    },
    "basis": {
     "n90": 20,
@@ -10871,7 +10871,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -188,
-   "psa9_net": 2
+   "psa9_net": 3
   },
   {
    "title": "Pokemon - Kingler 15/165 Holo Expedition",
@@ -10929,12 +10929,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-next-destinies/chandelure-101",
    "matched": "Chandelure #101   Pokemon Next Destinies",
    "aud": {
-    "raw": 312,
-    "g7": 383,
+    "raw": 313,
+    "g7": 384,
     "g8": 392,
-    "g9": 1633,
-    "g95": 1796,
-    "g10": 2149
+    "g9": 1636,
+    "g95": 1799,
+    "g10": 2153
    },
    "basis": {
     "n90": 4,
@@ -10943,13 +10943,13 @@
     "pc_avg": 203.64,
     "grade": "raw (NM)"
    },
-   "value": 452,
-   "landed": 525,
+   "value": 453,
+   "landed": 526,
    "gap": -0.42,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -92,
-   "psa9_net": 1480
+   "psa9_net": 1769
   },
   {
    "title": "Pokemon - Wooper 117/147 Rev Holo Aquapolis",
@@ -10974,27 +10974,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/wooper-reverse-holo-117",
    "matched": "Wooper [Reverse Holo] #117   Pokemon Aquapolis",
    "aud": {
-    "raw": 422,
-    "g7": 687,
-    "g8": 859,
-    "g9": 3019,
-    "g95": 3322,
-    "g10": 3624
+    "raw": 412,
+    "g7": 806,
+    "g8": 832,
+    "g9": 3024,
+    "g95": 3327,
+    "g10": 3630
    },
    "basis": {
     "n90": 16,
-    "last": "2026-12-14",
+    "last": "2026-12-26",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 274.97,
+    "pc_avg": 268.38,
     "grade": "raw (NM)"
    },
-   "value": 589,
-   "landed": 675,
+   "value": 590,
+   "landed": 676,
    "gap": -0.08,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 41,
-   "psa9_net": 1733
+   "psa8_net": 20,
+   "psa9_net": 1737
   },
   {
    "title": "Pokemon PSA 10 Bulbasaur 133/132 Illustration Rare MEG Box Topper",
@@ -11023,7 +11023,7 @@
     "g7": 24,
     "g8": 25,
     "g9": 41,
-    "g95": 44,
+    "g95": 45,
     "g10": 137
    },
    "basis": {
@@ -11065,9 +11065,9 @@
     "raw": 120,
     "g7": 98,
     "g8": 104,
-    "g9": 148,
+    "g9": 149,
     "g95": 163,
-    "g10": 793
+    "g10": 794
    },
    "basis": {
     "n90": 30,
@@ -11110,7 +11110,7 @@
     "g8": 101,
     "g9": 117,
     "g95": 142,
-    "g10": 470
+    "g10": 471
    },
    "basis": {
     "n90": 30,
@@ -11148,12 +11148,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/shuckle-reverse-holo-96",
    "matched": "Shuckle [Reverse Holo] #96   Pokemon Skyridge",
    "aud": {
-    "raw": 388,
+    "raw": 389,
     "g7": 143,
-    "g8": 534,
-    "g9": 863,
-    "g95": 949,
-    "g10": 1035
+    "g8": 535,
+    "g9": 864,
+    "g95": 951,
+    "g10": 1037
    },
    "basis": {
     "n90": 5,
@@ -11162,13 +11162,13 @@
     "pc_avg": 252.98,
     "grade": "raw (NM)"
    },
-   "value": 406,
+   "value": 407,
    "landed": 475,
-   "gap": 0.14,
+   "gap": 0.13,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -139,
-   "psa9_net": 305
+   "psa8_net": -138,
+   "psa9_net": 306
   },
   {
    "title": "Pokemon- Suicune 37/147 Rev Holo Aquapolis",
@@ -11195,10 +11195,10 @@
    "aud": {
     "raw": 178,
     "g7": 261,
-    "g8": 604,
-    "g9": 1177,
-    "g95": 1294,
-    "g10": 3948
+    "g8": 605,
+    "g9": 1178,
+    "g95": 1296,
+    "g10": 3954
    },
    "basis": {
     "n90": 6,
@@ -11212,8 +11212,8 @@
    "gap": 0.25,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -56,
-   "psa9_net": 700
+   "psa8_net": -60,
+   "psa9_net": 702
   },
   {
    "title": "Pokemon - Dugtrio 52/144 Rev Holo Skyridge",
@@ -11240,10 +11240,10 @@
    "aud": {
     "raw": 230,
     "g7": 43,
-    "g8": 406,
-    "g9": 448,
-    "g95": 492,
-    "g10": 2011
+    "g8": 407,
+    "g9": 449,
+    "g95": 493,
+    "g10": 2014
    },
    "basis": {
     "n90": 4,
@@ -11257,7 +11257,7 @@
    "gap": 0.44,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -103,
+   "psa8_net": -102,
    "psa9_net": -108
   },
   {
@@ -11285,10 +11285,10 @@
    "aud": {
     "raw": 123,
     "g7": 61,
-    "g8": 490,
-    "g9": 538,
-    "g95": 592,
-    "g10": 1104
+    "g8": 491,
+    "g9": 539,
+    "g95": 593,
+    "g10": 1106
    },
    "basis": {
     "n90": 3,
@@ -11297,13 +11297,13 @@
     "pc_avg": 80.0,
     "grade": "raw (NM)"
    },
-   "value": 383,
-   "landed": 449,
+   "value": 384,
+   "landed": 450,
    "gap": -0.19,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -109,
-   "psa9_net": 20
+   "psa8_net": -108,
+   "psa9_net": 21
   },
   {
    "title": "Pokemon- Primeape 29/147 Rev Holo Aquapolis",
@@ -11328,12 +11328,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/primeape-reverse-holo-29",
    "matched": "Primeape [Reverse Holo] #29   Pokemon Aquapolis",
    "aud": {
-    "raw": 155,
+    "raw": 156,
     "g7": 137,
     "g8": 261,
-    "g9": 530,
-    "g95": 583,
-    "g10": 583
+    "g9": 531,
+    "g95": 584,
+    "g10": 584
    },
    "basis": {
     "n90": 3,
@@ -11348,7 +11348,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -111,
-   "psa9_net": 87
+   "psa9_net": 88
   },
   {
    "title": "Pokemon - Scyther 57/147 Rev Holo Aquapolis",
@@ -11376,9 +11376,9 @@
     "raw": 139,
     "g7": 79,
     "g8": 227,
-    "g9": 651,
-    "g95": 716,
-    "g10": 7864
+    "g9": 652,
+    "g95": 717,
+    "g10": 7877
    },
    "basis": {
     "n90": 8,
@@ -11421,9 +11421,9 @@
     "raw": 124,
     "g7": 154,
     "g8": 157,
-    "g9": 607,
-    "g95": 667,
-    "g10": 5318
+    "g9": 608,
+    "g95": 668,
+    "g10": 5327
    },
    "basis": {
     "n90": 3,
@@ -11433,12 +11433,12 @@
     "grade": "raw (NM)"
    },
    "value": 230,
-   "landed": 280,
+   "landed": 281,
    "gap": 0.0,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -198,
-   "psa9_net": 279
+   "psa9_net": 280
   },
   {
    "title": "Pokemon- Scizor 32/147 Rev Holo Aquapolis",
@@ -11465,10 +11465,10 @@
    "aud": {
     "raw": 127,
     "g7": 227,
-    "g8": 305,
-    "g9": 742,
-    "g95": 816,
-    "g10": 19937
+    "g8": 306,
+    "g9": 743,
+    "g95": 817,
+    "g10": 19969
    },
    "basis": {
     "n90": 5,
@@ -11483,7 +11483,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -62,
-   "psa9_net": 280
+   "psa9_net": 281
   },
   {
    "title": "Pokemon - Dark Charmeleon 32/82 W Stamped WOTC Promo",
@@ -11637,70 +11637,22 @@
     "raw": 111,
     "g7": 122,
     "g8": 194,
-    "g9": 357,
-    "g95": 647,
-    "g10": 3910
+    "g9": 358,
+    "g95": 648,
+    "g10": 3917
    },
    "basis": {
-    "n90": 23,
+    "n90": 22,
     "last": "2026-12-18",
     "basis": "45-day median (falling)",
     "pc_avg": 126.49,
     "grade": "PSA 8"
    },
    "value": 192,
-   "landed": 260,
+   "landed": 261,
    "gap": 0.62,
    "thin": false,
    "signal": "OVER"
-  },
-  {
-   "title": "Pokemon - Pikachu 016/128 Expedition 1ST Edition PSA 9 (JPN)",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/pokemon-psa-9-pikachu-016-128-expedition-1st-edition-jpn",
-   "listed": "2026-11-09",
-   "price": 269.0,
-   "post": 12.0,
-   "cost": 281.0,
-   "grader": "PSA",
-   "grade": "9",
-   "jp": true,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pikachu+%28016%2F128%2C16%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": {
-    "aud": 340.36,
-    "country": "JP",
-    "url": "https://www.ebay.com.au/itm/820263051861",
-    "copies": 2
-   },
-   "auction": false,
-   "offers": false,
-   "pc": "https://www.pricecharting.com/game/pokemon-japanese-expedition-expansion-pack/pikachu-1st-edition-16",
-   "matched": "Pikachu [1st Edition] #16   Pokemon Japanese Expedition Expansion Pack",
-   "aud": {
-    "raw": 71,
-    "g7": 119,
-    "g8": 127,
-    "g9": 275,
-    "g95": 302,
-    "g10": 1309
-   },
-   "basis": {
-    "n90": 7,
-    "last": "2026-12-21",
-    "basis": "90-day median",
-    "pc_avg": 179.1,
-    "grade": "PSA 9"
-   },
-   "value": 280,
-   "landed": 357,
-   "gap": 0.0,
-   "thin": false,
-   "signal": "OVER-US"
   },
   {
    "title": "Pokemon- Blaines Arcanine Holo 1/132 Gym Challenge",
@@ -11788,23 +11740,23 @@
    "pc": "https://www.pricecharting.com/game/pokemon-team-rocket/dark-machamp-10",
    "matched": "Dark Machamp #10   Pokemon Team Rocket",
    "aud": {
-    "raw": 54,
-    "g7": 107,
-    "g8": 153,
-    "g9": 256,
-    "g95": 282,
-    "g10": 3487
+    "raw": 60,
+    "g7": 102,
+    "g8": 166,
+    "g9": 254,
+    "g95": 280,
+    "g10": 3109
    },
    "basis": {
-    "n90": 8,
-    "last": "2026-12-20",
+    "n90": 7,
+    "last": "2026-12-26",
     "basis": "90-day NM median",
-    "pc_avg": 34.97,
+    "pc_avg": 39.06,
     "grade": "raw (NM)"
    },
-   "value": 104,
-   "landed": 142,
-   "gap": 0.36,
+   "value": 108,
+   "landed": 146,
+   "gap": 0.31,
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -111,
@@ -11833,12 +11785,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/nidoqueen-h21",
    "matched": "Nidoqueen #H21   Pokemon Skyridge",
    "aud": {
-    "raw": 359,
-    "g7": 676,
-    "g8": 728,
-    "g9": 939,
-    "g95": 1085,
-    "g10": 5061
+    "raw": 360,
+    "g7": 677,
+    "g8": 730,
+    "g9": 940,
+    "g95": 1087,
+    "g10": 5069
    },
    "basis": {
     "n90": 4,
@@ -11847,13 +11799,13 @@
     "pc_avg": 234.11,
     "grade": "raw (NM)"
    },
-   "value": 603,
-   "landed": 691,
+   "value": 604,
+   "landed": 692,
    "gap": -0.1,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -61,
-   "psa9_net": 2
+   "psa8_net": -60,
+   "psa9_net": 31
   },
   {
    "title": "Pokemon- Jolteon 13/144 Rev Holo Expedition",
@@ -11901,12 +11853,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/poliwrath-h24",
    "matched": "Poliwrath #H24   Pokemon Skyridge",
    "aud": {
-    "raw": 671,
-    "g7": 1205,
-    "g8": 1599,
-    "g9": 2234,
-    "g95": 2458,
-    "g10": 11014
+    "raw": 672,
+    "g7": 1207,
+    "g8": 1602,
+    "g9": 2238,
+    "g95": 2462,
+    "g10": 11032
    },
    "basis": {
     "n90": 5,
@@ -11915,13 +11867,13 @@
     "pc_avg": 437.48,
     "grade": "raw (NM)"
    },
-   "value": 892,
-   "landed": 1008,
+   "value": 893,
+   "landed": 1010,
    "gap": -0.55,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 651,
-   "psa9_net": 1081
+   "psa8_net": 653,
+   "psa9_net": 1078
   },
   {
    "title": "Pokemon - Slowking 34/147 Rev Holo Aquapolis",
@@ -11980,11 +11932,11 @@
    "matched": "Azumarill #H4   Pokemon Aquapolis",
    "aud": {
     "raw": 187,
-    "g7": 391,
-    "g8": 782,
-    "g9": 1132,
-    "g95": 1245,
-    "g10": 11492
+    "g7": 392,
+    "g8": 783,
+    "g9": 1134,
+    "g95": 1247,
+    "g10": 11511
    },
    "basis": {
     "n90": 5,
@@ -11993,13 +11945,13 @@
     "pc_avg": 122.0,
     "grade": "raw (NM)"
    },
-   "value": 245,
-   "landed": 297,
+   "value": 246,
+   "landed": 298,
    "gap": 0.39,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 350,
-   "psa9_net": 445
+   "psa8_net": 351,
+   "psa9_net": 349
   },
   {
    "title": "Pokemon - Dark Scizor 9/105 Holo Neo Destiny",
@@ -12025,11 +11977,11 @@
    "matched": "Dark Scizor #9   Pokemon Neo Destiny",
    "aud": {
     "raw": 152,
-    "g7": 345,
-    "g8": 460,
-    "g9": 782,
-    "g95": 860,
-    "g10": 8000
+    "g7": 346,
+    "g8": 461,
+    "g9": 783,
+    "g95": 862,
+    "g10": 8013
    },
    "basis": {
     "n90": 5,
@@ -12038,13 +11990,13 @@
     "pc_avg": 99.17,
     "grade": "raw (NM)"
    },
-   "value": 322,
+   "value": 323,
    "landed": 382,
    "gap": 0.06,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -176,
-   "psa9_net": 284
+   "psa8_net": -175,
+   "psa9_net": 285
   },
   {
    "title": "Pokemon- Dark Feraligatr 5/105 Holo Neo Destiny",
@@ -12072,9 +12024,9 @@
     "raw": 138,
     "g7": 227,
     "g8": 385,
-    "g9": 600,
-    "g95": 659,
-    "g10": 6133
+    "g9": 601,
+    "g95": 661,
+    "g10": 6143
    },
    "basis": {
     "n90": 7,
@@ -12084,12 +12036,12 @@
     "grade": "raw (NM)"
    },
    "value": 230,
-   "landed": 280,
+   "landed": 281,
    "gap": 0.48,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -144,
-   "psa9_net": 19
+   "psa9_net": 20
   },
   {
    "title": "Pokemon- Feraligatr 12/165 Rev Holo Expedition",
@@ -12115,11 +12067,11 @@
    "matched": "Feraligatr [Reverse Holo] #12   Pokemon Expedition",
    "aud": {
     "raw": 171,
-    "g7": 250,
+    "g7": 251,
     "g8": 326,
-    "g9": 1032,
-    "g95": 1136,
-    "g10": 1239
+    "g9": 1034,
+    "g95": 1138,
+    "g10": 1241
    },
    "basis": {
     "n90": 16,
@@ -12133,8 +12085,8 @@
    "gap": 0.44,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -166,
-   "psa9_net": 387
+   "psa8_net": -165,
+   "psa9_net": 389
   },
   {
    "title": "Pokemon- Totodile 135/165 Rev Holo Expedition",
@@ -12160,26 +12112,26 @@
    "matched": "Totodile [Reverse Holo] #135   Pokemon Expedition",
    "aud": {
     "raw": 188,
-    "g7": 368,
-    "g8": 540,
-    "g9": 1111,
-    "g95": 1222,
-    "g10": 5198
+    "g7": 369,
+    "g8": 541,
+    "g9": 1113,
+    "g95": 1224,
+    "g10": 5206
    },
    "basis": {
-    "n90": 4,
+    "n90": 3,
     "last": "2026-12-16",
     "basis": "90-day NM median",
     "pc_avg": 122.4,
     "grade": "raw (NM)"
    },
-   "value": 264,
-   "landed": 318,
-   "gap": 0.18,
+   "value": 338,
+   "landed": 399,
+   "gap": -0.08,
    "thin": false,
-   "signal": "OVER-US",
-   "psa8_net": 169,
-   "psa9_net": 407
+   "signal": "FAIR",
+   "psa8_net": 170,
+   "psa9_net": 408
   },
   {
    "title": "Pokemon - Dark Houndoom 7/105 Holo Neo Destiny",
@@ -12206,10 +12158,10 @@
    "aud": {
     "raw": 169,
     "g7": 341,
-    "g8": 383,
-    "g9": 627,
-    "g95": 690,
-    "g10": 5444
+    "g8": 384,
+    "g9": 628,
+    "g95": 691,
+    "g10": 5453
    },
    "basis": {
     "n90": 3,
@@ -12218,12 +12170,12 @@
     "pc_avg": 110.0,
     "grade": "raw (NM)"
    },
-   "value": 391,
+   "value": 392,
    "landed": 458,
-   "gap": -0.2,
+   "gap": -0.21,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -101,
+   "psa8_net": -100,
    "psa9_net": 58
   },
   {
@@ -12285,9 +12237,9 @@
     "raw": 126,
     "g7": 124,
     "g8": 401,
-    "g9": 889,
-    "g95": 978,
-    "g10": 4723
+    "g9": 891,
+    "g95": 980,
+    "g10": 4731
    },
    "basis": {
     "n90": 9,
@@ -12301,8 +12253,8 @@
    "gap": 0.31,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 96,
-   "psa9_net": 486
+   "psa8_net": 97,
+   "psa9_net": 487
   },
   {
    "title": "Pokemon - Typhlosion 28/165 Rev Holo Expedition",
@@ -12327,12 +12279,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/typhlosion-reverse-holo-28",
    "matched": "Typhlosion [Reverse Holo] #28   Pokemon Expedition",
    "aud": {
-    "raw": 88,
+    "raw": 89,
     "g7": 213,
     "g8": 255,
-    "g9": 530,
-    "g95": 583,
-    "g10": 8730
+    "g9": 531,
+    "g95": 584,
+    "g10": 8744
    },
    "basis": {
     "n90": 10,
@@ -12341,13 +12293,13 @@
     "pc_avg": 57.65,
     "grade": "raw (NM)"
    },
-   "value": 169,
+   "value": 170,
    "landed": 214,
-   "gap": 0.66,
+   "gap": 0.65,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -172,
-   "psa9_net": 101
+   "psa8_net": -171,
+   "psa9_net": 102
   },
   {
    "title": "Pokemon- Pichu 22/165 Rev Holo Expedition",
@@ -12372,12 +12324,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/pichu-reverse-holo-22",
    "matched": "Pichu [Reverse Holo] #22   Pokemon Expedition",
    "aud": {
-    "raw": 220,
+    "raw": 221,
     "g7": 56,
-    "g8": 592,
-    "g9": 1044,
-    "g95": 1149,
-    "g10": 9231
+    "g8": 593,
+    "g9": 1046,
+    "g95": 1151,
+    "g10": 9246
    },
    "basis": {
     "n90": 8,
@@ -12391,8 +12343,8 @@
    "gap": -0.08,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 164,
-   "psa9_net": 447
+   "psa8_net": 165,
+   "psa9_net": 448
   },
   {
    "title": "Pokemon- Entei 10/147 Rev Holo Aquapolis",
@@ -12419,10 +12371,10 @@
    "aud": {
     "raw": 119,
     "g7": 92,
-    "g8": 526,
-    "g9": 608,
-    "g95": 669,
-    "g10": 11349
+    "g8": 527,
+    "g9": 609,
+    "g95": 670,
+    "g10": 11367
    },
    "basis": {
     "n90": 6,
@@ -12431,13 +12383,13 @@
     "pc_avg": 77.5,
     "grade": "raw (NM)"
    },
-   "value": 170,
+   "value": 171,
    "landed": 215,
-   "gap": 0.54,
+   "gap": 0.53,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 64,
-   "psa9_net": 128
+   "psa8_net": 65,
+   "psa9_net": 129
   },
   {
    "title": "Pokemon- Marill 53/147 Rev Holo Aquapolis",
@@ -12464,10 +12416,10 @@
    "aud": {
     "raw": 108,
     "g7": 143,
-    "g8": 304,
-    "g9": 344,
+    "g8": 305,
+    "g9": 345,
     "g95": 379,
-    "g10": 3436
+    "g10": 3441
    },
    "basis": {
     "n90": 11,
@@ -12508,11 +12460,11 @@
    "matched": "Venusaur [Reverse Holo] #67   Pokemon Expedition",
    "aud": {
     "raw": 153,
-    "g7": 199,
-    "g8": 346,
-    "g9": 843,
-    "g95": 928,
-    "g10": 6531
+    "g7": 200,
+    "g8": 347,
+    "g9": 845,
+    "g95": 929,
+    "g10": 6542
    },
    "basis": {
     "n90": 9,
@@ -12521,13 +12473,13 @@
     "pc_avg": 99.5,
     "grade": "raw (NM)"
    },
-   "value": 245,
-   "landed": 297,
+   "value": 246,
+   "landed": 298,
    "gap": -0.06,
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -50,
-   "psa9_net": 339
+   "psa9_net": 341
   },
   {
    "title": "Pokemon- Octillery H20/H32 Holo Aquapolis",
@@ -12555,9 +12507,9 @@
     "raw": 127,
     "g7": 222,
     "g8": 334,
-    "g9": 701,
-    "g95": 1094,
-    "g10": 6749
+    "g9": 702,
+    "g95": 1095,
+    "g10": 6760
    },
    "basis": {
     "n90": 3,
@@ -12567,12 +12519,12 @@
     "grade": "raw (NM)"
    },
    "value": 247,
-   "landed": 299,
+   "landed": 300,
    "gap": -0.15,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -40,
-   "psa9_net": 299
+   "psa8_net": -39,
+   "psa9_net": 300
   },
   {
    "title": "Pokemon- Kingler 15/165 Holo Expedition",
@@ -12677,8 +12629,8 @@
     "g7": 218,
     "g8": 268,
     "g9": 466,
-    "g95": 512,
-    "g10": 606
+    "g95": 513,
+    "g10": 607
    },
    "basis": {
     "n90": 2,
@@ -12719,11 +12671,11 @@
    "matched": "Zapdos [Reverse Holo] #44   Pokemon Aquapolis",
    "aud": {
     "raw": 235,
-    "g7": 305,
+    "g7": 306,
     "g8": 382,
-    "g9": 790,
-    "g95": 870,
-    "g10": 19759
+    "g9": 791,
+    "g95": 871,
+    "g10": 19791
    },
    "basis": {
     "n90": 7,
@@ -12732,13 +12684,13 @@
     "pc_avg": 152.96,
     "grade": "raw (NM)"
    },
-   "value": 383,
-   "landed": 449,
+   "value": 384,
+   "landed": 450,
    "gap": 0.33,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -302,
-   "psa9_net": 17
+   "psa9_net": 18
   },
   {
    "title": "Pokemon- Cubone 72/147 Rev Holo Aquapolis",
@@ -12763,27 +12715,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/cubone-reverse-holo-72",
    "matched": "Cubone [Reverse Holo] #72   Pokemon Aquapolis",
    "aud": {
-    "raw": 377,
-    "g7": 575,
-    "g8": 839,
-    "g9": 1380,
-    "g95": 1518,
-    "g10": 5289
+    "raw": 331,
+    "g7": 576,
+    "g8": 840,
+    "g9": 1382,
+    "g95": 1521,
+    "g10": 5286
    },
    "basis": {
     "n90": 5,
-    "last": "2026-12-11",
+    "last": "2026-12-19",
     "basis": "90-day NM median",
-    "pc_avg": 245.52,
+    "pc_avg": 215.26,
     "grade": "raw (NM)"
    },
    "value": 470,
-   "landed": 544,
+   "landed": 545,
    "gap": 0.09,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 56,
-   "psa9_net": 480
+   "psa8_net": 57,
+   "psa9_net": 481
   },
   {
    "title": "Pokemon - Birthday Pikachu Worlds Collection Black Star Promo #24",
@@ -12864,12 +12816,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-ancient-origins/primal-groudon-ex-97",
    "matched": "Primal Groudon ex #97   Pokemon Ancient Origins",
    "aud": {
-    "raw": 347,
+    "raw": 348,
     "g7": 495,
-    "g8": 621,
-    "g9": 1314,
-    "g95": 1955,
-    "g10": 8016
+    "g8": 622,
+    "g9": 1316,
+    "g95": 1959,
+    "g10": 8029
    },
    "basis": {
     "n90": 7,
@@ -12878,13 +12830,13 @@
     "pc_avg": 226.25,
     "grade": "raw (NM)"
    },
-   "value": 514,
-   "landed": 593,
+   "value": 515,
+   "landed": 594,
    "gap": -0.01,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -126,
-   "psa9_net": 283
+   "psa8_net": -123,
+   "psa9_net": 284
   },
   {
    "title": "Pokemon - Virizion 103/101 Plasma Blast",
@@ -12911,10 +12863,10 @@
    "aud": {
     "raw": 175,
     "g7": 422,
-    "g8": 519,
-    "g9": 1151,
-    "g95": 1267,
-    "g10": 6875
+    "g8": 520,
+    "g9": 1153,
+    "g95": 1269,
+    "g10": 6886
    },
    "basis": {
     "n90": 3,
@@ -12923,13 +12875,13 @@
     "pc_avg": 113.93,
     "grade": "raw (NM)"
    },
-   "value": 245,
-   "landed": 297,
-   "gap": 0.27,
+   "value": 246,
+   "landed": 298,
+   "gap": 0.26,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 66,
-   "psa9_net": 1160
+   "psa8_net": 67,
+   "psa9_net": 1163
   },
   {
    "title": "Pokemon Mega M Charizard EX 69/106 Flashfire",
@@ -13013,11 +12965,11 @@
    "matched": "Gyarados #XY109   Pokemon Promo",
    "aud": {
     "raw": 77,
-    "g7": 217,
-    "g8": 421,
-    "g9": 1572,
-    "g95": 1730,
-    "g10": 7669
+    "g7": 218,
+    "g8": 422,
+    "g9": 1575,
+    "g95": 1733,
+    "g10": 7682
    },
    "basis": {
     "n90": 6,
@@ -13031,8 +12983,8 @@
    "gap": 0.27,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 32,
-   "psa9_net": 1185
+   "psa8_net": 49,
+   "psa9_net": 1187
   },
   {
    "title": "Pokemon - Xerneas Ex 146/146 XY Base Set",
@@ -13122,8 +13074,8 @@
     "g7": 129,
     "g8": 221,
     "g9": 340,
-    "g95": 932,
-    "g10": 2384
+    "g95": 934,
+    "g10": 2388
    },
    "basis": {
     "n90": 16,
@@ -13138,7 +13090,7 @@
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -34,
-   "psa9_net": 68
+   "psa9_net": 60
   },
   {
    "title": "Pokemon - Mewtwo Gold Star 103/110 Holon Phantoms (HP)",
@@ -13163,12 +13115,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-holon-phantoms/mewtwo-gold-star-103",
    "matched": "Mewtwo [Gold Star] #103   Pokemon Holon Phantoms",
    "aud": {
-    "raw": 4102,
-    "g7": 9240,
-    "g8": 16716,
-    "g9": 17790,
-    "g95": 25126,
-    "g10": 243229
+    "raw": 4108,
+    "g7": 9255,
+    "g8": 16743,
+    "g9": 17819,
+    "g95": 25167,
+    "g10": 243625
    },
    "basis": {
     "n90": 13,
@@ -13178,8 +13130,8 @@
     "grade": "raw (NM)",
     "estimate": "HP copy: valued at 35% of the Near Mint price"
    },
-   "value": 2277,
-   "landed": 2532,
+   "value": 2281,
+   "landed": 2536,
    "gap": 0.54,
    "thin": false,
    "signal": "OVER"
@@ -13209,10 +13161,10 @@
    "aud": {
     "raw": 292,
     "g7": 293,
-    "g8": 555,
-    "g9": 930,
-    "g95": 1023,
-    "g10": 3821
+    "g8": 556,
+    "g9": 932,
+    "g95": 1025,
+    "g10": 3828
    },
    "basis": {
     "n90": 3,
@@ -13221,9 +13173,9 @@
     "pc_avg": 2491.73,
     "grade": "PSA 10"
    },
-   "value": 4601,
-   "landed": 5110,
-   "gap": -0.07,
+   "value": 4608,
+   "landed": 5119,
+   "gap": -0.08,
    "thin": false,
    "signal": "FAIR"
   },
@@ -13257,10 +13209,10 @@
    "aud": {
     "raw": 165,
     "g7": 299,
-    "g8": 368,
-    "g9": 428,
-    "g95": 471,
-    "g10": 1253
+    "g8": 369,
+    "g9": 429,
+    "g95": 472,
+    "g10": 1255
    },
    "basis": {
     "n90": 9,
@@ -13269,8 +13221,8 @@
     "pc_avg": 817.23,
     "grade": "PSA 10"
    },
-   "value": 1264,
-   "landed": 1440,
+   "value": 1266,
+   "landed": 1442,
    "gap": 0.04,
    "thin": false,
    "signal": "OVER-US"
@@ -13392,7 +13344,7 @@
     "g8": 101,
     "g9": 117,
     "g95": 142,
-    "g10": 470
+    "g10": 471
    },
    "basis": {
     "n90": 30,
@@ -13430,12 +13382,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-evolving-skies/rayquaza-vmax-218",
    "matched": "Rayquaza VMAX #218   Pokemon Evolving Skies",
    "aud": {
-    "raw": 1238,
-    "g7": 1112,
-    "g8": 1288,
-    "g9": 1357,
-    "g95": 1687,
-    "g10": 2530
+    "raw": 1240,
+    "g7": 1114,
+    "g8": 1290,
+    "g9": 1359,
+    "g95": 1690,
+    "g10": 2535
    },
    "basis": {
     "n90": 30,
@@ -13444,8 +13396,8 @@
     "pc_avg": 885.0,
     "grade": "PSA 9"
    },
-   "value": 1346,
-   "landed": 1530,
+   "value": 1348,
+   "landed": 1532,
    "gap": 0.12,
    "thin": false,
    "signal": "OVER-US"
@@ -13525,11 +13477,11 @@
    "matched": "Magneton #38   Pokemon Japanese Mysterious Mountains",
    "aud": {
     "raw": 160,
-    "g7": 64,
+    "g7": 65,
     "g8": 311,
     "g9": 376,
     "g95": 413,
-    "g10": 1380
+    "g10": 1382
    },
    "basis": {
     "grade": "PSA 6",
@@ -13565,10 +13517,10 @@
    "aud": {
     "raw": 165,
     "g7": 299,
-    "g8": 368,
-    "g9": 428,
-    "g95": 471,
-    "g10": 1253
+    "g8": 369,
+    "g9": 429,
+    "g95": 472,
+    "g10": 1255
    },
    "basis": {
     "n90": 1,
@@ -13611,7 +13563,7 @@
     "g8": 106,
     "g9": 175,
     "g95": 206,
-    "g10": 1501
+    "g10": 1503
    },
    "basis": {
     "n90": 11,
@@ -13649,12 +13601,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/dewgong-h6",
    "matched": "Dewgong #H6   Pokemon Skyridge",
    "aud": {
-    "raw": 355,
-    "g7": 537,
-    "g8": 766,
-    "g9": 961,
-    "g95": 1057,
-    "g10": 5828
+    "raw": 356,
+    "g7": 538,
+    "g8": 768,
+    "g9": 963,
+    "g95": 1058,
+    "g10": 5837
    },
    "basis": {
     "n90": 6,
@@ -13663,13 +13615,13 @@
     "pc_avg": 231.45,
     "grade": "raw (NM)"
    },
-   "value": 673,
-   "landed": 768,
+   "value": 674,
+   "landed": 769,
    "gap": -0.24,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 175,
-   "psa9_net": -91
+   "psa8_net": 176,
+   "psa9_net": -90
   },
   {
    "title": "Pokemon - Suicune H25/H32 Holo Aquapolis",
@@ -13694,12 +13646,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/suicune-h25",
    "matched": "Suicune #H25   Pokemon Aquapolis",
    "aud": {
-    "raw": 406,
-    "g7": 900,
-    "g8": 1375,
-    "g9": 3060,
-    "g95": 3496,
-    "g10": 18710
+    "raw": 407,
+    "g7": 901,
+    "g8": 1377,
+    "g9": 3065,
+    "g95": 3502,
+    "g10": 18740
    },
    "basis": {
     "n90": 3,
@@ -13708,13 +13660,13 @@
     "pc_avg": 265.0,
     "grade": "raw (NM)"
    },
-   "value": 690,
-   "landed": 787,
+   "value": 691,
+   "landed": 788,
    "gap": -0.26,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": 780,
-   "psa9_net": 1865
+   "psa8_net": 782,
+   "psa9_net": 1869
   },
   {
    "title": "Pokemon - Raichu 27/144 Rev Holo Skyridge",
@@ -13744,12 +13696,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/raichu-reverse-holo-27",
    "matched": "Raichu [Reverse Holo] #27   Pokemon Skyridge",
    "aud": {
-    "raw": 359,
-    "g7": 411,
-    "g8": 582,
-    "g9": 870,
-    "g95": 957,
-    "g10": 3616
+    "raw": 360,
+    "g7": 412,
+    "g8": 583,
+    "g9": 871,
+    "g95": 959,
+    "g10": 3622
    },
    "basis": {
     "n90": 4,
@@ -13763,8 +13715,8 @@
    "gap": 0.18,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -61,
-   "psa9_net": -75
+   "psa8_net": -60,
+   "psa9_net": -74
   },
   {
    "title": "Pokemon - Piloswine H22/H32 Holo Skyridge",
@@ -13789,27 +13741,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/piloswine-h22",
    "matched": "Piloswine #H22   Pokemon Skyridge",
    "aud": {
-    "raw": 360,
-    "g7": 322,
-    "g8": 542,
-    "g9": 919,
-    "g95": 1011,
-    "g10": 4081
+    "raw": 361,
+    "g7": 323,
+    "g8": 543,
+    "g9": 920,
+    "g95": 1012,
+    "g10": 4088
    },
    "basis": {
-    "n90": 5,
+    "n90": 4,
     "last": "2026-12-22",
     "basis": "90-day upper quarter (few NM-labelled sales)",
     "pc_avg": 235.0,
     "grade": "raw (NM)"
    },
-   "value": 437,
-   "landed": 508,
+   "value": 438,
+   "landed": 509,
    "gap": 0.12,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -5,
-   "psa9_net": -101
+   "psa8_net": -4,
+   "psa9_net": -100
   },
   {
    "title": "Pokemon - Weakness Guard 141/147 Rev Holo Aquapolis",
@@ -13836,10 +13788,10 @@
    "aud": {
     "raw": 178,
     "g7": 290,
-    "g8": 1534,
-    "g9": 1687,
-    "g95": 1856,
-    "g10": 2799
+    "g8": 1536,
+    "g9": 1690,
+    "g95": 1859,
+    "g10": 2803
    },
    "basis": {
     "n90": 11,
@@ -13848,13 +13800,13 @@
     "pc_avg": 115.93,
     "grade": "raw (NM)"
    },
-   "value": 383,
-   "landed": 449,
+   "value": 384,
+   "landed": 450,
    "gap": 0.2,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 650,
-   "psa9_net": 770
+   "psa8_net": 652,
+   "psa9_net": 772
   },
   {
    "title": "Pokemon - Typhlosion 64/165 Rev Holo Expedition",
@@ -13879,12 +13831,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/typhlosion-reverse-holo-64",
    "matched": "Typhlosion [Reverse Holo] #64   Pokemon Expedition",
    "aud": {
-    "raw": 153,
+    "raw": 154,
     "g7": 104,
-    "g8": 275,
-    "g9": 941,
-    "g95": 1035,
-    "g10": 5350
+    "g8": 276,
+    "g9": 942,
+    "g95": 1037,
+    "g10": 5358
    },
    "basis": {
     "n90": 3,
@@ -13894,12 +13846,12 @@
     "grade": "raw (NM)"
    },
    "value": 207,
-   "landed": 255,
+   "landed": 256,
    "gap": 0.99,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -245,
-   "psa9_net": 207
+   "psa9_net": 209
   },
   {
    "title": "Pokemon - Tentacruel H26/H32 Holo Aquapolis",
@@ -13925,11 +13877,11 @@
    "matched": "Tentacruel #H26   Pokemon Aquapolis",
    "aud": {
     "raw": 207,
-    "g7": 328,
-    "g8": 578,
-    "g9": 943,
-    "g95": 1038,
-    "g10": 8981
+    "g7": 329,
+    "g8": 579,
+    "g9": 945,
+    "g95": 1040,
+    "g10": 8995
    },
    "basis": {
     "n90": 5,
@@ -13938,13 +13890,13 @@
     "pc_avg": 134.85,
     "grade": "raw (NM)"
    },
-   "value": 380,
+   "value": 381,
    "landed": 446,
    "gap": 0.08,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -165,
-   "psa9_net": 219
+   "psa8_net": -164,
+   "psa9_net": 242
   },
   {
    "title": "Pokemon - Magcargo Holo H17/H32 Skyridge",
@@ -13970,11 +13922,11 @@
    "matched": "Magcargo #H17   Pokemon Skyridge",
    "aud": {
     "raw": 238,
-    "g7": 246,
-    "g8": 744,
-    "g9": 1186,
-    "g95": 1305,
-    "g10": 4870
+    "g7": 247,
+    "g8": 745,
+    "g9": 1188,
+    "g95": 1307,
+    "g10": 4878
    },
    "basis": {
     "n90": 5,
@@ -13988,8 +13940,8 @@
    "gap": 0.34,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 185,
-   "psa9_net": 535
+   "psa8_net": 186,
+   "psa9_net": 537
   },
   {
    "title": "Pokemon - Dark Tyranitar Holo 11/105 Neo Destiny",
@@ -14015,11 +13967,11 @@
    "matched": "Dark Tyranitar #11   Pokemon Neo Destiny",
    "aud": {
     "raw": 273,
-    "g7": 458,
-    "g8": 595,
-    "g9": 1609,
-    "g95": 1770,
-    "g10": 14262
+    "g7": 459,
+    "g8": 596,
+    "g9": 1612,
+    "g95": 1773,
+    "g10": 14286
    },
    "basis": {
     "n90": 3,
@@ -14028,13 +13980,13 @@
     "pc_avg": 177.83,
     "grade": "raw (NM)"
    },
-   "value": 383,
-   "landed": 449,
+   "value": 384,
+   "landed": 450,
    "gap": 0.07,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -49,
-   "psa9_net": 1002
+   "psa8_net": -48,
+   "psa9_net": 1187
   },
   {
    "title": "Pokemon - Magby 17/165 Holo Expedition",
@@ -14093,11 +14045,11 @@
    "matched": "Pichu [Reverse Holo] #58   Pokemon Expedition",
    "aud": {
     "raw": 161,
-    "g7": 195,
-    "g8": 204,
-    "g9": 1166,
-    "g95": 1725,
-    "g10": 9662
+    "g7": 196,
+    "g8": 205,
+    "g9": 1167,
+    "g95": 1728,
+    "g10": 9677
    },
    "basis": {
     "n90": 13,
@@ -14112,7 +14064,7 @@
    "thin": false,
    "signal": "OVER",
    "psa8_net": -241,
-   "psa9_net": 500
+   "psa9_net": 501
   },
   {
    "title": "Pokemon - Pokemon Park 131/147 Rev Holo Aquapolis",
@@ -14140,9 +14092,9 @@
     "raw": 132,
     "g7": 133,
     "g8": 143,
-    "g9": 920,
-    "g95": 1012,
-    "g10": 4483
+    "g9": 922,
+    "g95": 1014,
+    "g10": 4490
    },
    "basis": {
     "n90": 6,
@@ -14157,7 +14109,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -289,
-   "psa9_net": 319
+   "psa9_net": 321
   },
   {
    "title": "Pokemon - Machamp 16/165 Holo Expedition",
@@ -14217,10 +14169,10 @@
    "aud": {
     "raw": 71,
     "g7": 215,
-    "g8": 268,
-    "g9": 765,
-    "g95": 842,
-    "g10": 2998
+    "g8": 269,
+    "g9": 767,
+    "g95": 843,
+    "g10": 3003
    },
    "basis": {
     "n90": 3,
@@ -14235,7 +14187,7 @@
    "thin": false,
    "signal": "FAIR",
    "psa8_net": -41,
-   "psa9_net": 348
+   "psa9_net": 349
   },
   {
    "title": "Pokemon - PSA 7 Arcanine H2/H32 Aquapolis",
@@ -14260,12 +14212,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/arcanine-h2",
    "matched": "Arcanine #H2   Pokemon Aquapolis",
    "aud": {
-    "raw": 756,
-    "g7": 1432,
-    "g8": 2509,
-    "g9": 3220,
-    "g95": 3543,
-    "g10": 42119
+    "raw": 757,
+    "g7": 1434,
+    "g8": 2513,
+    "g9": 3225,
+    "g95": 3548,
+    "g10": 42187
    },
    "basis": {
     "n90": 10,
@@ -14274,8 +14226,8 @@
     "pc_avg": 933.47,
     "grade": "PSA 7"
    },
-   "value": 1361,
-   "landed": 1547,
+   "value": 1363,
+   "landed": 1549,
    "gap": 0.26,
    "thin": false,
    "signal": "OVER"
@@ -14317,8 +14269,8 @@
     "pc_avg": 259.88,
     "grade": "PSA 10"
    },
-   "value": 387,
-   "landed": 475,
+   "value": 388,
+   "landed": 476,
    "gap": 0.06,
    "thin": false,
    "signal": "OVER-US"
@@ -14351,7 +14303,7 @@
     "g8": 57,
     "g9": 230,
     "g95": 253,
-    "g10": 1276
+    "g10": 1278
    },
    "basis": {
     "n90": 1,
@@ -14360,9 +14312,9 @@
     "thin": true,
     "grade": "PSA 10"
    },
-   "value": 1276,
-   "landed": 1453,
-   "gap": 0.58,
+   "value": 1278,
+   "landed": 1455,
+   "gap": 0.57,
    "thin": true,
    "signal": "OVER"
   },
@@ -14389,12 +14341,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-genesis/slowking-1st-edition-14",
    "matched": "Slowking [1st Edition] #14   Pokemon Neo Genesis",
    "aud": {
-    "raw": 306,
-    "g7": 692,
-    "g8": 781,
-    "g9": 2686,
-    "g95": 6351,
-    "g10": 80897
+    "raw": 307,
+    "g7": 693,
+    "g8": 782,
+    "g9": 2690,
+    "g95": 6362,
+    "g10": 81029
    },
    "basis": {
     "n90": 30,
@@ -14403,9 +14355,9 @@
     "pc_avg": 509.06,
     "grade": "PSA 8"
    },
-   "value": 843,
-   "landed": 977,
-   "gap": 0.2,
+   "value": 806,
+   "landed": 936,
+   "gap": 0.25,
    "thin": false,
    "signal": "OVER"
   },
@@ -14460,12 +14412,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/pikachu-reverse-holo-84",
    "matched": "Pikachu [Reverse Holo] #84   Pokemon Skyridge",
    "aud": {
-    "raw": 920,
-    "g7": 1181,
-    "g8": 1475,
-    "g9": 5292,
-    "g95": 5822,
-    "g10": 16763
+    "raw": 922,
+    "g7": 1183,
+    "g8": 1478,
+    "g9": 5300,
+    "g95": 5831,
+    "g10": 16790
    },
    "basis": {
     "n90": 8,
@@ -14474,13 +14426,13 @@
     "pc_avg": 600.19,
     "grade": "raw (NM)"
    },
-   "value": 1227,
-   "landed": 1377,
+   "value": 1229,
+   "landed": 1379,
    "gap": -0.01,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -196,
-   "psa9_net": 2842
+   "psa8_net": -194,
+   "psa9_net": 2849
   },
   {
    "title": "Pokemon - Eevee 54/144 Rev Holo Skyridge",
@@ -14505,12 +14457,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/eevee-reverse-holo-54",
    "matched": "Eevee [Reverse Holo] #54   Pokemon Skyridge",
    "aud": {
-    "raw": 613,
-    "g7": 814,
-    "g8": 1258,
-    "g9": 1385,
-    "g95": 2300,
-    "g10": 8342
+    "raw": 614,
+    "g7": 816,
+    "g8": 1260,
+    "g9": 1387,
+    "g95": 2304,
+    "g10": 8356
    },
    "basis": {
     "n90": 5,
@@ -14519,13 +14471,13 @@
     "pc_avg": 399.74,
     "grade": "raw (NM)"
    },
-   "value": 1486,
-   "landed": 1662,
+   "value": 1489,
+   "landed": 1665,
    "gap": -0.19,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -160,
-   "psa9_net": -448
+   "psa8_net": -158,
+   "psa9_net": -447
   },
   {
    "title": "Pokemon - Ho-Oh Rev Holo 149/144 Skyridge",
@@ -14550,12 +14502,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/ho-oh-reverse-holo-149",
    "matched": "Ho-Oh [Reverse Holo] #149   Pokemon Skyridge",
    "aud": {
-    "raw": 704,
-    "g7": 1336,
-    "g8": 1669,
-    "g9": 1981,
-    "g95": 2179,
-    "g10": 23004
+    "raw": 705,
+    "g7": 1338,
+    "g8": 1672,
+    "g9": 1984,
+    "g95": 2183,
+    "g10": 23041
    },
    "basis": {
     "n90": 6,
@@ -14564,13 +14516,13 @@
     "pc_avg": 459.19,
     "grade": "raw (NM)"
    },
-   "value": 966,
-   "landed": 1090,
+   "value": 968,
+   "landed": 1092,
    "gap": 0.15,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -30,
-   "psa9_net": 350
+   "psa8_net": -28,
+   "psa9_net": 353
   },
   {
    "title": "Pokemon - Pikachu 84/144 Rev Holo Skyridge",
@@ -14595,12 +14547,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/pikachu-reverse-holo-84",
    "matched": "Pikachu [Reverse Holo] #84   Pokemon Skyridge",
    "aud": {
-    "raw": 920,
-    "g7": 1181,
-    "g8": 1475,
-    "g9": 5292,
-    "g95": 5822,
-    "g10": 16763
+    "raw": 922,
+    "g7": 1183,
+    "g8": 1478,
+    "g9": 5300,
+    "g95": 5831,
+    "g10": 16790
    },
    "basis": {
     "n90": 8,
@@ -14609,13 +14561,13 @@
     "pc_avg": 600.19,
     "grade": "raw (NM)"
    },
-   "value": 1227,
-   "landed": 1377,
+   "value": 1229,
+   "landed": 1379,
    "gap": -0.14,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": -46,
-   "psa9_net": 2992
+   "psa8_net": -44,
+   "psa9_net": 2999
   },
   {
    "title": "Pokemon - Cubone 103/165 Rev Holo Expedition",
@@ -14641,11 +14593,11 @@
    "matched": "Cubone [Reverse Holo] #103   Pokemon Expedition",
    "aud": {
     "raw": 319,
-    "g7": 825,
-    "g8": 1717,
-    "g9": 2106,
-    "g95": 2316,
-    "g10": 7897
+    "g7": 826,
+    "g8": 1720,
+    "g9": 2109,
+    "g95": 2320,
+    "g10": 7910
    },
    "basis": {
     "n90": 3,
@@ -14654,13 +14606,13 @@
     "pc_avg": 207.88,
     "grade": "raw (NM)"
    },
-   "value": 604,
-   "landed": 692,
+   "value": 605,
+   "landed": 693,
    "gap": 0.67,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 340,
-   "psa9_net": 701
+   "psa8_net": 522,
+   "psa9_net": 704
   },
   {
    "title": "Pokemon - Espeon Holo H9/H32 Aquapolis",
@@ -14685,12 +14637,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-aquapolis/espeon-h9",
    "matched": "Espeon #H9   Pokemon Aquapolis",
    "aud": {
-    "raw": 515,
-    "g7": 1687,
-    "g8": 2615,
-    "g9": 4075,
-    "g95": 4483,
-    "g10": 64658
+    "raw": 516,
+    "g7": 1690,
+    "g8": 2619,
+    "g9": 4082,
+    "g95": 4490,
+    "g10": 64764
    },
    "basis": {
     "n90": 14,
@@ -14699,13 +14651,13 @@
     "pc_avg": 336.06,
     "grade": "raw (NM)"
    },
-   "value": 515,
-   "landed": 594,
-   "gap": 0.87,
+   "value": 516,
+   "landed": 595,
+   "gap": 0.86,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 1167,
-   "psa9_net": 2535
+   "psa8_net": 1171,
+   "psa9_net": 2541
   },
   {
    "title": "Pokemon- Umbreon 13/75 Holo Neo Discovery",
@@ -14730,12 +14682,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-discovery/umbreon-13",
    "matched": "Umbreon #13   Pokemon Neo Discovery",
    "aud": {
-    "raw": 635,
-    "g7": 1127,
-    "g8": 1476,
-    "g9": 2633,
-    "g95": 9355,
-    "g10": 27758
+    "raw": 636,
+    "g7": 1129,
+    "g8": 1478,
+    "g9": 2638,
+    "g95": 9370,
+    "g10": 27803
    },
    "basis": {
     "n90": 18,
@@ -14744,13 +14696,13 @@
     "pc_avg": 414.02,
     "grade": "raw (NM)"
    },
-   "value": 801,
-   "landed": 909,
+   "value": 802,
+   "landed": 910,
    "gap": 0.01,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": 239,
-   "psa9_net": 1056
+   "psa8_net": 241,
+   "psa9_net": 1060
   },
   {
    "title": "Pokemon - Shining Celebi 106/105 Neo Destiny",
@@ -14775,12 +14727,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/shining-celebi-106",
    "matched": "Shining Celebi #106   Pokemon Neo Destiny",
    "aud": {
-    "raw": 460,
-    "g7": 875,
-    "g8": 1254,
-    "g9": 1802,
-    "g95": 2627,
-    "g10": 10841
+    "raw": 461,
+    "g7": 877,
+    "g8": 1256,
+    "g9": 1805,
+    "g95": 2632,
+    "g10": 10859
    },
    "basis": {
     "n90": 24,
@@ -14789,13 +14741,13 @@
     "pc_avg": 300.0,
     "grade": "raw (NM)"
    },
-   "value": 570,
-   "landed": 655,
+   "value": 571,
+   "landed": 656,
    "gap": 0.42,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 79,
-   "psa9_net": 450
+   "psa8_net": 80,
+   "psa9_net": 452
   },
   {
    "title": "Pokemon - Espeon 11/147 Rev Holo Aquapolis",
@@ -14821,11 +14773,11 @@
    "matched": "Espeon [Reverse Holo] #11   Pokemon Aquapolis",
    "aud": {
     "raw": 252,
-    "g7": 603,
-    "g8": 754,
-    "g9": 1497,
-    "g95": 3654,
-    "g10": 5521
+    "g7": 604,
+    "g8": 755,
+    "g9": 1499,
+    "g95": 3660,
+    "g10": 5530
    },
    "basis": {
     "n90": 10,
@@ -14834,13 +14786,13 @@
     "pc_avg": 164.25,
     "grade": "raw (NM)"
    },
-   "value": 391,
+   "value": 392,
    "landed": 458,
    "gap": 0.92,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -251,
-   "psa9_net": 33
+   "psa8_net": -250,
+   "psa9_net": 35
   },
   {
    "title": "Pokemon - Espeon 11/147 Rev Holo Aquapolis",
@@ -14866,11 +14818,11 @@
    "matched": "Espeon [Reverse Holo] #11   Pokemon Aquapolis",
    "aud": {
     "raw": 252,
-    "g7": 603,
-    "g8": 754,
-    "g9": 1497,
-    "g95": 3654,
-    "g10": 5521
+    "g7": 604,
+    "g8": 755,
+    "g9": 1499,
+    "g95": 3660,
+    "g10": 5530
    },
    "basis": {
     "n90": 10,
@@ -14879,13 +14831,13 @@
     "pc_avg": 164.25,
     "grade": "raw (NM)"
    },
-   "value": 391,
+   "value": 392,
    "landed": 458,
-   "gap": 0.82,
+   "gap": 0.81,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -211,
-   "psa9_net": 73
+   "psa8_net": -210,
+   "psa9_net": 75
   },
   {
    "title": "Pokemon - Tyranitar 40/147 Rev Holo Aquapolis",
@@ -14911,11 +14863,11 @@
    "matched": "Tyranitar [Reverse Holo] #40   Pokemon Aquapolis",
    "aud": {
     "raw": 283,
-    "g7": 700,
-    "g8": 891,
-    "g9": 1407,
-    "g95": 1547,
-    "g10": 12422
+    "g7": 701,
+    "g8": 892,
+    "g9": 1409,
+    "g95": 1550,
+    "g10": 12442
    },
    "basis": {
     "n90": 5,
@@ -14924,13 +14876,13 @@
     "pc_avg": 184.25,
     "grade": "raw (NM)"
    },
-   "value": 874,
-   "landed": 989,
-   "gap": -0.24,
+   "value": 876,
+   "landed": 991,
+   "gap": -0.25,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -142,
-   "psa9_net": 88
+   "psa8_net": -258,
+   "psa9_net": 90
   },
   {
    "title": "Pokemon - Crobat 147/144 Rev Holo Skyridge",
@@ -14955,12 +14907,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/crobat-reverse-holo-147",
    "matched": "Crobat [Reverse Holo] #147   Pokemon Skyridge",
    "aud": {
-    "raw": 449,
-    "g7": 626,
-    "g8": 975,
-    "g9": 1352,
-    "g95": 1486,
-    "g10": 10219
+    "raw": 450,
+    "g7": 627,
+    "g8": 977,
+    "g9": 1354,
+    "g95": 1488,
+    "g10": 10235
    },
    "basis": {
     "n90": 4,
@@ -14969,13 +14921,13 @@
     "pc_avg": 293.04,
     "grade": "raw (NM)"
    },
-   "value": 712,
-   "landed": 811,
+   "value": 714,
+   "landed": 812,
    "gap": -0.07,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 163,
-   "psa9_net": 282
+   "psa8_net": 188,
+   "psa9_net": 283
   },
   {
    "title": "Pokemon - Arcanine 2/147 Rev Holo Aquapolis",
@@ -15002,10 +14954,10 @@
    "aud": {
     "raw": 266,
     "g7": 219,
-    "g8": 690,
-    "g9": 1168,
-    "g95": 1285,
-    "g10": 2760
+    "g8": 691,
+    "g9": 1170,
+    "g95": 1287,
+    "g10": 2765
    },
    "basis": {
     "n90": 11,
@@ -15014,13 +14966,13 @@
     "pc_avg": 173.17,
     "grade": "raw (NM)"
    },
-   "value": 322,
+   "value": 323,
    "landed": 382,
-   "gap": 0.9,
+   "gap": 0.89,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -71,
-   "psa9_net": 296
+   "psa8_net": -70,
+   "psa9_net": 298
   },
   {
    "title": "Pokemon - Kabutops 150/144 Rev Holo Skyridge",
@@ -15046,11 +14998,11 @@
    "matched": "Kabutops [Reverse Holo] #150   Pokemon Skyridge",
    "aud": {
     "raw": 346,
-    "g7": 500,
-    "g8": 929,
-    "g9": 1801,
-    "g95": 1981,
-    "g10": 5673
+    "g7": 501,
+    "g8": 931,
+    "g9": 1804,
+    "g95": 1985,
+    "g10": 5682
    },
    "basis": {
     "n90": 4,
@@ -15059,13 +15011,13 @@
     "pc_avg": 225.39,
     "grade": "raw (NM)"
    },
-   "value": 767,
-   "landed": 871,
+   "value": 768,
+   "landed": 872,
    "gap": -0.2,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -15,
-   "psa9_net": 641
+   "psa8_net": -14,
+   "psa9_net": 643
   },
   {
    "title": "Pokemon - Mewtwo 56/165 Rev Holo Expedition",
@@ -15091,11 +15043,11 @@
    "matched": "Mewtwo [Reverse Holo] #56   Pokemon Expedition",
    "aud": {
     "raw": 236,
-    "g7": 888,
-    "g8": 1330,
-    "g9": 2250,
-    "g95": 2475,
-    "g10": 15786
+    "g7": 890,
+    "g8": 1333,
+    "g9": 2253,
+    "g95": 2479,
+    "g10": 15812
    },
    "basis": {
     "n90": 9,
@@ -15105,12 +15057,12 @@
     "grade": "raw (NM)"
    },
    "value": 301,
-   "landed": 358,
+   "landed": 359,
    "gap": 1.03,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": 459,
-   "psa9_net": 1417
+   "psa8_net": 481,
+   "psa9_net": 1421
   },
   {
    "title": "Pokemon - Light Arcanine 12/105 Holo Neo Destiny",
@@ -15135,12 +15087,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-neo-destiny/light-arcanine-12",
    "matched": "Light Arcanine #12   Pokemon Neo Destiny",
    "aud": {
-    "raw": 429,
-    "g7": 692,
-    "g8": 725,
-    "g9": 1744,
-    "g95": 1919,
-    "g10": 12285
+    "raw": 430,
+    "g7": 693,
+    "g8": 726,
+    "g9": 1747,
+    "g95": 1922,
+    "g10": 12305
    },
    "basis": {
     "n90": 8,
@@ -15149,13 +15101,13 @@
     "pc_avg": 279.75,
     "grade": "raw (NM)"
    },
-   "value": 543,
-   "landed": 625,
+   "value": 544,
+   "landed": 626,
    "gap": 0.03,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -124,
-   "psa9_net": 826
+   "psa8_net": -196,
+   "psa9_net": 828
   },
   {
    "title": "Pokemon - Raichu 61/165 Rev Holo Expedition",
@@ -15181,11 +15133,11 @@
    "matched": "Raichu [Reverse Holo] #61   Pokemon Expedition",
    "aud": {
     "raw": 145,
-    "g7": 300,
-    "g8": 331,
-    "g9": 1120,
-    "g95": 1231,
-    "g10": 6648
+    "g7": 301,
+    "g8": 332,
+    "g9": 1121,
+    "g95": 1233,
+    "g10": 6659
    },
    "basis": {
     "n90": 4,
@@ -15194,13 +15146,13 @@
     "pc_avg": 94.61,
     "grade": "raw (NM)"
    },
-   "value": 189,
+   "value": 190,
    "landed": 236,
-   "gap": 0.91,
+   "gap": 0.9,
    "thin": false,
    "signal": "OVER",
-   "psa8_net": -91,
-   "psa9_net": 645
+   "psa8_net": -90,
+   "psa9_net": 646
   },
   {
    "title": "Pokemon - Pidgey 85/110 Rev Holo Legendary Collection",
@@ -15227,10 +15179,10 @@
    "aud": {
     "raw": 190,
     "g7": 437,
-    "g8": 471,
-    "g9": 1837,
-    "g95": 2021,
-    "g10": 13962
+    "g8": 472,
+    "g9": 1840,
+    "g95": 2025,
+    "g10": 13985
    },
    "basis": {
     "n90": 4,
@@ -15240,12 +15192,12 @@
     "grade": "raw (NM)"
    },
    "value": 267,
-   "landed": 321,
+   "landed": 322,
    "gap": 0.35,
    "thin": false,
    "signal": "OVER",
    "psa8_net": -82,
-   "psa9_net": 990
+   "psa9_net": 992
   },
   {
    "title": "Pokemon - Slowking 34/147 Rev Holo Aquapolis",
@@ -15307,8 +15259,8 @@
     "g7": 228,
     "g8": 307,
     "g9": 418,
-    "g95": 460,
-    "g10": 1534
+    "g95": 461,
+    "g10": 1536
    },
    "basis": {
     "n90": 5,
@@ -15322,7 +15274,7 @@
    "gap": 0.1,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -91,
+   "psa8_net": -90,
    "psa9_net": -4
   },
   {
@@ -15355,10 +15307,10 @@
    "aud": {
     "raw": 85,
     "g7": 307,
-    "g8": 383,
+    "g8": 384,
     "g9": 389,
-    "g95": 428,
-    "g10": 2909
+    "g95": 429,
+    "g10": 2914
    },
    "basis": {
     "n90": 10,
@@ -15372,8 +15324,8 @@
    "gap": 0.23,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -21,
-   "psa9_net": -17
+   "psa8_net": -20,
+   "psa9_net": -16
   },
   {
    "title": "Pokemon - Kadabra 84/165 Rev Holo Expedition",
@@ -15405,10 +15357,10 @@
    "aud": {
     "raw": 122,
     "g7": 184,
-    "g8": 268,
-    "g9": 744,
-    "g95": 819,
-    "g10": 893
+    "g8": 269,
+    "g9": 745,
+    "g95": 820,
+    "g10": 894
    },
    "basis": {
     "n90": 13,
@@ -15418,12 +15370,12 @@
     "grade": "raw (NM)"
    },
    "value": 168,
-   "landed": 212,
+   "landed": 213,
    "gap": 0.02,
    "thin": false,
    "signal": "OVER-US",
-   "psa8_net": -9,
-   "psa9_net": 322
+   "psa8_net": -8,
+   "psa9_net": 323
   },
   {
    "title": "Pokemon - Kangaskhan Holo 5/64 Jungle PSA 9",
@@ -15456,9 +15408,9 @@
     "raw": 11,
     "g7": 59,
     "g8": 100,
-    "g9": 153,
-    "g95": 189,
-    "g10": 7668
+    "g9": 154,
+    "g95": 190,
+    "g10": 7680
    },
    "basis": {
     "n90": 26,
@@ -15522,9 +15474,9 @@
     "raw": 11,
     "g7": 59,
     "g8": 100,
-    "g9": 153,
-    "g95": 189,
-    "g10": 7668
+    "g9": 154,
+    "g95": 190,
+    "g10": 7680
    },
    "basis": {
     "n90": 30,
@@ -15565,9 +15517,9 @@
     "raw": 11,
     "g7": 59,
     "g8": 100,
-    "g9": 153,
-    "g95": 189,
-    "g10": 7668
+    "g9": 154,
+    "g95": 190,
+    "g10": 7680
    },
    "basis": {
     "grade": "PSA 6",
@@ -15604,9 +15556,9 @@
     "raw": 11,
     "g7": 59,
     "g8": 100,
-    "g9": 153,
-    "g95": 189,
-    "g10": 7668
+    "g9": 154,
+    "g95": 190,
+    "g10": 7680
    },
    "basis": {
     "grade": "PSA 5",
@@ -15643,9 +15595,9 @@
     "raw": 11,
     "g7": 59,
     "g8": 100,
-    "g9": 153,
-    "g95": 189,
-    "g10": 7668
+    "g9": 154,
+    "g95": 190,
+    "g10": 7680
    },
    "basis": {
     "grade": "PSA 3",
@@ -15685,9 +15637,9 @@
     "raw": 11,
     "g7": 59,
     "g8": 100,
-    "g9": 153,
-    "g95": 189,
-    "g10": 7668
+    "g9": 154,
+    "g95": 190,
+    "g10": 7680
    },
    "basis": {
     "grade": "PSA 2",
@@ -15780,7 +15732,7 @@
     "g8": 112,
     "g9": 184,
     "g95": 219,
-    "g10": 988
+    "g10": 989
    },
    "basis": {
     "n90": 27,
@@ -15789,8 +15741,8 @@
     "pc_avg": 644.11,
     "grade": "PSA 10"
    },
-   "value": 960,
-   "landed": 1106,
+   "value": 962,
+   "landed": 1107,
    "gap": 0.05,
    "thin": false,
    "signal": "OVER-US"
@@ -15833,7 +15785,7 @@
     "grade": "PSA 10"
    },
    "value": 280,
-   "landed": 357,
+   "landed": 358,
    "gap": 0.29,
    "thin": false,
    "signal": "OVER"
@@ -15861,9 +15813,9 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-scarlet-&-violet-151/alakazam-ex-203",
    "matched": "Alakazam EX #203   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
-    "raw": 77,
+    "raw": 78,
     "g7": 75,
-    "g8": 82,
+    "g8": 83,
     "g9": 101,
     "g95": 112,
     "g10": 147
@@ -15875,9 +15827,9 @@
     "pc_avg": 95.65,
     "grade": "PSA 10"
    },
-   "value": 153,
+   "value": 154,
    "landed": 218,
-   "gap": 0.38,
+   "gap": 0.37,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -15933,11 +15885,11 @@
    "matched": "Haunter #93   Pokemon Japanese Mystery of the Fossils",
    "aud": {
     "raw": 36,
-    "g7": 83,
+    "g7": 84,
     "g8": 137,
     "g9": 253,
-    "g95": 279,
-    "g10": 2181
+    "g95": 280,
+    "g10": 2185
    },
    "basis": {
     "n90": 6,
@@ -16003,9 +15955,9 @@
     "raw": 162,
     "g7": 201,
     "g8": 300,
-    "g9": 437,
-    "g95": 480,
-    "g10": 1879
+    "g9": 438,
+    "g95": 481,
+    "g10": 1882
    },
    "basis": {
     "n90": 1,
@@ -16014,8 +15966,8 @@
     "thin": true,
     "grade": "PSA 9"
    },
-   "value": 437,
-   "landed": 530,
+   "value": 438,
+   "landed": 531,
    "gap": -0.06,
    "thin": true,
    "signal": "FAIR"
@@ -16046,8 +15998,8 @@
     "raw": 71,
     "g8": 38,
     "g9": 88,
-    "g95": 149,
-    "g10": 170
+    "g95": 150,
+    "g10": 171
    },
    "basis": {
     "grade": "CGC 10",
@@ -16055,7 +16007,7 @@
     "n90": null,
     "thin": true
    },
-   "value": 217,
+   "value": 218,
    "landed": 289,
    "gap": 0.66,
    "thin": true,
@@ -16092,13 +16044,13 @@
     "g10": 298
    },
    "basis": {
-    "n90": 24,
+    "n90": 23,
     "last": "2026-12-15",
     "basis": "45-day median (falling)",
     "pc_avg": 194.25,
     "grade": "PSA 10"
    },
-   "value": 283,
+   "value": 282,
    "landed": 360,
    "gap": 0.1,
    "thin": false,
@@ -16127,12 +16079,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-base-set/pikachu-1st-edition-red-cheeks-58",
    "matched": "Pikachu [1st Edition Red Cheeks] #58   Pokemon Base Set",
    "aud": {
-    "raw": 621,
-    "g7": 935,
-    "g8": 1544,
-    "g9": 3642,
-    "g95": 4217,
-    "g10": 38179
+    "raw": 622,
+    "g7": 937,
+    "g8": 1547,
+    "g9": 3648,
+    "g95": 4224,
+    "g10": 38241
    },
    "basis": {
     "n90": 18,
@@ -16141,9 +16093,9 @@
     "pc_avg": 1006.85,
     "grade": "PSA 8"
    },
-   "value": 1488,
-   "landed": 1687,
-   "gap": 0.22,
+   "value": 1491,
+   "landed": 1689,
+   "gap": 0.21,
    "thin": false,
    "signal": "OVER"
   },
@@ -16206,11 +16158,11 @@
    "matched": "Charizard #11   Pokemon Evolutions",
    "aud": {
     "raw": 115,
-    "g7": 140,
+    "g7": 141,
     "g8": 189,
-    "g9": 309,
-    "g95": 613,
-    "g10": 14297
+    "g9": 310,
+    "g95": 614,
+    "g10": 14321
    },
    "basis": {
     "n90": 30,
@@ -16219,9 +16171,9 @@
     "pc_avg": 201.67,
     "grade": "PSA 9"
    },
-   "value": 323,
-   "landed": 405,
-   "gap": 0.06,
+   "value": 324,
+   "landed": 406,
+   "gap": 0.05,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16262,9 +16214,9 @@
     "pc_avg": 110.0,
     "grade": "PSA 10"
    },
-   "value": 176,
+   "value": 177,
    "landed": 244,
-   "gap": 0.2,
+   "gap": 0.19,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16294,9 +16246,9 @@
     "raw": 202,
     "g7": 169,
     "g8": 269,
-    "g9": 441,
+    "g9": 442,
     "g95": 485,
-    "g10": 2764
+    "g10": 2768
    },
    "basis": {
     "n90": 10,
@@ -16305,8 +16257,8 @@
     "pc_avg": 1802.01,
     "grade": "PSA 10"
    },
-   "value": 2596,
-   "landed": 2906,
+   "value": 2601,
+   "landed": 2910,
    "gap": -0.07,
    "thin": false,
    "signal": "FAIR"
@@ -16341,10 +16293,10 @@
    "aud": {
     "raw": 51,
     "g7": 75,
-    "g8": 160,
+    "g8": 161,
     "g9": 401,
-    "g95": 440,
-    "g10": 12577
+    "g95": 441,
+    "g10": 12598
    },
    "basis": {
     "n90": 3,
@@ -16353,9 +16305,9 @@
     "pc_avg": 33.13,
     "grade": "raw (NM)"
    },
-   "value": 153,
+   "value": 154,
    "landed": 196,
-   "gap": -0.27,
+   "gap": -0.28,
    "thin": false,
    "signal": "UNDER",
    "psa8_net": -63,
@@ -16389,11 +16341,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-perfect-order/gengar-eb-games-stamped-50",
    "matched": "Gengar [EB Games Stamped] #50   Pokemon Perfect Order",
    "aud": {
-    "raw": 143,
+    "raw": 144,
     "g8": 87,
     "g9": 117,
     "g95": 129,
-    "g10": 990
+    "g10": 992
    },
    "basis": {
     "n90": 5,
@@ -16402,8 +16354,8 @@
     "pc_avg": 645.78,
     "grade": "PSA 10"
    },
-   "value": 990,
-   "landed": 1139,
+   "value": 992,
+   "landed": 1141,
    "gap": 0.32,
    "thin": false,
    "signal": "OVER"
@@ -16457,9 +16409,9 @@
     "raw": 78,
     "g7": 82,
     "g8": 84,
-    "g9": 107,
+    "g9": 108,
     "g95": 115,
-    "g10": 604
+    "g10": 605
    },
    "basis": {
     "n90": 30,
@@ -16468,9 +16420,9 @@
     "pc_avg": 70.0,
     "grade": "PSA 9"
    },
-   "value": 107,
+   "value": 108,
    "landed": 168,
-   "gap": 0.41,
+   "gap": 0.4,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16502,7 +16454,7 @@
     "g8": 53,
     "g9": 67,
     "g95": 74,
-    "g10": 294
+    "g10": 295
    },
    "basis": {
     "n90": 0,
@@ -16541,14 +16493,14 @@
    "matched": "Hydreigon ex #169   Pokemon White Flare",
    "aud": {
     "raw": 94,
-    "g7": 90,
+    "g7": 91,
     "g8": 102,
     "g9": 112,
-    "g95": 153,
+    "g95": 154,
     "g10": 235
    },
    "basis": {
-    "n90": 1,
+    "n90": 0,
     "last": "2026-09-28",
     "basis": "PriceCharting average",
     "thin": true,
@@ -16588,7 +16540,7 @@
     "g8": 101,
     "g9": 117,
     "g95": 142,
-    "g10": 470
+    "g10": 471
    },
    "basis": {
     "n90": 30,
@@ -16654,7 +16606,7 @@
     "g8": 43,
     "g9": 77,
     "g95": 84,
-    "g10": 216
+    "g10": 217
    },
    "basis": {
     "n90": 29,
@@ -16663,9 +16615,9 @@
     "pc_avg": 141.14,
     "grade": "PSA 10"
    },
-   "value": 212,
-   "landed": 282,
-   "gap": 0.14,
+   "value": 207,
+   "landed": 278,
+   "gap": 0.16,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -16695,9 +16647,9 @@
     "raw": 120,
     "g7": 98,
     "g8": 104,
-    "g9": 148,
+    "g9": 149,
     "g95": 163,
-    "g10": 793
+    "g10": 794
    },
    "basis": {
     "n90": 30,
@@ -16779,8 +16731,8 @@
     "g7": 56,
     "g8": 68,
     "g9": 117,
-    "g95": 153,
-    "g10": 744
+    "g95": 154,
+    "g10": 745
    },
    "basis": {
     "n90": 29,
@@ -16861,7 +16813,7 @@
     "grade": "PSA 10"
    },
    "value": 69,
-   "landed": 125,
+   "landed": 126,
    "gap": 0.19,
    "thin": false,
    "signal": "OVER-US"
@@ -16889,27 +16841,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-cd-promo/venusaur-holo-3",
    "matched": "Venusaur [Holo] #3   Pokemon Japanese CD Promo",
    "aud": {
-    "raw": 218,
-    "g7": 391,
-    "g8": 483,
-    "g9": 613,
-    "g95": 688,
-    "g10": 1328
+    "raw": 238,
+    "g7": 387,
+    "g8": 484,
+    "g9": 614,
+    "g95": 683,
+    "g10": 1288
    },
    "basis": {
     "n90": 6,
-    "last": "2026-12-20",
+    "last": "2026-12-24",
     "basis": "90-day NM median",
-    "pc_avg": 142.29,
+    "pc_avg": 154.67,
     "grade": "raw (NM)"
    },
-   "value": 441,
-   "landed": 513,
-   "gap": -0.36,
+   "value": 457,
+   "landed": 530,
+   "gap": -0.39,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -8,
-   "psa9_net": 79
+   "psa8_net": -7,
+   "psa9_net": 80
   },
   {
    "title": "Pokemon - Blastoise Holo Base Set Japanese",
@@ -17005,7 +16957,7 @@
     "g8": 61,
     "g9": 74,
     "g95": 81,
-    "g10": 254
+    "g10": 255
    },
    "basis": {
     "n90": 30,
@@ -17048,7 +17000,7 @@
     "g8": 65,
     "g9": 92,
     "g95": 101,
-    "g10": 1416
+    "g10": 1419
    },
    "basis": {
     "grade": "CGC 10",
@@ -17085,12 +17037,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-paldea-evolved/tyranitar-222",
    "matched": "Tyranitar #222   Pokemon Paldea Evolved",
    "aud": {
-    "raw": 90,
+    "raw": 91,
     "g7": 81,
     "g8": 93,
     "g9": 96,
     "g95": 138,
-    "g10": 1137
+    "g10": 1139
    },
    "basis": {
     "n90": 30,
@@ -17100,7 +17052,7 @@
     "grade": "PSA 9"
    },
    "value": 99,
-   "landed": 158,
+   "landed": 159,
    "gap": 0.63,
    "thin": false,
    "signal": "OVER"
@@ -17209,7 +17161,7 @@
     "grade": "PSA 10"
    },
    "value": 48,
-   "landed": 102,
+   "landed": 103,
    "gap": 0.69,
    "thin": false,
    "signal": "OVER-US"
@@ -17269,8 +17221,8 @@
     "g7": 56,
     "g8": 68,
     "g9": 117,
-    "g95": 153,
-    "g10": 744
+    "g95": 154,
+    "g10": 745
    },
    "basis": {
     "n90": 29,
@@ -17397,11 +17349,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-super-legend/yveltal-ex-6",
    "matched": "Yveltal EX #6   Pokemon Japanese Super Legend",
    "aud": {
-    "raw": 49,
+    "raw": 50,
     "g8": 138,
-    "g9": 153,
-    "g95": 337,
-    "g10": 676
+    "g9": 154,
+    "g95": 338,
+    "g10": 677
    },
    "basis": {
     "n90": 9,
@@ -17410,9 +17362,9 @@
     "pc_avg": 99.99,
     "grade": "PSA 9"
    },
-   "value": 153,
+   "value": 154,
    "landed": 218,
-   "gap": 0.58,
+   "gap": 0.56,
    "thin": false,
    "signal": "OVER"
   },
@@ -17486,10 +17438,10 @@
    "matched": "Bulbasaur #166   Pokemon Japanese Scarlet & Violet 151",
    "aud": {
     "raw": 23,
-    "g7": 21,
+    "g7": 22,
     "g8": 27,
     "g9": 58,
-    "g95": 64,
+    "g95": 65,
     "g10": 89
    },
    "basis": {
@@ -17644,8 +17596,8 @@
     "g7": 235,
     "g8": 284,
     "g9": 400,
-    "g95": 440,
-    "g10": 4299
+    "g95": 441,
+    "g10": 4306
    },
    "basis": {
     "n90": 6,
@@ -17654,7 +17606,7 @@
     "pc_avg": 153.25,
     "grade": "PSA 7"
    },
-   "value": 199,
+   "value": 200,
    "landed": 269,
    "gap": 0.16,
    "thin": false,
@@ -17683,12 +17635,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-paldea-evolved/magikarp-203",
    "matched": "Magikarp #203   Pokemon Paldea Evolved",
    "aud": {
-    "raw": 406,
-    "g7": 285,
+    "raw": 407,
+    "g7": 286,
     "g8": 357,
-    "g9": 520,
-    "g95": 967,
-    "g10": 4754
+    "g9": 521,
+    "g95": 968,
+    "g10": 4762
    },
    "basis": {
     "n90": 30,
@@ -17697,8 +17649,8 @@
     "pc_avg": 339.35,
     "grade": "PSA 9"
    },
-   "value": 533,
-   "landed": 636,
+   "value": 534,
+   "landed": 637,
    "gap": -0.04,
    "thin": false,
    "signal": "FAIR"
@@ -17731,7 +17683,7 @@
     "g8": 84,
     "g9": 92,
     "g95": 128,
-    "g10": 176
+    "g10": 177
    },
    "basis": {
     "n90": 30,
@@ -17773,7 +17725,7 @@
     "g7": 15,
     "g8": 18,
     "g9": 20,
-    "g95": 21,
+    "g95": 22,
     "g10": 69
    },
    "basis": {
@@ -17783,9 +17735,9 @@
     "pc_avg": 45.06,
     "grade": "PSA 10"
    },
-   "value": 67,
+   "value": 68,
    "landed": 124,
-   "gap": 0.66,
+   "gap": 0.63,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -18036,11 +17988,11 @@
    "matched": "M Charizard EX #69   Pokemon Flashfire",
    "aud": {
     "raw": 215,
-    "g7": 286,
-    "g8": 368,
-    "g9": 610,
-    "g95": 1064,
-    "g10": 2602
+    "g7": 287,
+    "g8": 369,
+    "g9": 611,
+    "g95": 1065,
+    "g10": 2606
    },
    "basis": {
     "n90": 9,
@@ -18049,13 +18001,13 @@
     "pc_avg": 140.12,
     "grade": "raw (NM)"
    },
-   "value": 368,
-   "landed": 432,
+   "value": 369,
+   "landed": 433,
    "gap": -0.29,
    "thin": false,
    "signal": "UNDER",
-   "psa8_net": -69,
-   "psa9_net": 68
+   "psa8_net": -68,
+   "psa9_net": 87
   },
   {
    "title": "Pokemon - Entei 011/171 Best Of XY Japanese",
@@ -18083,8 +18035,8 @@
     "raw": 12,
     "g8": 38,
     "g9": 98,
-    "g95": 107,
-    "g10": 370
+    "g95": 108,
+    "g10": 371
    },
    "basis": {
     "n90": 6,
@@ -18124,7 +18076,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-crown-zenith/darkrai-vstar-gg50",
    "matched": "Darkrai VStar #GG50   Pokemon Crown Zenith",
    "aud": {
-    "raw": 107,
+    "raw": 108,
     "g7": 31,
     "g8": 108,
     "g9": 115,
@@ -18170,7 +18122,7 @@
     "raw": 65,
     "g9": 72,
     "g95": 80,
-    "g10": 197
+    "g10": 198
    },
    "basis": {
     "n90": 0,
@@ -18236,7 +18188,7 @@
     "g8": 70,
     "g9": 86,
     "g95": 96,
-    "g10": 756
+    "g10": 757
    },
    "basis": {
     "n90": 29,
@@ -18245,9 +18197,9 @@
     "pc_avg": 493.12,
     "grade": "PSA 10"
    },
-   "value": 759,
-   "landed": 885,
-   "gap": 0.07,
+   "value": 753,
+   "landed": 877,
+   "gap": 0.08,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -18278,7 +18230,7 @@
     "g7": 13,
     "g8": 15,
     "g9": 40,
-    "g95": 44,
+    "g95": 45,
     "g10": 185
    },
    "basis": {
@@ -18320,7 +18272,7 @@
     "raw": 44,
     "g9": 25,
     "g95": 28,
-    "g10": 80
+    "g10": 81
    },
    "basis": {
     "n90": 0,
@@ -18329,9 +18281,9 @@
     "thin": true,
     "grade": "PSA 10"
    },
-   "value": 80,
+   "value": 81,
    "landed": 138,
-   "gap": 0.26,
+   "gap": 0.25,
    "thin": true,
    "signal": "OVER-US"
   },
@@ -18381,27 +18333,27 @@
    "pc": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-box-topper-4",
    "matched": "Venusaur [Box Topper] #4   Pokemon Expedition",
    "aud": {
-    "raw": 223,
+    "raw": 253,
     "g7": 301,
-    "g8": 479,
-    "g9": 1234,
-    "g95": 1357,
-    "g10": 2721
+    "g8": 480,
+    "g9": 1208,
+    "g95": 1329,
+    "g10": 2726
    },
    "basis": {
-    "n90": 3,
-    "last": "2026-12-16",
+    "n90": 4,
+    "last": "2026-12-26",
     "basis": "90-day upper quarter (few NM-labelled sales)",
-    "pc_avg": 145.1,
+    "pc_avg": 164.54,
     "grade": "raw (NM)"
    },
-   "value": 307,
-   "landed": 365,
-   "gap": -0.15,
+   "value": 306,
+   "landed": 364,
+   "gap": -0.14,
    "thin": false,
    "signal": "FAIR",
-   "psa8_net": 38,
-   "psa9_net": 614
+   "psa8_net": 39,
+   "psa9_net": 594
   },
   {
    "title": "Pokemon - Venusaur Ex 004/052 JPN",
@@ -18484,10 +18436,10 @@
    "aud": {
     "raw": 51,
     "g7": 75,
-    "g8": 160,
+    "g8": 161,
     "g9": 401,
-    "g95": 440,
-    "g10": 12577
+    "g95": 441,
+    "g10": 12598
    },
    "basis": {
     "n90": 3,
@@ -18496,7 +18448,7 @@
     "pc_avg": 33.13,
     "grade": "raw (NM)"
    },
-   "value": 153,
+   "value": 154,
    "landed": 196,
    "gap": -0.47,
    "thin": false,
@@ -18530,9 +18482,9 @@
     "raw": 11,
     "g7": 59,
     "g8": 100,
-    "g9": 153,
-    "g95": 189,
-    "g10": 7668
+    "g9": 154,
+    "g95": 190,
+    "g10": 7680
    },
    "basis": {
     "n90": 18,
@@ -18605,7 +18557,7 @@
     "g8": 61,
     "g9": 124,
     "g95": 307,
-    "g10": 1304
+    "g10": 1306
    },
    "basis": {
     "n90": 30,
@@ -18675,10 +18627,10 @@
    "aud": {
     "raw": 51,
     "g7": 75,
-    "g8": 160,
+    "g8": 161,
     "g9": 401,
-    "g95": 440,
-    "g10": 12577
+    "g95": 441,
+    "g10": 12598
    },
    "basis": {
     "n90": 3,
@@ -18687,7 +18639,7 @@
     "pc_avg": 33.13,
     "grade": "raw (NM)"
    },
-   "value": 153,
+   "value": 154,
    "landed": 196,
    "gap": -0.41,
    "thin": false,
@@ -18786,7 +18738,7 @@
     "raw": 94,
     "g8": 71,
     "g9": 86,
-    "g95": 89,
+    "g95": 90,
     "g10": 182
    },
    "basis": {
@@ -18924,7 +18876,7 @@
     "g8": 41,
     "g9": 46,
     "g95": 51,
-    "g10": 133
+    "g10": 134
    },
    "basis": {
     "n90": 10,
@@ -19007,10 +18959,10 @@
    "aud": {
     "raw": 15,
     "g7": 17,
-    "g8": 21,
+    "g8": 22,
     "g9": 29,
     "g95": 43,
-    "g10": 151
+    "g10": 152
    },
    "basis": {
     "n90": 13,
@@ -19019,9 +18971,9 @@
     "pc_avg": 98.64,
     "grade": "PSA 10"
    },
-   "value": 121,
+   "value": 122,
    "landed": 183,
-   "gap": 0.74,
+   "gap": 0.73,
    "thin": false,
    "signal": "OVER"
   },
@@ -19054,15 +19006,15 @@
     "g10": 76
    },
    "basis": {
-    "n90": 8,
+    "n90": 7,
     "last": "2026-12-14",
     "basis": "90-day median",
     "pc_avg": 49.73,
     "grade": "PSA 10"
    },
-   "value": 76,
-   "landed": 133,
-   "gap": 1.12,
+   "value": 73,
+   "landed": 130,
+   "gap": 1.21,
    "thin": false,
    "signal": "OVER"
   },
@@ -19130,9 +19082,9 @@
    "matched": "Reshiram #51   Pokemon Japanese Emerald Break",
    "aud": {
     "raw": 9,
-    "g8": 21,
+    "g8": 22,
     "g9": 59,
-    "g95": 64,
+    "g95": 65,
     "g10": 230
    },
    "basis": {
@@ -19170,7 +19122,7 @@
    "pc": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/toxtricity-103",
    "matched": "Toxtricity #103   Pokemon Phantasmal Flames",
    "aud": {
-    "raw": 3,
+    "raw": 4,
     "g7": 14,
     "g8": 15,
     "g9": 29,
@@ -19285,7 +19237,7 @@
     "raw": 65,
     "g9": 72,
     "g95": 80,
-    "g10": 197
+    "g10": 198
    },
    "basis": {
     "n90": 0,
@@ -19374,7 +19326,7 @@
     "raw": 65,
     "g9": 72,
     "g95": 80,
-    "g10": 197
+    "g10": 198
    },
    "basis": {
     "n90": 3,
@@ -19483,7 +19435,7 @@
     "g8": 80,
     "g9": 146,
     "g95": 161,
-    "g10": 1534
+    "g10": 1536
    },
    "basis": {
     "n90": 3,
@@ -19521,11 +19473,11 @@
    "pc": "https://www.pricecharting.com/game/pokemon-battle-styles/rapid-strike-urshifu-vmax-170",
    "matched": "Rapid Strike Urshifu VMAX #170   Pokemon Battle Styles",
    "aud": {
-    "raw": 90,
+    "raw": 91,
     "g7": 78,
     "g8": 92,
     "g9": 101,
-    "g95": 130,
+    "g95": 131,
     "g10": 232
    },
    "basis": {
@@ -19567,8 +19519,8 @@
     "g7": 49,
     "g8": 55,
     "g9": 61,
-    "g95": 67,
-    "g10": 130
+    "g95": 68,
+    "g10": 131
    },
    "basis": {
     "n90": 1,
@@ -19577,9 +19529,9 @@
     "thin": true,
     "grade": "PSA 10"
    },
-   "value": 130,
+   "value": 131,
    "landed": 193,
-   "gap": 0.24,
+   "gap": 0.23,
    "thin": true,
    "signal": "OVER-US"
   },
@@ -19629,12 +19581,12 @@
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-2002-mcdonald%27s/psychic-energy-holo",
    "matched": "Psychic Energy [Holo]   Pokemon Japanese 2002 McDonald's",
    "aud": {
-    "raw": 153,
+    "raw": 154,
     "g7": 46,
     "g8": 97,
     "g9": 188,
     "g95": 207,
-    "g10": 337
+    "g10": 338
    },
    "basis": {
     "n90": 3,
@@ -19686,9 +19638,9 @@
     "pc_avg": 35.84,
     "grade": "PSA 10"
    },
-   "value": 54,
+   "value": 55,
    "landed": 109,
-   "gap": 0.5,
+   "gap": 0.47,
    "thin": false,
    "signal": "OVER-US"
   },
@@ -19717,10 +19669,10 @@
    "aud": {
     "raw": 37,
     "g7": 63,
-    "g8": 125,
+    "g8": 126,
     "g9": 272,
-    "g95": 299,
-    "g10": 2372
+    "g95": 300,
+    "g10": 2376
    },
    "basis": {
     "grade": "CGC 8.5",
@@ -19846,17 +19798,17 @@
    "pc": "https://www.pricecharting.com/game/pokemon-promo/rainbow-energy-wotc-league",
    "matched": "Rainbow Energy [WOTC League]   Pokemon Promo",
    "aud": {
-    "raw": 25,
+    "raw": 24,
     "g8": 33,
     "g9": 58,
-    "g95": 63,
-    "g10": 962
+    "g95": 65,
+    "g10": 965
    },
    "basis": {
     "n90": 9,
     "last": "2026-12-19",
     "basis": "90-day NM median",
-    "pc_avg": 16.25,
+    "pc_avg": 15.73,
     "grade": "raw (NM)"
    },
    "value": 32,
@@ -19895,7 +19847,7 @@
     "g8": 29,
     "g9": 46,
     "g95": 92,
-    "g10": 335
+    "g10": 336
    },
    "basis": {
     "n90": 22,
@@ -19940,7 +19892,7 @@
     "g8": 52,
     "g9": 131,
     "g95": 144,
-    "g10": 566
+    "g10": 567
    },
    "basis": {
     "n90": 0,
@@ -19955,7 +19907,7 @@
    "thin": true,
    "signal": "OVER-US",
    "psa8_net": -80,
-   "psa9_net": -18
+   "psa9_net": -5
   },
   {
    "title": "Psychic Energy 101/102 1st Edition Shadowless Base Set 1999 NM",
@@ -19982,13 +19934,13 @@
    "aud": {
     "raw": 15,
     "g7": 36,
-    "g8": 49,
+    "g8": 50,
     "g9": 78,
     "g95": 86,
-    "g10": 506
+    "g10": 507
    },
    "basis": {
-    "n90": 16,
+    "n90": 15,
     "last": "2026-12-18",
     "basis": "90-day NM median",
     "pc_avg": 9.67,
@@ -20030,10 +19982,10 @@
     "g8": 36,
     "g9": 76,
     "g95": 83,
-    "g10": 395
+    "g10": 396
    },
    "basis": {
-    "n90": 29,
+    "n90": 28,
     "last": "2026-12-19",
     "basis": "90-day NM median",
     "pc_avg": 6.34,
@@ -20045,7 +19997,7 @@
    "thin": false,
    "signal": "OVER-US",
    "psa8_net": -88,
-   "psa9_net": -68
+   "psa9_net": -71
   },
   {
    "title": "Fire Energy 98/102 1st Edition Shadowless Base Set 1999 NM",
@@ -20072,10 +20024,10 @@
    "aud": {
     "raw": 12,
     "g7": 28,
-    "g8": 32,
+    "g8": 33,
     "g9": 95,
     "g95": 104,
-    "g10": 504
+    "g10": 505
    },
    "basis": {
     "n90": 19,
@@ -20185,29 +20137,6 @@
    "why": "no value yet, will be looked up on a later run"
   },
   {
-   "title": "Pokemon - Destined Rivals ETB",
-   "shop": "Mega Cash",
-   "url": "https://megacash.com.au/products/destined-rivals-etb",
-   "listed": "",
-   "price": 229.0,
-   "post": 0.0,
-   "cost": 229.0,
-   "grader": null,
-   "grade": null,
-   "jp": false,
-   "links": {
-    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Destined+Rivals+ETB+-reverse&LH_PrefLoc=1",
-    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Destined+Rivals+ETB+-reverse&LH_LocatedIn=1&_salic=104",
-    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Destined+Rivals+ETB+-reverse&LH_LocatedIn=1&_salic=45",
-    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Destined+Rivals+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
-   },
-   "live": null,
-   "auction": false,
-   "offers": false,
-   "signal": "UNPRICED",
-   "why": "no value yet, will be looked up on a later run"
-  },
-  {
    "title": "Pokemon - Brilliant Stars ETB",
    "shop": "Mega Cash",
    "url": "https://megacash.com.au/products/pokemon-brilliant-stars-etb",
@@ -20223,6 +20152,29 @@
     "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Brilliant+Stars+ETB+-reverse&LH_LocatedIn=1&_salic=104",
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Brilliant+Stars+ETB+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Brilliant+Stars+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no value yet, will be looked up on a later run"
+  },
+  {
+   "title": "Pokemon - Destined Rivals ETB",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/destined-rivals-etb",
+   "listed": "",
+   "price": 229.0,
+   "post": 0.0,
+   "cost": 229.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=Destined+Rivals+ETB+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=Destined+Rivals+ETB+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=Destined+Rivals+ETB+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=Destined+Rivals+ETB+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": null,
    "auction": false,
@@ -20492,8 +20444,8 @@
     "pc_avg": 167.38,
     "grade": "raw (NM)"
    },
-   "value": 279,
-   "landed": 334,
+   "value": 280,
+   "landed": 335,
    "gap": 0.07,
    "thin": false,
    "signal": "OVER-US",
@@ -20624,9 +20576,9 @@
     "pc_avg": 233.24,
     "grade": "raw (NM)"
    },
-   "value": 460,
+   "value": 461,
    "landed": 534,
-   "gap": -0.02,
+   "gap": -0.03,
    "thin": false,
    "signal": "FAIR",
    "psa8_net": null,
