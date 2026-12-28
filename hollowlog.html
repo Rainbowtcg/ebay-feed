@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Hollowlog Cards · Vintage Slab Finder</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --dim:#9aa4b0; --acc:#58a6ff; --good:#56d364; --warn:#e3b341; }
+  * { box-sizing:border-box; min-width:0; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; padding:env(safe-area-inset-top) 0 50px; }
+  main,header { max-width:820px; margin:auto; padding:0 12px; }
+  header { padding-top:14px; } h1 { font-size:22px; margin:0 0 4px; } h2 { font-size:17px; margin:20px 0 4px; }
+  a { color:var(--acc); } .dim { color:var(--dim); font-size:13px; } p { margin:4px 0 10px; }
+  .tabs { display:flex; gap:6px; overflow-x:auto; padding:10px 0; position:sticky; top:0; background:var(--bg); z-index:2; }
+  button,select,input { font:inherit; color:var(--text); background:var(--card); border:1px solid var(--line); border-radius:10px; min-height:44px; padding:0 13px; }
+  button { white-space:nowrap; flex:none; cursor:pointer; } button[aria-pressed=true] { background:var(--acc); color:#0d1117; font-weight:600; border-color:var(--acc); }
+  input[type=search] { width:100%; font-size:16px; } select { font-size:16px; max-width:100%; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin:8px 0; }
+  .it { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin:10px 0; }
+  .it h3 { font-size:15px; line-height:1.35; margin:0 0 6px; overflow-wrap:anywhere; } .it h3 a { text-decoration:none; }
+  .nums { display:flex; flex-wrap:wrap; gap:4px 16px; margin:4px 0 6px; } .nums b { font-size:18px; display:block; } .nums span { font-size:13px; color:var(--dim); }
+  .tier { display:inline-block; font-size:13px; font-weight:600; border-radius:6px; padding:1px 8px; margin-bottom:6px; border:1px solid var(--line); }
+  .t1 { background:var(--good); color:#0d1117; border:0; } .t2 { color:var(--good); border-color:var(--good); } .t3 { color:var(--warn); border-color:var(--warn); }
+  ul { margin:4px 0; padding-left:20px; font-size:14px; } .pro::marker { color:var(--good); content:"+ "; } .con::marker { color:var(--warn); content:"! "; }
+  details { margin-top:6px; font-size:14px; } summary { cursor:pointer; min-height:32px; color:var(--acc); } .lk { display:flex; flex-wrap:wrap; gap:4px 14px; font-size:14px; margin-top:6px; } .lk a { padding:5px 0; }
+  table { width:100%; border-collapse:collapse; font-size:14px; } td,th { text-align:left; padding:8px 4px; border-top:1px solid var(--line); vertical-align:top; } td:first-child { overflow-wrap:anywhere; } th { color:var(--dim); font-weight:500; font-size:13px; }
+  :focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Hollowlog Cards under value</h1>
+  <p class="dim"><a href="index.html">Finder</a> · <a href="best.html">Best buys</a> · <a href="jpshops.html">Japanese shops</a><br><span id="when">Loading…</span></p>
+</header>
+<main>
+  <p>Cards at this New Zealand shop priced at least 20% under what a copy in that condition sells for. Most of their cards are played, so one with no stated condition is valued as lightly played. Their photos show front and back, so check those first.</p>
+  <div id="out" aria-live="polite"></div>
+</main>
+<footer class="dim" style="padding:16px 12px">Values: <a href="https://www.pricecharting.com/">PriceCharting</a> and <a href="https://www.tcgplayer.com/">TCGplayer</a>. The shop only shows postage at checkout, so A$25 is assumed.</footer>
+<script>
+{
+const $=i=>document.getElementById(i), E=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const A=n=>"A$"+Math.round(n).toLocaleString("en-AU"), U=u=>/^https:\/\//.test(u||"")?E(u):"#";
+const card=r=>`<div class="it">${r.new?'<span class="tier t1">New</span> ':""}${r.cut?`<span class="tier t2">Cut from NZ$${E(r.cut)}</span>`:""}<h3><a href="${U(r.u)}">${E(r.t)}</a></h3>
+  <div class="nums"><span><b>${A(r.a)}</b>before postage</span><span><b>${A(r.v)}</b>value in this condition</span></div>
+  <div class="dim">Condition: ${E(r.cond)} · ${E(r.src)}</div><div class="lk"><a href="${U(r.pc)}">Price source</a></div></div>`;
+const sec=(h,p,l)=>l.length?`<h2>${h}</h2><p>${p}</p>`+l.map(card).join(""):"";
+fetch("hollowlog.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{
+  $("when").textContent="Checked "+new Date(d.generated).toLocaleString("en-AU",{timeZone:"Australia/Sydney",weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"})+" · "+d.valued.toLocaleString()+" of "+d.stock.toLocaleString()+" cards could be valued";
+  const i=d.items;
+  $("out").innerHTML=sec("Worth ordering on its own","Still at least 20% under value after postage.",i.filter(r=>r.solo))
+   +sec("Only with other cards","Postage would eat the saving on a single card.",i.filter(r=>!r.solo&&!r.lone))
+   +sec("Price not confirmed","Only TCGplayer has a price, and it can run high. Check sold copies before buying.",i.filter(r=>r.lone))
+   ||"<p>Nothing is under value right now.</p>";
+}).catch(()=>{$("when").textContent="";$("out").innerHTML="<p>The results didn't load. Refresh the page to try again.</p>";});
+}
+</script>
+</body>
+</html>

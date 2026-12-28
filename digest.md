@@ -263,3 +263,6 @@ Most live copies sit well under these values, so the value or the card match is 
 - Slowpoke 070 M P GYM (M-P Promotional Cards, Normal) Raw: A$22 value; 3 of 3 copies under it (2 sellers, typical copy 50% of value)
 - Porygon Z GX SM216 SM Black Star Promo (Jumbo Cards, Holofoil) Raw: A$16 value; 3 of 3 copies under it (3 sellers, typical copy 75% of value)
 - Sprigatito 213 SV P (SV-P Promotional Cards, Holofoil) Raw: A$15 value; 7 of 7 copies under it (3 sellers, typical copy 33% of value)
+
+## Hollowlog Cards (NZ): under value
+6 of 734 valued cards; 0 worth buying on their own after about A$25 post. Check the photos first. [All of them](https://rainbowtcg.github.io/ebay-feed/hollowlog.html)
