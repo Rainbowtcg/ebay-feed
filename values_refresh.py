@@ -84,6 +84,9 @@ def main():
         sus = {c.get("id") for c in json.load(open(os.path.join(HERE, "values_suspect.json"), encoding="utf-8")).get("cards", [])}
     except Exception:
         sus = set()
+    # raw priced well above both PSA 8 and PSA 9 before 28 Dec 2026: probably sealed copies in the raw price, so look again once
+    sus |= {c.get("id") for c in data["cards"] if c.get("checked", "") < "2026-12-28"
+            and (c["g"].get("Raw") or 0) > 1.3 * max(c["g"].get("PSA 8") or 0, c["g"].get("PSA 9") or 0) > 0}
     recent = (date.today() - timedelta(days=3)).isoformat()
     todo = [e for e in data["cards"] if e.get("lang") in ("EN", "JP") and AUTO_SRC.search(e.get("src", ""))
             and (e.get("checked", "") < stale or (e.get("id") in sus and e.get("checked", "") < recent))]
@@ -138,7 +141,9 @@ def main():
                 continue
             aud = round(usd * rate)
             old = e["g"].get(g)
-            if old and (aud > old * 3 or aud < old / 3):
+            # a raw price that falls because sealed copies were left out is the right one, so it is written
+            unsealed = g == "Raw" and note.get("boxed") and not note.get("thin") and old and aud < old
+            if old and not unsealed and (aud > old * 3 or aud < old / 3):
                 checks.append(f"- {e['label']} {g}: was A${old}, PriceCharting now A${aud} — kept the old value; "
                               f"check the match [{info['name']}]({url})")
                 continue

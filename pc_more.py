@@ -33,6 +33,10 @@ JUNK = re.compile(r"\b(lot|bundle|proxy|custom|reprint|replica|orica|fake|damage
 PLAYED = re.compile(r"\b(LP|MP|HP|DMG|played|lightly|moderately|heavily|poor|excellent|exc|good condition|"
                     r"worn|wear|whitening|scratch(?:es|ed)?|crease[sd]?|bent|water|stain(?:ed)?|ink|writing|"
                     r"\(EX\)|\[EX\]|EX condition|EX/NM|EX-NM|NM/EX|NM-EX)\b", re.I)
+# still-sealed promos and whole boxed sets sit in the same "ungraded" list and cost several times a loose card
+# (Pokepark's Latios: US$157-199 sealed, about US$35 loose), so they never set the raw price.
+BOXED = re.compile(r"\b(?:factory |still |brand new )?sealed\b|\bunopened\b|\bstamp\s*(?:box|bx)\b|"
+                   r"\b(?:complete|full|box(?:ed)?)\s+set\b|\bwith (?:box|binder|folder|stamps?)\b|\bw/\s?(?:box|binder|folder|stamps?)\b", re.I)
 NMWORDS = re.compile(r"near[ -]?mint|\bNM\b|\bM/NM\b|\bNM/M\b|\bmint\b|pack fresh", re.I)
 
 
@@ -261,14 +265,16 @@ def value(info, key, today=None):
     rows = [r for r in info["sales"].get(key, []) if r[0] >= cut and not JUNK.search(r[2])]
     last = max((r[0] for r in info["sales"].get(key, [])), default=None)
     if key == "raw":
+        loose = [r for r in rows if not BOXED.search(r[2])]
+        boxed, rows = len(rows) - len(loose), loose
         clean = [r for r in rows if not PLAYED.search(r[2])]
         nm = [r for r in clean if NMWORDS.search(r[2])]
         if len(nm) >= MIN_SALES:
-            return statistics.median(r[1] for r in nm), {"n90": len(nm), "last": last, "basis": "90-day NM median", "pc_avg": avg}
+            return statistics.median(r[1] for r in nm), {"n90": len(nm), "last": last, "basis": "90-day NM median", "pc_avg": avg, "boxed": boxed}
         if len(clean) >= MIN_SALES:
             q = sorted(r[1] for r in clean)
             return q[min(len(q) - 1, int(round(0.75 * (len(q) - 1))))], {"n90": len(clean), "last": last,
-                    "basis": "90-day upper quarter (few NM-labelled sales)", "pc_avg": avg}
+                    "basis": "90-day upper quarter (few NM-labelled sales)", "pc_avg": avg, "boxed": boxed}
         if not info["sales"]:
             return avg, {"n90": None, "last": None, "basis": "PriceCharting average (sales list not read)", "thin": avg is not None}
         return avg, {"n90": len(clean), "last": last, "basis": "PriceCharting average (mixed condition)", "thin": True}
