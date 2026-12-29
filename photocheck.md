@@ -1,9 +1,10 @@
-# Photo check 2026-12-28
-28 photos read this run, 437 on file. Compares each listing's photo with every version of that card.
+# Photo check 2026-12-29
+36 photos read this run, 457 on file. Compares each listing's photo with every version of that card.
 It can't see 1st Edition stamps, reverse holo, condition or fakes, so open the photos before buying.
 
-## Photo shows a dearer card than the title or price: 3
+## Photo shows a dearer card than the title or price: 4
 - **A$9** [Mew Holo Rare Ex Holon Phantoms Pokémon Card. Excellent Condition](https://www.ebay.com.au/itm/237281578400) · photo looks like **Mew 111/110** (EX Holon Phantoms), raw about A$768 · AU, mozzabudgie
+- **A$32** [Pokemon TCG Pikachu Black Star Promo 093 World Championships 2026 - NEW SEALED](https://www.ebay.com.au/itm/206691337379) · photo looks like **Pikachu 093 Winner #93** (ME: Mega Evolution Promo), raw about A$207 · AU, pokevetcollect
 - **A$229** [Mew XYP 110 Pokemon TCG XY Black Star Promos English NM](https://www.ebay.com.au/itm/800987441256) · photo looks like **Mew XY110 XY110** (XY Promos), raw about A$367 · AU, tangelatangelsyou
 - **A$59** [Celebi 7/95 HS—Unleashed Holo Pokémon TCG Basic Card 2010 English](https://www.ebay.com.au/itm/128076540233) · photo looks like **Celebi XY111 XY111** (XY Promos), raw about A$83 · AU, harr-288495
 

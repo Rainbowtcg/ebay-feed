@@ -1,994 +1,399 @@
 {
- "generated": "2026-12-28T19:10+00:00",
- "usd_aud": 1.5361,
+ "generated": "2026-12-29T18:41+00:00",
+ "usd_aud": 1.537,
  "rate_source": "open.er-api.com",
  "source": "PriceCharting sold-price averages (Ungraded, Grade 7, 8, 9, 9.5, PSA 10)",
  "cats": {
   "e-Card era": [
    {
     "label": "Expedition Charizard 6/165 holo",
-    "matched": "Charizard #6   Pokemon Expedition",
-    "url": "https://www.pricecharting.com/game/pokemon-expedition/charizard-6",
-    "usd": {
-     "raw": 432.67,
-     "g7": 1081.5,
-     "g8": 2069.39,
-     "g9": 4908.66,
-     "g95": 7119.22,
-     "g10": 83921.71
-    },
-    "aud": {
-     "raw": 665,
-     "g7": 1661,
-     "g8": 3179,
-     "g9": 7540,
-     "g95": 10936,
-     "g10": 128912
-    }
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Expedition Dugtrio 10/165 holo",
-    "matched": "Dugtrio #10   Pokemon Expedition",
-    "url": "https://www.pricecharting.com/game/pokemon-expedition/dugtrio-10",
-    "usd": {
-     "raw": 66.26,
-     "g7": 138.3,
-     "g8": 238.43,
-     "g9": 374.54,
-     "g95": 2867.34,
-     "g10": 36600.0
-    },
-    "aud": {
-     "raw": 102,
-     "g7": 212,
-     "g8": 366,
-     "g9": 575,
-     "g95": 4405,
-     "g10": 56221
-    }
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Expedition Venusaur 30/165 holo",
-    "matched": "Venusaur #30   Pokemon Expedition",
-    "url": "https://www.pricecharting.com/game/pokemon-expedition/venusaur-30",
-    "usd": {
-     "raw": 131.3,
-     "g7": 251.87,
-     "g8": 450.0,
-     "g9": 837.58,
-     "g95": 921.0,
-     "g10": 5741.25
-    },
-    "aud": {
-     "raw": 202,
-     "g7": 387,
-     "g8": 691,
-     "g9": 1287,
-     "g95": 1415,
-     "g10": 8819
-    }
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Aquapolis Lugia 149/147 crystal",
-    "matched": "Lugia #149   Pokemon Aquapolis",
-    "url": "https://www.pricecharting.com/game/pokemon-aquapolis/lugia-149",
-    "usd": {
-     "raw": 2500.0,
-     "g7": 8100.0,
-     "g8": 11200.0,
-     "g9": 22200.0,
-     "g95": 24227.0,
-     "g10": 132000.0
-    },
-    "aud": {
-     "raw": 3840,
-     "g7": 12442,
-     "g8": 17204,
-     "g9": 34101,
-     "g95": 37215,
-     "g10": 202765
-    }
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Skyridge Charizard 146/144 crystal",
-    "matched": "Charizard #146   Pokemon Skyridge",
-    "url": "https://www.pricecharting.com/game/pokemon-skyridge/charizard-146",
-    "usd": {
-     "raw": 4597.3,
-     "g7": 14990.0,
-     "g8": 19499.5,
-     "g9": 29280.0,
-     "g95": 34771.22,
-     "g10": 111020.0
-    },
-    "aud": {
-     "raw": 7062,
-     "g7": 23026,
-     "g8": 29953,
-     "g9": 44977,
-     "g95": 53412,
-     "g10": 170538
-    }
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Skyridge Gengar H9",
-    "matched": "Gengar #H9   Pokemon Skyridge",
-    "url": "https://www.pricecharting.com/game/pokemon-skyridge/gengar-h9",
-    "usd": {
-     "raw": 3123.27,
-     "g7": 5343.1,
-     "g8": 9100.0,
-     "g9": 11100.0,
-     "g95": 20000.0,
-     "g10": 128100.0
-    },
-    "aud": {
-     "raw": 4798,
-     "g7": 8208,
-     "g8": 13979,
-     "g9": 17051,
-     "g95": 30722,
-     "g10": 196774
-    }
+    "error": "PriceCharting refused the lookup (403); will retry"
    },
    {
     "label": "Skyridge Umbreon H30",
-    "matched": "Umbreon #H30   Pokemon Skyridge",
-    "url": "https://www.pricecharting.com/game/pokemon-skyridge/umbreon-h30",
-    "usd": {
-     "raw": 2200.0,
-     "g7": 3621.0,
-     "g8": 4475.0,
-     "g9": 9140.8,
-     "g95": 20750.0,
-     "g10": 91300.11
-    },
-    "aud": {
-     "raw": 3379,
-     "g7": 5562,
-     "g8": 6874,
-     "g9": 14041,
-     "g95": 31874,
-     "g10": 140246
-    }
+    "error": "PriceCharting refused the lookup (403); will retry"
    }
   ],
   "EX era": [
    {
     "label": "Deoxys Rayquaza Gold Star 107/107",
-    "matched": "Rayquaza [Gold Star] #107   Pokemon Deoxys",
-    "url": "https://www.pricecharting.com/game/pokemon-deoxys/rayquaza-gold-star-107",
-    "usd": {
-     "raw": 10375.0,
-     "g7": 30338.0,
-     "g8": 37922.94,
-     "g9": 84653.97,
-     "g95": 93119.0,
-     "g10": 710220.56
-    },
-    "aud": {
-     "raw": 15937,
-     "g7": 46602,
-     "g8": 58253,
-     "g9": 130037,
-     "g95": 143040,
-     "g10": 1090970
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Deoxys Latias Gold Star 105/107",
-    "matched": "Latias [Gold Star] #105   Pokemon Deoxys",
-    "url": "https://www.pricecharting.com/game/pokemon-deoxys/latias-gold-star-105",
-    "usd": {
-     "raw": 1472.59,
-     "g7": 7354.52,
-     "g8": 10630.84,
-     "g9": 12550.0,
-     "g95": 22512.14,
-     "g10": 358009.05
-    },
-    "aud": {
-     "raw": 2262,
-     "g7": 11297,
-     "g8": 16330,
-     "g9": 19278,
-     "g95": 34581,
-     "g10": 549938
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "POP 5 Umbreon Gold Star 17/17",
-    "matched": "Umbreon [Gold Star] #17   Pokemon POP Series 5",
-    "url": "https://www.pricecharting.com/game/pokemon-pop-series-5/umbreon-gold-star-17",
-    "usd": {
-     "raw": 6505.71,
-     "g7": 13343.01,
-     "g8": 26068.19,
-     "g9": 26506.55,
-     "g95": 48288.0,
-     "g10": 320800.0
-    },
-    "aud": {
-     "raw": 9993,
-     "g7": 20496,
-     "g8": 40043,
-     "g9": 40717,
-     "g95": 74175,
-     "g10": 492781
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "FireRed LeafGreen Charizard ex 105/112",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Dragon Frontiers Mew Gold Star 101/101",
-    "matched": "Mew [Gold Star] #101   Pokemon Dragon Frontiers",
-    "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/mew-gold-star-101",
-    "usd": {
-     "raw": 3029.4,
-     "g7": 6400.0,
-     "g8": 8015.0,
-     "g9": 19309.5,
-     "g95": 21240.0,
-     "g10": 197450.0
-    },
-    "aud": {
-     "raw": 4653,
-     "g7": 9831,
-     "g8": 12312,
-     "g9": 29661,
-     "g95": 32627,
-     "g10": 303303
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "EX era chase cards": [
    {
     "label": "Dragon Frontiers Charizard Gold Star 100/101",
-    "matched": "Charizard [Gold Star] #100   Pokemon Dragon Frontiers",
-    "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/charizard-gold-star-100",
-    "usd": {
-     "raw": 4879.83,
-     "g7": 13050.0,
-     "g8": 16470.25,
-     "g9": 27210.21,
-     "g95": 29931.0,
-     "g10": 335593.97
-    },
-    "aud": {
-     "raw": 7496,
-     "g7": 20046,
-     "g8": 25300,
-     "g9": 41798,
-     "g95": 45977,
-     "g10": 515506
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Crystal Guardians Charizard δ 4/100",
-    "matched": "Charizard #4   Pokemon Crystal Guardians",
-    "url": "https://www.pricecharting.com/game/pokemon-crystal-guardians/charizard-4",
-    "usd": {
-     "raw": 299.95,
-     "g7": 822.74,
-     "g8": 1163.99,
-     "g9": 4109.04,
-     "g95": 4520.0,
-     "g10": 21000.0
-    },
-    "aud": {
-     "raw": 461,
-     "g7": 1264,
-     "g8": 1788,
-     "g9": 6312,
-     "g95": 6943,
-     "g10": 32258
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Dragon Frontiers Dragonite ex δ",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Dragon Frontiers Tyranitar ex δ",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Unseen Forces Celebi ex",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Holon Phantoms Mew ex",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Japanese Charizard ex 012/052 2004 Starter Deck",
-    "matched": "Charizard EX [Holo] #12   Pokemon 2004 Starter Deck",
-    "url": "https://www.pricecharting.com/game/pokemon-2004-starter-deck/charizard-ex-holo-12",
-    "usd": {
-     "raw": 135.04,
-     "g7": 211.46,
-     "g8": 313.63,
-     "g9": 816.33,
-     "g95": 898.0,
-     "g10": 7351.62
-    },
-    "aud": {
-     "raw": 207,
-     "g7": 325,
-     "g8": 482,
-     "g9": 1254,
-     "g95": 1379,
-     "g10": 11293
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "DP & Platinum": [
    {
     "label": "Stormfront Raichu LV.X 99/100",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Supreme Victors Charizard G LV.X",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Supreme Victors Garchomp C LV.X",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Darkrai LV.X",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Arceus Gengar LV.X",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "HGSS & Prime": [
    {
     "label": "Undaunted Raichu Prime 83/90",
-    "matched": "Raichu #83   Pokemon Undaunted",
-    "url": "https://www.pricecharting.com/game/pokemon-undaunted/raichu-83",
-    "usd": {
-     "raw": 118.75,
-     "g7": 380.33,
-     "g8": 501.02,
-     "g9": 1168.55,
-     "g95": 1285.0,
-     "g10": 11352.75
-    },
-    "aud": {
-     "raw": 182,
-     "g7": 584,
-     "g8": 770,
-     "g9": 1795,
-     "g95": 1974,
-     "g10": 17439
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Undaunted Scizor Prime 84/90",
-    "matched": "Scizor #84   Pokemon Undaunted",
-    "url": "https://www.pricecharting.com/game/pokemon-undaunted/scizor-84",
-    "usd": {
-     "raw": 118.78,
-     "g7": 166.5,
-     "g8": 405.71,
-     "g9": 1026.82,
-     "g95": 1130.0,
-     "g10": 5287.51
-    },
-    "aud": {
-     "raw": 182,
-     "g7": 256,
-     "g8": 623,
-     "g9": 1577,
-     "g95": 1736,
-     "g10": 8122
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Undaunted Slowking Prime 85/90",
-    "matched": "Slowking #85   Pokemon Undaunted",
-    "url": "https://www.pricecharting.com/game/pokemon-undaunted/slowking-85",
-    "usd": {
-     "raw": 107.2,
-     "g7": 280.08,
-     "g8": 373.99,
-     "g9": 1249.81,
-     "g95": 1375.0,
-     "g10": 8600.0
-    },
-    "aud": {
-     "raw": 165,
-     "g7": 430,
-     "g8": 574,
-     "g9": 1920,
-     "g95": 2112,
-     "g10": 13210
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Triumphant Celebi Prime 92/102",
-    "matched": "Celebi #92   Pokemon Triumphant",
-    "url": "https://www.pricecharting.com/game/pokemon-triumphant/celebi-92",
-    "usd": {
-     "raw": 93.36,
-     "g7": 247.03,
-     "g8": 378.0,
-     "g9": 1398.0,
-     "g95": 1855.31,
-     "g10": 10411.35
-    },
-    "aud": {
-     "raw": 143,
-     "g7": 379,
-     "g8": 581,
-     "g9": 2147,
-     "g95": 2850,
-     "g10": 15993
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Triumphant Magnezone Prime 96/102",
-    "matched": "Magnezone #96   Pokemon Triumphant",
-    "url": "https://www.pricecharting.com/game/pokemon-triumphant/magnezone-96",
-    "usd": {
-     "raw": 46.21,
-     "g7": 154.65,
-     "g8": 200.0,
-     "g9": 317.43,
-     "g95": 349.0,
-     "g10": 5370.0
-    },
-    "aud": {
-     "raw": 71,
-     "g7": 238,
-     "g8": 307,
-     "g9": 488,
-     "g95": 536,
-     "g10": 8249
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "HeartGold SoulSilver Typhlosion Prime 110/123",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "XY Generations": [
    {
     "label": "Sylveon EX RC21",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "M Gardevoir EX RC31",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Charizard RC5",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Charizard EX 11/83",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Celebi / Prism Star / promos": [
    {
     "label": "Neo Destiny Shining Celebi 106/105",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Lost Thunder Ditto Prism Star 154/214",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Unseen Forces Celebi ex",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "WotC classics": [
    {
     "label": "Base Set Charizard 4/102 (unlimited)",
-    "matched": "Charizard #4   Pokemon Base Set",
-    "url": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
-    "usd": {
-     "raw": 300.0,
-     "g7": 722.11,
-     "g8": 1112.5,
-     "g9": 3066.37,
-     "g95": 7307.09,
-     "g10": 32950.07
-    },
-    "aud": {
-     "raw": 461,
-     "g7": 1109,
-     "g8": 1709,
-     "g9": 4710,
-     "g95": 11224,
-     "g10": 50615
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Neo Discovery Umbreon 13/75",
-    "matched": "Umbreon #13   Pokemon Neo Discovery",
-    "url": "https://www.pricecharting.com/game/pokemon-neo-discovery/umbreon-13",
-    "usd": {
-     "raw": 426.36,
-     "g7": 703.12,
-     "g8": 962.27,
-     "g9": 1717.03,
-     "g95": 6100.0,
-     "g10": 18100.0
-    },
-    "aud": {
-     "raw": 655,
-     "g7": 1080,
-     "g8": 1478,
-     "g9": 2638,
-     "g95": 9370,
-     "g10": 27803
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Neo Genesis Lugia 9/111",
-    "matched": "Lugia #9   Pokemon Neo Genesis",
-    "url": "https://www.pricecharting.com/game/pokemon-neo-genesis/lugia-9",
-    "usd": {
-     "raw": 430.23,
-     "g7": 796.55,
-     "g8": 1200.0,
-     "g9": 1949.09,
-     "g95": 2775.0,
-     "g10": 32100.0
-    },
-    "aud": {
-     "raw": 661,
-     "g7": 1224,
-     "g8": 1843,
-     "g9": 2994,
-     "g95": 4263,
-     "g10": 49309
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Fossil Gengar 5/62",
-    "matched": "Gengar #5   Pokemon Fossil",
-    "url": "https://www.pricecharting.com/game/pokemon-fossil/gengar-5",
-    "usd": {
-     "raw": 106.29,
-     "g7": 214.5,
-     "g8": 343.44,
-     "g9": 425.0,
-     "g95": 551.12,
-     "g10": 29999.99
-    },
-    "aud": {
-     "raw": 163,
-     "g7": 329,
-     "g8": 528,
-     "g9": 653,
-     "g95": 847,
-     "g10": 46083
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Jungle Vaporeon 12/64",
-    "matched": "Vaporeon #12   Pokemon Jungle",
-    "url": "https://www.pricecharting.com/game/pokemon-jungle/vaporeon-12",
-    "usd": {
-     "raw": 18.25,
-     "g7": 64.52,
-     "g8": 117.28,
-     "g9": 242.27,
-     "g95": 288.19,
-     "g10": 6900.29
-    },
-    "aud": {
-     "raw": 28,
-     "g7": 99,
-     "g8": 180,
-     "g9": 372,
-     "g95": 443,
-     "g10": 10600
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Japanese vintage": [
    {
     "label": "Japanese Base Set Charizard No.006",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Japanese Neo Destiny Dark Gengar No.094",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Japanese Neo Discovery Umbreon No.197",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Japanese Neo Genesis Lugia No.249",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Undaunted reverse & Scyther": [
    {
     "label": "Undaunted Scizor 7/90 holo",
-    "matched": "Scizor #7   Pokemon Undaunted",
-    "url": "https://www.pricecharting.com/game/pokemon-undaunted/scizor-7",
-    "usd": {
-     "raw": 50.0,
-     "g7": 121.5,
-     "g8": 200.42,
-     "g9": 299.8,
-     "g95": 330.0,
-     "g10": 685.0
-    },
-    "aud": {
-     "raw": 77,
-     "g7": 187,
-     "g8": 308,
-     "g9": 461,
-     "g95": 507,
-     "g10": 1052
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Undaunted Scyther 36/90 reverse",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Undaunted Umbreon 10/90 holo",
-    "matched": "Umbreon #10   Pokemon Undaunted",
-    "url": "https://www.pricecharting.com/game/pokemon-undaunted/umbreon-10",
-    "usd": {
-     "raw": 27.18,
-     "g7": 102.5,
-     "g8": 236.13,
-     "g9": 241.74,
-     "g95": 266.0,
-     "g10": 3847.23
-    },
-    "aud": {
-     "raw": 42,
-     "g7": 157,
-     "g8": 363,
-     "g9": 371,
-     "g95": 409,
-     "g10": 5910
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Want list: other": [
    {
     "label": "FireRed LeafGreen Pidgeot 10/112",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Plasma Freeze Latias EX 112/116",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Ancient Origins Sceptile EX 84/98",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Galarian Ponyta SWSH013",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "XY Evolutions": [
    {
     "label": "Evolutions Charizard 11/108",
-    "matched": "Charizard #11   Pokemon Evolutions",
-    "url": "https://www.pricecharting.com/game/pokemon-evolutions/charizard-11",
-    "usd": {
-     "raw": 76.0,
-     "g7": 95.0,
-     "g8": 119.82,
-     "g9": 202.49,
-     "g95": 399.99,
-     "g10": 9150.0
-    },
-    "aud": {
-     "raw": 117,
-     "g7": 146,
-     "g8": 184,
-     "g9": 311,
-     "g95": 614,
-     "g10": 14055
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Evolutions Charizard EX 12/108",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Evolutions Blastoise 2/108",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Evolutions Venusaur 15/108",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Shining / Legend / POP": [
    {
     "label": "Neo Destiny Shining Charizard 107/105",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Neo Revelation Shining Magikarp 66/64",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Neo Revelation Shining Gyarados 65/64",
-    "matched": "Shining Gyarados #65   Pokemon Neo Revelation",
-    "url": "https://www.pricecharting.com/game/pokemon-neo-revelation/shining-gyarados-65",
-    "usd": {
-     "raw": 597.78,
-     "g7": 1251.83,
-     "g8": 1676.39,
-     "g9": 4365.66,
-     "g95": 4802.0,
-     "g10": 17093.0
-    },
-    "aud": {
-     "raw": 918,
-     "g7": 1923,
-     "g8": 2575,
-     "g9": 6706,
-     "g95": 7376,
-     "g10": 26257
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "BW & XY era": [
    {
     "label": "Flashfire Charizard EX 100/106 full art",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Roaring Skies M Rayquaza EX 105/108",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "BREAKthrough Mewtwo EX 164/162",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Furious Fists Lucario EX 107/111",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Primes & chase cards": [
    {
     "label": "HeartGold SoulSilver Feraligatr Prime 108/123",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Unleashed Kingdra Prime 85/95",
-    "matched": "Kingdra #85   Pokemon Unleashed",
-    "url": "https://www.pricecharting.com/game/pokemon-unleashed/kingdra-85",
-    "usd": {
-     "raw": 75.29,
-     "g7": 150.0,
-     "g8": 187.5,
-     "g9": 721.0,
-     "g95": 793.0,
-     "g10": 6300.0
-    },
-    "aud": {
-     "raw": 116,
-     "g7": 230,
-     "g8": 288,
-     "g9": 1108,
-     "g95": 1218,
-     "g10": 9677
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Triumphant Absol Prime 91/102",
-    "matched": "Absol #91   Pokemon Triumphant",
-    "url": "https://www.pricecharting.com/game/pokemon-triumphant/absol-91",
-    "usd": {
-     "raw": 135.0,
-     "g7": 269.0,
-     "g8": 390.0,
-     "g9": 815.0,
-     "g95": 1200.0,
-     "g10": 11584.09
-    },
-    "aud": {
-     "raw": 207,
-     "g7": 413,
-     "g8": 599,
-     "g9": 1252,
-     "g95": 1843,
-     "g10": 17794
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Under-watched": [
    {
     "label": "Neo Discovery Smeargle 11/75",
-    "matched": "Smeargle #11   Pokemon Neo Discovery",
-    "url": "https://www.pricecharting.com/game/pokemon-neo-discovery/smeargle-11",
-    "usd": {
-     "raw": 30.42,
-     "g7": 69.99,
-     "g8": 95.0,
-     "g9": 551.11,
-     "g95": 606.0,
-     "g10": 1960.29
-    },
-    "aud": {
-     "raw": 47,
-     "g7": 108,
-     "g8": 146,
-     "g9": 847,
-     "g95": 931,
-     "g10": 3011
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Neo Discovery Wobbuffet 16/75",
-    "matched": "Wobbuffet #16   Pokemon Neo Discovery",
-    "url": "https://www.pricecharting.com/game/pokemon-neo-discovery/wobbuffet-16",
-    "usd": {
-     "raw": 30.68,
-     "g7": 39.35,
-     "g8": 71.5,
-     "g9": 162.43,
-     "g95": 179.0,
-     "g10": 1551.57
-    },
-    "aud": {
-     "raw": 47,
-     "g7": 60,
-     "g8": 110,
-     "g9": 250,
-     "g95": 275,
-     "g10": 2383
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Neo Discovery Scizor 10/75",
-    "matched": "Scizor #10   Pokemon Neo Discovery",
-    "url": "https://www.pricecharting.com/game/pokemon-neo-discovery/scizor-10",
-    "usd": {
-     "raw": 51.15,
-     "g7": 94.89,
-     "g8": 137.5,
-     "g9": 275.0,
-     "g95": 303.0,
-     "g10": 762.0
-    },
-    "aud": {
-     "raw": 79,
-     "g7": 146,
-     "g8": 211,
-     "g9": 422,
-     "g95": 465,
-     "g10": 1171
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Neo Genesis Kingdra 8/111",
-    "matched": "Kingdra #8   Pokemon Neo Genesis",
-    "url": "https://www.pricecharting.com/game/pokemon-neo-genesis/kingdra-8",
-    "usd": {
-     "raw": 15.46,
-     "g7": 40.0,
-     "g8": 67.5,
-     "g9": 165.5,
-     "g95": 182.0,
-     "g10": 2000.0
-    },
-    "aud": {
-     "raw": 24,
-     "g7": 61,
-     "g8": 104,
-     "g9": 254,
-     "g95": 280,
-     "g10": 3072
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Base Set Chansey 3/102",
-    "matched": "Chansey #3   Pokemon Base Set",
-    "url": "https://www.pricecharting.com/game/pokemon-base-set/chansey-3",
-    "usd": {
-     "raw": 19.99,
-     "g7": 50.0,
-     "g8": 90.3,
-     "g9": 177.0,
-     "g95": 245.38,
-     "g10": 7926.31
-    },
-    "aud": {
-     "raw": 31,
-     "g7": 77,
-     "g8": 139,
-     "g9": 272,
-     "g95": 377,
-     "g10": 12176
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Promos: WotC & Japanese vintage": [
    {
     "label": "WotC Black Star Mew #8",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "WotC Black Star Mew #9",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Japanese CoroCoro Shining Mew",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Promos: EX / DP / HGSS": [
    {
     "label": "Nintendo Black Star Rayquaza ex 039",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Promos: BW & XY": [
    {
     "label": "Umbreon 115/BW-P",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Rayquaza 144/BW-P",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Reshiram EX 158/BW-P",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Charizard EX XY121",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Promos: SM / SWSH / SV / Mega": [
    {
     "label": "Mew SM215",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Pikachu with Grey Felt Hat SVP 085",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Movie & event promos": [
    {
     "label": "Japanese 10th Movie Mewtwo promo",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Japanese 10th Movie Deoxys promo",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "Mew": [
    {
     "label": "Japanese Best of XY Mew 044/171",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Legend Maker Mew 10/92",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Secret Wonders Mew 15/132",
-    "error": "PriceCharting refused the lookup (403); will retry"
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Triumphant Mew Prime 97/102",
@@ -1026,87 +431,19 @@
   "Slab play cards": [
    {
     "label": "Neo Revelation Shining Gyarados 65/64",
-    "matched": "Shining Gyarados #65   Pokemon Neo Revelation",
-    "url": "https://www.pricecharting.com/game/pokemon-neo-revelation/shining-gyarados-65",
-    "usd": {
-     "raw": 597.78,
-     "g7": 1251.83,
-     "g8": 1676.39,
-     "g9": 4365.66,
-     "g95": 4802.0,
-     "g10": 17093.0
-    },
-    "aud": {
-     "raw": 918,
-     "g7": 1923,
-     "g8": 2575,
-     "g9": 6706,
-     "g95": 7376,
-     "g10": 26257
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Dragon Frontiers Charizard Gold Star 100/101",
-    "matched": "Charizard [Gold Star] #100   Pokemon Dragon Frontiers",
-    "url": "https://www.pricecharting.com/game/pokemon-dragon-frontiers/charizard-gold-star-100",
-    "usd": {
-     "raw": 4879.83,
-     "g7": 13050.0,
-     "g8": 16470.25,
-     "g9": 27210.21,
-     "g95": 29931.0,
-     "g10": 335593.97
-    },
-    "aud": {
-     "raw": 7496,
-     "g7": 20046,
-     "g8": 25300,
-     "g9": 41798,
-     "g95": 45977,
-     "g10": 515506
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Deoxys Rayquaza Gold Star 107/107",
-    "matched": "Rayquaza [Gold Star] #107   Pokemon Deoxys",
-    "url": "https://www.pricecharting.com/game/pokemon-deoxys/rayquaza-gold-star-107",
-    "usd": {
-     "raw": 10375.0,
-     "g7": 30338.0,
-     "g8": 37922.94,
-     "g9": 84653.97,
-     "g95": 93119.0,
-     "g10": 710220.56
-    },
-    "aud": {
-     "raw": 15937,
-     "g7": 46602,
-     "g8": 58253,
-     "g9": 130037,
-     "g95": 143040,
-     "g10": 1090970
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Skyridge Charizard 146/144 crystal",
-    "matched": "Charizard #146   Pokemon Skyridge",
-    "url": "https://www.pricecharting.com/game/pokemon-skyridge/charizard-146",
-    "usd": {
-     "raw": 4597.3,
-     "g7": 14990.0,
-     "g8": 19499.5,
-     "g9": 29280.0,
-     "g95": 34771.22,
-     "g10": 111020.0
-    },
-    "aud": {
-     "raw": 7062,
-     "g7": 23026,
-     "g8": 29953,
-     "g9": 44977,
-     "g95": 53412,
-     "g10": 170538
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ],
   "BW / Plasma-era secret rares": [
@@ -1122,101 +459,102 @@
   "Slab plays": [
    {
     "label": "Japanese Charizard ex 012/052 2004 Starter Deck",
-    "matched": "Charizard EX [Holo] #12   Pokemon 2004 Starter Deck",
-    "url": "https://www.pricecharting.com/game/pokemon-2004-starter-deck/charizard-ex-holo-12",
-    "usd": {
-     "raw": 135.04,
-     "g7": 211.46,
-     "g8": 313.63,
-     "g9": 816.33,
-     "g95": 898.0,
-     "g10": 7351.62
-    },
-    "aud": {
-     "raw": 207,
-     "g7": 325,
-     "g8": 482,
-     "g9": 1254,
-     "g95": 1379,
-     "g10": 11293
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    },
    {
     "label": "Crystal Guardians Charizard δ 4/100",
-    "matched": "Charizard #4   Pokemon Crystal Guardians",
-    "url": "https://www.pricecharting.com/game/pokemon-crystal-guardians/charizard-4",
-    "usd": {
-     "raw": 299.95,
-     "g7": 822.74,
-     "g8": 1163.99,
-     "g9": 4109.04,
-     "g95": 4520.0,
-     "g10": 21000.0
-    },
-    "aud": {
-     "raw": 461,
-     "g7": 1264,
-     "g8": 1788,
-     "g9": 6312,
-     "g95": 6943,
-     "g10": 32258
-    }
+    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
    }
   ]
  },
  "errors": [
-  "EX era | FireRed LeafGreen Charizard ex 105/112: PriceCharting refused the lookup (403); will retry",
-  "EX era chase cards | Dragon Frontiers Dragonite ex δ: PriceCharting refused the lookup (403); will retry",
-  "EX era chase cards | Dragon Frontiers Tyranitar ex δ: PriceCharting refused the lookup (403); will retry",
-  "EX era chase cards | Unseen Forces Celebi ex: PriceCharting refused the lookup (403); will retry",
-  "EX era chase cards | Holon Phantoms Mew ex: PriceCharting refused the lookup (403); will retry",
-  "DP & Platinum | Stormfront Raichu LV.X 99/100: PriceCharting refused the lookup (403); will retry",
-  "DP & Platinum | Supreme Victors Charizard G LV.X: PriceCharting refused the lookup (403); will retry",
-  "DP & Platinum | Supreme Victors Garchomp C LV.X: PriceCharting refused the lookup (403); will retry",
-  "DP & Platinum | Darkrai LV.X: PriceCharting refused the lookup (403); will retry",
-  "DP & Platinum | Arceus Gengar LV.X: PriceCharting refused the lookup (403); will retry",
-  "HGSS & Prime | HeartGold SoulSilver Typhlosion Prime 110/123: PriceCharting refused the lookup (403); will retry",
-  "XY Generations | Sylveon EX RC21: PriceCharting refused the lookup (403); will retry",
-  "XY Generations | M Gardevoir EX RC31: PriceCharting refused the lookup (403); will retry",
-  "XY Generations | Charizard RC5: PriceCharting refused the lookup (403); will retry",
-  "XY Generations | Charizard EX 11/83: PriceCharting refused the lookup (403); will retry",
-  "Celebi / Prism Star / promos | Neo Destiny Shining Celebi 106/105: PriceCharting refused the lookup (403); will retry",
-  "Celebi / Prism Star / promos | Lost Thunder Ditto Prism Star 154/214: PriceCharting refused the lookup (403); will retry",
-  "Celebi / Prism Star / promos | Unseen Forces Celebi ex: PriceCharting refused the lookup (403); will retry",
-  "Japanese vintage | Japanese Base Set Charizard No.006: PriceCharting refused the lookup (403); will retry",
-  "Japanese vintage | Japanese Neo Destiny Dark Gengar No.094: PriceCharting refused the lookup (403); will retry",
-  "Japanese vintage | Japanese Neo Discovery Umbreon No.197: PriceCharting refused the lookup (403); will retry",
-  "Japanese vintage | Japanese Neo Genesis Lugia No.249: PriceCharting refused the lookup (403); will retry",
-  "Undaunted reverse & Scyther | Undaunted Scyther 36/90 reverse: PriceCharting refused the lookup (403); will retry",
-  "Want list: other | FireRed LeafGreen Pidgeot 10/112: PriceCharting refused the lookup (403); will retry",
-  "Want list: other | Plasma Freeze Latias EX 112/116: PriceCharting refused the lookup (403); will retry",
-  "Want list: other | Ancient Origins Sceptile EX 84/98: PriceCharting refused the lookup (403); will retry",
-  "Want list: other | Galarian Ponyta SWSH013: PriceCharting refused the lookup (403); will retry",
-  "XY Evolutions | Evolutions Charizard EX 12/108: PriceCharting refused the lookup (403); will retry",
-  "XY Evolutions | Evolutions Blastoise 2/108: PriceCharting refused the lookup (403); will retry",
-  "XY Evolutions | Evolutions Venusaur 15/108: PriceCharting refused the lookup (403); will retry",
-  "Shining / Legend / POP | Neo Destiny Shining Charizard 107/105: PriceCharting refused the lookup (403); will retry",
-  "Shining / Legend / POP | Neo Revelation Shining Magikarp 66/64: PriceCharting refused the lookup (403); will retry",
-  "BW & XY era | Flashfire Charizard EX 100/106 full art: PriceCharting refused the lookup (403); will retry",
-  "BW & XY era | Roaring Skies M Rayquaza EX 105/108: PriceCharting refused the lookup (403); will retry",
-  "BW & XY era | BREAKthrough Mewtwo EX 164/162: PriceCharting refused the lookup (403); will retry",
-  "BW & XY era | Furious Fists Lucario EX 107/111: PriceCharting refused the lookup (403); will retry",
-  "Primes & chase cards | HeartGold SoulSilver Feraligatr Prime 108/123: PriceCharting refused the lookup (403); will retry",
-  "Promos: WotC & Japanese vintage | WotC Black Star Mew #8: PriceCharting refused the lookup (403); will retry",
-  "Promos: WotC & Japanese vintage | WotC Black Star Mew #9: PriceCharting refused the lookup (403); will retry",
-  "Promos: WotC & Japanese vintage | Japanese CoroCoro Shining Mew: PriceCharting refused the lookup (403); will retry",
-  "Promos: EX / DP / HGSS | Nintendo Black Star Rayquaza ex 039: PriceCharting refused the lookup (403); will retry",
-  "Promos: BW & XY | Umbreon 115/BW-P: PriceCharting refused the lookup (403); will retry",
-  "Promos: BW & XY | Rayquaza 144/BW-P: PriceCharting refused the lookup (403); will retry",
-  "Promos: BW & XY | Reshiram EX 158/BW-P: PriceCharting refused the lookup (403); will retry",
-  "Promos: BW & XY | Charizard EX XY121: PriceCharting refused the lookup (403); will retry",
-  "Promos: SM / SWSH / SV / Mega | Mew SM215: PriceCharting refused the lookup (403); will retry",
-  "Promos: SM / SWSH / SV / Mega | Pikachu with Grey Felt Hat SVP 085: PriceCharting refused the lookup (403); will retry",
-  "Movie & event promos | Japanese 10th Movie Mewtwo promo: PriceCharting refused the lookup (403); will retry",
-  "Movie & event promos | Japanese 10th Movie Deoxys promo: PriceCharting refused the lookup (403); will retry",
-  "Mew | Japanese Best of XY Mew 044/171: PriceCharting refused the lookup (403); will retry",
-  "Mew | Legend Maker Mew 10/92: PriceCharting refused the lookup (403); will retry",
-  "Mew | Secret Wonders Mew 15/132: PriceCharting refused the lookup (403); will retry",
+  "e-Card era | Expedition Charizard 6/165 holo: PriceCharting refused the lookup (403); will retry",
+  "e-Card era | Expedition Dugtrio 10/165 holo: PriceCharting refused the lookup (403); will retry",
+  "e-Card era | Expedition Venusaur 30/165 holo: PriceCharting refused the lookup (403); will retry",
+  "e-Card era | Aquapolis Lugia 149/147 crystal: PriceCharting refused the lookup (403); will retry",
+  "e-Card era | Skyridge Charizard 146/144 crystal: PriceCharting refused the lookup (403); will retry",
+  "e-Card era | Skyridge Gengar H9: PriceCharting refused the lookup (403); will retry",
+  "e-Card era | Skyridge Umbreon H30: PriceCharting refused the lookup (403); will retry",
+  "EX era | Deoxys Rayquaza Gold Star 107/107: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era | Deoxys Latias Gold Star 105/107: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era | POP 5 Umbreon Gold Star 17/17: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era | FireRed LeafGreen Charizard ex 105/112: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era | Dragon Frontiers Mew Gold Star 101/101: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era chase cards | Dragon Frontiers Charizard Gold Star 100/101: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era chase cards | Crystal Guardians Charizard δ 4/100: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era chase cards | Dragon Frontiers Dragonite ex δ: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era chase cards | Dragon Frontiers Tyranitar ex δ: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era chase cards | Unseen Forces Celebi ex: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era chase cards | Holon Phantoms Mew ex: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "EX era chase cards | Japanese Charizard ex 012/052 2004 Starter Deck: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "DP & Platinum | Stormfront Raichu LV.X 99/100: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "DP & Platinum | Supreme Victors Charizard G LV.X: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "DP & Platinum | Supreme Victors Garchomp C LV.X: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "DP & Platinum | Darkrai LV.X: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "DP & Platinum | Arceus Gengar LV.X: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "HGSS & Prime | Undaunted Raichu Prime 83/90: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "HGSS & Prime | Undaunted Scizor Prime 84/90: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "HGSS & Prime | Undaunted Slowking Prime 85/90: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "HGSS & Prime | Triumphant Celebi Prime 92/102: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "HGSS & Prime | Triumphant Magnezone Prime 96/102: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "HGSS & Prime | HeartGold SoulSilver Typhlosion Prime 110/123: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "XY Generations | Sylveon EX RC21: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "XY Generations | M Gardevoir EX RC31: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "XY Generations | Charizard RC5: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "XY Generations | Charizard EX 11/83: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Celebi / Prism Star / promos | Neo Destiny Shining Celebi 106/105: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Celebi / Prism Star / promos | Lost Thunder Ditto Prism Star 154/214: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Celebi / Prism Star / promos | Unseen Forces Celebi ex: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "WotC classics | Base Set Charizard 4/102 (unlimited): PriceCharting is refusing lookups; left alone for the rest of this run",
+  "WotC classics | Neo Discovery Umbreon 13/75: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "WotC classics | Neo Genesis Lugia 9/111: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "WotC classics | Fossil Gengar 5/62: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "WotC classics | Jungle Vaporeon 12/64: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Japanese vintage | Japanese Base Set Charizard No.006: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Japanese vintage | Japanese Neo Destiny Dark Gengar No.094: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Japanese vintage | Japanese Neo Discovery Umbreon No.197: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Japanese vintage | Japanese Neo Genesis Lugia No.249: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Undaunted reverse & Scyther | Undaunted Scizor 7/90 holo: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Undaunted reverse & Scyther | Undaunted Scyther 36/90 reverse: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Undaunted reverse & Scyther | Undaunted Umbreon 10/90 holo: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Want list: other | FireRed LeafGreen Pidgeot 10/112: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Want list: other | Plasma Freeze Latias EX 112/116: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Want list: other | Ancient Origins Sceptile EX 84/98: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Want list: other | Galarian Ponyta SWSH013: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "XY Evolutions | Evolutions Charizard 11/108: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "XY Evolutions | Evolutions Charizard EX 12/108: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "XY Evolutions | Evolutions Blastoise 2/108: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "XY Evolutions | Evolutions Venusaur 15/108: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Shining / Legend / POP | Neo Destiny Shining Charizard 107/105: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Shining / Legend / POP | Neo Revelation Shining Magikarp 66/64: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Shining / Legend / POP | Neo Revelation Shining Gyarados 65/64: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "BW & XY era | Flashfire Charizard EX 100/106 full art: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "BW & XY era | Roaring Skies M Rayquaza EX 105/108: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "BW & XY era | BREAKthrough Mewtwo EX 164/162: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "BW & XY era | Furious Fists Lucario EX 107/111: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Primes & chase cards | HeartGold SoulSilver Feraligatr Prime 108/123: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Primes & chase cards | Unleashed Kingdra Prime 85/95: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Primes & chase cards | Triumphant Absol Prime 91/102: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Under-watched | Neo Discovery Smeargle 11/75: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Under-watched | Neo Discovery Wobbuffet 16/75: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Under-watched | Neo Discovery Scizor 10/75: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Under-watched | Neo Genesis Kingdra 8/111: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Under-watched | Base Set Chansey 3/102: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: WotC & Japanese vintage | WotC Black Star Mew #8: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: WotC & Japanese vintage | WotC Black Star Mew #9: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: WotC & Japanese vintage | Japanese CoroCoro Shining Mew: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: EX / DP / HGSS | Nintendo Black Star Rayquaza ex 039: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: BW & XY | Umbreon 115/BW-P: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: BW & XY | Rayquaza 144/BW-P: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: BW & XY | Reshiram EX 158/BW-P: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: BW & XY | Charizard EX XY121: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: SM / SWSH / SV / Mega | Mew SM215: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Promos: SM / SWSH / SV / Mega | Pikachu with Grey Felt Hat SVP 085: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Movie & event promos | Japanese 10th Movie Mewtwo promo: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Movie & event promos | Japanese 10th Movie Deoxys promo: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Mew | Japanese Best of XY Mew 044/171: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Mew | Legend Maker Mew 10/92: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Mew | Secret Wonders Mew 15/132: PriceCharting is refusing lookups; left alone for the rest of this run",
   "Mew | Triumphant Mew Prime 97/102: PriceCharting is refusing lookups; left alone for the rest of this run",
   "Mew | Japanese CP5 Dream Shine Mew 016/036: PriceCharting is refusing lookups; left alone for the rest of this run",
   "Southern Islands | Southern Islands Mew: PriceCharting is refusing lookups; left alone for the rest of this run",
@@ -1224,7 +562,13 @@
   "Mega Cash list | Primal Clash Kyogre EX 148/160: PriceCharting is refusing lookups; left alone for the rest of this run",
   "Mega Cash list | Japanese Cold Flare Terrakion 064/059: PriceCharting is refusing lookups; left alone for the rest of this run",
   "Mega Cash list | Japanese Rising Fist Dragonite EX 100/096: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Slab play cards | Neo Revelation Shining Gyarados 65/64: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Slab play cards | Dragon Frontiers Charizard Gold Star 100/101: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Slab play cards | Deoxys Rayquaza Gold Star 107/107: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Slab play cards | Skyridge Charizard 146/144 crystal: PriceCharting is refusing lookups; left alone for the rest of this run",
   "BW / Plasma-era secret rares | Plasma Storm Charizard 136/135: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "BW / Plasma-era secret rares | Japanese Plasma Gale Charizard 077/070: PriceCharting is refusing lookups; left alone for the rest of this run"
+  "BW / Plasma-era secret rares | Japanese Plasma Gale Charizard 077/070: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Slab plays | Japanese Charizard ex 012/052 2004 Starter Deck: PriceCharting is refusing lookups; left alone for the rest of this run",
+  "Slab plays | Crystal Guardians Charizard δ 4/100: PriceCharting is refusing lookups; left alone for the rest of this run"
  ]
 }
