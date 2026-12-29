@@ -1,0 +1,25 @@
+name: Shop test
+# Runs by hand, or when shoptest.txt / shoptest.py change: checks whether the shop scan could read a new shop.
+on:
+  workflow_dispatch: {}
+  push:
+    paths: ["shoptest.txt", "shoptest.py"]
+permissions:
+  contents: write
+concurrency:
+  group: shoptest
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python shoptest.py
+      - name: Save
+        run: |
+          git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
+          git add shoptest.json; git commit -qm "Shop test" || exit 0
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 8; done; exit 1
