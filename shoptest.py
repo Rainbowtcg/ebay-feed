@@ -5,6 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 import store_scan as S
 
 PAGES = 12
+NAMES = re.compile(r"pok|pkm|single|\bxy|black.?white|\bex\b|wotc|vintage|heartgold|diamond|platinum|neo|base.?set|promo|radiant|generations|legendary", re.I)
 SINGLES = re.compile(r"pok[eé]mon.*(single|graded|slab|psa|card)|single.*pok[eé]mon|graded|slab|psa", re.I)
 
 
@@ -14,7 +15,13 @@ def test(line):
     r = {"domain": f[0], "platform": "", "errors": []}
     base = "https://" + f[0]
     try:
-        cols = S.get(base + "/collections.json?limit=250", tries=2).get("collections") or []
+        cols = []
+        for p in range(1, 9):
+            more = S.get(f"{base}/collections.json?limit=250&page={p}", tries=2).get("collections") or []
+            cols += more
+            if len(more) < 250:
+                break
+            time.sleep(1)
         r["platform"] = "shopify"
     except Exception as e:
         r["errors"].append(f"shopify: {type(e).__name__} {str(e)[:80]}")
@@ -28,6 +35,9 @@ def test(line):
     r["n_collections"] = len(cols)
     named = [(c.get("handle") or "", c.get("title") or "", c.get("products_count")) for c in cols]
     r["pokemon"] = [n for n in named if SINGLES.search(n[0] + " " + n[1]) and not S.NOT_POKE_COLL.search(n[0] + " " + n[1])][:40]
+    r["names"] = [f"{h}:{n}" for h, t, n in named if NAMES.search(h + " " + t)][:150]
+    if "names" in f:                    # "domain | country | names": only list the collections
+        return r
     try:
         r["auto"] = S.auto_collections(shop)
     except Exception as e:

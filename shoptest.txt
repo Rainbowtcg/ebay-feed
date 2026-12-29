@@ -1,56 +1,24 @@
-# Shops to try out before they go in shops.txt. One per line: domain | country. Changing this file runs shoptest.py.
-cardiva.com.au | AU
-generalgames.com.au | AU
-ggadelaide.com.au | AU
-cardhouse.com.au | AU
-thecardhubaustralia.com.au | AU
-shuffled.com.au | AU
-eastsidecollectables.com.au | AU
-shop.area52.com.au | AU
-cardbard.co.nz | NZ
-curacards.com.au | AU
-traderscache.com.au | AU
-opbcollectors.com.au | AU
-www.pgcg.au | AU
-tcgsingles.com.au | AU
-thatgamestore.com.au | AU
-hobbycollectorsaustralia.com.au | AU
-pikacards.com.au | AU
-www.toysucker.com.au | AU
-collectiblemadness.com.au | AU
-brickheadscards.com | AU
-tcg.tabernaclegames.com.au | AU
-progamers.com.au | AU
-goodgamesmorley.com.au | AU
-gggreensborough.com.au | AU
-www.goodgamesnorth.com.au | AU
-www.goodgamescannington.com.au | AU
-goodgamesgoldcoast.com.au | AU
+# Shops to try out before they go in shops.txt. One per line: domain | country [| names]. Changing this file runs shoptest.py.
+goodgames.com.au | AU | names
+goodgamesgoldcoast.com.au | AU | names
+goodgamesmorley.com.au | AU | names
+gggreensborough.com.au | AU | names
+www.goodgamesnorth.com.au | AU | names
+cardhouse.com.au | AU | names
+tcgsingles.com.au | AU | names
+opbcollectors.com.au | AU | names
+generalgames.com.au | AU | names
+thecardhubaustralia.com.au | AU | names
+collectiblemadness.com.au | AU | names
+curacards.com.au | AU | names
+www.trollaustralia.com.au | AU | names
+ironknightgaming.co.nz | NZ | names
+cardmerchanttauranga.co.nz | NZ | names
+otakumart.co.nz | NZ | names
+tcgcollectornz.com | NZ | names
+goblingames.nz | NZ | names
 millenniumcomics.com.au | AU
-plentyofgames.com.au | AU
-cardmerchantchristchurch.co.nz | NZ
-cardmerchanthamilton.co.nz | NZ
-cardmerchanthenderson.co.nz | NZ
-cardmerchantnelson.co.nz | NZ
-cardmerchanttauranga.co.nz | NZ
-cardmerchantnewplymouth.co.nz | NZ
-cardmerchantponsonby.co.nz | NZ
-tcgcollectornz.com | NZ
-goblingames.nz | NZ
 turtleisland.co.nz | NZ
-tradelooptcg.co.nz | NZ
-www.collectallday.com | NZ
-magicatwillis.co.nz | NZ
-ironknightgaming.co.nz | NZ
-hobbylords.co.nz | NZ
-spellboundgames.co.nz | NZ
 www.hobbymaster.co.nz | NZ
-# already in shops.txt but reading nothing: find out why
-www.trollaustralia.com.au | AU
-www.mrcollectable.com.au | AU
-goodgames.com.au | AU
-tcg.goodgames.com.au | AU
-otakumart.co.nz | NZ
-cardnova.co.nz | NZ
-darkwolfcollectibles.com.au | AU
-northernbeachespokemon.com.au | AU
+hobbymaster.co.nz | NZ
+www.hobbylords.co.nz | NZ
