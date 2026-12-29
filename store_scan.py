@@ -3,11 +3,13 @@ WooCommerce stores publish them as JSON) and saves in-stock Pokemon singles to
 stores.json, in the same item format as listings.json so the finder can treat
 them alike. Read only: it never adds to a cart, buys or contacts anyone.
 Shops are listed in shops.txt."""
-import json, re, time, html, http.client, urllib.error, urllib.request, urllib.parse, datetime
+import json, re, sys, time, html, http.client, urllib.error, urllib.request, urllib.parse, datetime
+from concurrent.futures import ThreadPoolExecutor
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; vintage-slab-finder/1.0; personal price tracker)",
       "Accept": "application/json"}
-MAX_PAGES = 25          # per collection, 250 products per page on Shopify
+MAX_PAGES = 25          # per collection, 250 products per page on Shopify; "pages:40" on a shop's line raises it
+WORKERS = 5             # shops read at the same time (each shop itself is still read one page at a time)
 PAUSE = 1.5             # seconds between requests, to be polite
 CUR = {"AU": "AUD", "NZ": "NZD", "JP": "JPY", "UK": "GBP"}
 POST = {"AU": "12", "NZ": "25", "JP": "30", "UK": "50"}   # A$ postage estimates to Australia
@@ -23,8 +25,13 @@ def get(url, tries=3):
             with urllib.request.urlopen(req, timeout=40) as r:
                 return json.loads(r.read().decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
-            if e.code < 500 or attempt == tries - 1:
+            if (e.code < 500 and e.code != 429) or attempt == tries - 1:
                 raise
+            if e.code == 429:        # "slow down": wait as long as the shop asks, up to a minute
+                try:
+                    time.sleep(min(60, max(10, int(e.headers.get("Retry-After") or 20))))
+                except ValueError:
+                    time.sleep(20)
         except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError):
             if attempt == tries - 1:
                 raise
@@ -149,6 +156,7 @@ SEALED_Q = ["elite trainer box", "pokemon elite trainer box", "pokemon booster b
 SEALED_SKIP = re.compile(r"\b(psa|cgc|bgs|tag|ace|sgc)\s*\d|\bgraded\b|\bslab\b|acrylic|protector|magnetic|\bholder\b|storage|\bcase\b|empty|sleeve|binder|deck box|playmat|code card|\bpromo\b|opened|damaged|pre-?owned|\bsingle pack\b|\bbundle\b|\btin\b|\bmini\b|half box", re.I)
 
 
+OTHER_GAME = re.compile(r"magic|\bmtg\b|yu-?gi|one piece|lorcana|flesh (and|&) blood|digimon|vanguard|riftbound|weiss|gundam|star wars", re.I)
 PHOTOS = {}   # shop name -> image hints from its products
 CAMERA_RX = re.compile(r"(^|[/_-])(img|dsc|dscn|dcim|pxl|photo|scan|pic|front|back)[-_ ]?\d*|\b(front|back)\b", re.I)
 STOCK_RX = re.compile(r"_hires|tcgplayer|product_\d+|pokemontcg|_in_\d+x\d+|stock|\b(swsh|sv|sm|xy|bw)\d+[-_]\d+", re.I)
@@ -186,7 +194,13 @@ def photo_label(name):
 def auto_collections(shop):
     """Finds a Shopify shop's graded Pokemon collections plus its raw singles / secret rare collections.
     Raw collections come back as "raw:<handle>" so their rows can be trimmed to older cards (keep_raw)."""
-    cols = get(f"https://{shop['domain']}/collections.json?limit=250").get("collections") or []
+    cols = []
+    for page in range(1, 5):         # big shops have more than one page of collections
+        more = get(f"https://{shop['domain']}/collections.json?limit=250&page={page}").get("collections") or []
+        cols += more
+        if len(more) < 250:
+            break
+        time.sleep(PAUSE)
     named = [(c.get("handle") or "", c.get("title") or "") for c in cols]
     ht = lambda h, t: h + " " + t
     # graded: "Pokemon graded" collections, plus era-named graded collections ("WOTC Graded", "EX Ruby & Sapphire
@@ -226,7 +240,7 @@ VINTAGE_RX = re.compile(r"base set|jungle|fossil|team rocket|gym (heroes|challen
     r"call of legends|\bprime\b|lv\.?\s?x|black (&|and) white|emerging powers|noble victories|next destinies|dark explorers|dragons exalted|"
     r"dragon vault|boundaries crossed|plasma (storm|freeze|blast)|legendary treasures|radiant collection|\bxy\b|flashfire|furious fists|"
     r"phantom forces|primal clash|roaring skies|ancient origins|breakthrough|breakpoint|generations|fates collide|steam siege|evolutions|"
-    r"double crisis|kalos|\bbw\d|\bbw-?p\b|cold flare|freeze bolt|plasma gale|spiral force|thunder knuckle|megalo cannon|dark rush|"
+    r"double crisis|kalos|\brc ?\d{1,2}\s?/\s?(rc ?)?(25|32)\b|\bbw\d|\bbw-?p\b|cold flare|freeze bolt|plasma gale|spiral force|thunder knuckle|megalo cannon|dark rush|"
     r"psycho drive|hail blizzard|dragon blast|dragon blade|shiny collection|battle boost|red collection|1st edition|shining|"
     r"black star promo|wotc|\b(199[6-9]|200\d|201[0-7])\b", re.I)
 MODERN_RX = re.compile(r"vmax|vstar|\bgx\b|scarlet|violet|sword|shield|\bswsh|\bsv\d|sun (&|and) moon|\bsm\d|mega evolution|"
@@ -320,7 +334,7 @@ def item(shop, pid, title, price, cur, ok, url, listed):
 def shopify(shop, coll):
     base = f"https://{shop['domain']}" + (f"/collections/{coll}" if coll and coll != "all" else "")
     out = []
-    for page in range(1, MAX_PAGES + 1):
+    for page in range(1, shop.get("pages", MAX_PAGES) + 1):
         try:
             data = get(f"{base}/products.json?limit=250&page={page}")
         except Exception:
@@ -335,7 +349,7 @@ def shopify(shop, coll):
             if not vs:
                 continue
             text = " ".join([p.get("title", ""), p.get("product_type", ""), " ".join(p.get("tags", []) if isinstance(p.get("tags"), list) else [str(p.get("tags", ""))])])
-            if coll in ("", "all") and not POKE.search(text):
+            if coll in ("", "all") and (not POKE.search(text) or (OTHER_GAME.search(text) and not POKE_RX.search(text))):
                 continue
             if JUNK.search(p.get("title", "")):
                 continue
@@ -376,7 +390,7 @@ def woo(shop, coll):
             raise RuntimeError(f"category {coll} not found")
         cat = "&category=" + ids[0]
     out = []
-    for page in range(1, MAX_PAGES + 1):
+    for page in range(1, shop.get("pages", MAX_PAGES) + 1):
         try:
             prods = get(f"{base}/products?per_page=100&page={page}{cat}")
         except Exception:
@@ -405,9 +419,112 @@ def woo(shop, coll):
     return out
 
 
-def main():
+def scan_shop(s):
+    """Reads one shop. Returns its rows, its sealed products and a status line."""
+    items, sealed, seen, status = [], [], set(), []
+    got, err = 0, ""
+    colls = s["collections"]
+    if s["platform"] == "shopify" and "sealed-only" not in colls:
+        if "auto" in colls:   # "auto" alone, or added after named collections to pick up raw singles too
+            try:
+                named_c = [c for c in colls if c != "auto"]
+                colls = named_c + [c for c in auto_collections(s) if c not in named_c and c[4:] not in named_c]
+            except Exception as e:
+                err = f"auto: {type(e).__name__} {str(e)[:100]}"
+                colls = []
+    if "sealed-only" in colls:
+        colls = []
+    graded_search = "graded-search" in colls
+    colls = [c for c in colls if c != "graded-search"]
+    floor = 0.0                          # "min:5" = leave out raw cards under that price (big general shops: cheap commons)
+    for c in [c for c in colls if re.match(r"(min|pages):\d+$", c)]:
+        colls.remove(c)
+        if c.startswith("min:"):
+            floor = float(c[4:])
+        else:
+            s["pages"] = int(c[6:])
+    for c in colls:
+        poke = c.startswith("poke:")     # mixed collection (all games' slabs): Pokemon rows only
+        c = c[5:] if poke else c
+        raw = c.startswith("raw:")
+        c = c[4:] if raw else c
+        try:
+            rows = (shopify if s["platform"] == "shopify" else woo)(s, c)
+        except Exception as e:  # one broken shop must not stop the rest
+            err = f"{c}: {type(e).__name__} {str(e)[:120]}"
+            continue
+        if poke:
+            # POKE also matches "PSA"/"holo", which every slab has, so ask for the game by name
+            rows = [r for r in rows if re.search(r"pok[eé]mon|pocket monsters", r["title"], re.I) and not JUNK.search(r["title"])]
+        if raw:
+            rows = [r for r in rows if keep_raw(r["title"])]
+        if floor:
+            rows = [r for r in rows if float(r["price"]) >= floor or GRADED_RX.search(r["title"])]
+        if s["country"] == "JP":
+            rows = [jp_tidy(r) for r in rows if jp_keep(r)]
+        for r in rows:
+            if r["id"] in seen:
+                continue
+            seen.add(r["id"]); items.append(r); got += 1
+    if graded_search:
+        try:
+            for r in jp_graded(s):
+                r = jp_tidy(r)
+                if r["id"] not in seen:
+                    seen.add(r["id"]); items.append(r); got += 1
+        except Exception as e:
+            err = err or f"graded-search: {type(e).__name__} {str(e)[:100]}"
+    # A listed collection that comes back empty has usually been renamed: look it up once.
+    if got == 0 and s["platform"] == "shopify" and colls and "auto" not in s["collections"]:
+        try:
+            for c in auto_collections(s):
+                raw = c.startswith("raw:")
+                c = c[4:] if raw else c
+                if c in colls:
+                    continue
+                for r in shopify(s, c):
+                    if raw and not keep_raw(r["title"]):
+                        continue
+                    if r["id"] not in seen:
+                        seen.add(r["id"]); items.append(r); got += 1
+            if got:
+                err = ""
+        except Exception as e:
+            err = err or f"auto: {type(e).__name__} {str(e)[:100]}"
+    n_sealed = 0
+    if s["platform"] == "shopify" and s["country"] in ("AU", "NZ"):
+        try:
+            found = sealed_scan(s)
+            sealed += found
+            n_sealed = len(found)
+            # also as feed listings (Sealed category on the Feed tab, judged against RRP, with price history);
+            # postage left blank so the price compares straight against RRP
+            for f in found:
+                r = item(s, f"sealed-{f['pid']}", f["title"], f["price"], s["currency"], True, f["url"], "")
+                r.update(post="", sealed=f["kind"], lang=f["lang"])
+                if r["id"] not in seen:
+                    seen.add(r["id"]); items.append(r)
+        except Exception as e:
+            print(f"{s['name']}: sealed search failed: {type(e).__name__} {str(e)[:100]}")
+    status.append({"shop": s["name"], "domain": s["domain"], "items": got, "sealed": n_sealed, "error": err,
+                   "collections": [c for c in (colls if isinstance(colls, list) else [])],
+                   "photos": photo_label(s["name"]), "photo_hints": PHOTOS.get(s["name"], {})})
+    print(f"{s['name']}: {got} items, {n_sealed} sealed, photos {photo_label(s['name']) or 'n/a'} {err}")
+    return items, sealed, status
+
+
+def scan_safe(s):
+    try:
+        return scan_shop(s)
+    except Exception as e:                       # one broken shop must not stop the rest
+        print(f"{s['name']}: failed: {type(e).__name__} {str(e)[:120]}")
+        return [], [], [{"shop": s["name"], "domain": s["domain"], "items": 0, "sealed": 0, "error": f"{type(e).__name__} {str(e)[:120]}",
+                         "collections": [], "photos": "", "photo_hints": {}}]
+
+
+def main(shop_file="shops.txt", out_file="stores.json"):
     shops = []
-    for line in open("shops.txt", encoding="utf-8"):
+    for line in open(shop_file, encoding="utf-8"):
         line = line.split("#", 1)[0].strip()
         if not line:
             continue
@@ -419,92 +536,22 @@ def main():
         shops.append({"domain": domain, "name": name, "country": country, "platform": platform,
                       "collections": colls, "currency": cur, "link": link})
     items, status, seen, sealed = [], [], set(), []
-    for s in shops:
-        got, err = 0, ""
-        colls = s["collections"]
-        if s["platform"] == "shopify" and "sealed-only" not in colls:
-            if "auto" in colls:   # "auto" alone, or added after named collections to pick up raw singles too
-                try:
-                    named_c = [c for c in colls if c != "auto"]
-                    colls = named_c + [c for c in auto_collections(s) if c not in named_c and c[4:] not in named_c]
-                except Exception as e:
-                    err = f"auto: {type(e).__name__} {str(e)[:100]}"
-                    colls = []
-        if "sealed-only" in colls:
-            colls = []
-        graded_search = "graded-search" in colls
-        colls = [c for c in colls if c != "graded-search"]
-        for c in colls:
-            poke = c.startswith("poke:")     # mixed collection (all games' slabs): Pokemon rows only
-            c = c[5:] if poke else c
-            raw = c.startswith("raw:")
-            c = c[4:] if raw else c
-            try:
-                rows = (shopify if s["platform"] == "shopify" else woo)(s, c)
-            except Exception as e:  # one broken shop must not stop the rest
-                err = f"{c}: {type(e).__name__} {str(e)[:120]}"
-                continue
-            if poke:
-                # POKE also matches "PSA"/"holo", which every slab has, so ask for the game by name
-                rows = [r for r in rows if re.search(r"pok[eé]mon|pocket monsters", r["title"], re.I) and not JUNK.search(r["title"])]
-            if raw:
-                rows = [r for r in rows if keep_raw(r["title"])]
-            if s["country"] == "JP":
-                rows = [jp_tidy(r) for r in rows if jp_keep(r)]
-            for r in rows:
-                if r["id"] in seen:
-                    continue
-                seen.add(r["id"]); items.append(r); got += 1
-        if graded_search:
-            try:
-                for r in jp_graded(s):
-                    r = jp_tidy(r)
-                    if r["id"] not in seen:
-                        seen.add(r["id"]); items.append(r); got += 1
-            except Exception as e:
-                err = err or f"graded-search: {type(e).__name__} {str(e)[:100]}"
-        # A listed collection that comes back empty has usually been renamed: look it up once.
-        if got == 0 and s["platform"] == "shopify" and colls and "auto" not in s["collections"]:
-            try:
-                for c in auto_collections(s):
-                    raw = c.startswith("raw:")
-                    c = c[4:] if raw else c
-                    if c in colls:
-                        continue
-                    for r in shopify(s, c):
-                        if raw and not keep_raw(r["title"]):
-                            continue
-                        if r["id"] not in seen:
-                            seen.add(r["id"]); items.append(r); got += 1
-                if got:
-                    err = ""
-            except Exception as e:
-                err = err or f"auto: {type(e).__name__} {str(e)[:100]}"
-        n_sealed = 0
-        if s["platform"] == "shopify" and s["country"] in ("AU", "NZ"):
-            try:
-                found = sealed_scan(s)
-                sealed += found
-                n_sealed = len(found)
-                # also as feed listings (Sealed category on the Feed tab, judged against RRP, with price history);
-                # postage left blank so the price compares straight against RRP
-                for f in found:
-                    r = item(s, f"sealed-{f['pid']}", f["title"], f["price"], s["currency"], True, f["url"], "")
-                    r.update(post="", sealed=f["kind"], lang=f["lang"])
-                    if r["id"] not in seen:
-                        seen.add(r["id"]); items.append(r)
-            except Exception as e:
-                print(f"{s['name']}: sealed search failed: {type(e).__name__} {str(e)[:100]}")
-        status.append({"shop": s["name"], "domain": s["domain"], "items": got, "sealed": n_sealed, "error": err,
-                       "collections": [c for c in (colls if isinstance(colls, list) else [])],
-                       "photos": photo_label(s["name"]), "photo_hints": PHOTOS.get(s["name"], {})})
-        print(f"{s['name']}: {got} items, {n_sealed} sealed, photos {photo_label(s['name']) or 'n/a'} {err}")
+    with ThreadPoolExecutor(WORKERS) as pool:
+        results = list(pool.map(scan_safe, shops))
+    for rows, boxes, st in results:              # merged in shops.txt order
+        for r in rows:
+            if r["id"] not in seen:
+                seen.add(r["id"]); items.append(r)
+        sealed += boxes
+        status += st
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M+00:00"),
            "count": len(items), "shops": status, "items": items}
-    json.dump(out, open("stores.json", "w", encoding="utf-8"), ensure_ascii=False)
+    json.dump(out, open(out_file, "w", encoding="utf-8"), ensure_ascii=False)
+    if out_file != "stores.json":
+        print(len(items), "items (test run)"); return
     json.dump({"generated": out["generated"], "items": sealed}, open("sealed.json", "w", encoding="utf-8"), ensure_ascii=False)
     print(len(items), "items from", len(shops), "shops")
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:3])      # "store_scan.py shops_new.txt stores_new.json" tries out new shops without touching the feed

@@ -3,7 +3,7 @@ name: Shop test
 on:
   workflow_dispatch: {}
   push:
-    paths: ["shoptest.txt", "shoptest.py"]
+    paths: ["shoptest.txt", "shoptest.py", "shops_new.txt"]
 permissions:
   contents: write
 concurrency:
@@ -12,14 +12,18 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: python shoptest.py
+        if: ${{ !contains(github.event.head_commit.message, '[scan]') }}
+      - name: Full read of the shops in shops_new.txt
+        if: ${{ contains(github.event.head_commit.message, '[scan]') }}
+        run: python store_scan.py shops_new.txt stores_new.json
       - name: Save
         run: |
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
-          git add shoptest.json; git commit -qm "Shop test" || exit 0
+          git add shoptest.json; [ -f stores_new.json ] && git add stores_new.json; git commit -qm "Shop test" || exit 0
           for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 8; done; exit 1
