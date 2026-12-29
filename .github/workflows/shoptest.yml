@@ -3,7 +3,7 @@ name: Shop test
 on:
   workflow_dispatch: {}
   push:
-    paths: ["shoptest.txt", "shoptest.py", "shops_new.txt"]
+    paths: ["shoptest.txt", "shoptest.py", "shops_new.txt", "tcg_prices.py"]
 permissions:
   contents: write
 concurrency:
@@ -18,12 +18,15 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: python shoptest.py
-        if: ${{ !contains(github.event.head_commit.message, '[scan]') }}
+        if: ${{ !contains(github.event.head_commit.message, '[scan]') && !contains(github.event.head_commit.message, '[prices') }}
       - name: Full read of the shops in shops_new.txt
         if: ${{ contains(github.event.head_commit.message, '[scan]') }}
         run: python store_scan.py shops_new.txt stores_new.json
+      - name: TCGplayer prices for the Radiant Collections
+        if: ${{ contains(github.event.head_commit.message, '[prices') }}
+        run: python tcg_prices.py 1729,1465
       - name: Save
         run: |
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
-          git add shoptest.json; [ -f stores_new.json ] && git add stores_new.json; git commit -qm "Shop test" || exit 0
+          git add shoptest.json; [ -f stores_new.json ] && git add stores_new.json; git add tcg.json tcg_names.json; git commit -qm "Shop test" || exit 0
           for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && exit 0; sleep 8; done; exit 1

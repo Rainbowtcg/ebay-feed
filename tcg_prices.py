@@ -67,6 +67,7 @@ def main():
         cache = {"groups": {}}
     today = datetime.now(timezone.utc).date()
     out, n_groups, errors = [], 0, []
+    only = set(sys.argv[1].split(",")) if len(sys.argv) > 1 else set()   # "tcg_prices.py 1729,1465": just these sets, the rest kept
     for cat, lang in CATS.items():
         try:
             groups = get_json(f"{BASE}/{cat}/groups").get("results", [])
@@ -78,10 +79,12 @@ def main():
                 errors.append("stopped at the time limit; the rest of the sets are kept from the last run")
                 break
             gid, gname = g.get("groupId"), g.get("name") or ""
+            if only and str(gid) not in only:
+                continue
             key = f"{cat}:{gid}"
             cg = cache["groups"].get(key)
             try:
-                if not cg or cg.get("day", "") < str(today.fromordinal(today.toordinal() - NAMES_DAYS)):
+                if not cg or (not cg["names"] and not cg.get("rc")) or cg.get("day", "") < str(today.fromordinal(today.toordinal() - NAMES_DAYS)):
                     prods = get_json(f"{BASE}/{cat}/{gid}/products").get("results", [])
                     time.sleep(PAUSE)
                     names = {}
@@ -91,6 +94,8 @@ def main():
                         if num:
                             names[str(p["productId"])] = [num, p.get("cleanName") or p.get("name") or ""]
                     cg = cache["groups"][key] = {"day": str(today), "names": names}
+                    if not names:
+                        cg["rc"] = 1      # really has no numbered cards (sets cached before RC/TG numbers were understood are re-read)
                 if not cg["names"]:
                     continue          # sealed-only sets: no singles to price
                 prices = get_json(f"{BASE}/{cat}/{gid}/prices").get("results", [])
@@ -106,7 +111,7 @@ def main():
                     num, name = info[pid]
                     out.append([num, name, gname, pr.get("subTypeName") or "", round(m, 2), round(m * rate), lang, pid])
     old = {}
-    if errors and os.path.exists(os.path.join(HERE, "tcg.json")):
+    if (errors or only) and os.path.exists(os.path.join(HERE, "tcg.json")):
         # a partial run: keep last run's cards for the sets this run didn't reach
         try:
             prev = json.load(open(os.path.join(HERE, "tcg.json"), encoding="utf-8"))
@@ -120,7 +125,7 @@ def main():
         print("tcg prices: nothing fetched; tcg.json left as it was", errors[:3])
         return
     json.dump({"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M+00:00"), "rate": rate, "rate_src": rate_src,
-               "groups": n_groups, "errors": errors[:20], "cards": out},
+               "groups": len({(c[2], c[6]) for c in out}) if only else n_groups, "errors": errors[:20], "cards": out},
               open(os.path.join(HERE, "tcg.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(f"tcg prices: {len(out)} card prices from {n_groups} sets ({len(errors)} problems)")
 

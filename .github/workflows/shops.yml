@@ -10,6 +10,8 @@ on:
     - cron: "43 22 * * *"   # 9:43 am
     - cron: "43 4 * * *"    # 3:43 pm: last fallback
   workflow_dispatch: {}
+  push:
+    paths: ["shops.txt"]    # also reads the shops straight away when the list changes
 permissions:
   contents: write
   issues: write             # phone alerts are posted as a GitHub issue

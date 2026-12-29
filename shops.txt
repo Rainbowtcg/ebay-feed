@@ -1,6 +1,6 @@
 # Shops read by store_scan.py each morning. One per line:
 # domain | name | country | platform (shopify or woo) | collections (comma-separated, or all) | currency (optional) | link host (optional, e.g. www.shop.com.au when product links on the bare domain don't open)
-trollaustralia.com.au | Troll Australia | AU | shopify | psa-graded-pokemon-cards,auto | | www.trollaustralia.com.au
+www.trollaustralia.com.au | Troll Australia | AU | shopify | psa-graded-pokemon-cards,raw:japanese-pokemon-singles,black-white-legendary-treasures,black-white-plasma-blast,black-white-plasma-freeze,black-white,xy-black-star-promos-final,xy-generations,raw:pokemon-singles,min:5,pages:35   # www address: the bare one stopped answering (29 Dec 2026)
 ozziecollectables.com | Ozzie Collectables | AU | shopify | pokemon-graded-cards,pokemon-singles,auto
 clickandcollectables.com.au | Click and Collectables | AU | shopify | pokemon-graded-cards,auto
 mayhemcollectables.com.au | Mayhem Collectables | AU | shopify | pokemon-singles,auto
@@ -50,7 +50,7 @@ collectiblemadness.com.au | Collectible Madness | AU | shopify | sealed-only
 # Mega Cash: named collections (30+ collections, too many for auto). raw:pokemon-2 is the whole Pokemon range, trimmed to older cards
 megacash.com.au | Mega Cash | AU | shopify | pokemon-graded-cards,wotc-graded,ex-ruby-sapphire-graded,diamond-peal-graded,heart-gold-soul-silver-graded,black-white-graded,x-y-graded,sun-moon-graded,sword-shield-graded,scarlet-violet-graded,mega-evolution-graded,base,raw:pokemon-2,raw:pokemon-raw-singles,raw:new-pokemon-arrivals
 # Added 13 Nov 2026: general TCG shops that may hold raw older Pokemon singles (auto finds graded + raw singles)
-goodgames.com.au | Good Games | AU | shopify | auto
+goodgames.com.au | Good Games | AU | shopify | raw:pokemon-tcg-all-singles-in-stock,min:5   # singles moved here from tcg.goodgames.com.au (29 Dec 2026)
 gapgames.com.au | Gap Games | AU | shopify | sealed-only   # no Pokemon singles/graded collections (checked 29 Nov 2026)
 roningames.com.au | Ronin Games | AU | shopify | sealed-only   # no Pokemon singles/graded collections (checked 29 Nov 2026)
 beholdgames.com.au | Behold Games | AU | shopify | sealed-only   # no Pokemon collections (checked 29 Nov 2026)
@@ -61,3 +61,34 @@ otakumart.co.nz | Otaku Mart | NZ | shopify | auto
 # store_scan.py keeps only cards from ¥1,500 up, skips commons/uncommons and lower-condition copies.
 # graded-search (6 Dec 2026): also reads its PSA10/PSA9 slabs from the shop search, vintage-to-XY sets only.
 www.hareruya2.com/en | Hareruya 2 | JP | shopify | pmcg,neo,vs,web,e,adv,pcg,dp,dpt,legend,bw,xy,generations,graded-search | JPY
+# Added 29 Dec 2026: shops found in the XY promo / Radiant Collection searches. "min:5" leaves out raw cards under $5
+# (big general shops, thousands of cheap commons); "pages:N" reads further into a big collection.
+generalgames.com.au | General Games | AU | shopify | raw:pokemon-singles-collection,min:5
+ggadelaide.com.au | Good Games Adelaide | AU | shopify | raw:pokemon-singles,min:5
+cardhouse.com.au | The Card House | AU | shopify | pkm-singles-xy,pkm-singles-black-white,raw:pkm-singles-black-star-promos,pkm-singles-base-set-unlimited,pkm-singles-base-set-2,pkm-singles-fossil-unlimited,pkm-singles-jungle-unlimited,pkm-singles-team-rocket-unlimited,pkm-singles-gym-heroes-unlimited,pkm-singles-gym-challenge-unlimited,pkm-singles-neo-genesis-unlimited,pkm-singles-neo-discovery-unlimited,pkm-singles-neo-revelation-unlimited,pkm-singles-neo-destiny-unlimited,pkm-singles-legendary-collection,pkm-singles-expedition-base-set,pkm-singles-aquapolis,pkm-singles-skyridge,pkm-singles-1st-edition,min:5
+thecardhubaustralia.com.au | The Card Hub Australia | AU | shopify | raw:inverell-pokemon-in-stock,raw:greenacre-pokemon-single,raw:greenacre-pokemon-single-copy,raw:greenacre-pokemon-japan-single,raw:osullivan-pokemon-japanese-singles,min:5,pages:35
+shuffled.com.au | Shuffled | AU | shopify | raw:pokemon-singles-instock,min:5
+eastsidecollectables.com.au | Eastside Collectables | AU | shopify | pokemon-graded-cards,raw:pokemon-card,raw:pokemon-singles-1
+shop.area52.com.au | Area52 Hobart | AU | shopify | raw:pokemon-singles-instock,min:5
+curacards.com.au | CuraCards | AU | shopify | graded-cards,ex-era-pokemon-cards,wotc-era-pokemon-cards,diamond-pearl-platinum-series,heartgold-soulsilver-cards,black-white-series-english,xy-era,raw:japanese-specialty-card-library,min:5
+traderscache.com.au | Trader's Cache | AU | woo | graded-cards,base-set,base-set-2,jungle,fossil,gym-heroes,gym-challenge,neo-genesis,ex-to-sun-moon
+opbcollectors.com.au | OPB Collectors | AU | shopify | psa-graded,raw:singles
+thatgamestore.com.au | That Game Store | AU | shopify | raw:pokemon-singles-instock,min:5
+hobbycollectorsaustralia.com.au | Hobby Collectors Australia | AU | shopify | graded-pokemon-cards,raw:pokemon-singles
+pikacards.com.au | PikaCards | AU | shopify | graded-cards
+tcg.tabernaclegames.com.au | Tabernacle Games | AU | shopify | raw:pokemon-singles-instock,min:5
+progamers.com.au | Pro Gamers | AU | shopify | raw:pokemon-singles-instock,min:5
+goodgamesmorley.com.au | Good Games Morley | AU | shopify | raw:pokemon-gl,min:5,pages:45
+gggreensborough.com.au | Good Games Greensborough | AU | shopify | raw:all,min:5,pages:40
+www.goodgamesnorth.com.au | Good Games North | AU | shopify | raw:all,min:5,pages:40
+www.goodgamescannington.com.au | Good Games Cannington | AU | shopify | raw:pokemon-singles,min:5
+cardbard.co.nz | Cardbard | NZ | shopify | raw:pokemon-singles-currently-in-stock,min:5
+cardmerchantchristchurch.co.nz | Card Merchant Christchurch | NZ | shopify | raw:pokemon-singles,min:5
+cardmerchanthamilton.co.nz | Card Merchant Hamilton | NZ | shopify | raw:pokemon-singles-instock,min:5
+cardmerchanthenderson.co.nz | Card Merchant Henderson | NZ | shopify | raw:pokemon-singles,min:5
+cardmerchantnelson.co.nz | Card Merchant Nelson | NZ | shopify | raw:pokemon-singles,min:5
+cardmerchantnewplymouth.co.nz | Card Merchant New Plymouth | NZ | shopify | raw:pokemon-singles,min:5
+tcgcollectornz.com | TCG Collector NZ | NZ | shopify | raw:pokemon-singles-tcg-collector-nz,raw:pokemon-japanese-singles,min:5
+goblingames.nz | Goblin Games | NZ | shopify | raw:pokemon-singles-gl,raw:pokemon-japan-singles-gl,min:5,pages:45
+spellboundgames.co.nz | Spellbound Games | NZ | shopify | raw:pokemon-singles-instock,min:5
+magicatwillis.co.nz | Magic at Willis | NZ | shopify | raw:pokemon-cards,min:5
