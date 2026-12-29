@@ -1,21 +1,33 @@
 # Shop pricer 2026-12-29
 US$1 = A$1.537. Value = median of the last 90 days' sales at the card's grade (raw = NM), or PriceCharting's average marked ⚠️THIN when there were under 3 sales. Cost = shop price + post. Graded net = value x 0.90 (Australian resale) less eBay fees, minus A$90 all-in grading.
 
-## Mega Cash movement, last 7 days: 1 price cuts, 8 sold or removed
+## Mega Cash movement, last 7 days: 1 price cuts, 60 sold or removed
 - ⬇️ -38% **A$499** (was A$799) [Pokemon- Ditto ( Charmander ) 012/086 - PSA 9 (JPN)](https://megacash.com.au/products/pokemon-ditto-charmander-012-086-psa-9-jpn) · listed 2026-10-23
 - ✔️ gone: Pokémon- Poliwrath H24/H32 Skyridge · last A$389 · listed 2026-11-06
 - ✔️ gone: Pokémon - Dragonair 181/165 S&V 151 PSA 10 · last A$329 · listed 2026-12-21
 - ✔️ gone: Pokémon - Charmander 46/102 1ST Edition Base Set · last A$289 · listed 2026-11-30
 - ✔️ gone: Pokémon - Pikachu 016/128 Expedition 1ST Edition PSA 9 (JPN) · last A$269 · listed 2026-11-09
+- ✔️ gone: Pokemon- Phantasmal Flames ETB Mega Evolutions · last A$249 · listed 
 - ✔️ gone: Pokémon - Machamp 16/165 Holo Expedition · last A$239 · listed 2026-10-26
+- ✔️ gone: Pokemon- Vivid Voltage ETB Sword & Shield · last A$239 · listed 
 - ✔️ gone: Pokémon -Machoke 177/165 S&V 151 PSA 10 · last A$229 · listed 2026-12-21
+- ✔️ gone: Pokemon- Vileplume GX 062/049   PSA 10- Dream League (JPN) · last A$189 · listed 2026-07-20
+- ✔️ gone: Pokémon - Pikachu 291/SV-P PSA 10 · last A$149 · listed 2026-12-16
+- ✔️ gone: Pokémon -  Kangaskhan Ex 190/165 S&V 151 PSA 10 · last A$139 · listed 2026-12-21
+- ✔️ gone: Pokémon - Arbok Ex 185/165 S&V 151 PSA 10 · last A$139 · listed 2026-12-21
+- ✔️ gone: Pokemon - Charmeleon - 169/165 PSA 9 - 151 · last A$139 · listed 2026-09-25
+- ✔️ gone: Pokemon PSA 9 Rainbow Energy Holo Team Rocket Japanese · last A$129 · listed 2026-08-19
+- ✔️ gone: Pokémon - PSA 10 Ethan’s Magcargo 222/217 Ascended Hereos · last A$129 · listed 2026-08-13
+- ✔️ gone: Pokémon - PSA 10 Medicham V 186/203 Evolving Skies · last A$129 · listed 2026-07-08
+- ✔️ gone: Pokémon - PSA 10 Iono 350/190 Shiny Treasures (JPN) · last A$129 · listed 2026-06-10
 - ✔️ gone: Pokémon - Team Rocket’s Crobat Ex 242/182 Destined Rivals PSA 10 · last A$119 · listed 2026-12-19
-- ✔️ gone: Pokémon - PSA 10 Team Rocket’s Dugtrio 239/217 Ascended Heroes · last A$109 · listed 2026-12-19
+- ✔️ gone: Pokémon - Hisuian Typhlosion Vstar 054/189 Astral Radiance PSA 10 · last A$119 · listed 2026-11-24
+- ✔️ gone: Pokemon - Pokegear 3.0 233/214 - PSA 9 - Unbroken Bonds · last A$119 · listed 2026-09-25
 - 📦 stock lot 443774: 213 still listed (A$95,282), 2 gone
 - 📦 stock lot 98243: 20 still listed (A$5,790), 0 gone
-- 📦 stock lot 448398: 14 still listed (A$4,296), 2 gone
+- 📦 stock lot 448398: 11 still listed (A$3,919), 5 gone
 - 📦 stock lot 441303: 10 still listed (A$5,262), 0 gone
-- 📦 stock lot 430558: 10 still listed (A$1,581), 0 gone
+- 📦 stock lot 430558: 8 still listed (A$1,363), 2 gone
 
 ## Raw cards by profit at PSA 8: 35 (check photos first; condition isn't known)
 - **A$911** [Pokemon - Gengar Ex 114/119 Phantom Forces](https://megacash.com.au/products/pokemon-gengar-ex-114-119-phantom-forces-1) · PSA 8 +1389, PSA 7 +61 · weekly value, not checked today
@@ -141,7 +153,7 @@ US$1 = A$1.537. Value = median of the last 90 days' sales at the card's grade (r
 ## Over (dearer than importing): 134 (0 new)
 - …134 older, in megacash.json
 
-## Unpriced (check by hand): 221 (2 new)
+## Unpriced (check by hand): 222 (2 new)
 - **A$60** [PSA Graded - 2000 Pokemon Neo Genesis Oddish 1st Edition - PSA 8](https://www.ebay.com.au/itm/840255302960) · PSA 8 · Mega Cash eBay (Best Offer) · no value yet, will be looked up on a later run
 - **A$200** [PSA 10 Charizard GX - Black Star Promo #SM211 - Pokemon Hidden Fates Tins](https://www.ebay.com.au/itm/840250088896) · PSA 10 · Mega Cash eBay (Best Offer) · no value yet, will be looked up on a later run
-- …219 older, in megacash.json
+- …220 older, in megacash.json

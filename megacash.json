@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T07:19+00:00",
+ "generated": "2026-12-29T08:16+00:00",
  "usd_aud": 1.537,
  "rate_source": "open.er-api.com",
- "lookups_this_run": 191,
+ "lookups_this_run": 194,
  "cards": [
   {
    "title": "PSA Graded - 2000 Pokemon Neo Genesis Oddish 1st Edition - PSA 8",
@@ -550,6 +550,29 @@
    "psa8_rough": -99,
    "psa7_rough": -113,
    "psa8_thin": false
+  },
+  {
+   "title": "Pokemon - Gardevoir Ex RC30/RC32",
+   "shop": "Mega Cash",
+   "url": "https://megacash.com.au/products/pokemon-gardevoir-ex-rc30-rc32",
+   "listed": "2026-12-22",
+   "price": 75.0,
+   "post": 12.0,
+   "cost": 87.0,
+   "grader": null,
+   "grade": null,
+   "jp": false,
+   "links": {
+    "au": "https://www.ebay.com.au/sch/i.html?_nkw=gardevoir+ex+%28rc30%2Frc32%29+-reverse&LH_PrefLoc=1",
+    "jp": "https://www.ebay.com.au/sch/i.html?_nkw=gardevoir+ex+%28rc30%2Frc32%29+-reverse&LH_LocatedIn=1&_salic=104",
+    "cn": "https://www.ebay.com.au/sch/i.html?_nkw=gardevoir+ex+%28rc30%2Frc32%29+-reverse&LH_LocatedIn=1&_salic=45",
+    "sold": "https://www.ebay.com.au/sch/i.html?_nkw=gardevoir+ex+%28rc30%2Frc32%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
+   },
+   "live": null,
+   "auction": false,
+   "offers": false,
+   "signal": "UNPRICED",
+   "why": "no value yet, will be looked up on a later run"
   },
   {
    "title": "Pokemon - Snorlax SVP051 Black Star Promo",
