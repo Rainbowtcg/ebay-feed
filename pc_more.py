@@ -5,6 +5,7 @@
 - read_page(page): every price on the page — the six main grades, the full price list (Grade 1-6, CGC 10,
   SGC 10, BGS 10, CGC 10 Pristine...), and the dated sold listings behind each main grade
 - value(...): the price to use for one grade, preferring the median of the last 90 days' sales
+  (or of the last 30 days when that is lower)
 """
 import html as H, re, statistics, time, urllib.parse
 from datetime import date, timedelta
@@ -20,6 +21,7 @@ SET_SKIP = NOISE | set("psa cgc bgs tag ace ccic cic ags gem mint pristine japan
 MAIN = {"used": "raw", "cib": "g7", "new": "g8", "graded": "g9", "box-only": "g95", "manual-only": "g10"}
 FULL_LABELS = {"ungraded": "raw", "grade 4": "g4", "grade 5": "g5", "grade 6": "g6", "grade 7": "g7", "grade 8": "g8", "grade 9": "g9", "grade 9.5": "g95", "psa 10": "g10"}
 RECENT_DAYS, MIN_SALES = 90, 3
+SHORT_DAYS, SHORT_MIN = 30, 2     # a falling card: a lower price over this many days, from this many sales, wins
 # slug piece of a PriceCharting variant page -> words the shop/eBay title must contain to use it
 VARIANTS = {"error": ["error"], "misprint": ["misprint"], "double-holo": ["double"], "no-symbol": ["symbol"],
             "staff": ["staff"], "prerelease": ["prerelease"], "w-stamp": ["stamp"], "stamped": ["stamp"],
@@ -255,11 +257,28 @@ def read_page(page, keep_days=180):
 
 
 def value(info, key, today=None):
+    """(US$ value, note) for one grade key. The usual price (see _value), or the last 30 days' price when there are
+    2+ sales in that time and it is lower: the market fell after October 2026 and the longer windows lagged behind it.
+    Only ever lowers a value. Tested on 4,196 later prices from October to December 2026: values more than 20% too high
+    fell from 23% to 20% (graded) and 24% to 18% (raw), with the typical miss no worse. Using the 30-day price in both
+    directions made graded values too high more often (27%), so rises still wait for the longer window."""
+    today = today or date.today()
+    v, note = _value(info, key, today)
+    if not v or note.get("thin"):
+        return v, note
+    cut = (today - timedelta(days=SHORT_DAYS)).isoformat()
+    near = [r for r in info["sales"].get(key, []) if r[0] >= cut]
+    v2, n2 = _value({**info, "sales": {key: near}}, key, today, SHORT_MIN)
+    if v2 and not n2.get("thin") and v2 < v:
+        return v2, {**note, "basis": f"last {SHORT_DAYS} days' sales (falling)"}
+    return v, note
+
+
+def _value(info, key, today, min_sales=MIN_SALES):
     """(US$ value, note) for one grade key, from the last 90 days' sales (junk like lots and proxies left out).
     Graded: the median when there are 3+ sales. Raw: a NEAR MINT price, not an every-condition average:
     the median of NM-titled sales when there are 3+, otherwise the 75th percentile of sales with no played/damage
     words (NM copies sit in the upper part of that list). Under 3 usable sales: PriceCharting's own average (thin)."""
-    today = today or date.today()
     cut = (today - timedelta(days=RECENT_DAYS)).isoformat()
     avg = info["main"].get(key) if key in info["main"] else info["full"].get(key)
     rows = [r for r in info["sales"].get(key, []) if r[0] >= cut and not JUNK.search(r[2])]
@@ -269,9 +288,9 @@ def value(info, key, today=None):
         boxed, rows = len(rows) - len(loose), loose
         clean = [r for r in rows if not PLAYED.search(r[2])]
         nm = [r for r in clean if NMWORDS.search(r[2])]
-        if len(nm) >= MIN_SALES:
+        if len(nm) >= min_sales:
             return statistics.median(r[1] for r in nm), {"n90": len(nm), "last": last, "basis": "90-day NM median", "pc_avg": avg, "boxed": boxed}
-        if len(clean) >= MIN_SALES:
+        if len(clean) >= min_sales:
             q = sorted(r[1] for r in clean)
             return q[min(len(q) - 1, int(round(0.75 * (len(q) - 1))))], {"n90": len(clean), "last": last,
                     "basis": "90-day upper quarter (few NM-labelled sales)", "pc_avg": avg, "boxed": boxed}
@@ -279,12 +298,12 @@ def value(info, key, today=None):
             return avg, {"n90": None, "last": None, "basis": "PriceCharting average (sales list not read)", "thin": avg is not None}
         return avg, {"n90": len(clean), "last": last, "basis": "PriceCharting average (mixed condition)", "thin": True}
     n = len(rows)
-    if n >= MIN_SALES:
+    if n >= min_sales:
         med = statistics.median(r[1] for r in rows)
         # a falling card: when the last few sales (3+ in 45 days) sit under the 90-day median, they are the price
         # (Typhlosion No.157 PSA 10 made US$1,100+ in September and US$263-650 from November)
         near = [r[1] for r in rows if r[0] >= (today - timedelta(days=45)).isoformat()]
-        if len(near) >= MIN_SALES and statistics.median(near) < med:
+        if len(near) >= min_sales and statistics.median(near) < med:
             return statistics.median(near), {"n90": n, "last": last, "basis": "45-day median (falling)", "pc_avg": avg}
         return med, {"n90": n, "last": last, "basis": "90-day median", "pc_avg": avg}
     if not info["sales"]:

@@ -4,7 +4,7 @@
 Each run takes up to GROW_MAX cards that have live listings but no value in values.json (want-list cards first,
 then Japanese, then the cards with the most live copies), finds each one's own PriceCharting page and adds it to
 values.json in the same form as the hand-made rows:
-  - Raw, PSA 7, PSA 8, PSA 9, PSA 10 = median of the last 90 days' sales when there are 3+,
+  - Raw, PSA 7, PSA 8, PSA 9, PSA 10 = median of the last 90 days' sales when there are 3+ (the last 30 days when lower),
     otherwise PriceCharting's average (that grade is listed in "thin")
   - Japanese 1st Edition and unlimited are separate PriceCharting pages and stay separate here
   - "auto": 1 marks rows added this way; values_refresh.py keeps them current like the others
@@ -167,7 +167,7 @@ def entry_for(cand, url, info, rate, today):
         label += " (" + ", ".join(extra) + ")"
     row = {"id": "auto:" + cand["lang"] + ":" + path, "label": label, "lang": cand["lang"], "num": cand["num"],
            "words": list(c["name"]), "keys": keys, "first": cand["first"], "sl": cand["sl"], "rev": cand["rev"], "g": g,
-           "src": f"PriceCharting {today} (90-day sales median where 3+ sales; auto-added from a live listing)",
+           "src": f"PriceCharting {today} (recent sales median where 3+ sales; auto-added from a live listing)",
            "pc": path, "checked": today, "thin": thin, "auto": 1}
     hit = Values([dict(row, keys=row["keys"])]).find(t, cand["nm"])
     if not hit:

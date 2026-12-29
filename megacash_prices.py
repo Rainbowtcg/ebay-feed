@@ -7,7 +7,7 @@ Writes  megacash.json (every card, priced), megacash.md (daily summary, under-va
 
 For each card:
   - the PriceCharting card it matched (check the match link if a number looks off)
-  - value at the card's own grade: median of the last 90 days' sales when there are 3+, otherwise
+  - value at the card's own grade: median of the last 90 days' sales when there are 3+ (the last 30 days when lower), otherwise
     PriceCharting's average marked THIN; raw cards are treated as NM. PSA 1-6, CGC/SGC/BGS 10 come from
     PriceCharting's full price list; other graders' 9s and below are a marked estimate off the PSA/BGS price
   - landed import cost of the same card from the US: (US price x today's rate + ship) + 10% GST
@@ -501,7 +501,7 @@ def line(r, full):
 def write_md(out, rate, now, tracked=None):
     new_cut = (now - timedelta(days=2)).date().isoformat()
     L = [f"# Shop pricer {now.date().isoformat()}",
-         f"US$1 = A${rate}. Value = median of the last 90 days' sales at the card's grade (raw = NM), or PriceCharting's "
+         f"US$1 = A${rate}. Value = median of the last 90 days' sales at the card's grade (raw = NM), or of the last 30 days when lower, or PriceCharting's "
          f"average marked ⚠️THIN when there were under 3 sales. Cost = shop price + post. Graded net = value x 0.90 (Australian resale) less eBay fees, minus A${GRADING} all-in grading.", ""]
     if tracked:
         L += track_md(tracked, now)

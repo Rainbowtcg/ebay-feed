@@ -3,7 +3,7 @@
 
 Each run re-reads the PriceCharting page of up to MAX_REFRESH cards whose values are older than STALE_DAYS,
 and rewrites their A$ values at today's exchange rate:
-  - Raw, PSA 7, PSA 8, PSA 9, PSA 10 = median of the last 90 days' sales when there are 3+,
+  - Raw, PSA 7, PSA 8, PSA 9, PSA 10 = median of the last 90 days' sales when there are 3+ (the last 30 days when lower),
     otherwise PriceCharting's average (that grade is listed in the card's "thin" field)
   - the card's PriceCharting page is saved in "pc" so later runs go straight to it
 Safety: only rows that came from PriceCharting or the Finder's benchmarks are refreshed (hand-researched rows,
@@ -154,7 +154,7 @@ def main():
         e["pc"] = urllib.parse.urlparse(url).path
         e["checked"] = today
         e["thin"] = thin
-        e["src"] = f"PriceCharting {today} (90-day sales median where 3+ sales)"
+        e["src"] = f"PriceCharting {today} (recent sales median where 3+ sales)"
         done += 1
         time.sleep(1.5)
     data["updated"] = today
