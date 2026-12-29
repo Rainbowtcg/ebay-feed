@@ -1,5 +1,5 @@
 # Best buys 2026-12-29
-12,761 valued listings compared; 1 finalists dropped after their eBay page was read.
+12,756 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$611 landed, fair price A$994 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: price · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
@@ -15,7 +15,6 @@
 - A$86 landed, fair price A$132 (Raw) — Machamp Holo 121/128 1st Edition e Series E1 Expedition Japanese Pokemon Rare (AU, deannnick) · for: 35% under the next-cheapest live copy (A$133); eBay condition field says Near Mint; lowest price seen in 30 days · careful: photo check couldn't confirm the card; unsold for 993+ days: look for the reason https://www.ebay.com.au/itm/285807092362
 - A$100 landed, fair price A$131 (Raw) — M Tyranitar EX - Ancient Origins -  92/98 Holo Pokémon TCG (AU, ravens-thistlepatch) · for: 38% under the next-cheapest live copy (A$162); eBay condition field says Near Mint; lowest price seen in 30 days · careful: photo check couldn't confirm the card; unsold for 21+ days: look for the reason; value is TCGplayer's alone and can run high: check sold copies; postage not shown https://www.ebay.com.au/itm/128240117839
 - A$299 landed, fair price A$340 (Raw) — Pikachu 84/144 Skyridge Non Holo Pokemon Vintage 2003 (AU, cardbrothersemporium) · for: 32% under the next-cheapest live copy (A$437); photo matches the card; eBay condition field says Near Mint; lowest price seen in 30 days · careful: unsold for 91+ days: look for the reason; value is TCGplayer's alone and can run high: check sold copies https://www.ebay.com.au/itm/206589237355
-- A$160 landed, fair price A$188 (Raw) — Pokémon TCG Lucario Furious Fists 107/111 Holo Full Art (AU, lof9523) · for: 25% under the next-cheapest live copy (A$213); eBay condition field says Near Mint · careful: unsold for 410+ days: look for the reason; seller has no feedback yet https://www.ebay.com.au/itm/397263093969
 - A$218 landed, fair price A$266 (Raw) — Kyogre EX FA - XY Primal Clash - 148/160 - Near Mint (AU, midnight_tcg_au) · for: eBay condition field says Near Mint · careful: no other live copy to compare with; unsold for 30+ days: look for the reason https://www.ebay.com.au/itm/147703198808
 - A$166 landed, fair price A$196 (Raw) — PokePark's Munchlax Promo 040/PCG-P PCG-P Promotional cards Pokemon Japanese (JP, katanacards) · for: 47% under the next-cheapest live copy (A$315); eBay condition field says Near Mint; cut from A$183 · careful: photo check couldn't confirm the card; unsold for 250+ days: look for the reason; value last checked 26 days ago: look at recent sales https://www.ebay.com.au/itm/188309318463
 
@@ -26,12 +25,12 @@
 - offer up to A$410 on A$500 (82%) — Pokémon TCG 1999 Jungle Wigglytuff 16/64 Holo No Symbol PSA 9 English (PSA 9, AU, giangers101) https://www.ebay.com.au/itm/227605369049
 - offer up to A$680 on A$1,000 (68%) — PSA 10 Latios Prism Star 067/096 SM7 Japanese Pokemon Card 2018 (PSA 10, AU, chahan_185326) https://www.ebay.com.au/itm/800889147141
 - offer up to A$600 on A$900 (67%) — PSA 8 NM-MINT 2001 Pokemon Japanese Expedition 1st Edition #127 Tyranitar Holo (PSA 8, AU, nich7642) https://www.ebay.com.au/itm/287787770520
-- offer up to A$305 on A$340 (90%) — Latios EX 113/116 XY Full Art Holo Ultra Rare English HP170 40 ATK (Raw, AU, nicola198712) https://www.ebay.com.au/itm/168868317520
 - offer up to A$180 on A$200 (90%) — 2022 Pokemon Lugia V 324/S-P PSA 10 Japanese Get Challenge Promo (PSA 10, AU, blk-collectibles) https://www.ebay.com.au/itm/128242408697
-- offer up to A$365 on A$478 (76%) — Charizard EX - Full Art Holo XY Flashfire Pokemon Card #100/106 TCG 8 NM/MT (Raw, AU, limpclips) https://www.ebay.com.au/itm/287261633872
 - offer up to A$635 on A$855 (74%) — 1998 POKEMON JAPANESE GYM #107 ROCKET'S HITMONCHAN-HOLO PSA 10 (PSA 10, AU, youngmastercharles1) https://www.ebay.com.au/itm/206580639640
 - offer up to A$625 on A$965 (65%) — Cramorant PSA 10 2021 Japanese Pokémon TCG S-P Promo Full Art 226/S-P (PSA 10, AU, dacisn_9162) https://www.ebay.com.au/itm/860085306755
 - offer up to A$290 on A$365 (79%) — Celebi Holo Rare Neo Revelation 3/64 PSA 8 2001 Pokémon TCG English (PSA 8, AU, pokemon_bloke) https://www.ebay.com.au/itm/860241379314
+- offer up to A$360 on A$425 (85%) — Charizard EX - XY Flashfire (2014) - 100/106 - Near Mint (Raw, AU, midnight_tcg_au) https://www.ebay.com.au/itm/147657673574
+- offer up to A$295 on A$340 (87%) — Latios EX 113/116 XY Full Art Holo Ultra Rare English HP170 40 ATK (Raw, AU, nicola198712) https://www.ebay.com.au/itm/168868317520
 - offer up to A$435 on A$635 (69%) — 2001 POKEMON JAPANESE NEO 4 #196 DARK ESPEON-HOLO PSA 9 (PSA 9, AU, applin_8270) https://www.ebay.com.au/itm/206728132087
 - offer up to A$360 on A$500 (72%) — Armored Mewtwo - SM228 - Black Star Promo - Sun & Moon - Pokémon Card - NM (Raw, AU, coverlads) https://www.ebay.com.au/itm/147738277471
 - offer up to A$350 on A$425 (82%) — Umbreon No.197 Holo Rare 2000 Japanese Pokemon Neo Discovery Vintage Card (Raw, AU, gmccristal) https://www.ebay.com.au/itm/128239260378
@@ -47,8 +46,8 @@
 - start A$1,825, up to A$2,275 on A$3,651, 246 days — 2001 POKEMON JAPANESE VS 1ST EDITION #100 LANCE'S DRAGONITE PSA 10 (PSA 10, AU, m.sean-94) · careful: postage not shown https://www.ebay.com.au/itm/117164548024
 - start A$1,995, up to A$2,310 on A$3,999, 73 days — Pokémon TCG 2016 XY Steam Siege Gardevoir EX 116/114 PSA 10 Secret rare full art (PSA 10, AU, dylan.drab) · careful: no other live copy to compare with; value last checked 25 days ago: look at recent sales; postage not shown https://www.ebay.com.au/itm/407296637082
 - start A$690, up to A$925 on A$1,051, 79 days — PSA 10 Electrode Holo 027/080 1st edition Clash At The Summit Pokemon Japanese (PSA 10, AU, hoyesy1) · careful: no other live copy to compare with https://www.ebay.com.au/itm/287641218948
-- start A$270, up to A$365 on A$478, 264 days — Charizard EX - Full Art Holo XY Flashfire Pokemon Card #100/106 TCG 8 NM/MT (Raw, AU, limpclips) · careful: condition field not read yet https://www.ebay.com.au/itm/287261633872
 - start A$480, up to A$625 on A$965, 64 days — Cramorant PSA 10 2021 Japanese Pokémon TCG S-P Promo Full Art 226/S-P (PSA 10, AU, dacisn_9162) · careful: no other live copy to compare with; value last checked 27 days ago: look at recent sales https://www.ebay.com.au/itm/860085306755
+- start A$265, up to A$355 on A$478, 264 days — Charizard EX - Full Art Holo XY Flashfire Pokemon Card #100/106 TCG 8 NM/MT (Raw, AU, limpclips) · careful: condition field not read yet https://www.ebay.com.au/itm/287261633872
 - start A$475, up to A$635 on A$855, 95 days — 1998 POKEMON JAPANESE GYM #107 ROCKET'S HITMONCHAN-HOLO PSA 10 (PSA 10, AU, youngmastercharles1) · careful: nothing found https://www.ebay.com.au/itm/206580639640
 - start A$350, up to A$435 on A$700, 94 days — Pokemon 2015 Mewtwo 176/XY-P Promo Battle Festa Japanese GEM MINT PSA 10 (PSA 10, AU, youngmastercharles1) · careful: no other live copy to compare with https://www.ebay.com.au/itm/206583585006
 - start A$110, up to A$150 on A$160, 410 days — Pokémon TCG Lucario Furious Fists 107/111 Holo Full Art (Raw, AU, lof9523) · careful: seller has no feedback yet https://www.ebay.com.au/itm/397263093969
