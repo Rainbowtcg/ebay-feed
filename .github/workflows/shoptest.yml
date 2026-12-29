@@ -22,9 +22,9 @@ jobs:
       - name: Full read of the shops in shops_new.txt
         if: ${{ contains(github.event.head_commit.message, '[scan]') }}
         run: python store_scan.py shops_new.txt stores_new.json
-      - name: TCGplayer prices for the Radiant Collections
+      - name: TCGplayer prices, every set
         if: ${{ contains(github.event.head_commit.message, '[prices') }}
-        run: python tcg_prices.py 1729,1465
+        run: TCG_SECS=2300 python tcg_prices.py
       - name: Save
         run: |
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"

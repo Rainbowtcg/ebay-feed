@@ -26,6 +26,8 @@ UA = {"User-Agent": "Mozilla/5.0 (personal collection price guide; github.com/Ra
 MAX_SECS = int(os.environ.get("TCG_SECS", str(13 * 60)))
 NAMES = os.path.join(HERE, "tcg_names.json")   # productId -> [number, name], refreshed weekly (products rarely change)
 NAMES_DAYS = 7
+RULES = 2          # raise when norm_num learns new number styles: every set is then re-read once
+TOTALS = {"Supreme Victors": 147}      # sets TCGplayer numbers without the "/total"
 
 
 def get_json(url, tries=4):
@@ -39,7 +41,7 @@ def get_json(url, tries=4):
             time.sleep(12 * (i + 1))   # tcgcsv answers 401 when asked too fast: back off and retry
 
 
-def norm_num(n):
+def norm_num(n, group=""):
     """TCGplayer's number -> the feed's form: '004/102' -> '4/102', '081/SM-P' -> '81/SM-P', 'SWSH013' -> 'SWSH13'."""
     n = (n or "").strip().upper().replace(" ", "")
     m = re.match(r"^0*(\d{1,3}[A-Z]?)/0*(\d{1,3})$", n)
@@ -55,6 +57,12 @@ def norm_num(n):
     m = re.match(r"^([A-Z]{2,4})0*(\d{1,3})$", n)
     if m:
         return f"{m.group(1)}{int(m.group(2))}"
+    m = re.match(r"^([A-Z?!])/0*(\d{1,3})$", n)      # Unown letters K/28
+    if m:
+        return f"{m.group(1)}/{m.group(2)}"
+    m = re.match(r"^0*(\d{1,3}[A-Z]?)$", n)      # a bare number: only means something inside its set, so it's marked with #
+    if m:
+        return (f"{m.group(1)}/{TOTALS[group]}" if group in TOTALS else f"#{m.group(1)}")
     return ""
 
 
@@ -84,16 +92,20 @@ def main():
             key = f"{cat}:{gid}"
             cg = cache["groups"].get(key)
             try:
-                if not cg or (not cg["names"] and not cg.get("rc")) or cg.get("day", "") < str(today.fromordinal(today.toordinal() - NAMES_DAYS)):
+                if not cg or cg.get("v", 1) < RULES or (not cg["names"] and not cg.get("rc")) or cg.get("day", "") < str(today.fromordinal(today.toordinal() - NAMES_DAYS)):
                     prods = get_json(f"{BASE}/{cat}/{gid}/products").get("results", [])
                     time.sleep(PAUSE)
-                    names = {}
+                    names, odd = {}, []
                     for p in prods:
                         ext = {e.get("name"): e.get("value") for e in (p.get("extendedData") or [])}
-                        num = norm_num(ext.get("Number"))
+                        num = norm_num(ext.get("Number"), gname)
+                        if ext.get("Number") and not num:
+                            odd.append(ext["Number"])
                         if num:
                             names[str(p["productId"])] = [num, p.get("cleanName") or p.get("name") or ""]
-                    cg = cache["groups"][key] = {"day": str(today), "names": names}
+                    cg = cache["groups"][key] = {"day": str(today), "names": names, "v": RULES}
+                    if odd:
+                        cg["odd"] = odd[:12]
                     if not names:
                         cg["rc"] = 1      # really has no numbered cards (sets cached before RC/TG numbers were understood are re-read)
                 if not cg["names"]:
