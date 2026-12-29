@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-29T17:52+00:00",
- "count": 42990,
- "calls": 2137,
+ "generated": "2026-12-29T17:53+00:00",
+ "count": 42994,
+ "calls": 2164,
  "partial": true,
- "searches_done": "360/364",
+ "searches_done": "364/364",
  "bad_lines": [],
  "query_stats": {
   "+pokemon dark dragonite (15/109,015/109)": {
@@ -4082,36 +4082,54 @@
    "ran": true
   },
   "+ngumoha (auto,autograph,autographed,signed,autos) @sport": {
-   "returned": 0,
-   "new": 0,
+   "returned": 30,
+   "new": 30,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 17,
+    "JP": 7,
+    "CN": 3,
+    "NZ": 1,
+    "SG": 1,
+    "KR": 1
+   },
+   "ran": true
   },
   "+\"florian wirtz\" (auto,autograph,autographed,signed,autos) @sport": {
-   "returned": 0,
-   "new": 0,
+   "returned": 20,
+   "new": 20,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 15,
+    "JP": 2,
+    "CN": 2,
+    "HK": 1
+   },
+   "ran": true
   },
   "+leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport": {
-   "returned": 0,
-   "new": 0,
+   "returned": 3,
+   "new": 3,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 2,
+    "JP": 1
+   },
+   "ran": true
   },
   "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport": {
-   "returned": 0,
-   "new": 0,
+   "returned": 11,
+   "new": 11,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 4,
+    "CN": 7
+   },
+   "ran": true
   }
  },
  "note": "Saved partway through today's run: searches not reached yet show yesterday's listings (stale=1).",
@@ -42848,8 +42866,7 @@
    "made": "2026-12-04",
    "imgs": 2,
    "img": "Z1wAAeSwVSFrErrp",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "801076386041",
@@ -42874,8 +42891,7 @@
    "made": "2026-12-23",
    "imgs": 2,
    "img": "iHQAAeSw4NtrLDyn",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "377770579661",
@@ -42900,8 +42916,7 @@
    "made": "2026-12-28",
    "imgs": 2,
    "img": "5g0AAeSwgFFrMf5D",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "227579318470",
@@ -42925,8 +42940,7 @@
    "made": "2026-10-23",
    "imgs": 2,
    "img": "-TMAAeSw30tq2qb2",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "168858140761",
@@ -43146,8 +43160,7 @@
    "made": "2026-09-10",
    "imgs": 2,
    "img": "gWYAAeSwFTFqosmR",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "147747221961",
@@ -43172,8 +43185,7 @@
    "made": "2026-12-28",
    "imgs": 2,
    "img": "MgQAAeSwtxVqaqly",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "267863936886",
@@ -43222,8 +43234,7 @@
    "made": "2026-12-24",
    "imgs": 2,
    "img": "nW0AAeSwVZZrLJZf",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "920243099520",
@@ -43248,8 +43259,7 @@
    "made": "2026-12-11",
    "imgs": 2,
    "img": "rgQAAeSwUuZrG8Hg",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "920285255386",
@@ -43274,8 +43284,7 @@
    "made": "2026-12-23",
    "imgs": 2,
    "img": "T9cAAeSwNPNrK5Bh",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "198834905688",
@@ -43300,8 +43309,7 @@
    "made": "2026-11-30",
    "imgs": 2,
    "img": "mc8AAeSwAGtrDUsn",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "198727126396",
@@ -102542,8 +102550,7 @@
    "imgs": 1,
    "img": "0IEAAeSwkUhrEzNW",
    "flag": "unverified",
-   "var": 1,
-   "stale": 1
+   "var": 1
   },
   {
    "id": "406902917940",
@@ -105826,8 +105833,7 @@
    "made": "2026-12-04",
    "imgs": 3,
    "img": "ai8AAeSw~kxq41W7",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "227617736828",
@@ -105852,8 +105858,7 @@
    "made": "2026-11-16",
    "imgs": 2,
    "img": "~HYAAeSwtR5q-4o8",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "366614656653",
@@ -105877,8 +105882,7 @@
    "made": "2026-08-19",
    "imgs": 1,
    "img": "cSgAAeSwVZ5qhQg5",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "168217022116",
@@ -105902,8 +105906,7 @@
    "made": "2026-03-09",
    "imgs": 2,
    "img": "EY0AAeSwQ6RprmFe",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "167833701859",
@@ -105927,8 +105930,7 @@
    "made": "2025-10-03",
    "imgs": 3,
    "img": "8y4AAOSw~iFmcpcJ",
-   "flag": "",
-   "stale": 1
+   "flag": ""
   },
   {
    "id": "156439818464",
@@ -105952,8 +105954,7 @@
    "made": "2024-10-03",
    "imgs": 3,
    "img": "NegAAOSw2Btm~qTN",
-   "flag": "",
-   "stale": 1
+   "flag": ""
   },
   {
    "id": "167833693481",
@@ -105977,8 +105978,7 @@
    "made": "2025-10-03",
    "imgs": 1,
    "img": "tJgAAeSwfo5o34Sx",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "920217237128",
@@ -108011,8 +108011,7 @@
    "made": "2026-08-09",
    "imgs": 5,
    "img": "kh8AAeSwUrdqeEAy",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "377405120319",
@@ -108037,8 +108036,7 @@
    "made": "2026-08-09",
    "imgs": 5,
    "img": "db4AAeSwgsZqeD~d",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "407019092965",
@@ -112915,8 +112913,7 @@
    "made": "2026-10-12",
    "imgs": 2,
    "img": "mLsAAeSwB9ZqzGDD",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "366615086381",
@@ -112940,8 +112937,7 @@
    "made": "2026-08-19",
    "imgs": 1,
    "img": "NxYAAeSwqX5qhUtn",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "168289595377",
@@ -119036,8 +119032,7 @@
    "made": "2024-08-16",
    "imgs": 2,
    "img": "8esAAOSwmrxmv2T~",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "188972856492",
@@ -211439,8 +211434,7 @@
    "made": "2026-12-14",
    "imgs": 2,
    "img": "Q3wAAeSwO8NrH3C7",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "168813676018",
@@ -320605,8 +320599,7 @@
    "made": "2026-12-16",
    "imgs": 2,
    "img": "nUkAAeSw2YpqnXYV",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "366615112859",
@@ -320630,8 +320623,7 @@
    "made": "2026-08-19",
    "imgs": 1,
    "img": "WREAAeSwxB9qhU5p",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "227576789208",
@@ -320656,8 +320648,7 @@
    "made": "2026-10-21",
    "imgs": 3,
    "img": "mAQAAeSw9VxqopR8",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "366661170808",
@@ -320681,8 +320672,7 @@
    "made": "2026-09-10",
    "imgs": 1,
    "img": "iKcAAeSwMtBqoxW~",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "820081159945",
@@ -324405,8 +324395,7 @@
    "made": "2024-10-16",
    "imgs": 3,
    "img": "AJ0AAOSwG71nD1a-",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "167026883075",
@@ -324430,8 +324419,7 @@
    "made": "2024-10-16",
    "imgs": 1,
    "img": "xvUAAOSw7D5nD1aH",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "166512028314",
@@ -324455,8 +324443,7 @@
    "made": "2023-12-21",
    "imgs": 3,
    "img": "qSIAAOSwqwNlg9GI",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "196581019403",
@@ -348888,8 +348875,7 @@
    "made": "2026-12-22",
    "imgs": 2,
    "img": "peAAAeSwQntrKlB7",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "801037645770",
@@ -348914,8 +348900,7 @@
    "made": "2026-12-13",
    "imgs": 2,
    "img": "7F8AAeSwTbhrHms0",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "158378674121",
@@ -348933,15 +348918,14 @@
    "condition": "Ungraded",
    "country": "AU",
    "seller": "thepristine_vault",
-   "feedback": "95.9",
+   "feedback": "96.0",
    "url": "https://www.ebay.com.au/itm/158378674121",
    "query": "+ngumoha (auto,autograph,autographed,signed,autos) @sport",
    "nm": 0,
    "made": "2026-10-02",
    "imgs": 2,
    "img": "O0sAAeSwWAZqvxoj",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "860238547043",
@@ -348966,8 +348950,7 @@
    "made": "2026-12-16",
    "imgs": 2,
    "img": "KM8AAeSwk-prInEV",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "820182244269",
@@ -348992,8 +348975,7 @@
    "made": "2026-09-28",
    "imgs": 2,
    "img": "ldQAAeSwfCZqumhl",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "117575430497",
@@ -349022,6 +349004,31 @@
    "lot": 1
   },
   {
+   "id": "267884813445",
+   "title": "Topps Pristine Premier League 2026 Pristine Auto PA-RN Rio Ngumoha RC LFC",
+   "price": "451.20",
+   "currency": "AUD",
+   "post": "6.81",
+   "postCurrency": "AUD",
+   "options": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "bids": null,
+   "ends": null,
+   "condition": "Ungraded",
+   "country": "AU",
+   "seller": "dylzcollectables",
+   "feedback": "100.0",
+   "url": "https://www.ebay.com.au/itm/267884813445",
+   "query": "+ngumoha (auto,autograph,autographed,signed,autos) @sport",
+   "nm": 0,
+   "made": "2026-12-28",
+   "imgs": 2,
+   "img": "zr4AAeSwMFNrMuqu",
+   "flag": "unverified"
+  },
+  {
    "id": "860189740391",
    "title": "Topps UCC 2025-26 Rio Ngumoha Autographs #BA-RN Inferno Orange Foil /25 RC Auto",
    "price": "1300.00",
@@ -349043,8 +349050,7 @@
    "made": "2026-11-30",
    "imgs": 2,
    "img": "W6kAAeSwB3RrDT8c",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "287372062983",
@@ -376964,9 +376970,9 @@
   {
    "id": "800975759637",
    "title": "11/99 Rio Ngumoha Topps Black Edge Edition Autograph Card Limited Japanese",
-   "price": "1241.37",
+   "price": "1241.75",
    "currency": "AUD",
-   "post": "23.03",
+   "post": "23.04",
    "postCurrency": "AUD",
    "options": [
     "FIXED_PRICE"
@@ -376983,8 +376989,7 @@
    "made": "2026-11-28",
    "imgs": 9,
    "img": "wS0AAeSwGmVrCkWd",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "307292050550",
@@ -435540,7 +435545,7 @@
   {
    "id": "800650309688",
    "title": "Florian Wirtz Signed Liverpool Soccer Auto",
-   "price": "432.66",
+   "price": "453.75",
    "currency": "AUD",
    "post": "0.00",
    "postCurrency": "AUD",
@@ -435559,8 +435564,31 @@
    "made": "2026-09-12",
    "imgs": 5,
    "img": "1WsAAeSwVT9q47C-",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
+  },
+  {
+   "id": "206798665399",
+   "title": "Florian Wirtz autograph card Panini Prizm 2026 #NH-FW Germany",
+   "price": "550.83",
+   "currency": "AUD",
+   "post": "25.35",
+   "postCurrency": "AUD",
+   "options": [
+    "FIXED_PRICE"
+   ],
+   "bids": null,
+   "ends": null,
+   "condition": "Ungraded",
+   "country": "JP",
+   "seller": "japan-product-shop",
+   "feedback": "98.8",
+   "url": "https://www.ebay.com.au/itm/206798665399",
+   "query": "+\"florian wirtz\" (auto,autograph,autographed,signed,autos) @sport",
+   "nm": 0,
+   "made": "2026-12-29",
+   "imgs": 2,
+   "img": "efQAAeSwCldrM-1o",
+   "flag": "unverified"
   },
   {
    "id": "188310076994",
@@ -882766,7 +882794,7 @@
   {
    "id": "198896144187",
    "title": "Rio Ngumoha Topps Finest Autograph Card /99",
-   "price": "705.37",
+   "price": "742.73",
    "currency": "AUD",
    "post": "3.38",
    "postCurrency": "AUD",
@@ -882785,8 +882813,7 @@
    "made": "2026-12-27",
    "imgs": 2,
    "img": "n1sAAeSwB29rMY9s",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "920268653570",
@@ -904599,7 +904626,7 @@
   {
    "id": "377207704143",
    "title": "Topps Chrome EPL 2026 Rio Ngumoha Liverpool Retro Rookies Autograph 2/5",
-   "price": "4606.88",
+   "price": "4608.29",
    "currency": "AUD",
    "post": "0.00",
    "postCurrency": "AUD",
@@ -904618,13 +904645,12 @@
    "made": "2026-05-24",
    "imgs": 4,
    "img": "ZSwAAeSwaENp7foG",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "198705849706",
    "title": "Topps Chrome Rio Ngumoha Autograph Card",
-   "price": "493.78",
+   "price": "517.85",
    "currency": "AUD",
    "post": "0.00",
    "postCurrency": "AUD",
@@ -904643,13 +904669,12 @@
    "made": "2026-10-11",
    "imgs": 5,
    "img": "z20AAeSwWRprC3Nf",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "800880310344",
    "title": "Topps Rio Ngumoha Autograph Card 11/99",
-   "price": "1019.52",
+   "price": "1069.19",
    "currency": "AUD",
    "post": "0.00",
    "postCurrency": "AUD",
@@ -904668,8 +904693,7 @@
    "made": "2026-11-05",
    "imgs": 9,
    "img": "0YgAAeSwcPtq7F4u",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "407463662090",
@@ -925472,9 +925496,9 @@
   {
    "id": "206794982499",
    "title": "[Limited to 99 pieces] Topps Pristine Rio Ngumoha autograph",
-   "price": "1065.71",
+   "price": "1066.04",
    "currency": "AUD",
-   "post": "23.03",
+   "post": "23.04",
    "postCurrency": "AUD",
    "options": [
     "FIXED_PRICE"
@@ -925491,8 +925515,7 @@
    "made": "2026-12-28",
    "imgs": 2,
    "img": "rUwAAeSwtDdrMbAD",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "206794993300",
@@ -925516,8 +925539,7 @@
    "made": "2026-12-28",
    "imgs": 2,
    "img": "PvIAAeSwcn9rMbH9",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "365621801822",
@@ -943981,6 +944003,31 @@
    "imgs": 12,
    "img": "e44AAOSw4vVgsOEZ",
    "flag": ""
+  },
+  {
+   "id": "377772583308",
+   "title": "[OBO/MSG]  Significant  Topps Chrome Giovanni Leoni Autograph Card",
+   "price": "276.57",
+   "currency": "AUD",
+   "post": "0.00",
+   "postCurrency": "AUD",
+   "options": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "bids": null,
+   "ends": null,
+   "condition": "Ungraded",
+   "country": "JP",
+   "seller": "tommom48",
+   "feedback": "99.5",
+   "url": "https://www.ebay.com.au/itm/377772583308",
+   "query": "+leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport",
+   "nm": 0,
+   "made": "2026-12-28",
+   "imgs": 2,
+   "img": "AxEAAeSwl4VrMst9",
+   "flag": "unverified"
   },
   {
    "id": "366777724336",
@@ -982254,7 +982301,7 @@
   {
    "id": "366789446438",
    "title": "2020‑21 Tier One Bundesliga Florian Wirtz RC Auto /125 PSA 8 Auto 10 Graded",
-   "price": "9212.22",
+   "price": "9215.05",
    "currency": "AUD",
    "post": "0.00",
    "postCurrency": "AUD",
@@ -982274,8 +982321,7 @@
    "made": "2026-11-06",
    "imgs": 3,
    "img": "v8QAAeSwHUpqhVgX",
-   "flag": "",
-   "stale": 1
+   "flag": ""
   },
   {
    "id": "920278748888",
@@ -984165,7 +984211,7 @@
   {
    "id": "366789347024",
    "title": "2025 Futera Platinum Liverpool Giovanni Leoni Black 5/5 RC",
-   "price": "168.92",
+   "price": "168.97",
    "currency": "AUD",
    "post": "16.88",
    "postCurrency": "AUD",
@@ -984185,8 +984231,7 @@
    "made": "2026-11-06",
    "imgs": 2,
    "img": "QS4AAeSwrWdq7Vt8",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "297489414689",
@@ -984704,7 +984749,7 @@
   {
    "id": "366541243656",
    "title": "2025-26 Panini Prizm FIFA Giovanni Leoni Liverpool Emergent Orange 7/25 RC",
-   "price": "168.92",
+   "price": "168.97",
    "currency": "AUD",
    "post": "16.88",
    "postCurrency": "AUD",
@@ -984724,13 +984769,12 @@
    "made": "2026-07-14",
    "imgs": 2,
    "img": "VNQAAeSwD-BqVcSn",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "366637019335",
    "title": "2025-26 Panini Prizm FIFA Giovanni Leoni Liverpool FC Orange /125 RC",
-   "price": "50.66",
+   "price": "50.68",
    "currency": "AUD",
    "post": "16.88",
    "postCurrency": "AUD",
@@ -984750,15 +984794,14 @@
    "made": "2026-08-30",
    "imgs": 2,
    "img": "A~gAAeSwaclqk4gu",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "366518872610",
    "title": "2025-26 Topps Chrome UCC Giovanni Leoni Bayer Leverkusen Negative SSP RC",
-   "price": "84.46",
+   "price": "84.49",
    "currency": "AUD",
-   "post": "67.55",
+   "post": "67.57",
    "postCurrency": "AUD",
    "options": [
     "FIXED_PRICE",
@@ -984776,13 +984819,36 @@
    "made": "2026-07-03",
    "imgs": 2,
    "img": "OLIAAeSw0adqRwww",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
+  },
+  {
+   "id": "366910096510",
+   "title": "2025-26 Topps Stadium Club Chrome UEFA Ngumoha RC Auto Purple Refractor /75 #h17",
+   "price": "1.92",
+   "currency": "AUD",
+   "post": "12.27",
+   "postCurrency": "AUD",
+   "options": [
+    "AUCTION"
+   ],
+   "bids": 2,
+   "ends": "2027-01-01T02:08:24.000Z",
+   "condition": "Ungraded",
+   "country": "CN",
+   "seller": "murozond",
+   "feedback": "99.8",
+   "url": "https://www.ebay.com.au/itm/366910096510",
+   "query": "+ngumoha (auto,autograph,autographed,signed,autos) @sport",
+   "nm": 0,
+   "made": "2026-12-29",
+   "imgs": 3,
+   "img": "wBcAAeSwEWtrMxYd",
+   "flag": "unverified"
   },
   {
    "id": "366679968911",
    "title": "2025‑26 Panini ObsidianGiovanni Leoni Liverpool FC RC Red Pulsar /49",
-   "price": "84.44",
+   "price": "84.47",
    "currency": "AUD",
    "post": "16.88",
    "postCurrency": "AUD",
@@ -984802,15 +984868,14 @@
    "made": "2026-09-20",
    "imgs": 2,
    "img": "~AcAAeSwxl5qr2O0",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "407458915138",
    "title": "2026 Panini Prizm FIFA World Cup Florian Wirtz National Heroes Auto Germany NP11",
-   "price": "13.05",
+   "price": "13.06",
    "currency": "AUD",
-   "post": "15.34",
+   "post": "15.35",
    "postCurrency": "AUD",
    "options": [
     "AUCTION"
@@ -984827,8 +984892,7 @@
    "made": "2026-12-27",
    "imgs": 5,
    "img": "I5cAAeSw7uNrMGog",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "820531130490",
@@ -987540,13 +987604,12 @@
    "title": "Giovanni Leoni 2025-26 Panini Prizm FIFA Orange Base /125 #95",
    "price": "1.52",
    "currency": "AUD",
-   "post": "15.34",
+   "post": "15.35",
    "postCurrency": "AUD",
    "options": [
-    "AUCTION",
-    "BEST_OFFER"
+    "AUCTION"
    ],
-   "bids": 0,
+   "bids": 1,
    "ends": "2026-12-30T01:15:40.000Z",
    "condition": "Ungraded",
    "country": "CN",
@@ -987558,21 +987621,19 @@
    "made": "2026-12-25",
    "imgs": 2,
    "img": "W2MAAeSwupJrLcPA",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "900195653293",
    "title": "Giovanni Leoni 2025-26 Panini Prizm FIFA Red Base /149 #95",
    "price": "1.52",
    "currency": "AUD",
-   "post": "15.34",
+   "post": "15.35",
    "postCurrency": "AUD",
    "options": [
-    "AUCTION",
-    "BEST_OFFER"
+    "AUCTION"
    ],
-   "bids": 0,
+   "bids": 1,
    "ends": "2026-12-30T01:29:47.000Z",
    "condition": "Ungraded",
    "country": "CN",
@@ -987584,8 +987645,7 @@
    "made": "2026-12-25",
    "imgs": 2,
    "img": "lbIAAeSwVZZrLccO",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "407364485672",
@@ -1018070,14 +1018130,14 @@
   {
    "id": "900202653746",
    "title": "Rio Ngumoha 2025-26 Topps Chrome UCC Geometric Refractor Auto RC #CA-RN -y23",
-   "price": "20.72",
+   "price": "76.80",
    "currency": "AUD",
-   "post": "15.34",
+   "post": "15.35",
    "postCurrency": "AUD",
    "options": [
     "AUCTION"
    ],
-   "bids": 10,
+   "bids": 21,
    "ends": "2026-12-30T22:47:07.000Z",
    "condition": "Ungraded",
    "country": "CN",
@@ -1018089,20 +1018149,19 @@
    "made": "2026-12-27",
    "imgs": 2,
    "img": "zN0AAeSwd9ZrMZVt",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "900202767526",
    "title": "Rio Ngumoha 2025-26 Topps Finest Premier League Refractor Auto RC #FA-RN -d5",
-   "price": "20.72",
+   "price": "46.08",
    "currency": "AUD",
-   "post": "15.34",
+   "post": "15.35",
    "postCurrency": "AUD",
    "options": [
     "AUCTION"
    ],
-   "bids": 4,
+   "bids": 10,
    "ends": "2026-12-31T00:00:41.000Z",
    "condition": "Ungraded",
    "country": "CN",
@@ -1018114,8 +1018173,7 @@
    "made": "2026-12-28",
    "imgs": 2,
    "img": "EtQAAeSwdOxrMaas",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "318898044850",
@@ -1023121,7 +1023179,7 @@
    "title": "2024 China K Card Florian Wirtz The Top Facsimile Signature Auto Card",
    "price": "16.88",
    "currency": "AUD",
-   "post": "25.34",
+   "post": "25.35",
    "postCurrency": "AUD",
    "options": [
     "FIXED_PRICE",
@@ -1023139,8 +1023197,7 @@
    "made": "2026-11-20",
    "imgs": 2,
    "img": "DjkAAeSw4Hlodm-F",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "406882301052",
@@ -1023293,9 +1023350,9 @@
   {
    "id": "298723120209",
    "title": "2025 Topps Chrome UEFA Rio Ngumoha RC Auto",
-   "price": "304.05",
+   "price": "304.15",
    "currency": "AUD",
-   "post": "28.72",
+   "post": "28.73",
    "postCurrency": "AUD",
    "options": [
     "FIXED_PRICE",
@@ -1023313,15 +1023370,14 @@
    "made": "2026-10-01",
    "imgs": 2,
    "img": "0rcAAeSw4dRqvgCF",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "128104278844",
    "title": "2025-26 topps rio ngumoha auto /25 psa9",
-   "price": "2303.44",
+   "price": "2304.15",
    "currency": "AUD",
-   "post": "23.03",
+   "post": "23.04",
    "postCurrency": "AUD",
    "options": [
     "FIXED_PRICE",
@@ -1023339,15 +1023395,14 @@
    "made": "2026-09-29",
    "imgs": 2,
    "img": "Km0AAeSwYKdquyGH",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "206750732515",
    "title": "2025/26 Topps Royalty Rio Ngumoha Relic Patch On-card Auto /50 RC Rookie",
-   "price": "1096.28",
+   "price": "1096.62",
    "currency": "AUD",
-   "post": "42.23",
+   "post": "42.24",
    "postCurrency": "AUD",
    "options": [
     "FIXED_PRICE",
@@ -1023365,8 +1023420,7 @@
    "made": "2026-12-06",
    "imgs": 2,
    "img": "wYwAAeSw-B9rFYOi",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "unverified"
   },
   {
    "id": "920296827686",
