@@ -7,7 +7,7 @@ import subprocess
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OVER = 1.25          # asking up to 25% over a version's price still counts: most of these take offers
+OVER = 1.5           # asking up to 50% over still counts: most take offers, and a clean card can be worth it for grading
 
 
 def sellers():
