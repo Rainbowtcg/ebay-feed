@@ -162,9 +162,16 @@ CAMERA_RX = re.compile(r"(^|[/_-])(img|dsc|dscn|dcim|pxl|photo|scan|pic|front|ba
 STOCK_RX = re.compile(r"_hires|tcgplayer|product_\d+|pokemontcg|_in_\d+x\d+|stock|\b(swsh|sv|sm|xy|bw)\d+[-_]\d+", re.I)
 
 
+# file names given by card databases and shop systems (113748.jpg = TCGplayer id, 20260210_large_<id>, <id>_<id>.png): stock
+# pictures when the shop also shows one picture per card. Mega Cash's own photos are numbered too, but come in twos and threes.
+DB_RX = re.compile(r"^\d{4,7}(_[0-9a-f]{8}-[0-9a-f-]{27})?\.(jpe?g|png|webp)$|^\d{8,13}_large_|"
+                   r"^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[0-9a-f]{4}-[0-9a-f]{12}(_[0-9a-f-]{36})?\.|"
+                   r"^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}_[0-9a-f]{8}-[0-9a-f-]{27}\.", re.I)
+
+
 def note_photos(shop, srcs):
     srcs = [u for u in srcs if u]
-    p = PHOTOS.setdefault(shop["name"], {"n": 0, "multi": 0, "camera": 0, "stock": 0, "samples": []})
+    p = PHOTOS.setdefault(shop["name"], {"n": 0, "multi": 0, "camera": 0, "stock": 0, "db": 0, "samples": []})
     p["n"] += 1
     if not srcs:
         return
@@ -172,6 +179,7 @@ def note_photos(shop, srcs):
     p["multi"] += len(srcs) >= 2
     p["camera"] += bool(CAMERA_RX.search(name))
     p["stock"] += bool(STOCK_RX.search(name))
+    p["db"] += bool(DB_RX.search(name))
     if len(p["samples"]) < 6 and p["n"] % 7 == 1:
         p["samples"].append(srcs[0].split("?")[0])
 
@@ -182,7 +190,7 @@ def photo_label(name):
     if not p or p["n"] < 5:
         return ""
     multi, cam, stock = p["multi"] / p["n"], p["camera"] / p["n"], p["stock"] / p["n"]
-    if stock >= 0.25:
+    if stock >= 0.25 or (p["db"] / p["n"] >= 0.25 and multi < 0.2):
         return "stock"
     if multi >= 0.5 or cam >= 0.25:
         return "real"
