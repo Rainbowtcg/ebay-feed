@@ -1,7 +1,7 @@
 # Shop pricer 2026-12-29
 US$1 = A$1.537. Value = median of the last 90 days' sales at the card's grade (raw = NM), or PriceCharting's average marked ⚠️THIN when there were under 3 sales. Cost = shop price + post. Graded net = value x 0.90 (Australian resale) less eBay fees, minus A$90 all-in grading.
 
-## Mega Cash movement, last 7 days: 1 price cuts, 10 sold or removed
+## Mega Cash movement, last 7 days: 1 price cuts, 11 sold or removed
 - ⬇️ -38% **A$499** (was A$799) [Pokemon- Ditto ( Charmander ) 012/086 - PSA 9 (JPN)](https://megacash.com.au/products/pokemon-ditto-charmander-012-086-psa-9-jpn) · listed 2026-10-23
 - ✔️ gone: Pokémon- Poliwrath H24/H32 Skyridge · last A$389 · listed 2026-11-06
 - ✔️ gone: Pokémon - Dragonair 181/165 S&V 151 PSA 10 · last A$329 · listed 2026-12-21
@@ -10,6 +10,7 @@ US$1 = A$1.537. Value = median of the last 90 days' sales at the card's grade (r
 - ✔️ gone: Pokémon - Machamp 16/165 Holo Expedition · last A$239 · listed 2026-10-26
 - ✔️ gone: Pokémon -Machoke 177/165 S&V 151 PSA 10 · last A$229 · listed 2026-12-21
 - ✔️ gone: Pokemon- Mega Evolutions ETB- Gardevoir - Mega Evolutions · last A$219 · listed 
+- ✔️ gone: Pokémon - Mega Evolution Pitch Black ETB · last A$129 · listed 
 - ✔️ gone: Pokémon - Mega Evolution Pitch Black ETB · last A$129 · listed 
 - ✔️ gone: Pokémon - Team Rocket’s Crobat Ex 242/182 Destined Rivals PSA 10 · last A$119 · listed 2026-12-19
 - ✔️ gone: Pokémon - PSA 10 Team Rocket’s Dugtrio 239/217 Ascended Heroes · last A$109 · listed 2026-12-19
