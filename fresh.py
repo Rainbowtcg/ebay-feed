@@ -156,6 +156,20 @@ def main():
         time.sleep(0.15)
         return f(*a, **k)
 
+    # 0. sellers being watched: every new card of theirs (sellerwatch.py)
+    if "--replay" not in sys.argv and os.environ.get("ALERT_ISSUE") == "1":
+        try:
+            import sellerwatch
+            before = dict(st.get("watch") or {})
+            w = sellerwatch.run(es, tok, call, st, load("tcg.json", {}).get("cards") or [])
+            if w and not sellerwatch.alert(w):
+                st["watch"] = before             # not sent: try again next look
+            elif w:
+                open(".found", "w").close()
+            print(f"seller watch: {len(st.get('watch') or {})} listings known, {len(w)} new")
+        except Exception as e:
+            print("::warning::seller watch failed:", str(e)[:200])
+
     # 1. newest listings
     first_run = not st["seen"]
     # "--replay": a field test over live Australian listings already seen; writes photoname_replay.json and nothing else

@@ -1,0 +1,4 @@
+# Sellers whose new Pokemon listings are looked at every 5 minutes (sellerwatch.py, run by fresh.py). Their titles can be wrong
+# or leave out "reverse holo", so each new card is checked against every version it could be, and price drops are reported too.
+# One eBay username per line, then the time from which listings count as new (UTC). Add or remove freely.
+sammyw_10 2026-12-29T09:28:00Z
