@@ -1,10 +1,335 @@
 [
  {
-  "domain": "cardiva.com.au",
-  "platform": "",
-  "errors": [
-   "shopify: HTTPError HTTP Error 404: Not Found",
-   "woo: HTTPError HTTP Error 404: Not Found"
+  "domain": "goodgames.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 773,
+  "pokemon": [
+   [
+    "pokemon-tcg-all-singles-in-stock",
+    "Pokemon TCG - All Singles In Stock",
+    2975
+   ],
+   [
+    "pokemon-tcg-singles",
+    "Pokemon TCG - Singles",
+    5149
+   ],
+   [
+    "pokemon",
+    "Pokemon Trading Card Game",
+    1130
+   ]
+  ],
+  "names": [
+   "cockroach-poker-range:5",
+   "coming-soon-pokemon:10",
+   "cyberpunk-tcg-all-singles-in-stock:145",
+   "cyberpunk-tcg-singles:168",
+   "exlcuding-singles:116402",
+   "flesh-and-blood-all-singles-in-stock:5439",
+   "flesh-and-blood-singles:5573",
+   "legendary-a-marvel-deck-building-game:30",
+   "lorcana-all-singles-in-stock:1777",
+   "lorcana-singles:2083",
+   "magic-the-gathering-all-singles-in-stock:55198",
+   "magic-the-gathering-kamigawa-neon-dynasty:27",
+   "magic-the-gathering-singles:65394",
+   "one-piece-card-game-all-singles-in-stock:1441",
+   "one-piece-card-game-singles:1891",
+   "pokemon-chilling-reign:5",
+   "pokemon-pokeball-prop-replica:13",
+   "pokemon-fusion-strike:7",
+   "pokemon-go:9",
+   "pokemon-obsidian-flames:7",
+   "pokemon-paldean-fates:8",
+   "pokemon-tcg-all-singles-in-stock:2975",
+   "pokemon-tcg-ascended-heroes:24",
+   "pokemon-tcg-brilliant-stars:8",
+   "pokemon-tcg-celebration:13",
+   "pokemon-tcg-chaos-rising:7",
+   "pokemon-tcg-destined-rivals:12",
+   "pokemon-evolving-skies:6",
+   "pokemon-tcg-perfect-order:6",
+   "pokemon-tcg-premium-collection:13",
+   "pokemon-tcg-scarlet-violet-151:12",
+   "pokemon-tcg-scarlet-violet-sealed-product:16",
+   "pokemon-tcg-silver-tempest:6",
+   "pokemon-tcg-singles:5149",
+   "pokemon-astral-radiance:4",
+   "pokemon-tcg-lost-origin:10",
+   "pokemon-tcg-paradox-rift:10",
+   "pokemon-tcg-phantasmal-flames:9",
+   "pokemon-tcg-pitch-black:6",
+   "pokemon-tcg-prismatic-evolutions:11",
+   "pokemon-tcg-scarlet-violet-journey-together:7",
+   "pokemon-tcg-scarlet-violet-twilight-masquerade:10",
+   "pokemon-tcg-shrouded-fable:6",
+   "pokemon-tcg-stellar-crown:8",
+   "pokemon-tcg-surging-sparks:6",
+   "pokemon-tcg-temporal-forces:6",
+   "pokemon-tcg-mega-evolution:11",
+   "pokemon-tcg-scarlet-violet-black-bolt-white-flare:16",
+   "pokemon-tcg-sword-shield-vivid-voltage:9",
+   "pokemon:1130",
+   "riftbound-all-singles-in-stock:693",
+   "riftbound-singles:994",
+   "singles:81252",
+   "th-vintage-tcg:37",
+   "yu-gi-oh-legendary-duelists-10-soulburning-volcano:2"
+  ]
+ },
+ {
+  "domain": "goodgamesgoldcoast.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 773,
+  "pokemon": [
+   [
+    "pokemon-tcg-all-singles-in-stock",
+    "Pokemon TCG - All Singles In Stock",
+    2975
+   ],
+   [
+    "pokemon-tcg-singles",
+    "Pokemon TCG - Singles",
+    5149
+   ],
+   [
+    "pokemon",
+    "Pokemon Trading Card Game",
+    1130
+   ]
+  ],
+  "names": [
+   "cockroach-poker-range:5",
+   "coming-soon-pokemon:10",
+   "cyberpunk-tcg-all-singles-in-stock:145",
+   "cyberpunk-tcg-singles:168",
+   "exlcuding-singles:116402",
+   "flesh-and-blood-all-singles-in-stock:5439",
+   "flesh-and-blood-singles:5573",
+   "legendary-a-marvel-deck-building-game:30",
+   "lorcana-all-singles-in-stock:1777",
+   "lorcana-singles:2083",
+   "magic-the-gathering-all-singles-in-stock:55198",
+   "magic-the-gathering-kamigawa-neon-dynasty:27",
+   "magic-the-gathering-singles:65394",
+   "one-piece-card-game-all-singles-in-stock:1441",
+   "one-piece-card-game-singles:1891",
+   "pokemon-chilling-reign:5",
+   "pokemon-pokeball-prop-replica:13",
+   "pokemon-fusion-strike:7",
+   "pokemon-go:9",
+   "pokemon-obsidian-flames:7",
+   "pokemon-paldean-fates:8",
+   "pokemon-tcg-all-singles-in-stock:2975",
+   "pokemon-tcg-ascended-heroes:24",
+   "pokemon-tcg-brilliant-stars:8",
+   "pokemon-tcg-celebration:13",
+   "pokemon-tcg-chaos-rising:7",
+   "pokemon-tcg-destined-rivals:12",
+   "pokemon-evolving-skies:6",
+   "pokemon-tcg-perfect-order:6",
+   "pokemon-tcg-premium-collection:13",
+   "pokemon-tcg-scarlet-violet-151:12",
+   "pokemon-tcg-scarlet-violet-sealed-product:16",
+   "pokemon-tcg-silver-tempest:6",
+   "pokemon-tcg-singles:5149",
+   "pokemon-astral-radiance:4",
+   "pokemon-tcg-lost-origin:10",
+   "pokemon-tcg-paradox-rift:10",
+   "pokemon-tcg-phantasmal-flames:9",
+   "pokemon-tcg-pitch-black:6",
+   "pokemon-tcg-prismatic-evolutions:11",
+   "pokemon-tcg-scarlet-violet-journey-together:7",
+   "pokemon-tcg-scarlet-violet-twilight-masquerade:10",
+   "pokemon-tcg-shrouded-fable:6",
+   "pokemon-tcg-stellar-crown:8",
+   "pokemon-tcg-surging-sparks:6",
+   "pokemon-tcg-temporal-forces:6",
+   "pokemon-tcg-mega-evolution:11",
+   "pokemon-tcg-scarlet-violet-black-bolt-white-flare:16",
+   "pokemon-tcg-sword-shield-vivid-voltage:9",
+   "pokemon:1130",
+   "riftbound-all-singles-in-stock:693",
+   "riftbound-singles:994",
+   "singles:81252",
+   "th-vintage-tcg:37",
+   "yu-gi-oh-legendary-duelists-10-soulburning-volcano:2"
+  ]
+ },
+ {
+  "domain": "goodgamesmorley.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 14,
+  "pokemon": [],
+  "names": [
+   "mtg-singles-all-products:3123",
+   "mtg-singles-instock:151",
+   "mtg-singles-gl:49862",
+   "pokemon-banner:75",
+   "pokemon-gl:10642"
+  ]
+ },
+ {
+  "domain": "gggreensborough.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 29,
+  "pokemon": [],
+  "names": [
+   "dz-ss15-the-legendary-vanguards:117",
+   "pokemon:399"
+  ]
+ },
+ {
+  "domain": "www.goodgamesnorth.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 16,
+  "pokemon": [],
+  "names": [
+   "mtg-singles-all-products:102981",
+   "mtg-singles-instock:8981",
+   "pokemon-tcg-header:98"
+  ]
+ },
+ {
+  "domain": "cardhouse.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 130,
+  "pokemon": [
+   [
+    "pokemon-singles",
+    "Pokémon Singles",
+    30360
+   ]
+  ],
+  "names": [
+   "pkm-singles-aquapolis:0",
+   "pkm-singles-base-set-2:0",
+   "pkm-singles-base-set-unlimited:2",
+   "pkm-singles-black-white:48",
+   "pkm-singles-black-star-promos:81",
+   "pkm-singles-scarlet-violet-destined-rivals:255",
+   "pkm-singles-expedition-base-set:0",
+   "pkm-singles-fossil-unlimited:64",
+   "pkm-singles-gym-challenge-unlimited:1",
+   "pkm-singles-gym-heroes-unlimited:0",
+   "pkm-singles-jungle-unlimited:65",
+   "pkm-singles-legendary-collection:2",
+   "lorcana-singles:0",
+   "lorcana-singles-archazias-island:0",
+   "lorcana-singles-azurite-sea:0",
+   "lorcana-singles-into-the-inklands:0",
+   "lorcana-singles-rise-of-the-floodborn:0",
+   "lorcana-singles-shimmering-skies:0",
+   "lorcana-singles-ursulas-return:0",
+   "lorcana-the-first-chapter-singles:0",
+   "mtg-single-star-trek:2067",
+   "mtg-singles:136844",
+   "mtg-singles-aetherdrift:1087",
+   "mtg-singles-assassins-creed:461",
+   "mtg-singles-bloomburrow:1344",
+   "commander-masters-singles:1935",
+   "doctor-who-singles:1462",
+   "mtg-singles-duskmourn-house-of-horror:1128",
+   "mtg-singles-edge-of-eternities:1159",
+   "universes-beyond-fallout-singles:1216",
+   "mtg-singles-final-fantasy:1871",
+   "mtg-singles-foundations:2002",
+   "mtg-singles-innistrad-remastered:866",
+   "mtg-singles-lorwyn-eclipsed:1289",
+   "mtg-singles-marvel-super-heroes:2576",
+   "modern-horizons-3-singles:1912",
+   "murders-at-karlov-manor-singles:1377",
+   "outlaws-of-thunder-junction-singles:1474",
+   "ravnica-remastered-singles:666",
+   "mtg-singles-reality-fracture:1195",
+   "mtg-singles-secret-lair:4552",
+   "mtg-singles-secrets-of-strixhaven:1650",
+   "mtg-singles-spider-man:547",
+   "mtg-singles-tarkir-dragonstorm:1220",
+   "mtg-singles-teenage-mutant-ninja-turtles:1089",
+   "mtg-singles-the-hobbit:855",
+   "the-lord-of-the-rings-singles:1842",
+   "the-lost-caverns-of-ixalan-singles:1527",
+   "wilds-of-eldraine-singles:1318",
+   "mtg-singles-avatar-the-last-airbender:1440",
+   "pkm-singles-neo-destiny-unlimited:6",
+   "pkm-singles-neo-discovery-unlimited:2",
+   "pkm-singles-neo-genesis-unlimited:0",
+   "pkm-singles-neo-revelation-unlimited:0",
+   "pkm-singles-scarlet-violet-obsidian-flames:244",
+   "op-singles:6328",
+   "pkm-singles-scarlet-violet-paldea-evolved:20",
+   "pkm-singles-scarlet-violet-paradox-rift:15",
+   "scarlet-violet-journey-together:201",
+   "pkm-singles-me02-phantasmal-flames:223",
+   "pkm-singles-me03-perfect-order:203",
+   "pkm-singles-me04-chaos-rising:198",
+   "pkm-singles-me05-pitch-black:46",
+   "pkm-singles-me06-delta-reign:48",
+   "pkm-singles-ascended-heroes:678",
+   "pkm-singles-me-30th-celebration:191",
+   "pkm-single-mega-evolutions-base-set:189",
+   "pokemon-sealed:1158",
+   "pokemon-sealed-1:1",
+   "pokemon-singles:30360",
+   "pkm-singles-scarlet-violet-prismatic-evolutions:361",
+   "riftbound-singles:1316",
+   "riftbound-singles-origins:549",
+   "riftbound-singles-spiritforged:426",
+   "pkm-singles-scarlet-violet-base-set:22",
+   "pkm-singles-skyridge:0",
+   "pkm-singles-sun-moon:51",
+   "pkm-singles-sword-shield:202",
+   "pkm-singles-team-rocket-unlimited:1",
+   "pkm-singles-1st-edition:2",
+   "pkm-singles-xy:86",
+   "ygo-single-quarter-century-stampede-ra04:996",
+   "ygo-singles-rarity-collection-5:699",
+   "yu-gi-oh-singles:50850",
+   "yu-gi-oh-singles-mp24:400",
+   "yu-gi-oh-singles-rota:126",
+   "yu-gi-oh-singles-ra01:567",
+   "yu-gi-oh-singles-rarity-collection-2-ra02:567"
+  ]
+ },
+ {
+  "domain": "tcgsingles.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 16,
+  "pokemon": [],
+  "names": [
+   "all-pokemon:120"
+  ]
+ },
+ {
+  "domain": "opbcollectors.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 4,
+  "pokemon": [
+   [
+    "singles",
+    "Pokémon Singles Australia",
+    38
+   ],
+   [
+    "psa-graded",
+    "PSA Graded Pokémon Cards",
+    7
+   ]
+  ],
+  "names": [
+   "sealed-product:3",
+   "singles:38",
+   "psa-graded:7"
   ]
  },
  {
@@ -24,162 +349,32 @@
     5737
    ]
   ],
-  "auto": [
-   "raw:pokemon-singles-collection",
-   "raw:pokemon-singles-30th-celebration"
-  ],
-  "read": {
-   "raw:pokemon-singles-collection": {
-    "products": 3000,
-    "in_stock": 2991,
-    "kept": 199,
-    "kept_5up": 55,
-    "pages": 12,
-    "samples": [
-     "Ampharos (1/101) (Delta Species) [EX: Dragon Frontiers] [Lightly Played Holofoil] 101.0",
-     "Beedrill (1/113) (Delta Species) (Stamped) [EX: Delta Species] [Lightly Played Reverse Holofoil] 89.0",
-     "Celebi (XY111) [XY: Black Star Promos] [Near Mint Holofoil] 100.0",
-     "Chaos Gym (102/132) [Gym Challenge 1st Edition] [Near Mint 1st Edition Normal] 24.0",
-     "Charizard (11/108) [XY: Evolutions] [Near Mint Reverse Holofoil] 173.0"
-    ]
-   },
-   "raw:pokemon-singles-30th-celebration": {
-    "products": 44,
-    "in_stock": 44,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "ggadelaide.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 64,
-  "pokemon": [
-   [
-    "pokemon-singles-in-stock-copy",
-    "Pokemon Perfect Order Singles In stock",
-    83
-   ],
-   [
-    "pokemon-singles",
-    "Pokemon Singles In stock",
-    3575
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles",
-   "raw:pokemon-singles-in-stock-copy"
-  ],
-  "read": {
-   "raw:pokemon-singles": {
-    "products": 3000,
-    "in_stock": 2990,
-    "kept": 497,
-    "kept_5up": 314,
-    "pages": 12,
-    "samples": [
-     "Celebi XY111 (XY Promos)  - Holofoil [LP] 84.2",
-     "Gyarados 34/108 (XY - Evolutions)  - Reverse Holofoil [NM] 21.0",
-     "Swirlix RC19/RC32 (Generations: Radiant Collection)  - Holofoil [NM] 34.9",
-     "Reshiram 113/114 (Black and White)  - Holofoil [HP] 104.7",
-     "Charizard EX XY29 (XY Promos)  - Holofoil [MP] 26.1"
-    ]
-   },
-   "raw:pokemon-singles-in-stock-copy": {
-    "products": 83,
-    "in_stock": 83,
-    "kept": 4,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "cardhouse.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 130,
-  "pokemon": [
-   [
-    "pokemon-singles",
-    "Pokémon Singles",
-    30360
-   ]
-  ],
-  "auto": [
-   "raw:pkm-singles-xy",
-   "raw:pokemon-singles",
-   "pkm-singles-base-set-2",
-   "raw:pkm-singles-black-white",
-   "pkm-singles-1st-edition",
-   "pkm-singles-fossil-unlimited"
-  ],
-  "read": {
-   "raw:pkm-singles-xy": {
-    "products": 86,
-    "in_stock": 86,
-    "kept": 86,
-    "kept_5up": 85,
-    "pages": 1,
-    "samples": [
-     "Flareon EX (RC28/RC32) [XY: Generations] [Lightly Played Holofoil] 338.85",
-     "Gengar (60/162) [XY: BREAKthrough] [Lightly Played Holofoil] 97.65",
-     "M Houndoom EX (22/162) [XY: BREAKthrough] [Lightly Played Holofoil] 42.3",
-     "M Blastoise EX (18/83) [XY: Generations] [Lightly Played Holofoil] 60.3",
-     "Rayquaza EX (60/108) [XY: Roaring Skies] [Lightly Played Holofoil] 68.4"
-    ]
-   },
-   "raw:pokemon-singles": {
-    "products": 3000,
-    "in_stock": 696,
-    "kept": 46,
-    "kept_5up": 43,
-    "pages": 12,
-    "samples": [
-     "Flareon EX (RC28/RC32) [XY: Generations] [Lightly Played Holofoil] 338.85",
-     "Sylveon EX (RC32/RC32) (Full Art) [Generations: Radiant Collection] [Near Mint Holofoil] 402.0",
-     "Smeargle (32) [Wizards of the Coast: Black Star Promos] [Lightly Played] 32.85",
-     "Gengar (60/162) [XY: BREAKthrough] [Lightly Played Holofoil] 97.65",
-     "Flareon EX (RC6/RC32) [Generations: Radiant Collection] [Lightly Played Holofoil] 161.55"
-    ]
-   },
-   "pkm-singles-base-set-2": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   },
-   "raw:pkm-singles-black-white": {
-    "products": 48,
-    "in_stock": 48,
-    "kept": 48,
-    "kept_5up": 48,
-    "pages": 1,
-    "samples": [
-     "Meloetta EX (RC25/RC25) [Black & White: Legendary Treasures] [Lightly Played Holofoil] 69.3",
-     "Thundurus EX (110/116) [Black & White: Plasma Freeze] [Lightly Played Holofoil] 283.5",
-     "Reshiram (RC22/RC25) [Black & White: Legendary Treasures] [Lightly Played Holofoil] 354.6",
-     "Darkrai EX (BW46) [Black & White: Black Star Promos] [Moderately Played Holofoil] 60.0",
-     "Reshiram (114/113) [Black & White: Legendary Treasures] [Heavily Played Holofoil] 512.4"
-    ]
-   }
-  },
-  "photos": "stock"
+  "names": [
+   "gundam_singles:2164",
+   "mtg-singles:120154",
+   "mtg-singles-star-trek:587",
+   "mtg-singles-collection:36476",
+   "one-piece-singles-collection:2535",
+   "pokemon-1:423",
+   "pokemon-accessories:66",
+   "pokemon-model-kits:67",
+   "pokemon-plush:95",
+   "pokemon-singles-30th-celebration:44",
+   "pokemon-singles-collection:5737",
+   "pokemon-tcg:51",
+   "pokemon-toys-collectibles:113",
+   "riftbound-singles:2310",
+   "star-wars-unlimited-singles-collection:569",
+   "tcg-singles:195565",
+   "yugioh-singles:47295",
+   "yugioh-singles-1:6560"
+  ]
  },
  {
   "domain": "thecardhubaustralia.com.au",
   "platform": "shopify",
   "errors": [],
-  "n_collections": 250,
+  "n_collections": 606,
   "pokemon": [
    [
     "greenacre-pokemon-japan-single",
@@ -205,420 +400,294 @@
     "greenacre-expensive-pokemon-singles",
     "Greenacre recently added Pokemon Singles",
     27
-   ]
-  ],
-  "auto": [
-   "raw:code-card",
-   "raw:greenacre-pokemon-single",
-   "raw:a-c-e-aussie-card-essentials",
-   "raw:greenacre-pokemon-single-copy",
-   "raw:greenacre-pokemon-japan-single",
-   "raw:osullivan-pokemon-japanese-singles"
-  ],
-  "read": {
-   "raw:code-card": {
-    "products": 728,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 3,
-    "samples": []
-   },
-   "raw:greenacre-pokemon-single": {
-    "products": 916,
-    "in_stock": 916,
-    "kept": 26,
-    "kept_5up": 20,
-    "pages": 4,
-    "samples": [
-     "Alakazam EX (Secret) (125/124) [XY - Fates Collide] [Near Mint - Holofoil] 242.51",
-     "Team Rocket's Zapdos (EB Games Exclusive) (070/182) [Near Mint - Holofoil] 155.5",
-     "Team Rocket's Zapdos (EB Games Exclusive) (070/182) (Miscellaneous Cards & Products) [Near Mint - Holofoil] 155.5",
-     "Cheren (148 Full Art) (148/149) [Boundaries Crossed] [Lightly Played - Holofoil] 87.68",
-     "Heracross EX (105 Full Art) (105/111) [XY - Furious Fists] [Near Mint - Holofoil] 61.97"
-    ]
-   },
-   "raw:a-c-e-aussie-card-essentials": {
-    "products": 2,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:greenacre-pokemon-single-copy": {
-    "products": 673,
-    "in_stock": 672,
-    "kept": 87,
-    "kept_5up": 78,
-    "pages": 3,
-    "samples": [
-     "Mew EX (Full Art) (RC24/RC25) [Legendary Treasures: Radiant Collection] [Near Mint - Holofoil] 526.89",
-     "Blastoise EX (XY122) [XY Promos] [Near Mint - Holofoil] 507.92",
-     "M Charizard EX (Y) (Secret) (107/106) [XY - Flashfire] [Lightly Played - Holofoil] 438.08",
-     "Genesect EX (Team Plasma) (97 Full Art) (97/101) [Plasma Blast] [Lightly Played - Holofoil] 408.96",
-     "Darkrai LV.X (DP19) [Diamond and Pearl Promos] [Lightly Played - Holofoil] 298.41"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "shuffled.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 250,
-  "pokemon": [
+   ],
    [
-    "card-sleeves-pokemon",
-    "Card Sleeves - Pokemon",
-    19
+    "pokemon-japan-single",
+    "Pokémon Japan Single",
+    1483
    ],
    [
     "pokemon-singles",
     "Pokemon Singles",
-    31874
+    35669
    ],
    [
-    "pokemon-singles-30th-celebration",
-    "Pokemon Singles - 30th Celebration",
-    15
+    "pokemon-singles-50-and-under",
+    "Pokemon Singles 50 and under",
+    20999
    ],
    [
-    "pokemon-singles-perfect-order-copy",
-    "Pokemon Singles - Ascended Heroes",
-    15
+    "psa-greenacre-1",
+    "PSA [Greenacre]",
+    52
    ],
    [
-    "pokemon-singles-chaos-rising",
-    "Pokemon Singles - Chaos Rising",
-    9
-   ],
-   [
-    "pokemon-singles-delta-reign",
-    "Pokemon Singles - Delta Reign",
-    5
-   ],
-   [
-    "pokemon-singles-high-end",
-    "Pokemon Singles - High End",
-    143
-   ],
-   [
-    "pokemon-singles-instock",
-    "Pokemon Singles - Instock",
-    1825
-   ],
-   [
-    "pokemon-singles-phantasmal-flames-copy",
-    "Pokemon Singles - Mega Evolution",
-    11
-   ],
-   [
-    "pokemon-singles-supporters-copy",
-    "Pokemon Singles - Mega Evolution Era",
-    92
-   ],
-   [
-    "pokemon-singles-chaos-rising-copy",
-    "Pokemon Singles - Perfect Order",
-    10
-   ],
-   [
-    "pokemon-singles-ascended-heroes-copy",
-    "Pokemon Singles - Phantasmal Flames",
-    12
-   ],
-   [
-    "pokemon-singles-pitch-black",
-    "Pokemon Singles - Pitch Black",
-    15
-   ],
-   [
-    "pokemon-singles-mega-evolution-era-copy",
-    "Pokemon Singles - Scarlet & Violet Era",
-    3220
-   ],
-   [
-    "pokemon-singles-scarlet-violet-era-copy",
-    "Pokemon Singles - Sun & Moon Era",
-    3384
-   ],
-   [
-    "pokemon-singles-supporters",
-    "Pokemon Singles - Supporters",
-    1
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles",
-   "raw:card-sleeves-pokemon",
-   "raw:pokemon-singles-instock",
-   "raw:pokemon-singles-high-end",
-   "raw:pokemon-singles-supporters",
-   "raw:pokemon-singles-delta-reign"
-  ],
-  "read": {
-   "pokemon-singles-instock": {
-    "products": 1823,
-    "in_stock": 1818,
-    "kept": 796,
-    "kept_5up": 530,
-    "pages": 8,
-    "samples": [
-     "Gardevoir (6/113) (Delta Species) [EX: Delta Species] [Near Mint Holofoil] 193.8",
-     "Landorus EX (89/149) [Black & White: Boundaries Crossed] [Lightly Played Holofoil] 25.5",
-     "Lucario EX (54/111) [XY: Furious Fists] [Lightly Played Holofoil] 23.8",
-     "Darmanitan (25/114) (Prerelease Promo) [Black & White: Black Star Promos] [Lightly Played Holofoil] 29.1",
-     "Empoleon BREAK (XY134) [XY: Black Star Promos] [Lightly Played Holofoil] 41.9"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "eastsidecollectables.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 68,
-  "pokemon": [
-   [
-    "pokemon-card",
-    "Pokémon CARD",
-    801
-   ],
-   [
-    "pokemon-graded-cards",
-    "Pokemon Graded Cards",
-    50
-   ],
-   [
-    "pokemon-singles-1",
-    "Pokemon Singles",
-    347
-   ],
-   [
-    "wwe-graded-cards",
-    "WWE Graded Cards",
-    2
-   ]
-  ],
-  "auto": [
-   "pokemon-graded-cards",
-   "raw:pokemon-card",
-   "raw:pokemon-singles-1",
-   "raw:racing-single-cards"
-  ],
-  "read": {
-   "pokemon-graded-cards": {
-    "products": 7,
-    "in_stock": 5,
-    "kept": 5,
-    "kept_5up": 5,
-    "pages": 1,
-    "samples": [
-     "2022 Pokemon Japanese Sword & Shield Vstar Universe #185 Fa/Deoxys PSA 10 [Default Title] 160.0",
-     "2023 Pokemon Sword and Shield Crown Zenith #GG70 Arceus VSTAR GGS BGS 9.5 [Default Title] 400.0",
-     "2023 Pokemon Japanese Sv2a-Pokemon Card 151 #205 Mew Ex Special Art Rare PSA 10 [Default Title] 550.0",
-     "2021 Celebrations - Classic Coll. #15/102 Venusaur CGC 10 [Default Title] 180.0",
-     "2018 GX Ultra Shiny #001/150 Bulbasaur CGC 10 [Default Title] 150.0"
-    ]
-   },
-   "raw:pokemon-card": {
-    "products": 241,
-    "in_stock": 202,
-    "kept": 40,
-    "kept_5up": 40,
-    "pages": 1,
-    "samples": [
-     "Flareon EX Holo Generations: Radiant Collection RC6/RC32 NM [Default Title] 150.0",
-     "Deoxys EX (Team Plasma) Holo Plasma Freeze 53/116 LP [Default Title] 50.0",
-     "Mewtwo EX (61) Holo XY - BREAKthrough 61/162 NM [Default Title] 25.0",
-     "Moltres WoTC Promo Aoki Misprint 21/53 NM [Default Title] 25.0",
-     "Team Rocket's Mewtwo ex Holo Prize Pack Series Cards 081/182 NM [Default Title] 50.0"
-    ]
-   },
-   "raw:pokemon-singles-1": {
-    "products": 327,
-    "in_stock": 322,
-    "kept": 60,
-    "kept_5up": 60,
-    "pages": 2,
-    "samples": [
-     "Mewtwo EX (61) Holo XY - BREAKthrough 61/162 NM [Default Title] 25.0",
-     "Moltres WoTC Promo Aoki Misprint 21/53 NM [Default Title] 25.0",
-     "Team Rocket's Mewtwo ex Holo Prize Pack Series Cards 081/182 NM [Default Title] 50.0",
-     "M Gardevoir EX (156 Full Art) Holo XY - Primal Clash 156/160 LP [Default Title] 115.0",
-     "Latias (Cosmos Holo) Holo HGSS Promos HGSS10 LP [Default Title] 85.0"
-    ]
-   },
-   "raw:racing-single-cards": {
-    "products": 6,
-    "in_stock": 5,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "real"
- },
- {
-  "domain": "shop.area52.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 13,
-  "pokemon": [
-   [
-    "pokemon-singles-instock",
-    "Pokemon Singles (Instock)",
-    2113
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles-instock"
-  ],
-  "read": {
-   "pokemon-singles-instock": {
-    "products": 2079,
-    "in_stock": 2078,
-    "kept": 515,
-    "kept_5up": 181,
-    "pages": 9,
-    "samples": [
-     "M Charizard EX (69/106) [XY: Flashfire] [Heavily Played Holofoil] 276.0",
-     "Bianca (147/149) [Black & White: Boundaries Crossed] [Lightly Played Holofoil] 292.1",
-     "Gyarados EX (123/122) [XY: BREAKpoint] [Moderately Played Holofoil] 233.1",
-     "Pikachu (XY95) [XY: Black Star Promos] [Lightly Played Holofoil] 244.0",
-     "Leafeon (17/90) (Prerelease Promo) [Nintendo: Black Star Promos] [Heavily Played Holofoil] 150.0"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "cardbard.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 57,
-  "pokemon": [
-   [
-    "pokemon-151",
-    "Pokemon 151 Singles Currently In Stock",
-    86
-   ],
-   [
-    "pokemon-tcg-energy-cards-in-stock",
-    "Pokemon TCG Energy Cards In Stock",
-    255
-   ],
-   [
-    "pokemon-singles-currently-in-stock",
-    "Pokemon TCG Singles Currently In Stock",
-    5204
-   ],
-   [
-    "pokemon-tcg-trainer-cards-items-in-stock",
-    "Pokemon TCG Trainer Cards: Items In Stock",
-    431
-   ],
-   [
-    "pokemon-tcg-trainer-cards-stadiums-in-stock",
-    "Pokemon TCG Trainer Cards: Stadiums In Stock",
-    59
-   ],
-   [
-    "pokemon-tcg-trainers",
-    "Pokemon TCG Trainer Cards: Supporters In Stock",
-    399
-   ],
-   [
-    "pokemon-tcg-sword-shield-battle-styles",
-    "Pokemon TCG: Sword & Shield: Battle Styles Singles",
-    36
-   ],
-   [
-    "pokemon-tcg-sword-shield-chilling-reign-singles",
-    "Pokemon TCG: Sword & Shield: Chilling Reign Singles",
-    169
-   ],
-   [
-    "pokemon-tcg-sword-shield-darkness-ablaze-singles",
-    "Pokemon TCG: Sword & Shield: Darkness Ablaze Singles",
-    173
-   ],
-   [
-    "pokemon-tcg-sword-shield-evolving-skies-singles",
-    "Pokemon TCG: Sword & Shield: Evolving Skies Singles",
+    "psa-graded-cards",
+    "PSA Graded Cards",
     128
    ],
    [
-    "pokemon-tcg-sword-shield-vivid-voltage-singles",
-    "Pokemon TCG: Sword & Shield: Vivid Voltage Singles",
-    74
+    "psa-greenacre",
+    "PSA Greenacre",
+    52
+   ],
+   [
+    "psa-hackham",
+    "PSA Hackham",
+    38
+   ],
+   [
+    "psa-inverell",
+    "PSA Inverell",
+    38
+   ],
+   [
+    "tagged-pokemon-singles-50-under",
+    "Tagged pokemon-singles-50-under",
+    13196
    ]
   ],
-  "auto": [
-   "raw:pokemon-tcg-trainers",
-   "raw:pokemon-full-art-trainers",
-   "raw:pokemon-tcg-energy-cards-in-stock",
-   "raw:pokemon-singles-currently-in-stock",
-   "raw:pokemon-tcg-trainer-cards-items-in-stock",
-   "raw:pokemon-tcg-trainer-cards-stadiums-in-stock"
+  "names": [
+   "30th-anniversary-promos:45",
+   "greenacre-one-piece-card-game-single:2441",
+   "greenacre-pokemon-japan-single:27",
+   "greenacre-pokemon-single:916",
+   "osullivan-riftbound-singles-copy:968",
+   "inverell-disney-lorcana-single:3292",
+   "inverell-pokemon-in-stock:7446",
+   "osullivan-mtg-singles:4",
+   "osullivan-mtg-singles-copy:18",
+   "osullivan-pokemon-japanese-singles:164",
+   "greenacre-pokemon-single-copy:673",
+   "osullivan-riftbound-singles:28",
+   "afr-ampersand-promos:105",
+   "alternate-art-promos:68",
+   "arena-promos:112",
+   "base-set-shadowless-1999:145",
+   "base-set-1999:142",
+   "base-set-2:180",
+   "best-of-promos:20",
+   "black-and-white-promos:184",
+   "burger-king-promos:30",
+   "champs-promos:16",
+   "commander-kamigawa-neon-dynasty:198",
+   "diamond-and-pearl:181",
+   "diamond-and-pearl-promos:99",
+   "disney-legendary:100",
+   "disney-lorcana-promo-cards-1:139",
+   "disney-lorcana:3292",
+   "disney-lorcana-promo-cards:7",
+   "ex-battle-stadium:67",
+   "greenacre-expensive-pokemon-singles:27",
+   "inventory-move-pokemon-japanese-osull-to-hack:164",
+   "kamigawa-neon-dynasty:589",
+   "lorcana-legendary:0",
+   "mep-mega-evolutions-promos:143",
+   "mtg-singles:33143",
+   "mtg-singles-2-3-99:1096",
+   "mtg-singles-greenacre-to-sa:9",
+   "mtg-singles-over-10:1905",
+   "neo-destiny:119",
+   "newly-added-pokemon:381",
+   "newly-added-pokemon-japanese:230",
+   "one-piece-card-game-single:8073",
+   "one-piece-card-game-single-in-stock:2471",
+   "one-piece-singles-inverell:1",
+   "op13-one-piece-card-game-single:177",
+   "poke-ball-pattern:624",
+   "pokemon:39520",
+   "pokemon-2:5188",
+   "pokemon-bulk-ebay:6475",
+   "events-pokemon:1",
+   "pokemon-go:198",
+   "pokemon-japan-sealed:8",
+   "pokemon-japan-single:1483",
+   "pokemon-sealed:2",
+   "pokemon-secret-rares:1",
+   "showcase:227",
+   "pokemon-singles:35669",
+   "pokemon-singles-50-and-under:20999",
+   "pokemon-ultra-rares:3",
+   "promo-pacl-lorywn-eclipsed:110",
+   "promo-pack-reality-fracture:113",
+   "promo-pack-secrets-of-strixhaven:99",
+   "riftbound-league-of-legends-trading-card-game-single:1089",
+   "s10b-pokemon-go:96",
+   "secret-lair-singles:2034",
+   "sm-base-set:229",
+   "sv01-scarlet-violet-base-set:237",
+   "sv1s-scarlet-ex:112",
+   "sv1v-violet-ex:112",
+   "sv4a-shiny-treasure-ex:488",
+   "sv8a-terastal-fest-ex:489",
+   "sv-scarlet-violet-promo-cards:301",
+   "swsh01-sword-shield-base-set:315",
+   "swsh-sword-shield-promo-cards:402",
+   "tagged-pokemon-singles-50-under:13196",
+   "unique-and-miscellaneous-promo:368",
+   "xy-base-set:273"
+  ]
+ },
+ {
+  "domain": "collectiblemadness.com.au",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 366,
+  "pokemon": [
+   [
+    "astral-radiance-card-singles",
+    "Astral Radiance - Pokemon Card Singles",
+    385
+   ],
+   [
+    "darkness-ablaze-pokemon-card-singles",
+    "Darkness Ablaze - Pokemon Card Singles",
+    295
+   ],
+   [
+    "graded-slab-guard-bumpers",
+    "Graded Slab Guard Bumpers",
+    40
+   ],
+   [
+    "hidden-fates-pokemon-card-singles",
+    "Hidden Fates - Pokemon Card Singles",
+    160
+   ],
+   [
+    "japanese-pokemon-card-sleeves-and-folders",
+    "Japanese Pokemon Card Sleeves and Folders",
+    1
+   ],
+   [
+    "japanese-pokemon-tcg-card-singles",
+    "Japanese Pokemon TCG Card Singles",
+    11702
+   ],
+   [
+    "pokemon-trading-card-game",
+    "POKEMON SEALED",
+    1215
+   ],
+   [
+    "pokemon-card-singles",
+    "Pokemon TCG Singles",
+    20415
+   ]
   ],
-  "read": {
-   "raw:pokemon-tcg-trainers": {
-    "products": 395,
-    "in_stock": 395,
-    "kept": 55,
-    "kept_5up": 8,
-    "pages": 2,
-    "samples": [
-     "Ghetsis (115/116) [Black & White: Plasma Freeze] [Near Mint Holofoil] 159.0",
-     "Wally (107/108) [XY: Roaring Skies] [Near Mint Holofoil] 39.9",
-     "Maxie's Hidden Ball Trick (158/160) [XY: Primal Clash] [Lightly Played Holofoil] 24.9",
-     "Team Rocket's Handiwork (124/124) [XY: Fates Collide] [Near Mint Holofoil] 59.0",
-     "Colress (118/135) [Black & White: Plasma Storm] [Near Mint Reverse Holofoil] 51.0"
-    ]
-   },
-   "raw:pokemon-full-art-trainers": {
-    "products": 97,
-    "in_stock": 95,
-    "kept": 4,
-    "kept_5up": 3,
-    "pages": 1,
-    "samples": [
-     "Gyarados EX (123/122) [XY: BREAKpoint] [Near Mint Holofoil] 395.0",
-     "Enhanced Hammer (162/160) [XY: Primal Clash] [Near Mint Holofoil] 59.0"
-    ]
-   },
-   "raw:pokemon-tcg-energy-cards-in-stock": {
-    "products": 252,
-    "in_stock": 252,
-    "kept": 49,
-    "kept_5up": 10,
-    "pages": 2,
-    "samples": [
-     "R Energy (95/109) [EX: Team Rocket Returns] [Near Mint] 29.9",
-     "Fairy Energy (83/83) [XY: Generations] [Near Mint Reverse Holofoil] 39.9"
-    ]
-   },
-   "raw:pokemon-singles-currently-in-stock": {
-    "products": 3000,
-    "in_stock": 2970,
-    "kept": 580,
-    "kept_5up": 170,
-    "pages": 12,
-    "samples": [
-     "Ghetsis (115/116) [Black & White: Plasma Freeze] [Near Mint Holofoil] 159.0",
-     "PSA 9 Dragonite GX (152/236) [Sun & Moon: Unified Minds] [PSA 9 Mint Slab] 89.0",
-     "Gyarados EX (123/122) [XY: BREAKpoint] [Near Mint Holofoil] 395.0",
-     "Jirachi EX (98/101) [Black & White: Plasma Blast] [Near Mint Holofoil] 289.0",
-     "Volcarona (BW40) (Staff Prerelease Promo) [Black & White: Black Star Promos] [Lightly Played Holofoil] 395.0"
-    ]
-   }
-  },
-  "photos": "stock"
+  "names": [
+   "30th-celebration-card-singles:365",
+   "30th-celebration-classic-collection-card-singles:30",
+   "ascended-heroes-card-singles:538",
+   "pokemon-astral-radiance:15",
+   "astral-radiance-card-singles:385",
+   "battle-styles-card-singles:208",
+   "black-bolt-card-singles:404",
+   "brilliant-stars-card-singles:355",
+   "pokemon-bundle-sets:287",
+   "burning-shadows-card-singles:275",
+   "celebrations-card-singles:60",
+   "celestial-storm-card-singles:170",
+   "chaos-rising-card-singles:245",
+   "chilling-reign-card-singles:321",
+   "clothing-pokemon:3",
+   "pokemon-collection-box-sets:280",
+   "pokemon-collection-tins:94",
+   "cosmic-eclipse-card-singles:274",
+   "crimson-invasion-card-singles:219",
+   "crown-zenith-card-singles:377",
+   "darkness-ablaze-pokemon-card-singles:295",
+   "delta-reign-card-singles:234",
+   "destined-rivals-card-singles:423",
+   "detective-pikachu-card-singles:46",
+   "dragon-majesty-card-singles:92",
+   "evolutions-card-singles:172",
+   "evolving-skies-card-singles:346",
+   "figurines-pokemon:79",
+   "flowing-fists-card-singles:0",
+   "forbidden-light-card-singles:3",
+   "fusion-strike-card-singles:394",
+   "hidden-fates-pokemon-card-singles:160",
+   "japanese-pokemon-booster-boxes:67",
+   "japanese-one-piece-card-game-card-singles:272",
+   "japanese-pokemon-card-sleeves-and-folders:1",
+   "japanese-pokemon-plush-1:101",
+   "japanese-pokemon-elite-trainer-boxes:1",
+   "japanese-pokemon-tcg:67",
+   "japanese-pokemon-tcg-preorder:2",
+   "japanese-pokemon-tcg-card-singles:11702",
+   "journey-together-card-singles:325",
+   "key-chain-pokemon:12",
+   "lost-origin-card-singles:396",
+   "lost-thunder-card-singles:417",
+   "mega-evolution-card-singles:345",
+   "obsidian-flames-card-singles:405",
+   "paldea-evolved-card-singles:454",
+   "paldean-fates-card-singles:327",
+   "paradox-rift-card-singles:428",
+   "perfect-order-card-singles:210",
+   "phantasmal-flames-card-singles:217",
+   "pins-pokemon:12",
+   "pitch-black-card-singles:194",
+   "plush-pokemon:54",
+   "pokemon-poke-ball-prop-replicas:9",
+   "pokemon-ws-booster-boxes:38",
+   "pokemon-25th-anniversary:15",
+   "pokemon-booster-boxes:396",
+   "pokemon-booster-packs:139",
+   "pokemon-go:12",
+   "pokemon-merchandise-all:342",
+   "pokemon-trading-card-game:1215",
+   "pokemon-sleeves-and-folders:197",
+   "pokemon-squishmallows:15",
+   "pokemon-sword-and-shield:6",
+   "pokemon-tcg-30th-celebration:23",
+   "pokemon-tcg-ascended-heroes:18",
+   "pokemon-tcg-black-bolt:15",
+   "pokemon-tcg-chaos-rising:10",
+   "pokemon-tcg-collection-boxes:294",
+   "pokemon-tcg-delta-reign:10",
+   "pokemon-tcg-destined-rivals:25",
+   "pokemon-elite-trainer-boxes:92",
+   "pokemon-tcg-flowing-fists:9",
+   "pokemon-hidden-fates:11",
+   "pokemon-tcg-journey-together:340",
+   "pokemon-tcg-mega-evolution:13",
+   "pokemon-tcg-perfect-order:12",
+   "pokemon-tcg-phantasmal-flames:13",
+   "pokemon-tcg-pitch-black:7",
+   "pokemon-tcg-prismatic-evolutions:19",
+   "pokemon-tcg-shrouded-fable:9",
+   "pokemon-card-singles:20415",
+   "pokemon-tcg-stellar-crown:14",
+   "pokemon-tcg-surging-sparks:18",
+   "pokemon-twilight-masquerade:17",
+   "unbroken-bonds:15",
+   "unified-minds:19",
+   "pokemon-tcg-white-flare:14",
+   "pop-vinyl-pokemon:42",
+   "prismatic-evolutions-card-singles:555",
+   "pokemon-rebel-clash:31",
+   "rebel-clash-card-singles:361",
+   "pokemon-tcg-scarlet-violet:22",
+   "scarlet-violet-151-card-singles:359",
+   "scarlet-violet-card-single:465",
+   "shining-legends-card-singles:138",
+   "shrouded-fable-card-singles:154",
+   "silver-tempest-card-singles:401",
+   "stellar-crown-card-singles:300",
+   "surging-sparks-card-singles:417",
+   "pokemon-sword-and-shield-1:47",
+   "sword-and-shield-card-singles:393",
+   "team-up-card-singles:345",
+   "temporal-forces-card-singles:358",
+   "twilight-masquerade-card-singles:373",
+   "ultra-prism-card-singles:301",
+   "unbroken-bonds-card-singles:423",
+   "unified-minds-card-singles:454",
+   "vivid-voltage-card-singles:263",
+   "white-flare-card-singles:412"
+  ]
  },
  {
   "domain": "curacards.com.au",
@@ -802,1760 +871,66 @@
     189
    ]
   ],
-  "auto": [
-   "raw:pokemon-singles",
-   "raw:eevee-pokemon-cards",
-   "raw:ex-era-pokemon-cards",
-   "raw:gengar-pokemon-cards",
-   "raw:piplup-pokemon-cards",
-   "raw:flareon-pokemon-cards"
-  ],
-  "read": {
-   "raw:pokemon-singles": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   },
-   "raw:eevee-pokemon-cards": {
-    "products": 3,
-    "in_stock": 3,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:ex-era-pokemon-cards": {
-    "products": 196,
-    "in_stock": 196,
-    "kept": 17,
-    "kept_5up": 7,
-    "pages": 1,
-    "samples": [
-     "11/113 Metagross δ - Rare Holo - Delta Species [Reverse Holofoil / DMG · Card 1] 69.35",
-     "74/113 Magnemite - Common - Delta Species [Reverse Holofoil / LP · Card 1] 22.65",
-     "90/113 Great Ball - Uncommon - Delta Species [Reverse Holofoil / NM · Card 1] 21.19"
-    ]
-   },
-   "raw:gengar-pokemon-cards": {
-    "products": 3,
-    "in_stock": 3,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "real"
- },
- {
-  "domain": "traderscache.com.au",
-  "platform": "woo",
-  "errors": [
-   "shopify: HTTPError HTTP Error 404: Not Found"
-  ],
-  "categories": [
-   [
-    "pokemon-sets",
-    "All Pokémon Cards",
-    517
-   ],
-   [
-    "astral-radiance",
-    "Astral Radiance",
-    5
-   ],
-   [
-    "base-set",
-    "Base Set",
-    123
-   ],
-   [
-    "base-set-2",
-    "Base Set 2",
-    9
-   ],
-   [
-    "battle-styles",
-    "Battle Styles",
-    16
-   ],
-   [
-    "brilliant-stars",
-    "Brilliant Stars",
-    9
-   ],
-   [
-    "chilling-reign",
-    "Chilling Reign",
-    5
-   ],
-   [
-    "crown-zenith",
-    "Crown Zenith",
-    22
-   ],
-   [
-    "evolving-skies",
-    "Evolving Skies",
-    36
-   ],
-   [
-    "ex-to-sun-moon",
-    "EX to Sun &amp; Moon (2003–2019)",
-    20
-   ],
-   [
-    "fossil",
-    "Fossil",
-    35
-   ],
-   [
-    "graded-cards",
-    "Graded Cards",
-    84
-   ],
-   [
-    "gym-challenge",
-    "Gym Challenge",
-    3
-   ],
-   [
-    "gym-heroes",
-    "Gym Heroes",
-    3
-   ],
-   [
-    "jungle",
-    "Jungle",
-    116
-   ],
-   [
-    "lost-origin",
-    "Lost Origin",
-    7
-   ],
-   [
-    "mega-evolution-era",
-    "Mega Evolution Era (2025–)",
-    2
-   ],
-   [
-    "neo-genesis",
-    "Neo Genesis",
-    6
-   ],
-   [
-    "obsidian-flames",
-    "Obsidian Flames",
-    5
-   ],
-   [
-    "other",
-    "Other",
-    2
-   ],
-   [
-    "paradox-rift",
-    "Paradox Rift",
-    7
-   ],
-   [
-    "pokemon-151",
-    "Scarlet &amp; Violet 151",
-    8
-   ],
-   [
-    "scarlet-violet-base-set",
-    "Scarlet &amp; Violet Base Set",
-    10
-   ],
-   [
-    "scarlet-violet-era",
-    "Scarlet &amp; Violet Era (2023–2025)",
-    50
-   ],
-   [
-    "sealed-product",
-    "Sealed Product",
-    22
-   ],
-   [
-    "shrouded-fable",
-    "Shrouded Fable",
-    5
-   ],
-   [
-    "silver-tempest",
-    "Silver Tempest",
-    10
-   ],
-   [
-    "sword-shield-era",
-    "Sword &amp; Shield Era (2020–2023)",
-    138
-   ],
-   [
-    "swsh-black-star-promos",
-    "SWSH Black Star Promos",
-    9
-   ],
-   [
-    "tcg-accessories",
-    "TCG Accessories",
-    15
-   ],
-   [
-    "team-rocket",
-    "Team Rocket",
-    2
-   ],
-   [
-    "ungraded-raw-cards",
-    "Ungraded TCG Singles",
-    880
-   ],
-   [
-    "vivid-voltage",
-    "Vivid Voltage",
-    6
-   ],
-   [
-    "wotc-vintage",
-    "WOTC Vintage (1999–2003)",
-    307
-   ]
-  ]
- },
- {
-  "domain": "opbcollectors.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 4,
-  "pokemon": [
-   [
-    "singles",
-    "Pokémon Singles Australia",
-    38
-   ],
-   [
-    "psa-graded",
-    "PSA Graded Pokémon Cards",
-    7
-   ]
-  ],
-  "auto": [
-   "psa-graded",
-   "raw:singles"
-  ],
-  "read": {
-   "psa-graded": {
-    "products": 7,
-    "in_stock": 7,
-    "kept": 6,
-    "kept_5up": 6,
-    "pages": 1,
-    "samples": [
-     "Lugia V (Alternate Full Art) (PSA 10) [Default Title] 2000.0",
-     "Sylveon ex - 212/187 (PSA 9) [Default Title] 200.0",
-     "Armarouge - 086/084 (ARK 10) [Default Title] 175.0",
-     "Flareon ex - 202/187 (PSA 9) [Default Title] 100.0",
-     "Espeon ex - 211/187 (PSA 9) [Default Title] 100.0"
-    ]
-   },
-   "raw:singles": {
-    "products": 38,
-    "in_stock": 37,
-    "kept": 5,
-    "kept_5up": 4,
-    "pages": 1,
-    "samples": [
-     "Absol G LV.X [Default Title] 166.0",
-     "Arceus LV.X [Default Title] 139.0"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "www.pgcg.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 19,
-  "pokemon": [
-   [
-    "pokemon-graded-cards",
-    "Pokemon Graded Cards",
-    2
-   ],
-   [
-    "pokemon-singles",
-    "Pokemon Singles",
-    0
-   ],
-   [
-    "psa-grading-tiers",
-    "PSA Grading Tiers",
-    5
-   ]
-  ],
-  "auto": [
-   "pokemon-graded-cards",
-   "raw:pokemon-singles"
-  ],
-  "read": {
-   "pokemon-graded-cards": {
-    "products": 2,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:pokemon-singles": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   }
-  },
-  "photos": ""
- },
- {
-  "domain": "tcgsingles.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 16,
-  "pokemon": [],
-  "auto": [
-   "raw:all"
-  ],
-  "read": {
-   "raw:all": {
-    "products": 3000,
-    "in_stock": 29,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 12,
-    "samples": []
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "thatgamestore.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 19,
-  "pokemon": [
-   [
-    "pokemon-singles-instock",
-    "Pokemon Singles Australia (Instock) | That Game Store",
-    4576
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles-instock"
-  ],
-  "read": {
-   "pokemon-singles-instock": {
-    "products": 3000,
-    "in_stock": 2996,
-    "kept": 2,
-    "kept_5up": 2,
-    "pages": 12,
-    "samples": [
-     "Machamp (8/102) (Shadowed Border) [Base Set 1st Edition] [Heavily Played 1st Edition Holofoil] 30.2"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "hobbycollectorsaustralia.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 250,
-  "pokemon": [
-   [
-    "graded-cards",
-    "Graded Cards",
-    114
-   ],
-   [
-    "graded-pokemon-cards",
-    "Graded Pokémon Cards",
-    93
-   ],
-   [
-    "palms-off-grading-graded-card-storage-case",
-    "Palms Off Gaming - Graded Card Storage Case",
-    11
-   ],
-   [
-    "pokemon-151-singles",
-    "Pokémon 151 Singles",
-    5
-   ],
-   [
-    "pokemon-destined-rivals-singles",
-    "Pokémon Destined Rivals Singles",
-    17
-   ],
-   [
-    "pokemon-japanese-singles",
-    "Pokémon Japanese Singles",
-    78
-   ],
-   [
-    "pokemon-journey-together-singles",
-    "Pokémon Journey Together Singles",
-    11
-   ],
-   [
-    "pokemon-mega-evolution-me01-singles",
-    "Pokémon Mega Evolution (ME01) Singles",
-    5
-   ],
-   [
-    "pokemon-mega-evolution-singles",
-    "Pokémon Mega Evolution Singles",
-    9
-   ],
-   [
-    "pokemon-obsidian-flames-singles",
-    "Pokémon Obsidian Flames Singles",
-    8
-   ],
-   [
-    "pokemon-paldea-evolved-singles",
-    "Pokémon Paldea Evolved Singles",
-    20
-   ],
-   [
-    "pokemon-paldean-fates-singles",
-    "Pokémon Paldean Fates Singles",
-    87
-   ],
-   [
-    "pokemon-paradox-rift-singles",
-    "Pokémon Paradox Rift Singles",
-    8
-   ],
-   [
-    "pokemon-phantasmal-flames-singles",
-    "Pokémon Phantasmal Flames Singles",
-    4
-   ],
-   [
-    "pokemon-prismatic-evolutions-singles",
-    "Pokémon Prismatic Evolutions Singles",
-    20
-   ],
-   [
-    "pokemon-scarlet-violet-all-singles",
-    "Pokémon Scarlet & Violet All Singles",
-    238
-   ],
-   [
-    "pokemon-scarlet-violet-base-singles",
-    "Pokémon Scarlet & Violet Base Singles",
-    4
-   ],
-   [
-    "pokemon-singles",
-    "Pokémon Singles",
-    560
-   ],
-   [
-    "pokemon-stellar-crown-singles",
-    "Pokémon Stellar Crown Singles",
-    12
-   ],
-   [
-    "pokemon-surging-sparks-singles",
-    "Pokémon Surging Sparks Singles",
-    11
-   ],
-   [
-    "pokemon-sword-shield-all-singles",
-    "Pokemon Sword & Shield All Singles",
-    108
-   ],
-   [
-    "pokemon-temporal-forces-singles",
-    "Pokémon Temporal Forces Singles",
-    11
-   ],
-   [
-    "pokemon-twilight-masquerade-singles",
-    "Pokémon Twilight Masquerade Singles",
-    11
-   ],
-   [
-    "pokemon-black-bolt-white-flare-singles",
-    "Pokémon: Black Bolt & White Flare Singles",
-    36
-   ],
-   [
-    "pokemon-shrouded-fable-singles",
-    "Pokémon: Shrouded Fable Singles",
-    6
-   ]
-  ],
-  "auto": [
-   "graded-pokemon-cards",
-   "raw:pokemon-singles",
-   "raw:pokemon-japanese",
-   "raw:pokemon-japanese-singles",
-   "raw:pokemon-phantasmal-flames-singles",
-   "raw:my-hero-academia-collectible-card-game"
-  ],
-  "read": {
-   "graded-pokemon-cards": {
-    "products": 93,
-    "in_stock": 92,
-    "kept": 83,
-    "kept_5up": 83,
-    "pages": 1,
-    "samples": [
-     "Caterpie No. 010 – PSA 5 EX | Base Set (Japanese) [Default Title] 45.0",
-     "Basic Fire Energy 230/197 – PSA 8 NM-MT | Hyper Rare, Obsidian Flames [Default Title] 45.0",
-     "Mareep No. 179 – PSA 6 EX-MT | Neo (Japanese) [Default Title] 45.0",
-     "Magneton 26/62 – PSA 5 EX | Fossil [Default Title] 45.0",
-     "Cyndaquil No. 155 – PSA 6 EX-MT | Neo Premium File (Japanese) [Default Title] 45.0"
-    ]
-   },
-   "raw:pokemon-singles": {
-    "products": 533,
-    "in_stock": 44,
-    "kept": 1,
-    "kept_5up": 1,
-    "pages": 3,
-    "samples": []
-   },
-   "raw:pokemon-japanese": {
-    "products": 132,
-    "in_stock": 12,
-    "kept": 1,
-    "kept_5up": 1,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:pokemon-japanese-singles": {
-    "products": 77,
-    "in_stock": 11,
-    "kept": 1,
-    "kept_5up": 1,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "real"
- },
- {
-  "domain": "pikacards.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 54,
-  "pokemon": [
-   [
-    "all-english-pokemon-singles",
-    "All English Pokemon Singles",
-    157
-   ],
-   [
-    "all-japanese-pokemon-singles",
-    "All Japanese Pokemon Singles",
-    247
-   ],
-   [
-    "all-pokemon-singles",
-    "All Pokemon Singles",
-    407
-   ],
-   [
-    "graded-cards-1",
-    "Graded Cards",
-    15
-   ],
-   [
-    "graded-cards",
-    "Graded Cards",
-    15
-   ],
-   [
-    "pokemon-card",
-    "POKEMON CARD",
-    160
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-card",
-   "raw:all-pokemon-singles",
-   "raw:all-english-pokemon-singles",
-   "raw:all-japanese-pokemon-singles",
-   "jp-singles-glory-of-team-rocket"
-  ],
-  "read": {
-   "raw:pokemon-card": {
-    "products": 60,
-    "in_stock": 30,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:all-pokemon-singles": {
-    "products": 313,
-    "in_stock": 165,
-    "kept": 1,
-    "kept_5up": 1,
-    "pages": 2,
-    "samples": []
-   },
-   "raw:all-english-pokemon-singles": {
-    "products": 106,
-    "in_stock": 60,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:all-japanese-pokemon-singles": {
-    "products": 204,
-    "in_stock": 103,
-    "kept": 1,
-    "kept_5up": 1,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "real"
- },
- {
-  "domain": "www.toysucker.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 176,
-  "pokemon": [
-   [
-    "japanese-pokemon-mega-era",
-    "Japanese Mega Singles",
-    2
-   ],
-   [
-    "japanese-pokemon-singles-sealed",
-    "Japanese Pokemon TCG",
-    318
-   ],
-   [
-    "japanese-pokemon-scarlet-and-violet",
-    "Japanese Scarlet & Violet Singles",
-    273
-   ],
-   [
-    "japanese-pokemon-sun-and-moon",
-    "Japanese Sun & Moon Singles",
-    2
-   ],
-   [
-    "pokemon-card-deck",
-    "Pokemon Card Deck",
-    13
-   ],
-   [
-    "pokemon-card-japanese-sv11a-incandescent-arcana",
-    "Pokemon Card Japanese s11a Incandescent Arcana",
-    2
-   ],
-   [
-    "pokemon-card-japanese-s8-fusion-arts",
-    "Pokemon Card Japanese s8 Fusion Arts",
-    3
-   ],
-   [
-    "pokemon-card-japanese-sv1s-scarlet-ex",
-    "Pokemon Card Japanese sv1S Scarlet ex",
-    4
-   ],
-   [
-    "pokemon-card-japanese-sv1v-violet-ex",
-    "Pokemon Card Japanese sv1V Violet ex",
-    9
-   ],
-   [
-    "pokemon-card-japanese-sv2d-clay-burst",
-    "Pokemon Card Japanese sv2D Clay Burst",
-    2
-   ],
-   [
-    "pokemon-card-japanese-sv2p-snow-hazard",
-    "Pokemon Card Japanese sv2P Snow Hazard",
-    7
-   ],
-   [
-    "pokemon-card-japanese-sv3-ruler-of-the-black-flame",
-    "Pokemon Card Japanese sv3 Ruler of the Black Flame",
-    8
-   ],
-   [
-    "pokemon-card-japanese-sv4a-shiny-treasure-ex",
-    "Pokemon Card Japanese sv4a Shiny Treasure ex",
-    76
-   ],
-   [
-    "pokemon-card-japanese-sv5k-wild-force",
-    "Pokemon Card Japanese sv5K Wild Force",
-    5
-   ],
-   [
-    "pokemon-card-japanese-sv5m-cyber-judge",
-    "Pokemon Card Japanese sv5M Cyber Judge",
-    13
-   ],
-   [
-    "pokemon-card-japanese-sv7a-paradise-dragona",
-    "Pokemon Card Japanese sv7a Paradise Dragona",
-    24
-   ],
-   [
-    "pokemon-card-japanese-sv8-super-electric-breaker",
-    "Pokemon Card Japanese sv8 Super Electric Breaker",
-    6
-   ],
-   [
-    "pokemon-card-japanese-sv8a-terastal-festival-ex",
-    "Pokemon Card Japanese sv8a Terastal Festival ex",
-    10
-   ],
-   [
-    "pokemon-card-sleeves",
-    "Pokemon Card Sleeves",
-    24
-   ],
-   [
-    "pokemon-card-japanese-s12a-vstar-universe",
-    "s12a VSTAR Universe",
-    15
-   ],
-   [
-    "sv2a-pokemon-card-151",
-    "sv2a Pokemon Card 151",
-    48
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-card-deck",
-   "raw:pokemon-card-sleeves",
-   "raw:japanese-pokemon-go-s10b",
-   "raw:japanese-pokemon-mega-era",
-   "raw:japanese-pokemon-star-birth-s9",
-   "raw:japanese-pokemon-mega-brave-m1l"
-  ],
-  "read": {
-   "raw:pokemon-card-deck": {
-    "products": 13,
-    "in_stock": 4,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:pokemon-card-sleeves": {
-    "products": 24,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:japanese-pokemon-go-s10b": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   },
-   "raw:japanese-pokemon-mega-era": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   }
-  },
-  "photos": ""
- },
- {
-  "domain": "collectiblemadness.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 250,
-  "pokemon": [
-   [
-    "astral-radiance-card-singles",
-    "Astral Radiance - Pokemon Card Singles",
-    385
-   ],
-   [
-    "darkness-ablaze-pokemon-card-singles",
-    "Darkness Ablaze - Pokemon Card Singles",
-    295
-   ],
-   [
-    "graded-slab-guard-bumpers",
-    "Graded Slab Guard Bumpers",
-    40
-   ],
-   [
-    "hidden-fates-pokemon-card-singles",
-    "Hidden Fates - Pokemon Card Singles",
-    160
-   ],
-   [
-    "japanese-pokemon-card-sleeves-and-folders",
-    "Japanese Pokemon Card Sleeves and Folders",
-    1
-   ],
-   [
-    "japanese-pokemon-tcg-card-singles",
-    "Japanese Pokemon TCG Card Singles",
-    11702
-   ],
-   [
-    "pokemon-trading-card-game",
-    "POKEMON SEALED",
-    1215
-   ],
-   [
-    "pokemon-card-singles",
-    "Pokemon TCG Singles",
-    20415
-   ]
-  ],
-  "auto": [
-   "raw:japanese-pokemon-tcg",
-   "raw:pokemon-card-singles",
-   "raw:japanese-pokemon-plush-1",
-   "raw:fusion-strike-card-singles",
-   "raw:japanese-pokemon-tcg-preorder",
-   "raw:japanese-pokemon-tcg-card-singles"
-  ],
-  "read": {
-   "raw:japanese-pokemon-tcg": {
-    "products": 12,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:pokemon-card-singles": {
-    "products": 3000,
-    "in_stock": 2974,
-    "kept": 83,
-    "kept_5up": 37,
-    "pages": 12,
-    "samples": [
-     "Pikachu SVP 190 -  Black Star Promo NM [Default Title] 35.0",
-     "PSA 10 212/203 Sylveon VMAX - Alternate Art Secret Rare [Default Title] 1000.0",
-     "PSA 10 Pikachu & Zekrom GX SM248 Sun & Moon Promo [Default Title] 450.0",
-     "PSA 10 Umbreon VMAX Brilliant Stars TG23/TG30 Ultra Rare [Default Title] 450.0",
-     "PSA 9 269/264 Mew VMAX - Alternate Art Secret Rare [Default Title] 350.0"
-    ]
-   },
-   "raw:japanese-pokemon-plush-1": {
-    "products": 31,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:fusion-strike-card-singles": {
-    "products": 338,
-    "in_stock": 338,
-    "kept": 1,
-    "kept_5up": 1,
-    "pages": 2,
-    "samples": [
-     "PSA 9 269/264 Mew VMAX - Alternate Art Secret Rare [Default Title] 350.0"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "brickheadscards.com",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 223,
-  "pokemon": [
-   [
-    "cc-pokemon-singles",
-    "CC26 Pokemon Singles",
-    447
-   ],
-   [
-    "pokemon-cards",
-    "Pokèmon Cards",
-    82
-   ],
-   [
-    "pokemon-hot-cards",
-    "Pokemon Hot Cards",
-    138
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-cards",
-   "raw:pokemon-hot-cards",
-   "raw:cc-pokemon-singles"
-  ],
-  "read": {
-   "raw:pokemon-cards": {
-    "products": 49,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:pokemon-hot-cards": {
-    "products": 7,
-    "in_stock": 7,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:cc-pokemon-singles": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "tcg.tabernaclegames.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 46,
-  "pokemon": [
-   [
-    "pokemon-singles-instock",
-    "Pokemon Singles (Instock)",
-    5482
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles-instock"
-  ],
-  "read": {
-   "pokemon-singles-instock": {
-    "products": 3000,
-    "in_stock": 2992,
-    "kept": 1,
-    "kept_5up": 1,
-    "pages": 12,
-    "samples": [
-     "Team Rocket's Zapdos (070/182) (EB Games Exclusive) [Miscellaneous Cards] [Near Mint Holofoil] 181.0"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "progamers.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 142,
-  "pokemon": [
-   [
-    "pokemon-singles-instock",
-    "Pokemon Singles",
-    4911
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles-instock"
-  ],
-  "read": {
-   "pokemon-singles-instock": {
-    "products": 3000,
-    "in_stock": 2990,
-    "kept": 1100,
-    "kept_5up": 305,
-    "pages": 12,
-    "samples": [
-     "Rayquaza (20/95) [HeartGold & SoulSilver: Call of Legends] [Heavily Played Holofoil] 960.0",
-     "Light Arcanine (12/105) [Neo Destiny Unlimited] [Damaged Holofoil] 384.2",
-     "Uxie LV.X (146/146) [Diamond & Pearl: Legends Awakened] [Near Mint Holofoil] 560.0",
-     "Dark Steelix (10/109) [EX: Team Rocket Returns] [Lightly Played Holofoil] 456.0",
-     "Dark Charmeleon (32/82) (W Stamped Promo) [Team Rocket Unlimited] [Lightly Played Holofoil] 408.5"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "goodgamesmorley.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 14,
-  "pokemon": [],
-  "auto": [
-   "raw:all"
-  ],
-  "read": {
-   "raw:all": {
-    "products": 3000,
-    "in_stock": 1677,
-    "kept": 72,
-    "kept_5up": 38,
-    "pages": 12,
-    "samples": [
-     "Dark Tyranitar 2005 Takashi Yoneda 19/109 (World Championship Decks) [NM] 55.3",
-     "Lucario 64/99 (Next Destinies)  - Reverse Holofoil [NM] 42.6",
-     "Lucario 78/135 (Plasma Storm)  - Holofoil [NM] 26.1",
-     "Lucario XY140 (XY Promos)  - Holofoil [NM] 26.4",
-     "Riolu 76/135 (Plasma Storm)  - Reverse Holofoil [NM] 23.2"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "gggreensborough.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 29,
-  "pokemon": [],
-  "auto": [
-   "raw:all"
-  ],
-  "read": {
-   "raw:all": {
-    "products": 3000,
-    "in_stock": 1752,
-    "kept": 354,
-    "kept_5up": 171,
-    "pages": 12,
-    "samples": [
-     "M Blastoise EX 102/108 (XY - Evolutions)  - Holofoil [LP] 120.85",
-     "Rayquaza EX XY73 (XY Promos)  - Holofoil [LP] 107.4",
-     "Mewtwo EX 158/162 (XY - BREAKthrough)  - Holofoil [LP] 127.65",
-     "Breloom 3/107 (EX Deoxys)  - Reverse Holofoil [NM] 156.65",
-     "Pearl Medallion 347 (Modern Horizons 3)  - Borderless [NM] 45.65"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "www.goodgamesnorth.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 16,
-  "pokemon": [],
-  "auto": [
-   "raw:all"
-  ],
-  "read": {
-   "raw:all": {
-    "products": 3000,
-    "in_stock": 1928,
-    "kept": 268,
-    "kept_5up": 96,
-    "pages": 12,
-    "samples": [
-     "Mewtwo EX 61/162 (XY - BREAKthrough)  - Holofoil [NM] 22.5",
-     "M Steelix EX 109/114 (XY - Steam Siege)  - Holofoil [NM] 50.5",
-     "Pokemon Catcher Gold 111/108 (Dark Explorers)  - Holofoil [NM] 160.0",
-     "Charmeleon RC4/RC32 (Generations: Radiant Collection) [NM] 26.5",
-     "Chikorita RC1/RC32 (Generations: Radiant Collection) [NM] 22.5"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "www.goodgamescannington.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 13,
-  "pokemon": [
-   [
-    "pokemon-singles",
-    "Pokemon Singles",
-    557
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles"
-  ],
-  "read": {
-   "raw:pokemon-singles": {
-    "products": 557,
-    "in_stock": 556,
-    "kept": 152,
-    "kept_5up": 84,
-    "pages": 3,
-    "samples": [
-     "Computer Search 137/149 (Boundaries Crossed)  - Holofoil [NM] 25.5",
-     "Garchomp 90/124 (Dragons Exalted)  - Holofoil [LP] 23.5",
-     "Mewtwo Delta Species 12/113 (Delta Species)  - Holofoil [LP] 965.0",
-     "Dark Gyarados 36/109 (EX Team Rocket Returns) [LP] 74.5",
-     "Sableye 62/108 (Dark Explorers)  - Reverse Holofoil [LP] 33.0"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "goodgamesgoldcoast.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 250,
-  "pokemon": [],
-  "auto": [
-   "raw:android-netrunner-the-card-game",
-   "raw:arkham-horror-the-card-game-expansions"
-  ],
-  "read": {
-   "raw:android-netrunner-the-card-game": {
-    "products": 4,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:arkham-horror-the-card-game-expansions": {
-    "products": 57,
-    "in_stock": 7,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "real"
- },
- {
-  "domain": "millenniumcomics.com.au",
-  "platform": "",
-  "errors": [
-   "shopify: HTTPError HTTP Error 429: Too Many Requests",
-   "woo: HTTPError HTTP Error 429: Too Many Requests"
-  ]
- },
- {
-  "domain": "plentyofgames.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 189,
-  "pokemon": [
-   [
-    "pokemon-celebrations",
-    "Pokemon Celebrations Singles",
-    10
-   ],
-   [
-    "pokemon-psa-slabs",
-    "Pokemon PSA Slabs",
-    0
-   ],
-   [
-    "pokemon-singles-all",
-    "Pokemon Singles (All)",
-    1
-   ],
-   [
-    "pokemon-singles-instock",
-    "Pokemon Singles (Instock)",
-    0
-   ]
-  ],
-  "auto": [
-   "pokemon-psa-slabs",
-   "raw:pokemon-singles-all",
-   "raw:pokemon-singles-instock"
-  ],
-  "read": {
-   "pokemon-singles-instock": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   }
-  },
-  "photos": ""
- },
- {
-  "domain": "cardmerchantchristchurch.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 42,
-  "pokemon": [
-   [
-    "pokemon-singles",
-    "Pokemon Singles",
-    708
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles"
-  ],
-  "read": {
-   "raw:pokemon-singles": {
-    "products": 138,
-    "in_stock": 138,
-    "kept": 33,
-    "kept_5up": 30,
-    "pages": 1,
-    "samples": [
-     "Charizard (4/100) (Delta Species) [EX: Crystal Guardians] [Heavily Played Holofoil] 1077.0",
-     "Salamence ex (98/101) (Delta Species) [EX: Dragon Frontiers] [Moderately Played Holofoil] 859.7",
-     "Mew EX (RC24/RC25) [Black & White: Legendary Treasures] [Lightly Played Holofoil] 588.9",
-     "Blastoise EX (XY122) [XY: Black Star Promos] [Lightly Played Holofoil] 567.7",
-     "Venusaur EX (XY123) [XY: Black Star Promos] [Lightly Played Holofoil] 540.8"
-    ]
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "cardmerchanthamilton.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 201,
-  "pokemon": [
-   [
-    "pokemon-singles-instock",
-    "Pokemon Singles",
-    271
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles-instock"
-  ],
-  "read": {
-   "pokemon-singles-instock": {
-    "products": 238,
-    "in_stock": 237,
-    "kept": 27,
-    "kept_5up": 6,
-    "pages": 1,
-    "samples": [
-     "Gardevoir (109/108) [Black & White: Dark Explorers] [Moderately Played Holofoil] 1315.0",
-     "M Charizard EX (69/106) [XY: Flashfire] [Lightly Played Holofoil] 454.5",
-     "Lugia EX (108/135) [Black & White: Plasma Storm] [Lightly Played Holofoil] 294.5",
-     "Registeel EX (122/124) [Black & White: Dragons Exalted] [Near Mint Holofoil] 264.0",
-     "Ghetsis (115/116) [Black & White: Plasma Freeze] [Near Mint Holofoil] 252.0"
-    ]
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "cardmerchanthenderson.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 185,
-  "pokemon": [
-   [
-    "low-price-pokemon-singles",
-    "$7 Pokemon Singles",
-    53
-   ],
-   [
-    "pokemon-singles",
-    "Pokemon Singles",
-    324
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles",
-   "raw:low-price-pokemon-singles"
-  ],
-  "read": {
-   "raw:pokemon-singles": {
-    "products": 291,
-    "in_stock": 291,
-    "kept": 11,
-    "kept_5up": 11,
-    "pages": 2,
-    "samples": [
-     "M Charizard EX (101/108) [XY: Evolutions] [Near Mint / Lightly Played Holofoil] 200.0",
-     "M Gyarados EX (27/122) [XY: BREAKpoint] [Near Mint / Lightly Played Holofoil] 98.5",
-     "Lugia BREAK (79/124) [XY: Fates Collide] [Near Mint / Lightly Played Holofoil] 87.0",
-     "Steven (95/98) [XY: Ancient Origins] [Near Mint / Lightly Played Holofoil] 73.5",
-     "Meloetta (XY120) [XY: Black Star Promos] [Near Mint / Lightly Played Holofoil] 46.0"
-    ]
-   },
-   "raw:low-price-pokemon-singles": {
-    "products": 52,
-    "in_stock": 52,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "cardmerchantnelson.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 75,
-  "pokemon": [
-   [
-    "pokemon-singles",
-    "Pokemon Singles",
-    161
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles"
-  ],
-  "read": {
-   "raw:pokemon-singles": {
-    "products": 131,
-    "in_stock": 131,
-    "kept": 28,
-    "kept_5up": 28,
-    "pages": 1,
-    "samples": [
-     "Energy Switch (109/108) [XY: Roaring Skies] [Near Mint Holofoil] 42.5",
-     "Flareon EX (RC6/RC32) [Generations: Radiant Collection] [Lightly Played Holofoil] 147.9",
-     "Drowzee (74b/147) [Aquapolis] [Damaged Reverse Holofoil] 160.5",
-     "Rayquaza EX (85/124) [Black & White: Dragons Exalted] [Moderately Played Holofoil] 48.9",
-     "Mew (XY110) [XY: Black Star Promos] [Damaged Holofoil] 312.1"
-    ]
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "cardmerchanttauranga.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 35,
-  "pokemon": [],
-  "auto": [
-   "raw:all"
-  ],
-  "read": {
-   "raw:all": {
-    "products": 3000,
-    "in_stock": 292,
-    "kept": 15,
-    "kept_5up": 8,
-    "pages": 12,
-    "samples": [
-     "Gastly (64/99) [Platinum: Arceus] [Near Mint Reverse Holofoil] 48.7",
-     "Gyarados EX (123/122) [XY: BREAKpoint] [Moderately Played Holofoil] 263.1",
-     "Kangaskhan (5/64) [Jungle Unlimited] [Lightly Played Holofoil] 33.4"
-    ]
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "cardmerchantnewplymouth.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 34,
-  "pokemon": [
-   [
-    "pokemon-singles",
-    "Pokemon - Singles",
-    82
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles"
-  ],
-  "read": {
-   "raw:pokemon-singles": {
-    "products": 60,
-    "in_stock": 58,
-    "kept": 15,
-    "kept_5up": 15,
-    "pages": 1,
-    "samples": [
-     "Flareon EX (RC28/RC32) [XY: Generations] [Damaged Holofoil] 219.8",
-     "Flareon EX (RC6/RC32) [Generations: Radiant Collection] [Heavily Played Holofoil] 112.1",
-     "Sylveon EX (RC32/RC32) (Full Art) [Generations: Radiant Collection] [Near Mint Holofoil] 335.2",
-     "Gardevoir EX (RC30/RC32) [XY: Generations] [Lightly Played Holofoil] 156.9",
-     "Latios (XY79) (Full Art Promo) [XY: Black Star Promos] [Moderately Played Holofoil] 186.6"
-    ]
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "cardmerchantponsonby.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 123,
-  "pokemon": [
-   [
-    "pokemon-singles",
-    "Pokemon Singles",
-    28847
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles",
-   "raw:exploding-kittens-the-card-game"
-  ],
-  "read": {
-   "raw:pokemon-singles": {
-    "products": 3000,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 12,
-    "samples": []
-   },
-   "raw:exploding-kittens-the-card-game": {
-    "products": 7,
-    "in_stock": 7,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "tcgcollectornz.com",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 250,
-  "pokemon": [
-   [
-    "pokemon-japanese-singles",
-    "Pokémon Japanese Singles",
-    327
-   ],
-   [
-    "pokemon-singles-tcg-collector-nz",
-    "Pokemon Singles",
-    3314
-   ],
-   [
-    "pokemon-tcg-30th-celebration-singles",
-    "Pokémon TCG: 30th Celebration Singles",
-    103
-   ],
-   [
-    "pokemon-celebrations-classic-collection-singles-tcg-collector-nz",
-    "Pokemon: Celebrations Singles",
-    55
-   ],
-   [
-    "delta-reign-singles",
-    "Pokémon: Delta Reign Singles",
-    117
-   ],
-   [
-    "pokemon-go-tcg-collector-nz-1",
-    "Pokemon: GO! Singles",
-    34
-   ],
-   [
-    "pokemon-mega-evolution-base-set-singles",
-    "Pokemon: Mega Evolution: Base Set Singles",
-    147
-   ],
-   [
-    "pokemon-mega-evolution-chaos-rising-singles",
-    "Pokémon: Mega Evolution: Chaos Rising Singles",
-    71
-   ],
-   [
-    "pokemon-mega-evolution-perfect-order-singles",
-    "Pokemon: Mega Evolution: Perfect Order Singles",
-    40
-   ]
-  ],
-  "auto": [
-   "raw:delta-reign-singles",
-   "raw:pokemon-tcg-japanese",
-   "raw:pokemon-japanese-singles",
-   "raw:pokemon-go-tcg-collector-nz-1",
-   "raw:pokemon-singles-tcg-collector-nz",
-   "raw:pokemon-tcg-30th-celebration-singles"
-  ],
-  "read": {
-   "raw:delta-reign-singles": {
-    "products": 117,
-    "in_stock": 115,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:pokemon-tcg-japanese": {
-    "products": 70,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:pokemon-japanese-singles": {
-    "products": 325,
-    "in_stock": 324,
-    "kept": 5,
-    "kept_5up": 4,
-    "pages": 2,
-    "samples": []
-   },
-   "raw:pokemon-go-tcg-collector-nz-1": {
-    "products": 34,
-    "in_stock": 34,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "goblingames.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 248,
-  "pokemon": [
-   [
-    "pokemon-japan-singles-gl",
-    "Pokemon Japan Singles",
-    1146
-   ],
-   [
-    "pokemon-singles-gl",
-    "Pokemon Singles",
-    10457
-   ],
-   [
-    "pokemon-recent-restocks",
-    "Recently Restocked - Pokemon Singles",
-    1297
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles-gl",
-   "raw:pokemon-recent-restocks",
-   "raw:pokemon-japan-singles-gl"
-  ],
-  "read": {
-   "raw:pokemon-singles-gl": {
-    "products": 3000,
-    "in_stock": 1979,
-    "kept": 322,
-    "kept_5up": 85,
-    "pages": 12,
-    "samples": [
-     "Dark Gyarados 25/82 (Team Rocket)  - Unlimited [MP] 25.0",
-     "Snorlax 49/53 (WoTC Promo) [NM] 809.5",
-     "Mewtwo EX 2014 Michikazu Tsuda 54/113 (World Championship Decks) [NM] 21.5",
-     "Flareon EX RC6/RC32 (Generations: Radiant Collection)  - Holofoil [LP] 128.5",
-     "Gardevoir EX RC30/RC32 (Generations: Radiant Collection)  - Holofoil [MP] 106.5"
-    ]
-   },
-   "raw:pokemon-recent-restocks": {
-    "products": 1297,
-    "in_stock": 1272,
-    "kept": 91,
-    "kept_5up": 12,
-    "pages": 6,
-    "samples": [
-     "M Mewtwo EX 63/162 (XY - BREAKthrough)  - Holofoil [MP] 48.5",
-     "Gardevoir EX RC30/RC32 (Generations: Radiant Collection)  - Holofoil [MP] 106.5",
-     "Dark Gyarados 25/82 (Team Rocket)  - Unlimited [MP] 25.0",
-     "Genesect XY119 (XY Promos)  - Holofoil [LP] 28.5",
-     "Flareon EX RC6/RC32 (Generations: Radiant Collection)  - Holofoil [LP] 128.5"
-    ]
-   },
-   "raw:pokemon-japan-singles-gl": {
-    "products": 1146,
-    "in_stock": 954,
-    "kept": 48,
-    "kept_5up": 16,
-    "pages": 5,
-    "samples": [
-     "Eevee  (Neo Premium File 2) [LP] 70.0"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "turtleisland.co.nz",
-  "platform": "",
-  "errors": [
-   "shopify: HTTPError HTTP Error 429: Too Many Requests",
-   "woo: HTTPError HTTP Error 429: Too Many Requests"
-  ]
- },
- {
-  "domain": "tradelooptcg.co.nz",
-  "platform": "",
-  "errors": [
-   "shopify: HTTPError HTTP Error 404: Not Found",
-   "woo: HTTPError HTTP Error 404: Not Found"
-  ]
- },
- {
-  "domain": "www.collectallday.com",
-  "platform": "",
-  "errors": [
-   "shopify: HTTPError HTTP Error 404: Not Found",
-   "woo: HTTPError HTTP Error 404: Not Found"
-  ]
- },
- {
-  "domain": "magicatwillis.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 34,
-  "pokemon": [
-   [
-    "pokemon-cards",
-    "Pokemon Cards",
-    98
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-cards"
-  ],
-  "read": {
-   "raw:pokemon-cards": {
-    "products": 98,
-    "in_stock": 98,
-    "kept": 2,
-    "kept_5up": 2,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "unclear"
- },
- {
-  "domain": "ironknightgaming.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 71,
-  "pokemon": [],
-  "auto": [
-   "raw:other-collectible-card-games"
-  ],
-  "read": {
-   "raw:other-collectible-card-games": {
-    "products": 7,
-    "in_stock": 6,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "real"
- },
- {
-  "domain": "hobbylords.co.nz",
-  "platform": "",
-  "errors": [
-   "shopify: HTTPError HTTP Error 403: Forbidden",
-   "woo: HTTPError HTTP Error 403: Forbidden"
-  ]
- },
- {
-  "domain": "spellboundgames.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 133,
-  "pokemon": [
-   [
-    "pokemon-singles-all",
-    "Pokemon Singles (All)",
-    30800
-   ],
-   [
-    "pokemon-singles-instock",
-    "Pokemon Singles (Instock)",
-    3338
-   ],
-   [
-    "pokemon-trading-card-game-booster-box",
-    "Pokemon Trading Card Game Booster Box",
-    14
-   ],
-   [
-    "pokemon-booster-pack",
-    "Pokemon Trading Card Game Booster Pack",
-    29
-   ],
-   [
-    "pokemon-trading-card-game-box-set",
-    "Pokemon Trading Card Game Box and Tin Set",
-    44
-   ],
-   [
-    "pokemon-trading-card-game-elite-trainer-box",
-    "Pokemon Trading Card Game Elite Trainer Box",
-    40
-   ]
-  ],
-  "auto": [
-   "raw:pokemon-singles-all",
-   "raw:japanese-card-sleeves",
-   "raw:pokemon-singles-instock"
-  ],
-  "read": {
-   "pokemon-singles-instock": {
-    "products": 3000,
-    "in_stock": 2995,
-    "kept": 173,
-    "kept_5up": 101,
-    "pages": 12,
-    "samples": [
-     "Sylveon EX (RC32/RC32) (Full Art) [Generations: Radiant Collection] [NM / SP Holofoil] 395.5",
-     "M Tyranitar EX (43/98) [XY: Ancient Origins] [NM / SP Holofoil] 57.9",
-     "Mewtwo EX (62/162) [XY: BREAKthrough] [NM / SP Holofoil] 30.4",
-     "Articuno (25/83) [XY: Generations] [NM / SP Holofoil] 99.5",
-     "Meloetta EX (RC11/RC25) [Black & White: Legendary Treasures] [NM / SP Holofoil] 33.7"
-    ]
-   }
-  },
-  "photos": "stock"
- },
- {
-  "domain": "www.hobbymaster.co.nz",
-  "platform": "",
-  "errors": [
-   "shopify: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
-   "woo: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+  "names": [
+   "0313-artist-pokemon-cards:60",
+   "30th-anniversary-single-cards:188",
+   "akira-egawa-artist-pokemon-cards:155",
+   "asako-ito-artist-pokemon-cards:41",
+   "aya-kusube-artist-pokemon-cards:80",
+   "black-white:14",
+   "black-white-series-english:330",
+   "blastoise-pokemon-cards:38",
+   "bulbasaur-pokemon-cards:28",
+   "bw-black-star-promos:6",
+   "chaos-rising-single-cards:122",
+   "charizard-pokemon-cards:135",
+   "clefairy-pokemon-cards:40",
+   "diamond-pearl-platinum-series:179",
+   "eevee-pokemon-cards:83",
+   "ex-era-pokemon-cards:351",
+   "flareon-pokemon-cards:32",
+   "gardevoir-pokemon-cards:69",
+   "generations:117",
+   "gengar-pokemon-cards:72",
+   "growlithe-pokemon-cards:26",
+   "heartgold-soulsilver:55",
+   "heartgold-soulsilver-cards:163",
+   "hyogonosuke-artist-pokemon-cards:125",
+   "legendary-treasures:48",
+   "mahou-artist-cards-pokemon:90",
+   "mega-dream-ex:0",
+   "pokemon-singles-mega-evolution:188",
+   "mega-evolution-black-star-promos:49",
+   "miki-kudo-artist-pokemon-cards:79",
+   "mitsuhiro-arita-artist-pokemon-cards:457",
+   "okacheke-artist-pokemon-cards:105",
+   "okubo-artist-pokemon-cards:42",
+   "perfect-order-single-cards:124",
+   "pikachu-pokemon-cards:259",
+   "piplup-pokemon-cards:15",
+   "pitch-black:120",
+   "pokemon-go:88",
+   "pokemon-singles:0",
+   "pokemon-tcg-classic-blastoise:34",
+   "pokemon-tcg-classic-charizard:34",
+   "pokemon-tcg-classic-venusaur:34",
+   "vintage-pokemon-cards:776",
+   "ryoma-uratsuka-artist-pokemon-cards:61",
+   "saya-tsuruta-artist-pokemon-cards:141",
+   "scarlet-violet-base-set:258",
+   "scarlet-violet-black-star-promos:220",
+   "shibuzoh-artist-pokemon-cards:120",
+   "shinji-kanda-artist-pokemon-cards:46",
+   "sm-black-star-promos:245",
+   "sowsow-artist-cards-pokemon:142",
+   "stamped-promo-regional-exclusives:9",
+   "sui-artist-pokemon-cards:153",
+   "swsh-black-star-promos:298",
+   "tomokazu-komiya-artist-cards-pokemon:154",
+   "wotc-era-pokemon-cards:397",
+   "xy:146",
+   "xy-era:1671",
+   "yuka-morii-artist-pokemon-cards:189"
   ]
  },
  {
@@ -2620,167 +995,108 @@
     3859
    ]
   ],
-  "auto": [
-   "psa-graded-pokemon-cards",
-   "raw:pokemon-cards",
-   "raw:pokemon-singles",
-   "raw:pokemon-singles-banner",
-   "raw:japanese-pokemon-singles"
-  ],
-  "read": {
-   "psa-graded-pokemon-cards": {
-    "products": 46,
-    "in_stock": 44,
-    "kept": 44,
-    "kept_5up": 44,
-    "pages": 1,
-    "samples": [
-     "PSA 10 Porygon-Z Lv X [Japanese Temple of Anger] [New] 2500.0",
-     "PSA 10 Articuno (144) [Japanese Fossil] [New] 2400.0",
-     "PSA 10 Giovanni's Gyarados (130) [Japanese Gym 2] [New] 2200.0",
-     "PSA 8 Raichu Box Topper (S3/S4) [Legendary Collection) [New] 1500.0",
-     "PSA 8 Lugia EX (94/98) [Ancient Origins] [New] 1100.0"
-    ]
-   },
-   "raw:pokemon-cards": {
-    "products": 3000,
-    "in_stock": 640,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 12,
-    "samples": []
-   },
-   "raw:pokemon-singles": {
-    "products": 3000,
-    "in_stock": 2995,
-    "kept": 74,
-    "kept_5up": 1,
-    "pages": 12,
-    "samples": []
-   },
-   "raw:pokemon-singles-banner": {
-    "products": 269,
-    "in_stock": 269,
-    "kept": 46,
-    "kept_5up": 45,
-    "pages": 2,
-    "samples": [
-     "Mew (53/108) [XY: Evolutions] [Near Mint Holofoil] 69.25",
-     "Misty's Determination (108/108) [XY: Evolutions] [Near Mint Holofoil] 48.0",
-     "M Blastoise EX (22/108) [XY: Evolutions] [Near Mint Holofoil] 40.5",
-     "Zapdos (42/108) [XY: Evolutions] [Near Mint Holofoil] 20.0",
-     "Charizard (11/108) [XY: Evolutions] [Near Mint Reverse Holofoil] 165.0"
-    ]
-   }
-  },
-  "photos": "stock"
+  "names": [
+   "base-set-2:35",
+   "black-white:426",
+   "black-white-legendary-treasures:16",
+   "black-white-plasma-blast:52",
+   "black-white-plasma-freeze:35",
+   "ex-crystal-guardians:1",
+   "ex-delta-species:1",
+   "ex-deoxys:0",
+   "ex-dragon-frontiers:0",
+   "ex-emerald:0",
+   "ex-firered-leafgreen:1",
+   "ex-holon-phantoms:0",
+   "ex-legend-maker:1",
+   "ex-power-keepers:1",
+   "ex-team-rocket-returns:0",
+   "ex-unseen-forces:0",
+   "japanese-pokemon-singles:571",
+   "mega-evolution-black-star-promos:10",
+   "pokemon-mega-evolution-singles:1787",
+   "neo-destiny:31",
+   "neo-revelation:15",
+   "one-piece-singles:1610",
+   "one-piece-singles-banner:44",
+   "one-piece-singles-v2:1423",
+   "pokemon-booster-box-case:7",
+   "pokemon-booster-boxes:15",
+   "pokemon-booster-bundle:8",
+   "pokemon-cards:5888",
+   "pokemon-sealed:72",
+   "pokemon-singles:8311",
+   "pokemon-singles-banner:285",
+   "psa-graded-pokemon-cards:47",
+   "riftbound-singles:814",
+   "scarlet-violet-black-star-promo:21",
+   "pokemon-scarlet-and-violet-singles:948",
+   "scarlet-violet-base-set:201",
+   "japanese-booster-boxes-sealed:26",
+   "sun-moon-black-star-promos:13",
+   "pokemon-sun-and-moon-singles:3463",
+   "sun-moon-base-set-final:108",
+   "sv2a-pokemon-151:32",
+   "sv8a-terastal-festival:46",
+   "pokemon-sword-and-shield-singles:3859",
+   "sword-shield-base-set:142",
+   "sword-shield-black-star-promos:41",
+   "sword-shield-pokemon-go-final:56",
+   "xy-black-star-promos-final:7",
+   "xy-furious-fists:50",
+   "xy-phantom-forces:42",
+   "xy-ancient-origins:38",
+   "xy-base-set-final:38",
+   "xy-breakpoint:47",
+   "xy-breakthrough:64",
+   "xy-double-crisis:0",
+   "xy-evolutions:78",
+   "xy-fates-collide:59",
+   "xy-flashfire-final:50",
+   "xy-generations:13",
+   "xy-kalos-starter-set-final:0",
+   "xy-primal-clash:56",
+   "xy-roaring-skies:41",
+   "xy-steam-siege:70"
+  ]
  },
  {
-  "domain": "www.mrcollectable.com.au",
+  "domain": "ironknightgaming.co.nz",
   "platform": "shopify",
   "errors": [],
-  "n_collections": 125,
-  "pokemon": [
-   [
-    "pokemon-graded-cards",
-    "Pokemon Graded Cards",
-    17
-   ],
-   [
-    "pokemon-singles",
-    "Pokemon Singles",
-    2
-   ]
-  ],
-  "auto": [
-   "pokemon-graded-cards",
-   "raw:pokemon-singles",
-   "raw:japanese-pokemon-sets"
-  ],
-  "read": {
-   "pokemon-graded-cards": {
-    "products": 16,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:pokemon-singles": {
-    "products": 2,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:japanese-pokemon-sets": {
-    "products": 23,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": ""
- },
- {
-  "domain": "goodgames.com.au",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 250,
+  "n_collections": 71,
   "pokemon": [],
-  "auto": [
-   "raw:android-netrunner-the-card-game",
-   "raw:arkham-horror-the-card-game-expansions"
-  ],
-  "read": {
-   "raw:android-netrunner-the-card-game": {
-    "products": 4,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:arkham-horror-the-card-game-expansions": {
-    "products": 57,
-    "in_stock": 7,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": "real"
+  "names": [
+   "cyberpunk-tcg-singles:15",
+   "fabtcg-singles:2472",
+   "lorcana-singles-in-stock:1451",
+   "mtg-singles-instock:14940",
+   "pokemon-sealed:13",
+   "recently-restocked-fab-singles-1:83",
+   "recently-restocked-magic-the-gathering-singles-2-0:583",
+   "riftbound-singles-in-stock:816",
+   "riftbound-singles-recently-restocked:33",
+   "sorcery-tcg-singles:283",
+   "swu-singles:1081"
+  ]
  },
  {
-  "domain": "tcg.goodgames.com.au",
+  "domain": "cardmerchanttauranga.co.nz",
   "platform": "shopify",
   "errors": [],
-  "n_collections": 0,
+  "n_collections": 35,
   "pokemon": [],
-  "auto": [
-   "raw:all"
-  ],
-  "read": {
-   "raw:all": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   }
-  },
-  "photos": ""
+  "names": [
+   "all-in-stock-not-including-singles:830",
+   "one-piece-singles-1:3",
+   "pokemon-sealed:40"
+  ]
  },
  {
   "domain": "otakumart.co.nz",
   "platform": "shopify",
   "errors": [],
-  "n_collections": 250,
+  "n_collections": 964,
   "pokemon": [
    [
     "151-singles-pokemon-tcg",
@@ -2941,720 +1257,619 @@
     "dragons-exalted-singles-pokemon-tcg",
     "Dragons Exalted Singles | Pokémon TCG",
     143
+   ],
+   [
+    "emerald-singles-pokemon-tcg",
+    "Emerald Singles | Pokémon TCG",
+    204
+   ],
+   [
+    "emerging-powers-singles-pokemon-tcg",
+    "Emerging Powers Singles | Pokémon TCG",
+    108
+   ],
+   [
+    "evolutions-singles-pokemon-tcg",
+    "Evolutions Singles | Pokémon TCG",
+    133
+   ],
+   [
+    "evolving-skies-singles-pokemon-tcg",
+    "Evolving Skies Singles | Pokémon TCG",
+    255
+   ],
+   [
+    "expedition-base-set-singles-pokemon-tcg",
+    "Expedition Base Set Singles | Pokémon TCG",
+    165
+   ],
+   [
+    "fates-collide-singles-pokemon-tcg",
+    "Fates Collide Singles | Pokémon TCG",
+    145
+   ],
+   [
+    "firered-leafgreen-singles-pokemon-tcg",
+    "FireRed & LeafGreen Singles | Pokémon TCG",
+    117
+   ],
+   [
+    "flashfire-singles-pokemon-tcg",
+    "Flashfire Singles | Pokémon TCG",
+    129
    ]
   ],
-  "auto": [
-   "raw:collectible-cards",
-   "raw:all-pokemon-tcg-singles",
-   "raw:arceus-singles-pokemon-tcg",
-   "raw:deoxys-singles-pokemon-tcg",
-   "raw:dragon-singles-pokemon-tcg",
-   "raw:breakpoint-singles-pokemon-tcg"
-  ],
-  "read": {
-   "raw:collectible-cards": {
-    "products": 32,
-    "in_stock": 5,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   },
-   "raw:all-pokemon-tcg-singles": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   },
-   "raw:arceus-singles-pokemon-tcg": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   },
-   "raw:deoxys-singles-pokemon-tcg": {
-    "products": 0,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 0,
-    "samples": []
-   }
-  },
-  "photos": "real"
- },
- {
-  "domain": "cardnova.co.nz",
-  "platform": "shopify",
-  "errors": [],
-  "n_collections": 52,
-  "pokemon": [
-   [
-    "graded-cards",
-    "Graded Cards",
-    94
-   ],
-   [
-    "pokemon",
-    "Pokémon Graded Cards",
-    91
-   ]
-  ],
-  "auto": [
-   "pokemon"
-  ],
-  "read": {
-   "pokemon": {
-    "products": 91,
-    "in_stock": 0,
-    "kept": 0,
-    "kept_5up": 0,
-    "pages": 1,
-    "samples": []
-   }
-  },
-  "photos": ""
- },
- {
-  "domain": "darkwolfcollectibles.com.au",
-  "platform": "woo",
-  "errors": [
-   "shopify: JSONDecodeError Expecting value: line 2 column 1 (char 2)"
-  ],
-  "categories": [
-   [
-    "card-storage-and-accessories",
-    "Card Storage And Accessories",
-    1
-   ],
-   [
-    "chainsaw-man",
-    "Chainsaw Man",
-    1
-   ],
-   [
-    "collectibles",
-    "Collectibles",
-    146
-   ],
-   [
-    "uncategorized",
-    "Dark Wolf Collectibles (No Category)",
-    2
-   ],
-   [
-    "demon-slayer",
-    "Demon Slayer",
-    15
-   ],
-   [
-    "disney",
-    "Disney Collectibles",
-    1
-   ],
-   [
-    "disney-lorcana-tcg",
-    "Disney Lorcana tcg",
-    1
-   ],
-   [
-    "dragonball",
-    "Dragon Ball",
-    31
-   ],
-   [
-    "dragonball-trading-card-game-tcg",
-    "Dragonball Trading Card Game (TCG)",
-    2
-   ],
-   [
-    "favourites",
-    "Favourites",
-    4
-   ],
-   [
-    "jujutsu-kaisen",
-    "Jujutsu Kaisen",
-    3
-   ],
-   [
-    "magic-the-gathering",
-    "Magic: The Gathering",
-    1
-   ],
-   [
-    "marvel-vs-dc",
-    "Marvel vs. DC!",
-    5
-   ],
-   [
-    "my-hero-academia",
-    "My Hero Academia",
-    8
-   ],
-   [
-    "naruto",
-    "Naruto",
-    48
-   ],
-   [
-    "new-arrivals",
-    "New arrivals",
-    173
-   ],
-   [
-    "one-piece",
-    "One Piece",
-    27
-   ],
-   [
-    "pokemon",
-    "Pokemon",
-    28
-   ],
-   [
-    "pokemon-trading-cards",
-    "Pokemon Trading Cards",
-    28
-   ],
-   [
-    "pre-order",
-    "Pre-Order",
-    9
-   ],
-   [
-    "sale",
-    "Sale",
-    14
-   ],
-   [
-    "tabletop-rpg-and-board-games",
-    "tabletop RPG and board games",
-    38
-   ],
-   [
-    "trading-card-games",
-    "Trading Card Games",
-    46
-   ],
-   [
-    "yu-gi-oh",
-    "Yu-Gi-Oh!",
-    1
-   ]
+  "names": [
+   "151-singles-pokemon-tcg:221",
+   "2014-mega-tin-singles-yu-gi-oh-tcg:290",
+   "2017-mega-tin-singles-yu-gi-oh-tcg:321",
+   "2018-mega-tin-singles-yu-gi-oh-tcg:311",
+   "2019-gold-sarcophagus-tin-mega-pack-singles-yu-gi-oh-tcg:285",
+   "2020-tin-of-lost-memories-mega-pack-singles-yu-gi-oh-tcg:249",
+   "2021-tin-of-ancient-battles-singles-yu-gi-oh-tcg:258",
+   "2022-tin-of-the-pharaohs-gods-singles-yu-gi-oh-tcg:275",
+   "25th-anniversary-rarity-collection-ii-singles-yu-gi-oh-tcg:567",
+   "25th-anniversary-rarity-collection-singles-yu-gi-oh-tcg:567",
+   "25th-anniversary-tin-dueling-heroes-singles-yu-gi-oh-tcg:328",
+   "25th-anniversary-tin-dueling-mirrors-singles-yu-gi-oh-tcg:400",
+   "30th-celebration-singles-pokemon-tcg:199",
+   "500-years-in-the-future-singles-one-piece-card-game:104",
+   "absolute-powerforce-singles-yu-gi-oh-tcg:113",
+   "abyss-rising-singles-yu-gi-oh-tcg:112",
+   "advent-calendar-2018-singles-yu-gi-oh-tcg:24",
+   "advent-calendar-2019-singles-yu-gi-oh-tcg:24",
+   "adventures-in-the-forgotten-realms-singles-magic-the-gathering:896",
+   "aether-revolt-singles-magic-the-gathering:427",
+   "aetherdrift-singles-magic-the-gathering:1087",
+   "age-of-overlord-singles-yu-gi-oh-tcg:127",
+   "alara-reborn-singles-magic-the-gathering:151",
+   "all-flesh-and-blood-singles:333",
+   "all-magic-the-gathering-singles:115873",
+   "all-pokemon-tcg:9563",
+   "all-pokemon-tcg-sealed:2550",
+   "all-pokemon-tcg-singles:30790",
+   "all-riftbound-singles:74",
+   "all-yu-gi-oh-tcg-singles:47212",
+   "alliance-insight-singles-yu-gi-oh-tcg:126",
+   "alliances-singles-magic-the-gathering:300",
+   "alpha-singles-sorcery-contested-realm-tcg:122",
+   "amazing-defenders-singles-yu-gi-oh-tcg:75",
+   "amonkhet-singles-magic-the-gathering:464",
+   "ancient-guardians-singles-yu-gi-oh-tcg:75",
+   "ancient-origins-singles-pokemon-tcg:122",
+   "ancient-prophecy-singles-yu-gi-oh-tcg:113",
+   "antiquities-singles-magic-the-gathering:102",
+   "apocalypse-singles-magic-the-gathering:143",
+   "arceus-singles-pokemon-tcg:117",
+   "archenemy-singles-magic-the-gathering:150",
+   "archenemy-nicol-bolas-singles-magic-the-gathering:131",
+   "arthurian-legends-singles-sorcery-contested-realm-tcg:270",
+   "ascended-heroes-singles-pokemon-tcg:582",
+   "assassins-creed-singles-magic-the-gathering:367",
+   "astral-pack-eight-singles-yu-gi-oh-tcg:27",
+   "astral-radiance-singles-pokemon-tcg:264",
+   "avacyn-restored-singles-magic-the-gathering:258",
+   "avatar-the-last-airbender-singles-magic-the-gathering:1010",
+   "awakening-of-the-new-era-singles-one-piece-card-game:231",
+   "battle-for-zendikar-singles-magic-the-gathering:402",
+   "battle-of-chaos-singles-yu-gi-oh-tcg:109",
+   "battle-pack-2-war-of-the-giants-singles-yu-gi-oh-tcg:427",
+   "battle-pack-3-monster-league-singles-yu-gi-oh-tcg:457",
+   "battle-pack-epic-dawn-singles-yu-gi-oh-tcg:440",
+   "battle-royale-box-set-singles-magic-the-gathering:0",
+   "battle-styles-singles-pokemon-tcg:195",
+   "battlebond-singles-magic-the-gathering:286",
+   "battles-of-legend-monstrous-revenge-singles-yu-gi-oh-tcg:127",
+   "battles-of-legend-armageddon-singles-yu-gi-oh-tcg:94",
+   "battles-of-legend-chapter-1-singles-yu-gi-oh-tcg:199",
+   "battles-of-legend-crystal-revenge-singles-yu-gi-oh-tcg:107",
+   "battles-of-legend-heros-revenge-singles-yu-gi-oh-tcg:94",
+   "battles-of-legend-relentless-revenge-singles-yu-gi-oh-tcg:105",
+   "battles-of-legend-terminal-revenge-singles-yu-gi-oh-tcg:140",
+   "beatdown-box-set-singles-magic-the-gathering:0",
+   "beta-singles-sorcery-contested-realm-tcg:338",
+   "betrayers-of-kamigawa-singles-magic-the-gathering:165",
+   "beyond-generations-singles-dragon-ball-super-card-game:308",
+   "black-white-black-star-promo-singles-pokemon-tcg:159",
+   "black-white-singles-pokemon-tcg:152",
+   "blazing-vortex-singles-yu-gi-oh-tcg:107",
+   "bloomburrow-singles-magic-the-gathering:1127",
+   "born-of-the-gods-singles-magic-the-gathering:207",
+   "boundaries-crossed-singles-pokemon-tcg:173",
+   "breakers-of-shadow-singles-yu-gi-oh-tcg:101",
+   "breakpoint-singles-pokemon-tcg:144",
+   "breakthrough-singles-pokemon-tcg:194",
+   "brilliant-stars-singles-pokemon-tcg:246",
+   "brothers-of-legend-singles-yu-gi-oh-tcg:95",
+   "burning-shadows-singles-pokemon-tcg:205",
+   "burst-of-destiny-singles-yu-gi-oh-tcg:107",
+   "celebrations-classic-collection-pokemon-tcg:25",
+   "celebrations-pokemon-tcg:30",
+   "celestial-storm-singles-pokemon-tcg:205",
+   "champions-path-singles-pokemon-tcg:82",
+   "champions-of-kamigawa-singles-magic-the-gathering:307",
+   "chaos-impact-singles-yu-gi-oh-tcg:109",
+   "chilling-reign-singles-pokemon-tcg:248",
+   "chronicles-singles-magic-the-gathering:125",
+   "circuit-break-singles-yu-gi-oh-tcg:105",
+   "clash-of-rebellions-singles-yu-gi-oh-tcg:111",
+   "classic-sixth-edition-singles-magic-the-gathering:348",
+   "code-of-the-duelist-singles-yu-gi-oh-tcg:105",
+   "coldsnap-singles-magic-the-gathering:219",
+   "coldsnap-theme-decks-singles-magic-the-gathering:62",
+   "collectible-tins-2012-singles-yu-gi-oh-tcg:23",
+   "collectors-boxes-singles-yu-gi-oh-tcg:4",
+   "commander-2011-singles-magic-the-gathering:338",
+   "commander-2013-singles-magic-the-gathering:371",
+   "commander-2014-singles-magic-the-gathering:366",
+   "commander-2015-singles-magic-the-gathering:381",
+   "commander-2016-singles-magic-the-gathering:379",
+   "commander-2017-singles-magic-the-gathering:329",
+   "commander-2018-singles-magic-the-gathering:362",
+   "commander-2019-singles-magic-the-gathering:355",
+   "commander-2020-singles-magic-the-gathering:322",
+   "commander-2021-singles-magic-the-gathering:435",
+   "commander-anthology-singles-magic-the-gathering:359",
+   "commander-anthology-volume-ii-singles-magic-the-gathering:331",
+   "commander-legends-singles-magic-the-gathering:783",
+   "commander-legends-battle-for-baldurs-gate-singles-magic-the-gathering:951",
+   "commander-masters-singles-magic-the-gathering:1591",
+   "conflux-singles-magic-the-gathering:149",
+   "conspiracy-singles-magic-the-gathering:220",
+   "conspiracy-take-the-crown-singles-magic-the-gathering:234",
+   "core-set-2019-singles-magic-the-gathering:432",
+   "core-set-2020-singles-magic-the-gathering:506",
+   "core-set-2021-singles-magic-the-gathering:609",
+   "cosmic-eclipse-singles-pokemon-tcg:286",
+   "cosmo-blazer-singles-yu-gi-oh-tcg:112",
+   "crimson-crisis-singles-yu-gi-oh-tcg:113",
+   "crimson-invasion-singles-pokemon-tcg:151",
+   "critical-blow-singles-dragon-ball-super-card-game:225",
+   "cross-spirits-singles-dragon-ball-super-card-game:244",
+   "cross-worlds-singles-dragon-ball-super-card-game:138",
+   "crossed-souls-singles-yu-gi-oh-tcg:107",
+   "crossover-breakers-singles-yu-gi-oh-tcg:105",
+   "crown-zenith-singles-pokemon-tcg:231",
+   "crystal-guardians-singles-pokemon-tcg:200",
+   "cybernetic-horizon-singles-yu-gi-oh-tcg:105",
+   "cyberstorm-access-singles-yu-gi-oh-tcg:107",
+   "dark-ascension-singles-magic-the-gathering:167",
+   "dark-beginning-2-singles-yu-gi-oh-tcg:250",
+   "dark-crisis-25th-anniversary-edition-singles-yu-gi-oh-tcg:106",
+   "dark-explorers-singles-pokemon-tcg:134",
+   "dark-neostorm-singles-yu-gi-oh-tcg:105",
+   "dark-revelation-volume-1-singles-yu-gi-oh-tcg:267",
+   "dark-revelation-volume-2-singles-yu-gi-oh-tcg:224",
+   "dark-saviors-singles-yu-gi-oh-tcg:60",
+   "darkness-ablaze-singles-pokemon-tcg:221",
+   "darksteel-singles-magic-the-gathering:166",
+   "darkwing-blast-singles-yu-gi-oh-tcg:107",
+   "dawn-of-majesty-singles-yu-gi-oh-tcg:106",
+   "dawn-of-the-z-legends-singles-dragon-ball-super-card-game:184",
+   "deckmasters-singles-magic-the-gathering:56",
+   "delta-species-singles-pokemon-tcg:224",
+   "demo-deck-2016-singles-yu-gi-oh-tcg:20",
+   "deoxys-singles-pokemon-tcg:210"
   ]
  },
  {
-  "domain": "northernbeachespokemon.com.au",
-  "platform": "woo",
-  "errors": [
-   "shopify: JSONDecodeError Expecting value: line 1 column 1 (char 0)"
-  ],
-  "categories": [
+  "domain": "tcgcollectornz.com",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 522,
+  "pokemon": [
    [
-    "151",
-    "151",
-    9
+    "pokemon-japanese-singles",
+    "Pokémon Japanese Singles",
+    327
    ],
    [
-    "30th-celebrations",
-    "30th Celebrations",
-    8
+    "pokemon-singles-tcg-collector-nz",
+    "Pokemon Singles",
+    3314
    ],
    [
-    "ancient-origins",
-    "Ancient Origins",
-    5
+    "pokemon-tcg-30th-celebration-singles",
+    "Pokémon TCG: 30th Celebration Singles",
+    103
    ],
    [
-    "arceus",
-    "Arceus",
-    12
+    "pokemon-celebrations-classic-collection-singles-tcg-collector-nz",
+    "Pokemon: Celebrations Singles",
+    55
    ],
    [
-    "ascended-heroes",
-    "Ascended Heroes",
-    42
+    "delta-reign-singles",
+    "Pokémon: Delta Reign Singles",
+    117
    ],
    [
-    "astral-radiance",
-    "Astral Radiance",
-    18
+    "pokemon-go-tcg-collector-nz-1",
+    "Pokemon: GO! Singles",
+    34
    ],
    [
-    "battle-styles",
-    "Battle Styles",
-    5
-   ],
-   [
-    "black-white",
-    "Black &amp; White",
-    8
-   ],
-   [
-    "black-bolt",
-    "Black Bolt",
-    14
-   ],
-   [
-    "boundries-crossed",
-    "Boundries Crossed",
-    2
-   ],
-   [
-    "breakpoint",
-    "Breakpoint",
-    4
-   ],
-   [
-    "breakthrough",
-    "Breakthrough",
-    4
-   ],
-   [
-    "brilliant-stars",
-    "Brilliant Stars",
-    9
-   ],
-   [
-    "burning-shadows",
-    "Burning Shadows",
-    6
-   ],
-   [
-    "call-of-legends",
-    "Call of Legends",
-    6
-   ],
-   [
-    "celebrations",
-    "Celebrations",
-    53
-   ],
-   [
-    "celestial-storm",
-    "Celestial Storm",
-    7
-   ],
-   [
-    "chaos-rising",
-    "Chaos Rising",
-    38
-   ],
-   [
-    "chilling-reigns",
-    "Chilling Reigns",
-    12
-   ],
-   [
-    "chinese-cards",
-    "Chinese Cards",
-    4
-   ],
-   [
-    "chinese-one-piece-singles",
-    "Chinese One Piece Singles",
-    1
-   ],
-   [
-    "chinese-singles",
-    "Chinese Singles",
-    6
-   ],
-   [
-    "cosmic-eclispe",
-    "Cosmic Eclispe",
-    17
-   ],
-   [
-    "crimson-invasion",
-    "Crimson Invasion",
-    2
-   ],
-   [
-    "crown-zenith",
-    "Crown Zenith",
-    66
-   ],
-   [
-    "crystal-guardians",
-    "Crystal Guardians",
-    3
-   ],
-   [
-    "dark-explorers",
-    "Dark Explorers",
-    1
-   ],
-   [
-    "darkness-ablaze",
-    "Darkness Ablaze",
-    4
-   ],
-   [
-    "delta-reign",
-    "Delta Reign",
-    3
-   ],
-   [
-    "destined-rivals",
-    "Destined Rivals",
-    40
-   ],
-   [
-    "diamond-pearl",
-    "Diamond &amp; Pearl",
-    29
-   ],
-   [
-    "dragon-ball-z",
-    "Dragon Ball Z",
-    10
-   ],
-   [
-    "dragon-frontiers",
-    "Dragon Frontiers",
-    3
-   ],
-   [
-    "dragons-exalted",
-    "Dragons Exalted",
-    1
-   ],
-   [
-    "eb01",
-    "EB01",
-    18
-   ],
-   [
-    "eb02",
-    "EB02",
-    3
-   ],
-   [
-    "eb03",
-    "EB03",
-    19
-   ],
-   [
-    "eb04",
-    "EB04",
-    12
-   ],
-   [
-    "emerald",
-    "Emerald",
-    3
-   ],
-   [
-    "evolutions",
-    "Evolutions",
-    25
-   ],
-   [
-    "evolving-skies",
-    "Evolving Skies",
-    7
-   ],
-   [
-    "fates-collide",
-    "Fates Collide",
-    6
-   ],
-   [
-    "flashfire",
-    "Flashfire",
-    2
-   ],
-   [
-    "forbidden-light",
-    "Forbidden Light",
-    6
-   ],
-   [
-    "furious-fists",
-    "Furious Fists",
-    5
-   ],
-   [
-    "fusion-strike",
-    "Fusion Strike",
-    8
-   ],
-   [
-    "generations",
-    "Generations",
-    8
-   ],
-   [
-    "graded-cards",
-    "Graded Cards",
+    "pokemon-mega-evolution-base-set-singles",
+    "Pokemon: Mega Evolution: Base Set Singles",
     147
    ],
    [
-    "great-encounters",
-    "Great Encounters",
-    2
+    "pokemon-mega-evolution-chaos-rising-singles",
+    "Pokémon: Mega Evolution: Chaos Rising Singles",
+    71
    ],
    [
-    "guardians-rising",
-    "Guardians Rising",
-    6
+    "pokemon-mega-evolution-perfect-order-singles",
+    "Pokemon: Mega Evolution: Perfect Order Singles",
+    40
    ],
    [
-    "heartgold-soulsilver",
-    "Heartgold &amp; Soulsilver",
-    8
-   ],
-   [
-    "hidden-fates",
-    "Hidden Fates",
-    19
-   ],
-   [
-    "holon-phantoms",
-    "Holon Phantoms",
-    4
-   ],
-   [
-    "japanese-one-piece-singles",
-    "Japanese One Piece Singles",
-    61
-   ],
-   [
-    "japanese-singles",
-    "Japanese Singles",
-    488
-   ],
-   [
-    "japanese-vintage",
-    "Japanese Vintage",
-    47
-   ],
-   [
-    "journey-together",
-    "Journey Together",
-    16
-   ],
-   [
-    "legend-maker",
-    "Legend Maker",
-    8
-   ],
-   [
-    "legendary-treasures",
-    "Legendary Treasures",
-    3
-   ],
-   [
-    "legends-awakened",
-    "Legends Awakened",
-    13
-   ],
-   [
-    "lost-origins",
-    "Lost Origins",
-    12
-   ],
-   [
-    "lost-thunder",
-    "Lost Thunder",
-    9
-   ],
-   [
-    "majestic-dawn",
-    "Majestic Dawn",
-    4
-   ],
-   [
-    "mega-evolutions",
-    "Mega Evolutions",
-    24
-   ],
-   [
-    "mysterious-treasures",
-    "Mysterious Treasures",
+    "pokemon-mega-evolution-phantasmal-flames-singles",
+    "Pokemon: Mega Evolution: Phantasmal Flames Singles",
     20
    ],
    [
-    "next-destinies",
-    "Next Destinies",
-    1
+    "pitch-black-singles",
+    "Pokémon: Pitch Black Singles",
+    71
    ],
    [
-    "noble-victories",
-    "Noble Victories",
-    2
-   ],
-   [
-    "obsidian-flames",
-    "Obsidian Flames",
-    16
-   ],
-   [
-    "one-piece",
-    "One Piece",
-    788
-   ],
-   [
-    "one-piece-playset",
-    "One Piece Playset",
-    33
-   ],
-   [
-    "one-piece-singles",
-    "One Piece Singles",
-    786
-   ],
-   [
-    "op01",
-    "OP01",
-    33
-   ],
-   [
-    "op02",
-    "OP02",
-    19
-   ],
-   [
-    "op03",
-    "OP03",
-    17
-   ],
-   [
-    "op04",
-    "OP04",
-    18
-   ],
-   [
-    "op05",
-    "OP05",
-    39
-   ],
-   [
-    "op06",
-    "OP06",
-    46
-   ],
-   [
-    "op07",
-    "OP07",
-    43
-   ],
-   [
-    "op08",
-    "OP08",
-    32
-   ],
-   [
-    "op09",
-    "OP09",
-    29
-   ],
-   [
-    "op10",
-    "OP10",
-    39
-   ],
-   [
-    "op11",
-    "OP11",
-    22
-   ],
-   [
-    "op12",
-    "OP12",
-    42
-   ],
-   [
-    "op13",
-    "OP13",
-    37
-   ],
-   [
-    "op14",
-    "OP14",
-    18
-   ],
-   [
-    "op15",
-    "OP15",
-    17
-   ],
-   [
-    "op16-one-piece-singles",
-    "OP16",
-    29
-   ],
-   [
-    "op17",
-    "OP17",
-    21
-   ],
-   [
-    "op18",
-    "OP18",
-    2
-   ],
-   [
-    "p",
-    "P",
-    38
-   ],
-   [
-    "paldea-evolved",
-    "Paldea Evolved",
-    23
-   ],
-   [
-    "paldean-fates",
-    "Paldean Fates",
-    8
-   ],
-   [
-    "paradox-rift",
-    "Paradox Rift",
-    31
-   ],
-   [
-    "perfect-order",
-    "Perfect Order",
-    24
-   ],
-   [
-    "phantasmal-flames",
-    "Phantasmal Flames",
+    "pokemon-scarlet-violet-151-singles",
+    "Pokemon: Scarlet & Violet 151 Singles",
     25
    ],
    [
-    "phantom-forces",
-    "Phantom Forces",
-    6
+    "pokemon-scarlet-violet-base-set-singles",
+    "Pokemon: Scarlet & Violet Base Set Singles",
+    93
    ],
    [
-    "pitch-black",
-    "Pitch Black",
-    16
+    "pokemon-scarlet-violet-black-bolt-white-flare-singles",
+    "Pokemon: Scarlet & Violet Black Bolt & White Flare Singles",
+    805
    ],
    [
-    "plasma-blast",
-    "Plasma Blast",
+    "pokemon-scarlet-violet-black-bolt-singles",
+    "Pokemon: Scarlet & Violet Black Bolt Singles",
+    73
+   ],
+   [
+    "pokemon-scarlet-violet-destined-rivals-singles",
+    "Pokemon: Scarlet & Violet Destined Rivals Singles",
+    57
+   ],
+   [
+    "pokemon-scarlet-violet-journey-together-1",
+    "Pokemon: Scarlet & Violet Journey Together Singles",
+    106
+   ],
+   [
+    "scarlet-violet-obsidian-flames",
+    "Pokemon: Scarlet & Violet Obsidian Flames Singles",
+    78
+   ],
+   [
+    "pokemon-scarlet-violet-paldea-evolved-singles",
+    "Pokémon: Scarlet & Violet Paldea Evolved Singles",
+    107
+   ],
+   [
+    "pokemon-paldean-fates-singles",
+    "Pokemon: Scarlet & Violet Paldean Fates Singles",
+    57
+   ],
+   [
+    "pokemon-scarlet-violet-paradox-rift-singles",
+    "Pokemon: Scarlet & Violet Paradox Rift Singles",
+    58
+   ],
+   [
+    "pokemon-scarlet-violet-prismatic-evolutions-singles",
+    "Pokemon: Scarlet & Violet Prismatic Evolutions Singles",
+    64
+   ],
+   [
+    "pokemon-scarlet-violet-shrouded-fable-singles",
+    "Pokemon: Scarlet & Violet Shrouded Fable Singles",
+    15
+   ],
+   [
+    "pokemon-scarlet-violet-stellar-crown-singles",
+    "Pokemon: Scarlet & Violet Stellar Crown Singles",
+    100
+   ],
+   [
+    "pokemon-scarlet-violet-surging-sparks-singles",
+    "Pokémon: Scarlet & Violet Surging Sparks Singles",
+    107
+   ],
+   [
+    "pokemon-scarlet-violet-temporal-forces-singles",
+    "Pokémon: Scarlet & Violet Temporal Forces Singles",
+    142
+   ],
+   [
+    "pokemon-scarlet-violet-twilight-masquerade-singles",
+    "Pokemon: Scarlet & Violet Twilight Masquerade Singles",
+    59
+   ],
+   [
+    "pokemon-scarlet-violet-white-flare-singles",
+    "Pokemon: Scarlet & Violet White Flare Singles",
+    73
+   ],
+   [
+    "pokemon-lost-origin-singles-tcg-collector-nz",
+    "Pokemon: Sword & Shield  Lost Origin Singles",
+    59
+   ],
+   [
+    "pokemon-astral-radiance-tcg-collector-nz",
+    "Pokemon: Sword & Shield Astral Radiance Singles",
+    38
+   ],
+   [
+    "pokemon-brilliant-stars-tcg-collector-nz",
+    "Pokemon: Sword & Shield Brilliant Stars Singles",
+    44
+   ],
+   [
+    "pokemon-tcg-sword-shield-chilling-reign-tcg-collector-nz",
+    "Pokemon: Sword & Shield Chilling Reign Singles",
+    58
+   ],
+   [
+    "pokemon-silver-tempest-singles-tcg-collector-nz",
+    "Pokemon: Sword & Shield Silver Tempest Singles",
+    85
+   ],
+   [
+    "pokemon-trick-or-trade-tcg-collector-nz",
+    "Pokemon: Trick or Trade Singles",
     1
-   ],
-   [
-    "plasma-freeze",
-    "Plasma Freeze",
-    2
-   ],
-   [
-    "plasma-storm",
-    "Plasma Storm",
-    2
    ]
+  ],
+  "names": [
+   "all-singles-tcg-collector-nz:30774",
+   "chinese-pokemon-tcg:15",
+   "disney-lorcana-all-singles:2662",
+   "disney-lorcana-archazias-island:172",
+   "lorcana-attack-of-the-vine-singles:224",
+   "disney-lorcana-azurite-sea-singles:172",
+   "disney-lorcana-fabled-singles:249",
+   "disney-lorcana-hyperia-city-singles:302",
+   "disney-lorcana-inklandssingles:120",
+   "disney-lorcana-reign-of-jafar-cold-foil-singles:70",
+   "disney-lorcana-reign-of-jafar-singles:231",
+   "disney-lorcana-rise-of-the-floodborn-singles:108",
+   "disney-lorcana-shimmering-skies:150",
+   "disney-lorcana-the-first-chapter-singles:140",
+   "disney-lorcana-ursulas-return-singles:107",
+   "disney-lorcana-whispers-in-the-well-singles:196",
+   "disney-lorcana-winterspell-singles:229",
+   "dragon-ball-super-fusion-world-manga-booster-01-singles:0",
+   "final-fantasy-singles-tcg-collector-nz:0",
+   "magic-the-gathering-aetherdrift-commander-singles:75",
+   "magic-the-gathering-aetherdrift-singles:324",
+   "magic-the-gathering-assassins-creed-singles:50",
+   "magic-the-gathering-avatar-the-last-airbender-singles:217",
+   "magic-the-gathering-bloomburrow-singles:137",
+   "commander-legends-sealed:42",
+   "magic-the-gathering-commander-masters-singles:53",
+   "dominaria-remastered-singles:84",
+   "magic-the-gathering-duskmourn-commander-singles:33",
+   "magic-the-gathering-duskmourn-singles:211",
+   "edge-of-eternities-singles:364",
+   "magic-the-gathering-final-fantasy-2:448",
+   "magic-the-gathering-foundations-singles:215",
+   "magic-the-gathering-innistrad-remastered-singles:201",
+   "jumpstart-2022-singles:16",
+   "kamigawa-neon-dynasty-singles:77",
+   "the-lord-of-the-rings-tales-of-middle-earth-singles:24",
+   "magic-the-gathering-lorwyn-eclipsed-singles:272",
+   "march-of-the-machine-singles:147",
+   "magic-the-gathering-marvel-super-heroes-singles:246",
+   "magic-the-gathering-modern-horizons-3-singles:78",
+   "magic-the-gathering-murders-at-karlov-manor-singles:208",
+   "magic-the-gathering-outlaws-of-thunder-junction-singles:217",
+   "phyrexia-all-will-be-one-singles:20",
+   "magic-the-gathering-ravnica-remastered-singles:108",
+   "magic-the-gathering-reality-fracture-singles:271",
+   "secrets-of-strixhaven:521",
+   "mtg-singles-instock:8170",
+   "spider-man-mtg-singles:177",
+   "magic-the-gathering-star-trek-singles:300",
+   "magic-the-gathering-tarkir-dragonstorm-singles:227",
+   "tmntsingles:250",
+   "the-hobbit-singles:197",
+   "magic-the-gathering-the-lost-caverns-of-ixalan-singles:108",
+   "wilds-of-eldarine-singles:94",
+   "magic-the-gathering-foundations-commander-singles:168",
+   "one-piece-eb01-memorial-collection-singles:34",
+   "one-piece-singles-tcg-collector-nz:1385",
+   "pokemon-japanese-singles:327",
+   "pokemon-mega-evolution-pitch-black:200",
+   "chaos-rising:6",
+   "pokemon-paradigm-trigger-s12-japanese:31",
+   "pokemon-singles-tcg-collector-nz:3314",
+   "pokemon-tcg-collector-nz:19",
+   "pokemon-tcg-japanese:70",
+   "pokemon-tcg-30th-celebration-singles:103",
+   "pokemon-the-glory-of-team-rocket-sv10-japanese:14",
+   "pokemon-triple-beat-sv1a-japanese:45",
+   "pokemon-booster-boxes-booster-packs-tcg-collector-nz:9",
+   "pokemon-celebrations-classic-collection-singles-tcg-collector-nz:55",
+   "pokemon-collection-boxes-tins-tcg-collector-nz:5",
+   "delta-reign-singles:117",
+   "pokemon-elite-trainer-boxes-tcg-collector-nz:1",
+   "pokemon-go-tcg-collector-nz:34",
+   "pokemon-go-tcg-collector-nz-1:34",
+   "pokemon-mega-evolution-ascended-heroes:9",
+   "pokemon-mega-evolution-base-set:9",
+   "pokemon-mega-evolution-base-set-singles:147",
+   "pokemon-mega-evolution-chaos-rising:6",
+   "pokemon-mega-evolution-chaos-rising-singles:71",
+   "pokemon-mega-evolution-perfect-order:7",
+   "pokemon-mega-evolution-perfect-order-singles:40",
+   "phantasmal-flames:5",
+   "pokemon-mega-evolution-phantasmal-flames-singles:20",
+   "pitch-black-singles:71",
+   "pokemon-scarlet-violet-151:0",
+   "pokemon-scarlet-violet-151-singles:25",
+   "pokemon-scarlet-violet-base-set-tcg-collector-nz:9",
+   "pokemon-scarlet-violet-base-set-singles:93",
+   "pokemon-scarlet-violet-black-bolt-white-flare:12",
+   "pokemon-scarlet-violet-black-bolt-white-flare-singles:805",
+   "pokemon-scarlet-violet-black-bolt-singles:73",
+   "pokemon-scarlet-violet-destined-rivals-singles:57",
+   "pokemon-scarlet-violet-journey-together:7",
+   "pokemon-scarlet-violet-journey-together-1:106",
+   "pokemon-scarlet-violet-obsidian-flames:0",
+   "scarlet-violet-obsidian-flames:78",
+   "pokemon-scarlet-violet-paldea-evolved-tcg-collector-nz:0",
+   "pokemon-scarlet-violet-paldea-evolved-singles:107",
+   "pokemon-scarlet-violet-paldean-fates:0",
+   "pokemon-paldean-fates-singles:57",
+   "pokemon-scarlet-violet-paradox-rift:0",
+   "pokemon-scarlet-violet-paradox-rift-singles:58",
+   "pokemon-tcg-scarlet-violet-prismatic-evolutions:12",
+   "pokemon-scarlet-violet-prismatic-evolutions-singles:64",
+   "pokemon-scarlet-violet-shrouded-fable:7",
+   "pokemon-scarlet-violet-shrouded-fable-singles:15",
+   "pokemon-scarlet-violet-stellar-crown:6",
+   "pokemon-scarlet-violet-stellar-crown-singles:100",
+   "pokemon-scarlet-violet-surging-sparks:7",
+   "pokemon-scarlet-violet-surging-sparks-singles:107",
+   "pokemon-scarlet-violet-temporal-forces:0",
+   "pokemon-scarlet-violet-temporal-forces-singles:142",
+   "pokemon-scarlet-violet-twilight-masquerade:0",
+   "pokemon-scarlet-violet-twilight-masquerade-singles:59",
+   "pokemon-scarlet-violet-white-flare-singles:73",
+   "pokemon-sealed-decks-tcg-collector-nz:4",
+   "pokemon-lost-origin-singles-tcg-collector-nz:59",
+   "pokemon-astral-radiance-tcg-collector-nz:38",
+   "pokemon-brilliant-stars-tcg-collector-nz:44",
+   "pokemon-tcg-sword-shield-chilling-reign-tcg-collector-nz:58",
+   "pokemon-crown-zenith-tcg-collector-nz:54",
+   "pokemon-silver-tempest-singles-tcg-collector-nz:85",
+   "pokemon-trick-or-trade-tcg-collector-nz:1",
+   "riftbound-unleashed-singles:228",
+   "riftbound-all-singles:725",
+   "riftbound-origins-singles:150",
+   "riftbound-spiritforged-singles:142",
+   "riftbound-vendetta-singles:203",
+   "tcg-high-end-singles:68",
+   "yu-gi-oh-2025-mega-tin-singles:450",
+   "yu-gi-oh-25th-anniversary-rarity-collection-prismatic-secret-rares:4",
+   "yu-gi-oh-25th-anniversary-rarity-collection-ii-platinum-secret-rares:10",
+   "yu-gi-oh-battles-of-legend-glorious-gallery-singles:115",
+   "yu-gi-oh-beyond-the-brave-singles:73",
+   "yu-gi-oh-chaos-origins-singles:72",
+   "yu-gi-oh-glorious-victors-singles:72",
+   "yu-gi-oh-legendary-5ds-decks:118",
+   "yu-gi-oh-legendary-arc-v-decks-singles:138",
+   "yu-gi-oh-legendary-collection-kaiba-unlimited:71",
+   "legendary-collection-25th-anniversary-edition-tcg-collector-nz:26",
+   "legendary-decks-ii-unlimited-tcg-collector-nz:136",
+   "yu-gi-oh-legendary-dragon-decks:79",
+   "legendary-duelists-duels-from-the-deep-tcg-collector-nz:62",
+   "legendary-duelists-magical-hero:60",
+   "legendary-duelists-7-rage-of-ra-tcg-collector-nz:61",
+   "legendary-duelists-season-two-tcg-collector-nz:229",
+   "legendary-duelists-season-3-tcg-collector-nz:216",
+   "legendary-duelists-season-one-tcg-collector-nz:167",
+   "legendary-duelists-soulburning-volcano:67",
+   "legendary-duelists-synchro-storm-tcg-collector-nz:59"
+  ]
+ },
+ {
+  "domain": "goblingames.nz",
+  "platform": "shopify",
+  "errors": [],
+  "n_collections": 248,
+  "pokemon": [
+   [
+    "pokemon-japan-singles-gl",
+    "Pokemon Japan Singles",
+    1146
+   ],
+   [
+    "pokemon-singles-gl",
+    "Pokemon Singles",
+    10457
+   ],
+   [
+    "pokemon-recent-restocks",
+    "Recently Restocked - Pokemon Singles",
+    1297
+   ]
+  ],
+  "names": [
+   "commander-top-100-singles:0",
+   "cyberpunk-singles-gl:67",
+   "flesh-and-blood-singles-gl:21",
+   "kamigawa-neon-dynasty-sealed:31",
+   "lorcana-singles-gl:167",
+   "magic-the-gathering-singles-gl:40401",
+   "mtg-singles-in-stock:33988",
+   "mtg-singles-price-at-0:0",
+   "mtg-singles-recently-restocked:0",
+   "mtg-singles-recently-restocked-1:2000",
+   "one-piece-singles-gl:954",
+   "pokemon-go-sealed:0",
+   "pokemon-japan-singles-gl:1146",
+   "pokemon-preorders:1",
+   "pokemon-sealed-1:25",
+   "pokemon-singles-gl:10457",
+   "pokemon-tcg:3093",
+   "pokemon-tcg-sealed-packs:3093",
+   "pokemon-tcg-stellar-crown-sealed:18",
+   "pokemon-recent-restocks:1297",
+   "yugioh-recently-restocked:0",
+   "riftbound-singles-gl:152",
+   "scarlet-violet-base-set-sealed:9",
+   "star-wars-unlimited-singles-gl:3877",
+   "yu-gi-oh-singles-gl:177"
+  ]
+ },
+ {
+  "domain": "millenniumcomics.com.au",
+  "platform": "",
+  "errors": [
+   "shopify: HTTPError HTTP Error 429: Too Many Requests",
+   "woo: HTTPError HTTP Error 429: Too Many Requests"
+  ]
+ },
+ {
+  "domain": "turtleisland.co.nz",
+  "platform": "",
+  "errors": [
+   "shopify: HTTPError HTTP Error 429: Too Many Requests",
+   "woo: HTTPError HTTP Error 429: Too Many Requests"
+  ]
+ },
+ {
+  "domain": "www.hobbymaster.co.nz",
+  "platform": "",
+  "errors": [
+   "shopify: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
+   "woo: URLError <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn"
+  ]
+ },
+ {
+  "domain": "hobbymaster.co.nz",
+  "platform": "",
+  "errors": [
+   "shopify: HTTPError HTTP Error 404: Not Found",
+   "woo: HTTPError HTTP Error 404: Not Found"
+  ]
+ },
+ {
+  "domain": "www.hobbylords.co.nz",
+  "platform": "",
+  "errors": [
+   "shopify: HTTPError HTTP Error 403: Forbidden",
+   "woo: HTTPError HTTP Error 403: Forbidden"
   ]
  }
 ]
