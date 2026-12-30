@@ -12,6 +12,15 @@ LINES = ["VERIFIED_ON", "NR_CHECKED"]
 PRIVATE = re.compile(r"\b(?:postcode|phone number|home address)\b|[\w.+-]+@[\w-]+\.\w+|\b2[0-9]{3}\b(?=\s*(?:NSW|postcode))|mid[- ]north coast", re.I)
 
 
+# distances from home ("about an hour from ...", "30 min from ...") and visit suggestions would show where the owner lives
+NEAR = re.compile(r"""[^".;]*\b(?:min(?:ute)?s?|hours?|km|drive|close|near(?:by)?|local)\b[^".;]{0,20}\b(?:from|of|to)\s+(?:[A-Z][a-z]+|you|home)\b[^".;]*[.;]?\s*|"""
+                  r"""[^".;]*\b(?:inspect it|inspect in person|drive (?:there|over)|pick (?:it )?up in person)\b[^".;]*[.;]?\s*""")
+
+
+def clean(t):
+    return "\n".join(NEAR.sub("", l) if NEAR.search(l) else l for l in t.split("\n"))
+
+
 def block(s, name):
     m = re.search(r"^const " + name + r"=([\[{])[^\n]*\n", s, re.M)
     if not m:
@@ -28,7 +37,7 @@ def main():
     for n in BLOCKS:
         a, b = block(src, n)
         c, d = block(s, n)
-        new, old = src[a:b], s[c:d]
+        new, old = clean(src[a:b]), s[c:d]
         if len(new) < len(old) / 2 and n not in ("NR_SOON", "NEWREL", "SEALED_L", "DROPPED"):      # short lists shrink honestly
             sys.exit(f"sync: {n} is less than half its old size, nothing written")
         hit = PRIVATE.search(new)
