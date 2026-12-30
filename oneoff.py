@@ -3,7 +3,7 @@ import ebay_search as es, quota
 from enrich import TcgPrices,SLAB
 from bins import page
 tok=es.token(os.environ["EBAY_CLIENT_ID"],os.environ["EBAY_CLIENT_SECRET"])
-MAX=min(420,quota.spare(tok,"one-off",420)); print("max",MAX)
+MAX=min(300,quota.spare(tok,"one-off",300)); print("max",MAX)
 if MAX<60: sys.exit("saving calls")
 Q=['"sun & moon","sun moon","guardians rising","burning shadows"','"crimson invasion","ultra prism","forbidden light"','"celestial storm","lost thunder","team up"','"unbroken bonds","unified minds","cosmic eclipse"','"hidden fates","shining legends","dragon majesty"','"shining fates","vivid voltage","champions path"','"rebel clash","darkness ablaze","battle styles"','"chilling reign","evolving skies","fusion strike"','"brilliant stars","astral radiance","lost origin"','"silver tempest","crown zenith","pokemon go"','"paldea evolved","obsidian flames","paradox rift"','"paldean fates","temporal forces","twilight masquerade"','"shrouded fable","stellar crown","surging sparks"','"prismatic evolutions","journey together"','"destined rivals","black bolt","white flare"','"mega evolution","phantasmal flames"','"ascended heroes","perfect order","chaos rising"','"alt art","alternate art"','"trainer gallery","galarian gallery"','"rainbow rare","hyper rare"','"illustration rare",sir','"full art"','gx','vmax,vstar','"pop series",prerelease,"pre-release"','league,championship,staff,winner','"prize pack","play pokemon"','"burger king",mcdonalds,"trainer kit","double crisis"','"build-a-bear","toys r us",gamestop,"eb games"','"reverse holo"','promo']
 T=TcgPrices(json.load(open('tcg.json')))
@@ -11,7 +11,7 @@ bad=re.compile(r"\blp\b|\bmp\b|played|damag|\bdmg\b|creas|\blots?\b|bundle|choos
 items={};calls=0;live=[f"pokemon ({q})" for q in Q]
 for k in range(10):
     for q in list(live):
-        if calls>=MAX-160: break
+        if calls>=MAX-110: break
         try: r=page(tok,q,200*k)
         except Exception as e:
             print("fail",q[:40],e); live.remove(q); continue
