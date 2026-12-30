@@ -1,0 +1,22 @@
+name: oneoff
+on:
+  push:
+    branches: [oneoff-modern]
+    paths: [oneoff.py]
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy opencv-python-headless
+      - run: python oneoff.py
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add oneoff.json && git commit -qm "one-off" && git push -q
