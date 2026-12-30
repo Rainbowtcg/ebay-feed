@@ -1,10 +1,22 @@
 import json,re,time,os,sys
 import ebay_search as es, quota
 from feedlib import land_aud,landed_aud
+import urllib.request,urllib.parse
+M=json.load(open("more.json"));R={"p":{},"s":{},"q":{},"calls":0}
+def g(u,key=True):
+    h={"Accept":"application/json","User-Agent":"Mozilla/5.0 (personal collection price guide; github.com/Rainbowtcg/ebay-feed)"}
+    if key: h["X-API-Key"]=os.environ["POKEINVEST_KEY"].strip();R["calls"]+=1
+    time.sleep(1)
+    try: return json.loads(urllib.request.urlopen(urllib.request.Request("https://www.pokeinvest.io/api/"+u,headers=h),timeout=40).read())
+    except Exception as e: return {"err":str(e)}
+for k,q in M["q"].items(): R["q"][k]=g("search?q="+urllib.parse.quote(q),False)
+for k,i in M["ids"]: R["p"][k]=g("prices/"+i)
+for k,i in M["sales"]: R["s"][k]=g("sales/"+i)
+json.dump(R,open("out/more.json","w"),ensure_ascii=False,indent=0);print("pi",R["calls"])
 C=json.load(open("cards.json"))
 tok=es.token(os.environ["EBAY_CLIENT_ID"],os.environ["EBAY_CLIENT_SECRET"])
 sp=quota.spare(tok,"one-off",260);print("spare",sp)
-if sp<160: sys.exit("saving calls")
+if sp<160: print("saving calls");sys.exit(0)
 out={};n=0
 for c in C:
     rx=re.compile(c["rx"] if re.search(r"[|\\ ]",c["rx"]) else rf"(?<!\d)0*{c['rx']}(?!\d)",re.I);rows=[]
