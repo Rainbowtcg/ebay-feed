@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T17:31+00:00",
+ "generated": "2026-12-30T19:14+00:00",
  "usd_aud": 1.5377,
  "rate_source": "open.er-api.com",
  "lookups_this_run": 250,
@@ -542,7 +542,12 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+svp051+-reverse&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=snorlax+svp051+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": null,
+   "live": {
+    "aud": 40.49,
+    "country": "AU",
+    "url": "https://www.ebay.com.au/itm/168544487733",
+    "copies": 2
+   },
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -1390,7 +1395,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=jynx+%2818%2F147%2C018%2F147%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 206.76,
+    "aud": 199.95,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/267880247490",
     "copies": 1
@@ -1898,7 +1903,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=beedrill+%285%2F144%2C005%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 245.01,
+    "aud": 245.5,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377748955398",
     "copies": 2
@@ -2589,12 +2594,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gengar+ex+%28230%2F193%29+japanese&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=mega+gengar+ex+%28230%2F193%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 187.09,
-    "country": "JP",
-    "url": "https://www.ebay.com.au/itm/820525855351",
-    "copies": 2
-   },
+   "live": null,
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-japanese-mega-dream-ex/mega-gengar-ex-230",
@@ -3075,10 +3075,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=entei+244+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 799.0,
+    "aud": 699.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/960317347897",
-    "copies": 15
+    "copies": 12
    },
    "auction": false,
    "offers": false,
@@ -4150,12 +4150,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=jirachi+%28089%2Fsm-p%2C89%2Fsm-p%29+japanese&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=jirachi+%28089%2Fsm-p%2C89%2Fsm-p%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 572.59,
-    "country": "JP",
-    "url": "https://www.ebay.com.au/itm/820538078091",
-    "copies": 1
-   },
+   "live": null,
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -5843,7 +5838,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=beedrill+%285%2F144%2C005%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 245.01,
+    "aud": 245.5,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377748955398",
     "copies": 2
@@ -6419,7 +6414,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=meganium+%2853%2F165%2C053%2F165%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 134.98,
+    "aud": 139.98,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/377605516799",
     "copies": 2
@@ -7073,12 +7068,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=misdreavus+%2839%2F144%2C039%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=misdreavus+%2839%2F144%2C039%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 325.51,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/287811660175",
-    "copies": 1
-   },
+   "live": null,
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/misdreavus-reverse-holo-39",
@@ -7322,7 +7312,7 @@
     "aud": 225.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/227158077387",
-    "copies": 2
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -7373,7 +7363,7 @@
     "aud": 225.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/227158077387",
-    "copies": 2
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -7512,12 +7502,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=misdreavus+%2839%2F144%2C039%2F144%29+%28reverse%2Crev%29&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=misdreavus+%2839%2F144%2C039%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 325.51,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/287811660175",
-    "copies": 1
-   },
+   "live": null,
    "auction": false,
    "offers": false,
    "pc": "https://www.pricecharting.com/game/pokemon-skyridge/misdreavus-reverse-holo-39",
@@ -9271,7 +9256,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=delibird+%2849%2F144%2C049%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 245.01,
+    "aud": 245.5,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377471602085",
     "copies": 2
@@ -9368,7 +9353,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=persian+%2842%2F144%2C042%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 321.05,
+    "aud": 321.69,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377516329008",
     "copies": 2
@@ -9603,7 +9588,7 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=persian+%2842%2F144%2C042%2F144%29+%28reverse%2Crev%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 321.05,
+    "aud": 321.69,
     "country": "SG",
     "url": "https://www.ebay.com.au/itm/377516329008",
     "copies": 2
@@ -12749,10 +12734,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=pidgeot+%28123%2F128%29+japanese+1st&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 1960.23,
+    "aud": 1969.14,
     "country": "JP",
     "url": "https://www.ebay.com.au/itm/820342693492",
-    "copies": 4
+    "copies": 3
    },
    "auction": false,
    "offers": false,
@@ -13823,12 +13808,7 @@
     "cn": "https://www.ebay.com.au/sch/i.html?_nkw=ditto+charmander+%28012%2F086%2C12%2F086%29+japanese&LH_LocatedIn=1&_salic=45",
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=ditto+charmander+%28012%2F086%2C12%2F086%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
-   "live": {
-    "aud": 2264.21,
-    "country": "JP",
-    "url": "https://www.ebay.com.au/itm/820222452248",
-    "copies": 1
-   },
+   "live": null,
    "auction": false,
    "offers": false,
    "signal": "UNPRICED",
@@ -14767,7 +14747,7 @@
     "aud": 225.0,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/227158077387",
-    "copies": 2
+    "copies": 1
    },
    "auction": false,
    "offers": false,
@@ -15719,10 +15699,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=hoopa+%28155%2Fxy-p%29+japanese&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 188.0,
-    "country": "AU",
-    "url": "https://www.ebay.com.au/itm/820534995937",
-    "copies": 18
+    "aud": 146.91,
+    "country": "JP",
+    "url": "https://www.ebay.com.au/itm/407441537697",
+    "copies": 20
    },
    "auction": false,
    "offers": false,
@@ -15757,7 +15737,7 @@
     "aud": 154.72,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
-    "copies": 15
+    "copies": 9
    },
    "auction": false,
    "offers": false,
@@ -16033,7 +16013,7 @@
     "aud": 154.72,
     "country": "AU",
     "url": "https://www.ebay.com.au/itm/307311450601",
-    "copies": 15
+    "copies": 9
    },
    "auction": false,
    "offers": false,
@@ -16321,10 +16301,10 @@
     "sold": "https://www.ebay.com.au/sch/i.html?_nkw=charizard+ex+%2869%2F106%2C069%2F106%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2"
    },
    "live": {
-    "aud": 280.0,
+    "aud": 429.7,
     "country": "AU",
-    "url": "https://www.ebay.com.au/itm/801030948312",
-    "copies": 2
+    "url": "https://www.ebay.com.au/itm/147657686231",
+    "copies": 1
    },
    "auction": false,
    "offers": false,

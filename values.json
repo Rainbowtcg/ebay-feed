@@ -68114,23 +68114,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 718,
+    "Raw": 635,
     "PSA 4": 338,
     "PSA 5": 398,
     "PSA 6": 544,
-    "PSA 8": 440,
-    "PSA 9": 577,
-    "PSA 10": 2833
+    "PSA 8": 350,
+    "PSA 9": 615,
+    "PSA 10": 2768
    },
-   "src": "PriceCharting 2026-12-11 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-inferno-x/mega-charizard-x-ex-116",
-   "checked": "2026-12-11",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-inferno-x/mega-charizard-x-ex-116"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-dream-shine-collection/celebi-2:JP|No.2|celebi|1st|||dream shine",
@@ -93589,6 +93590,115 @@
    "checked": "2026-12-30",
    "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pi": "https://www.pokeinvest.io/card/great-encounters/mawile-24"
+  },
+  {
+   "id": "pi:EN:676084",
+   "label": "Mega Meganium ex 272 217 272/217",
+   "lang": "EN",
+   "num": "272/217",
+   "words": [
+    "mega",
+    "meganium",
+    "ex"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 68,
+    "PSA 10": 177,
+    "PSA 9": 70,
+    "PSA 7": 63
+   },
+   "auto": 1,
+   "thin": [
+    "PSA 7"
+   ],
+   "checked": "2026-12-30",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/ascended-heroes/mega-meganium-ex-272"
+  },
+  {
+   "id": "pi:EN:117888",
+   "label": "Fates Collide Glaceon EX Full Art 116/124",
+   "lang": "EN",
+   "num": "116/124",
+   "words": [
+    "glaceon",
+    "ex"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 40,
+    "PSA 10": 3937,
+    "PSA 9": 246,
+    "PSA 8": 123,
+    "PSA 7": 115
+   },
+   "auto": 1,
+   "thin": [],
+   "checked": "2026-12-30",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/fates-collide/glaceon-ex-116"
+  },
+  {
+   "id": "pi:EN:96058",
+   "label": "Primal Clash Teammates 160 Full Art 160/160",
+   "lang": "EN",
+   "num": "160/160",
+   "words": [
+    "teammates"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 33,
+    "PSA 10": 3844,
+    "PSA 9": 97,
+    "PSA 8": 77,
+    "PSA 7": 42
+   },
+   "auto": 1,
+   "thin": [
+    "PSA 10"
+   ],
+   "checked": "2026-12-30",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/primal-clash/teammates-160"
+  },
+  {
+   "id": "pi:EN:92241",
+   "label": "Furious Fists Hawlucha EX 64/111",
+   "lang": "EN",
+   "num": "64/111",
+   "words": [
+    "hawlucha",
+    "ex"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 16,
+    "PSA 9": 81,
+    "PSA 8": 25,
+    "PSA 7": 48
+   },
+   "auto": 1,
+   "thin": [
+    "PSA 7",
+    "PSA 8"
+   ],
+   "checked": "2026-12-30",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/furious-fists/hawlucha-ex-64"
   }
  ],
  "rate": {

@@ -1,26 +1,11 @@
 {
-"generated": "2026-12-30T17:40+00:00",
+"generated": "2026-12-30T19:25+00:00",
 "waiting": [
-0,
-0,
-0
+8,
+4,
+11
 ],
 "items": {
-"920249610098": {
-"day": "2026-12-27",
-"v": "cheaper",
-"why": "under value",
-"p": 1248.3,
-"shows": "Lugia 149/147",
-"set": "ME: 30th Celebration Classic Collection",
-"lo": 174,
-"hi": 174,
-"pid": 714386,
-"n": 264,
-"next": 32,
-"cn": 125,
-"title_hi": 6901
-},
 "800933810303": {
 "day": "2026-12-27",
 "v": "unsure",
@@ -102,21 +87,6 @@
 "cn": 145,
 "title_hi": 305
 },
-"198669742182": {
-"day": "2026-12-27",
-"v": "cheaper",
-"why": "under value",
-"p": 80.0,
-"shows": "Mega Gardevoir ex 159 132 159/132",
-"set": "ME01: Mega Evolution",
-"lo": 9,
-"hi": 9,
-"pid": 654498,
-"n": 311,
-"next": 133,
-"cn": 0,
-"title_hi": 83
-},
 "860255275478": {
 "day": "2026-12-27",
 "v": "match",
@@ -183,21 +153,6 @@
 "next": 71,
 "cn": 176,
 "title_hi": 1112
-},
-"336425979703": {
-"day": "2026-12-27",
-"v": "match",
-"why": "under value",
-"p": 13.33,
-"shows": "Regigigas 111 DP P 111/DP-P",
-"set": "DP-P Promotional cards",
-"lo": 12,
-"hi": 12,
-"pid": 613376,
-"n": 319,
-"next": 79,
-"cn": 319,
-"title_hi": 12
 },
 "198879903566": {
 "day": "2026-12-27",
@@ -382,20 +337,6 @@
 "cn": 247,
 "title_hi": 3
 },
-"128169413377": {
-"day": "2026-12-27",
-"v": "other",
-"why": "under value",
-"p": 3585.14,
-"shows": "Umbreon 32 32/75",
-"set": "Neo Discovery",
-"lo": 221,
-"hi": 613,
-"pid": 90142,
-"n": 49,
-"next": 30,
-"cn": 0
-},
 "227434908031": {
 "day": "2026-12-27",
 "v": "match",
@@ -469,21 +410,6 @@
 "next": 168,
 "cn": 477,
 "title_hi": 3
-},
-"377625455313": {
-"day": "2026-12-27",
-"v": "match",
-"why": "under value",
-"p": 33.27,
-"shows": "Mismagius GL LVX 011 DPt P 11/DPT-P",
-"set": "DPt-P Promotional cards",
-"lo": 56,
-"hi": 56,
-"pid": 613232,
-"n": 255,
-"next": 63,
-"cn": 255,
-"title_hi": 56
 },
 "880228106963": {
 "day": "2026-12-27",
@@ -593,20 +519,6 @@
 "v": "unsure",
 "why": "under value",
 "p": 115.71
-},
-"820418194463": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "under value",
-"p": 105.39,
-"shows": "Pikachu 124 S P 124/S-P",
-"set": "S-P: Sword & Shield Promos",
-"lo": 102,
-"hi": 102,
-"pid": 597325,
-"n": 28,
-"next": 41,
-"cn": 0
 },
 "366524021903": {
 "day": "2026-12-27",
@@ -738,20 +650,6 @@
 "p": 614.57,
 "title_hi": 15
 },
-"278444603287": {
-"day": "2026-12-27",
-"v": "match",
-"why": "under value",
-"p": 100.0,
-"shows": "Jirachi XY112 XY112",
-"set": "XY Promos",
-"lo": 187,
-"hi": 187,
-"pid": 117266,
-"n": 973,
-"next": 206,
-"cn": 0
-},
 "189048330248": {
 "day": "2026-12-27",
 "v": "match",
@@ -766,21 +664,6 @@
 "next": 119,
 "cn": 290,
 "title_hi": 56
-},
-"237234753647": {
-"day": "2026-12-27",
-"v": "match",
-"why": "under value",
-"p": 42.15,
-"shows": "Meganium Delta Species 45/68",
-"set": "Offense and Defense of the Furthest Ends",
-"lo": 53,
-"hi": 77,
-"pid": 611486,
-"n": 481,
-"next": 167,
-"cn": 481,
-"title_hi": 77
 },
 "128240117839": {
 "day": "2026-12-27",
@@ -854,21 +737,6 @@
 "cn": 283,
 "title_hi": 3
 },
-"358785907926": {
-"day": "2026-12-27",
-"v": "match",
-"why": "under value",
-"p": 59.0,
-"shows": "Pikachu 024 S P 24/S-P",
-"set": "S-P: Sword & Shield Promos",
-"lo": 3,
-"hi": 3,
-"pid": 597244,
-"n": 572,
-"next": 173,
-"cn": 572,
-"title_hi": 3
-},
 "188430677242": {
 "day": "2026-12-27",
 "v": "unsure",
@@ -904,13 +772,6 @@
 "next": 162,
 "cn": 451,
 "title_hi": 84
-},
-"407449585350": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "under value",
-"p": 662.55,
-"title_hi": 15
 },
 "188310209150": {
 "day": "2026-12-27",
@@ -1094,21 +955,6 @@
 "p": 710.0,
 "title_hi": 15
 },
-"377625477200": {
-"day": "2026-12-27",
-"v": "match",
-"why": "under value",
-"p": 46.97,
-"shows": "Mismagius GL LVX 011 DPt P 11/DPT-P",
-"set": "DPt-P Promotional cards",
-"lo": 56,
-"hi": 56,
-"pid": 613232,
-"n": 255,
-"next": 63,
-"cn": 255,
-"title_hi": 56
-},
 "188309315542": {
 "day": "2026-12-27",
 "v": "match",
@@ -1225,21 +1071,6 @@
 "cn": 175,
 "title_hi": 53
 },
-"188309307021": {
-"day": "2026-12-27",
-"v": "match",
-"why": "under value",
-"p": 37.61,
-"shows": "Dragonite EX 134 SV P 134/SV-P",
-"set": "SV-P Promotional Cards",
-"lo": 59,
-"hi": 59,
-"pid": 587883,
-"n": 487,
-"next": 119,
-"cn": 487,
-"title_hi": 59
-},
 "366770328443": {
 "day": "2026-12-27",
 "v": "unsure",
@@ -1335,20 +1166,6 @@
 "pid": 87099,
 "n": 343,
 "next": 131,
-"cn": 0
-},
-"880049803482": {
-"day": "2026-12-27",
-"v": "other",
-"why": "title: 77/165 is Ponyta, not Magby",
-"p": 117.3,
-"shows": "Magby 52 52/165",
-"set": "Expedition",
-"lo": 20,
-"hi": 90,
-"pid": 87002,
-"n": 96,
-"next": 19,
 "cn": 0
 },
 "267879197299": {
@@ -1691,20 +1508,6 @@
 "next": 138,
 "cn": 0
 },
-"128072229043": {
-"day": "2026-12-27",
-"v": "other",
-"why": "title: 69/160 is Nidoqueen Omega, not Sharpedo",
-"p": 6.13,
-"shows": "Mega Sharpedo ex 061 094 61/94",
-"set": "ME02: Phantasmal Flames",
-"lo": 3,
-"hi": 3,
-"pid": 662191,
-"n": 53,
-"next": 0,
-"cn": 0
-},
 "960313105281": {
 "day": "2026-12-27",
 "v": "match",
@@ -1767,20 +1570,6 @@
 "next": 171,
 "cn": 0
 },
-"295542767042": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 28/172 is Kingler V, not Palkia",
-"p": 3.99,
-"shows": "Origin Forme Palkia VSTAR 028 172 28/172",
-"set": "S12a: VSTAR Universe",
-"lo": 3,
-"hi": 3,
-"pid": 571566,
-"n": 332,
-"next": 132,
-"cn": 0
-},
 "397864277085": {
 "day": "2026-12-27",
 "v": "unsure",
@@ -1833,34 +1622,6 @@
 "pid": 723626,
 "n": 168,
 "next": 30,
-"cn": 0
-},
-"366824279585": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 2/12 is Alolan Exeggutor 2 12, not Leafeon",
-"p": 582.7,
-"shows": "Leafeon 2/12",
-"set": "PtR: Regigigas LV.X Collection Pack",
-"lo": 54,
-"hi": 54,
-"pid": 607920,
-"n": 317,
-"next": 115,
-"cn": 0
-},
-"178248122732": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 10/20 is Latios, not Gardevoir",
-"p": 155.0,
-"shows": "Gardevoir 10/20",
-"set": "Shiny Collection",
-"lo": 66,
-"hi": 66,
-"pid": 602858,
-"n": 229,
-"next": 88,
 "cn": 0
 },
 "307314135672": {
@@ -1922,20 +1683,6 @@
 "v": "unsure",
 "why": "vague title",
 "p": 12.49
-},
-"227676793497": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 25.0,
-"shows": "Espeon ex 034 131 34/131",
-"set": "SV: Prismatic Evolutions",
-"lo": 3,
-"hi": 3,
-"pid": 610389,
-"n": 117,
-"next": 36,
-"cn": 0
 },
 "168363284706": {
 "day": "2026-12-27",
@@ -2041,20 +1788,6 @@
 "why": "vague title",
 "p": 19.74
 },
-"920223960208": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 4/90 is Gliscor, not Tangrowth",
-"p": 50.52,
-"shows": "Tangrowth LVX 4/90",
-"set": "Pt4: Advent of Arceus",
-"lo": 15,
-"hi": 15,
-"pid": 607726,
-"n": 299,
-"next": 86,
-"cn": 0
-},
 "117582350928": {
 "day": "2026-12-27",
 "v": "match",
@@ -2067,34 +1800,6 @@
 "pid": 85074,
 "n": 442,
 "next": 147,
-"cn": 0
-},
-"840020080861": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 237/193 is Bellibolt ex 237 193, not Mewtwo",
-"p": 335.0,
-"shows": "Team Rockets Mewtwo ex 237 193 237/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 97,
-"hi": 97,
-"pid": 665908,
-"n": 280,
-"next": 56,
-"cn": 0
-},
-"128178607113": {
-"day": "2026-12-27",
-"v": "match",
-"why": "vague title",
-"p": 160.0,
-"shows": "Eevee 11/53",
-"set": "WoTC Promo",
-"lo": 99,
-"hi": 99,
-"pid": 85074,
-"n": 435,
-"next": 159,
 "cn": 0
 },
 "168902194850": {
@@ -2129,20 +1834,6 @@
 "pid": 46474,
 "n": 68,
 "next": 0,
-"cn": 0
-},
-"278325091407": {
-"day": "2026-12-27",
-"v": "match",
-"why": "vague title",
-"p": 18.95,
-"shows": "Misdreavus 39/53",
-"set": "WoTC Promo",
-"lo": 13,
-"hi": 13,
-"pid": 87503,
-"n": 228,
-"next": 62,
 "cn": 0
 },
 "366900793367": {
@@ -2467,39 +2158,11 @@
 "why": "vague title",
 "p": 55.95
 },
-"820344340173": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 206/193 is Quaxly 206 193, not Dugtrio",
-"p": 77.67,
-"shows": "Team Rockets Dugtrio 206 193 206/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 3,
-"hi": 3,
-"pid": 665877,
-"n": 215,
-"next": 74,
-"cn": 0
-},
 "820310232383": {
 "day": "2026-12-27",
 "v": "unsure",
 "why": "vague title",
 "p": 55.95
-},
-"358609308068": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 206/193 is Quaxly 206 193, not Dugtrio",
-"p": 76.0,
-"shows": "Team Rockets Dugtrio 206 193 206/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 3,
-"hi": 3,
-"pid": 665877,
-"n": 215,
-"next": 74,
-"cn": 0
 },
 "820310236444": {
 "day": "2026-12-27",
@@ -2543,20 +2206,6 @@
 "next": 80,
 "cn": 0
 },
-"820344335122": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 205/193 is Eiscue 205 193, not Mimikyu",
-"p": 77.67,
-"shows": "Team Rockets Mimikyu 205 193 205/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 5,
-"hi": 5,
-"pid": 665876,
-"n": 199,
-"next": 20,
-"cn": 0
-},
 "860173414168": {
 "day": "2026-12-27",
 "v": "match",
@@ -2569,20 +2218,6 @@
 "pid": 87394,
 "n": 125,
 "next": 35,
-"cn": 0
-},
-"336779215839": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 205/193 is Eiscue 205 193, not Mimikyu",
-"p": 93.35,
-"shows": "Team Rockets Mimikyu 205 193 205/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 5,
-"hi": 5,
-"pid": 665876,
-"n": 152,
-"next": 23,
 "cn": 0
 },
 "860173414173": {
@@ -2599,81 +2234,11 @@
 "next": 25,
 "cn": 0
 },
-"336861405770": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 205/193 is Eiscue 205 193, not Mimikyu",
-"p": 95.17,
-"shows": "Team Rockets Mimikyu 205 193 205/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 5,
-"hi": 5,
-"pid": 665876,
-"n": 153,
-"next": 23,
-"cn": 0
-},
 "257853358714": {
 "day": "2026-12-27",
 "v": "unsure",
 "why": "vague title",
 "p": 54.95
-},
-"900005992705": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 205/193 is Eiscue 205 193, not Mimikyu",
-"p": 118.21,
-"shows": "Team Rockets Mimikyu 205 193 205/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 5,
-"hi": 5,
-"pid": 665876,
-"n": 249,
-"next": 22,
-"cn": 0
-},
-"820511681746": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 79/193 is Bellibolt ex 079 193, not Mimikyu",
-"p": 298.98,
-"shows": "Team Rockets Mimikyu 079 193 Energy Symbol Pattern 79/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 3,
-"hi": 3,
-"pid": 666152,
-"n": 205,
-"next": 32,
-"cn": 0
-},
-"336352806010": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 42.58,
-"shows": "Mewtwo EX XY183 XY183",
-"set": "XY Promos",
-"lo": 42,
-"hi": 42,
-"pid": 125254,
-"n": 238,
-"next": 41,
-"cn": 0
-},
-"820512774271": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 99/193 is Rabsca 099 193, not Zubat",
-"p": 233.1,
-"shows": "Team Rockets Zubat Team Rocket Pattern 99/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 3,
-"hi": 3,
-"pid": 666003,
-"n": 425,
-"next": 164,
-"cn": 0
 },
 "860232729755": {
 "day": "2026-12-27",
@@ -2701,20 +2266,6 @@
 "pid": 87414,
 "n": 418,
 "next": 121,
-"cn": 0
-},
-"800863434863": {
-"day": "2026-12-27",
-"v": "other",
-"why": "title: 45/70 is Druddigon, not Donphan",
-"p": 141.86,
-"shows": "Donphan 40 123 League Promo 40/123",
-"set": "League & Championship Cards",
-"lo": 7,
-"hi": 7,
-"pid": 186826,
-"n": 43,
-"next": 23,
 "cn": 0
 },
 "234360211080": {
@@ -2765,20 +2316,6 @@
 "next": 144,
 "cn": 0
 },
-"336826083164": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 12.18,
-"shows": "Ns Zekrom 210 193 210/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 3,
-"hi": 3,
-"pid": 665881,
-"n": 87,
-"next": 34,
-"cn": 0
-},
 "800863434779": {
 "day": "2026-12-27",
 "v": "match",
@@ -2791,20 +2328,6 @@
 "pid": 607170,
 "n": 328,
 "next": 87,
-"cn": 0
-},
-"377714894763": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 48.4,
-"shows": "Mega Charizard X ex 125 094 125/94",
-"set": "ME02: Phantasmal Flames",
-"lo": 781,
-"hi": 781,
-"pid": 662184,
-"n": 39,
-"next": 15,
 "cn": 0
 },
 "840150597774": {
@@ -2833,20 +2356,6 @@
 "pid": 654520,
 "n": 71,
 "next": 149,
-"cn": 0
-},
-"318517601943": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 35/78 is Sylveon, not Jirachi",
-"p": 168.75,
-"shows": "Jirachi 35/78",
-"set": "XY6: Emerald Break",
-"lo": 31,
-"hi": 31,
-"pid": 603840,
-"n": 296,
-"next": 124,
 "cn": 0
 },
 "317685628470": {
@@ -2979,20 +2488,6 @@
 "why": "vague title",
 "p": 19.83
 },
-"801058219767": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 1/95 is Clefable, not Celebi",
-"p": 354.52,
-"shows": "Celebi and Venusaur GX 001 095 1/95",
-"set": "SM9: Tag Bolt",
-"lo": 30,
-"hi": 30,
-"pid": 572535,
-"n": 370,
-"next": 100,
-"cn": 0
-},
 "407434716614": {
 "day": "2026-12-27",
 "v": "other",
@@ -3021,20 +2516,6 @@
 "next": 94,
 "cn": 0
 },
-"801045704505": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "title: 97/95 is Jirachi, not Celebi",
-"p": 499.97,
-"shows": "Celebi and Venusaur GX 110 095 110/95",
-"set": "SM9: Tag Bolt",
-"lo": 62,
-"hi": 62,
-"pid": 572644,
-"n": 38,
-"next": 90,
-"cn": 0
-},
 "900015800467": {
 "day": "2026-12-27",
 "v": "other",
@@ -3047,20 +2528,6 @@
 "pid": 668956,
 "n": 152,
 "next": 65,
-"cn": 0
-},
-"801045704166": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 97/95 is Jirachi, not Celebi",
-"p": 508.06,
-"shows": "Celebi and Venusaur GX 097 095 97/95",
-"set": "SM9: Tag Bolt",
-"lo": 199,
-"hi": 199,
-"pid": 572631,
-"n": 371,
-"next": 100,
 "cn": 0
 },
 "127683857085": {
@@ -3077,12 +2544,6 @@
 "next": 60,
 "cn": 0
 },
-"801047688091": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "title: 62/78 is Tranquill, not Rayquaza",
-"p": 366.16
-},
 "147039793460": {
 "day": "2026-12-27",
 "v": "unsure",
@@ -3095,31 +2556,11 @@
 "why": "vague title",
 "p": 34.5
 },
-"147035141942": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "title: 223/193 is Grafaiai 223 193, not Charizard",
-"p": 147.14
-},
 "147285555251": {
 "day": "2026-12-27",
 "v": "unsure",
 "why": "vague title",
 "p": 35.0
-},
-"137998535365": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 110/94 is Oricorio ex 110 094, not Aerodactyl",
-"p": 392.17,
-"shows": "Aerodactyl GX 110 094 110/94",
-"set": "SM11: Miracle Twin",
-"lo": 22,
-"hi": 22,
-"pid": 574613,
-"n": 263,
-"next": 53,
-"cn": 0
 },
 "257864883845": {
 "day": "2026-12-27",
@@ -3135,12 +2576,6 @@
 "next": 55,
 "cn": 0
 },
-"860200465754": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "title: 60/86 is Metang 060 086, not Aerodactyl",
-"p": 161.64
-},
 "286049626538": {
 "day": "2026-12-27",
 "v": "other",
@@ -3153,20 +2588,6 @@
 "pid": 98094,
 "n": 92,
 "next": 26,
-"cn": 0
-},
-"127969000203": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 42/90 is Aron, not Alakazam",
-"p": 304.05,
-"shows": "Alakazam 4 LVX 42/90",
-"set": "Pt2: Bonds to the End of Time",
-"lo": 3,
-"hi": 3,
-"pid": 607198,
-"n": 364,
-"next": 120,
 "cn": 0
 },
 "406693125610": {
@@ -3223,18 +2644,6 @@
 "next": 129,
 "cn": 0
 },
-"287377770382": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "vague title",
-"p": 8.96
-},
-"366437089666": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "vague title",
-"p": 8.99
-},
 "307347663912": {
 "day": "2026-12-27",
 "v": "other",
@@ -3275,12 +2684,6 @@
 "next": 70,
 "cn": 0
 },
-"168927831893": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "vague title",
-"p": 9.33
-},
 "801037295931": {
 "day": "2026-12-27",
 "v": "other",
@@ -3318,20 +2721,6 @@
 "v": "unsure",
 "why": "vague title",
 "p": 219.51
-},
-"800987441256": {
-"day": "2026-12-27",
-"v": "dearer",
-"why": "vague title",
-"p": 228.6,
-"shows": "Mew XY110 XY110",
-"set": "XY Promos",
-"lo": 367,
-"hi": 367,
-"pid": 114006,
-"n": 84,
-"next": 29,
-"cn": 0
 },
 "397935810656": {
 "day": "2026-12-27",
@@ -3421,34 +2810,6 @@
 "why": "vague title",
 "p": 14.88
 },
-"407378926296": {
-"day": "2026-12-27",
-"v": "match",
-"why": "vague title",
-"p": 59.99,
-"shows": "Pikachu 1 1/53",
-"set": "WoTC Promo",
-"lo": 64,
-"hi": 64,
-"pid": 121772,
-"n": 325,
-"next": 125,
-"cn": 0
-},
-"257782793412": {
-"day": "2026-12-27",
-"v": "match",
-"why": "vague title",
-"p": 60.0,
-"shows": "Pikachu Movie Promo 4/53",
-"set": "WoTC Promo",
-"lo": 62,
-"hi": 62,
-"pid": 88066,
-"n": 111,
-"next": 45,
-"cn": 0
-},
 "168927829893": {
 "day": "2026-12-27",
 "v": "unsure",
@@ -3520,20 +2881,6 @@
 "v": "unsure",
 "why": "vague title",
 "p": 38.33
-},
-"198893075145": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 8.0,
-"shows": "Zarude 090 081 90/81",
-"set": "M5: Abyss Eye",
-"lo": 3,
-"hi": 3,
-"pid": 695004,
-"n": 44,
-"next": 17,
-"cn": 0
 },
 "377314710820": {
 "day": "2026-12-27",
@@ -3611,20 +2958,6 @@
 "next": 48,
 "cn": 0
 },
-"801010188818": {
-"day": "2026-12-27",
-"v": "match",
-"why": "vague title",
-"p": 62.63,
-"shows": "Dragonite Movie Promo 5/53",
-"set": "WoTC Promo",
-"lo": 87,
-"hi": 87,
-"pid": 84909,
-"n": 172,
-"next": 38,
-"cn": 0
-},
 "178472829919": {
 "day": "2026-12-27",
 "v": "other",
@@ -3653,20 +2986,6 @@
 "next": 40,
 "cn": 0
 },
-"257782798836": {
-"day": "2026-12-27",
-"v": "match",
-"why": "vague title",
-"p": 59.0,
-"shows": "Togepi 30/53",
-"set": "WoTC Promo",
-"lo": 37,
-"hi": 37,
-"pid": 89928,
-"n": 115,
-"next": 36,
-"cn": 0
-},
 "880119838767": {
 "day": "2026-12-27",
 "v": "match",
@@ -3686,20 +3005,6 @@
 "v": "unsure",
 "why": "vague title",
 "p": 80.99
-},
-"407078798038": {
-"day": "2026-12-27",
-"v": "match",
-"why": "vague title",
-"p": 78.48,
-"shows": "Dragonite Movie Promo 5/53",
-"set": "WoTC Promo",
-"lo": 87,
-"hi": 87,
-"pid": 84909,
-"n": 188,
-"next": 40,
-"cn": 0
 },
 "117449892912": {
 "day": "2026-12-27",
@@ -3887,48 +3192,6 @@
 "next": 0,
 "cn": 0
 },
-"318284258465": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 9.95,
-"shows": "Charcadet 083 080 83/80",
-"set": "M2: Inferno X",
-"lo": 3,
-"hi": 3,
-"pid": 655862,
-"n": 67,
-"next": 29,
-"cn": 0
-},
-"800984707779": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 24.99,
-"shows": "Team Rockets Wobbuffet 103 098 103/98",
-"set": "SV10: The Glory of Team Rocket",
-"lo": 6,
-"hi": 6,
-"pid": 629044,
-"n": 177,
-"next": 25,
-"cn": 0
-},
-"257752013963": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 32.9,
-"shows": "Chikorita 104 M P 30th Celebration 104/M-P",
-"set": "M-P Promotional Cards",
-"lo": 3,
-"hi": 3,
-"pid": 723628,
-"n": 262,
-"next": 24,
-"cn": 0
-},
 "257645692009": {
 "day": "2026-12-27",
 "v": "match",
@@ -4004,12 +3267,6 @@
 "n": 239,
 "next": 55,
 "cn": 0
-},
-"407350820603": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "vague title",
-"p": 59.9
 },
 "287500157538": {
 "day": "2026-12-27",
@@ -4146,20 +3403,6 @@
 "cn": 270,
 "title_hi": 198
 },
-"287764372204": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "title: 31/130 is Machamp, not Chansey",
-"p": 114.12,
-"shows": "Chansey 15/34",
-"set": "Trading Card Game Classic",
-"lo": 19,
-"hi": 19,
-"pid": 527902,
-"n": 89,
-"next": 217,
-"cn": 0
-},
 "198885661842": {
 "day": "2026-12-27",
 "v": "match",
@@ -4172,20 +3415,6 @@
 "pid": 85637,
 "n": 94,
 "next": 39,
-"cn": 0
-},
-"860267771083": {
-"day": "2026-12-27",
-"v": "other",
-"why": "title: 38/132 is Clawitzer 038 132, not Charmander",
-"p": 170.0,
-"shows": "Charmander 102 M P 30th Celebration 102/M-P",
-"set": "M-P Promotional Cards",
-"lo": 10,
-"hi": 10,
-"pid": 723626,
-"n": 163,
-"next": 34,
 "cn": 0
 },
 "407458704768": {
@@ -4570,20 +3799,6 @@
 "next": 89,
 "cn": 0
 },
-"128259326670": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 4/70 is Torchic, not Celebi",
-"p": 298.34,
-"shows": "Celebi VMAX 004 070 4/70",
-"set": "S6K: Jet-Black Spirit",
-"lo": 3,
-"hi": 3,
-"pid": 569232,
-"n": 321,
-"next": 140,
-"cn": 0
-},
 "407398937298": {
 "day": "2026-12-27",
 "v": "match",
@@ -4808,34 +4023,6 @@
 "next": 27,
 "cn": 0
 },
-"860227616543": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 1/95 is Clefable, not Celebi",
-"p": 247.11,
-"shows": "Celebi and Venusaur GX 001 095 1/95",
-"set": "SM9: Tag Bolt",
-"lo": 30,
-"hi": 30,
-"pid": 572535,
-"n": 372,
-"next": 108,
-"cn": 0
-},
-"800803525194": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "title: 51/94 is Trapinch, not Diancie",
-"p": 255.05,
-"shows": "Diancie Prism Star 74/131",
-"set": "SM - Forbidden Light",
-"lo": 22,
-"hi": 22,
-"pid": 165728,
-"n": 53,
-"next": 114,
-"cn": 0
-},
 "206705269674": {
 "day": "2026-12-27",
 "v": "match",
@@ -4920,20 +4107,6 @@
 "next": 47,
 "cn": 0
 },
-"336964610430": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "title: 79/193 is Bellibolt ex 079 193, not Mimikyu",
-"p": 201.0,
-"shows": "Team Rockets Mimikyu 097 217 Team Rocket 97/217",
-"set": "ME: Ascended Heroes",
-"lo": 3,
-"hi": 3,
-"pid": 676929,
-"n": 68,
-"next": 116,
-"cn": 0
-},
 "138009049978": {
 "day": "2026-12-27",
 "v": "match",
@@ -4988,20 +4161,6 @@
 "pid": 665950,
 "n": 178,
 "next": 54,
-"cn": 0
-},
-"336963316737": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 85/106 is Lopunny, not Porygon",
-"p": 182.42,
-"shows": "Porygon Z 106 DP P 106/DP-P",
-"set": "DP-P Promotional cards",
-"lo": 15,
-"hi": 15,
-"pid": 613371,
-"n": 42,
-"next": 41,
 "cn": 0
 },
 "377612360966": {
@@ -5061,20 +4220,6 @@
 "next": 31,
 "cn": 0
 },
-"257629359772": {
-"day": "2026-12-28",
-"v": "match",
-"why": "vague title",
-"p": 37.8,
-"shows": "Zapdos 23/53",
-"set": "WoTC Promo",
-"lo": 33,
-"hi": 33,
-"pid": 90713,
-"n": 228,
-"next": 51,
-"cn": 0
-},
 "168495817702": {
 "day": "2026-12-28",
 "v": "unsure",
@@ -5087,34 +4232,6 @@
 "pid": 607069,
 "n": 57,
 "next": 39,
-"cn": 0
-},
-"168915221760": {
-"day": "2026-12-28",
-"v": "match",
-"why": "vague title",
-"p": 106.7,
-"shows": "Suicune 53/53",
-"set": "WoTC Promo",
-"lo": 108,
-"hi": 108,
-"pid": 89601,
-"n": 395,
-"next": 50,
-"cn": 0
-},
-"407461418290": {
-"day": "2026-12-28",
-"v": "other",
-"why": "vague title",
-"p": 68.99,
-"shows": "Entei 34/53",
-"set": "WoTC Promo",
-"lo": 41,
-"hi": 41,
-"pid": 85270,
-"n": 249,
-"next": 92,
 "cn": 0
 },
 "820535309689": {
@@ -5146,35 +4263,6 @@
 "next": 90,
 "cn": 0
 },
-"117497464850": {
-"day": "2026-12-28",
-"v": "match",
-"why": "vague title",
-"p": 199.0,
-"shows": "Eevee 11/53",
-"set": "WoTC Promo",
-"lo": 99,
-"hi": 99,
-"pid": 85074,
-"n": 124,
-"next": 55,
-"cn": 0
-},
-"168690210801": {
-"day": "2026-12-28",
-"v": "match",
-"why": "under value",
-"p": 2578.95,
-"shows": "Gengar GL 43/90",
-"set": "Pt2: Bonds to the End of Time",
-"lo": 153,
-"hi": 153,
-"pid": 607187,
-"n": 292,
-"next": 88,
-"cn": 292,
-"title_hi": 153
-},
 "801092788648": {
 "day": "2026-12-28",
 "v": "match",
@@ -5203,35 +4291,6 @@
 "next": 23,
 "cn": 0
 },
-"128273820037": {
-"day": "2026-12-28",
-"v": "match",
-"why": "under value",
-"p": 20.0,
-"shows": "Zapdos EX Team Plasma 48/135",
-"set": "Plasma Storm",
-"lo": 57,
-"hi": 57,
-"pid": 90725,
-"n": 262,
-"next": 68,
-"cn": 262,
-"title_hi": 57
-},
-"336964151284": {
-"day": "2026-12-28",
-"v": "match",
-"why": "title: 4/70 is Torchic, not Celebi",
-"p": 182.42,
-"shows": "Celebi VMAX 004 070 4/70",
-"set": "S6K: Jet-Black Spirit",
-"lo": 3,
-"hi": 3,
-"pid": 569232,
-"n": 150,
-"next": 40,
-"cn": 0
-},
 "237281578400": {
 "day": "2026-12-28",
 "v": "dearer",
@@ -5245,21 +4304,6 @@
 "n": 245,
 "next": 50,
 "cn": 0
-},
-"267776707338": {
-"day": "2026-12-28",
-"v": "match",
-"why": "under value",
-"p": 45.0,
-"shows": "Magcargo 6/90",
-"set": "Undaunted",
-"lo": 44,
-"hi": 77,
-"pid": 87017,
-"n": 182,
-"next": 56,
-"cn": 182,
-"title_hi": 77
 },
 "366698755490": {
 "day": "2026-12-28",
@@ -5324,35 +4368,6 @@
 "why": "vague title",
 "p": 212.7
 },
-"168922041561": {
-"day": "2026-12-28",
-"v": "unsure",
-"why": "vague title",
-"p": 9.0,
-"shows": "Fennekin 011 086 30th Celebration Reverse Holo 11/86",
-"set": "Deck Exclusives",
-"lo": 3,
-"hi": 3,
-"pid": 729911,
-"n": 70,
-"next": 90,
-"cn": 0
-},
-"198886554827": {
-"day": "2026-12-29",
-"v": "unsure",
-"why": "under value",
-"p": 25.64,
-"shows": "Palkia LVX 106/106",
-"set": "ME: 30th Celebration Classic Collection",
-"lo": 9,
-"hi": 9,
-"pid": 716203,
-"n": 45,
-"next": 54,
-"cn": 51,
-"title_hi": 356
-},
 "366666301308": {
 "day": "2026-12-29",
 "v": "other",
@@ -5365,20 +4380,6 @@
 "pid": 113759,
 "n": 130,
 "next": 22,
-"cn": 0
-},
-"820530261176": {
-"day": "2026-12-29",
-"v": "other",
-"why": "vague title",
-"p": 49.91,
-"shows": "Snorlax 051 #51",
-"set": "SV: Scarlet & Violet Promo Cards",
-"lo": 27,
-"hi": 27,
-"pid": 517175,
-"n": 200,
-"next": 80,
 "cn": 0
 },
 "377669167761": {
@@ -5408,20 +4409,6 @@
 "pid": 113757,
 "n": 254,
 "next": 72,
-"cn": 0
-},
-"206691337379": {
-"day": "2026-12-29",
-"v": "dearer",
-"why": "vague title",
-"p": 32.5,
-"shows": "Pikachu 093 Winner #93",
-"set": "ME: Mega Evolution Promo",
-"lo": 207,
-"hi": 207,
-"pid": 716740,
-"n": 387,
-"next": 143,
 "cn": 0
 },
 "407461417750": {
@@ -5679,20 +4666,6 @@
 "next": 125,
 "cn": 0
 },
-"158289687968": {
-"day": "2026-12-29",
-"v": "unsure",
-"why": "vague title",
-"p": 44.23,
-"shows": "Pikachu 093 Winner #93",
-"set": "ME: Mega Evolution Promo",
-"lo": 207,
-"hi": 207,
-"pid": 716740,
-"n": 66,
-"next": 57,
-"cn": 0
-},
 "407451876922": {
 "day": "2026-12-29",
 "v": "other",
@@ -5833,18 +4806,324 @@
 "next": 95,
 "cn": 0
 },
-"226616826034": {
-"day": "2026-12-29",
+"287798708679": {
+"day": "2026-12-30",
 "v": "unsure",
-"why": "title: 5/127 is Dialga 5, not Charizard",
-"p": 24.33,
-"shows": "Charizard VSTAR 18/172",
-"set": "SWSH09: Brilliant Stars",
-"lo": 16,
-"hi": 16,
-"pid": 257293,
-"n": 103,
-"next": 108,
+"why": "under value",
+"p": 32.5,
+"shows": "Palkia LVX 106/106",
+"set": "ME: 30th Celebration Classic Collection",
+"lo": 10,
+"hi": 10,
+"pid": 716203,
+"n": 113,
+"next": 121,
+"cn": 121,
+"title_hi": 356
+},
+"377777248363": {
+"day": "2026-12-30",
+"v": "other",
+"why": "title: 60/130 is Rhydon, not Ponyta",
+"p": 1.6,
+"shows": "Ponyta 19/108",
+"set": "XY - Evolutions",
+"lo": 3,
+"hi": 3,
+"pid": 124032,
+"n": 177,
+"next": 34,
+"cn": 0
+},
+"800779480701": {
+"day": "2026-12-30",
+"v": "unsure",
+"why": "vague title",
+"p": 160.0
+},
+"407338413700": {
+"day": "2026-12-30",
+"v": "match",
+"why": "under value",
+"p": 37.8,
+"shows": "Black Kyurem XY80 XY80",
+"set": "XY Promos",
+"lo": 108,
+"hi": 108,
+"pid": 108610,
+"n": 157,
+"next": 24,
+"cn": 0
+},
+"801099902459": {
+"day": "2026-12-30",
+"v": "other",
+"why": "title: 237/193 is Bellibolt ex 237 193, not Mewtwo",
+"p": 529.03,
+"shows": "Team Rockets Mewtwo ex 125 098 125/98",
+"set": "SV10: The Glory of Team Rocket",
+"lo": 525,
+"hi": 525,
+"pid": 629066,
+"n": 116,
+"next": 49,
+"cn": 0
+},
+"227684821303": {
+"day": "2026-12-30",
+"v": "other",
+"why": "vague title",
+"p": 12.0,
+"shows": "Mega Gardevoir ex 032 #32",
+"set": "ME: Mega Evolution Promo",
+"lo": 7,
+"hi": 7,
+"pid": 685510,
+"n": 542,
+"next": 165,
+"cn": 0
+},
+"860276969481": {
+"day": "2026-12-30",
+"v": "match",
+"why": "under value",
+"p": 4118.7,
+"shows": "Mimikyu 289 SM P 289/SM-P",
+"set": "SM-P: Sun & Moon Promos",
+"lo": 3,
+"hi": 3,
+"pid": 598366,
+"n": 300,
+"next": 39,
+"cn": 300,
+"title_hi": 3
+},
+"801099902932": {
+"day": "2026-12-30",
+"v": "other",
+"why": "title: 237/193 is Bellibolt ex 237 193, not Mewtwo",
+"p": 554.59,
+"shows": "Team Rockets Mewtwo ex 125 098 125/98",
+"set": "SV10: The Glory of Team Rocket",
+"lo": 525,
+"hi": 525,
+"pid": 629066,
+"n": 110,
+"next": 47,
+"cn": 0
+},
+"920307867360": {
+"day": "2026-12-30",
+"v": "other",
+"why": "vague title",
+"p": 13.0,
+"shows": "Mega Gengar ex 073 #73",
+"set": "ME: Mega Evolution Promo",
+"lo": 3,
+"hi": 3,
+"pid": 696608,
+"n": 208,
+"next": 81,
+"cn": 0
+},
+"820540690586": {
+"day": "2026-12-30",
+"v": "match",
+"why": "under value",
+"p": 104.59,
+"shows": "Pikachu 068 PCG P 68/PCG-P",
+"set": "PCG-P Promotional cards",
+"lo": 3,
+"hi": 3,
+"pid": 613466,
+"n": 220,
+"next": 96,
+"cn": 220,
+"title_hi": 3
+},
+"801099902217": {
+"day": "2026-12-30",
+"v": "unsure",
+"why": "title: 237/193 is Bellibolt ex 237 193, not Mewtwo",
+"p": 541.62,
+"shows": "Team Rockets Mewtwo ex 125 098 125/98",
+"set": "SV10: The Glory of Team Rocket",
+"lo": 525,
+"hi": 525,
+"pid": 629066,
+"n": 73,
+"next": 50,
+"cn": 0
+},
+"168675199545": {
+"day": "2026-12-30",
+"v": "other",
+"why": "vague title",
+"p": 8.84,
+"shows": "Espeon V SWSH201 SWSH201",
+"set": "SWSH: Sword & Shield Promo Cards",
+"lo": 5,
+"hi": 5,
+"pid": 268710,
+"n": 37,
+"next": 14,
+"cn": 0
+},
+"237287256552": {
+"day": "2026-12-30",
+"v": "match",
+"why": "under value",
+"p": 67.52,
+"shows": "PokeParks Celebi 044 PCG P 44/PCG-P",
+"set": "PCG-P Promotional cards",
+"lo": 200,
+"hi": 200,
+"pid": 613476,
+"n": 244,
+"next": 41,
+"cn": 244,
+"title_hi": 200
+},
+"860275683793": {
+"day": "2026-12-30",
+"v": "other",
+"why": "vague title",
+"p": 55.21,
+"shows": "Mega Charizard X ex 023 #23",
+"set": "ME: Mega Evolution Promo",
+"lo": 34,
+"hi": 34,
+"pid": 659612,
+"n": 72,
+"next": 18,
+"cn": 0
+},
+"237220285307": {
+"day": "2026-12-30",
+"v": "match",
+"why": "under value",
+"p": 74.33,
+"shows": "Pikachu 084 PCG P 84/PCG-P",
+"set": "PCG-P Promotional cards",
+"lo": 3,
+"hi": 3,
+"pid": 613467,
+"n": 210,
+"next": 86,
+"cn": 210,
+"title_hi": 3
+},
+"960365522843": {
+"day": "2026-12-30",
+"v": "match",
+"why": "vague title",
+"p": 61.0,
+"shows": "Pikachu Movie Promo 4/53",
+"set": "WoTC Promo",
+"lo": 63,
+"hi": 63,
+"pid": 88066,
+"n": 522,
+"next": 185,
+"cn": 0
+},
+"147738188945": {
+"day": "2026-12-30",
+"v": "match",
+"why": "under value",
+"p": 106.7,
+"shows": "Palkia Full Art Promo XY75",
+"set": "XY Promos",
+"lo": 173,
+"hi": 173,
+"pid": 108605,
+"n": 176,
+"next": 50,
+"cn": 0
+},
+"820543125600": {
+"day": "2026-12-30",
+"v": "other",
+"why": "vague title",
+"p": 24.7,
+"shows": "Treecko 055 #55",
+"set": "ME: Mega Evolution Promo",
+"lo": 8,
+"hi": 8,
+"pid": 709969,
+"n": 466,
+"next": 0,
+"cn": 0
+},
+"820534629277": {
+"day": "2026-12-30",
+"v": "match",
+"why": "under value",
+"p": 728.0,
+"shows": "Ditto Prism Star 43/60",
+"set": "SM7a: Thunderclap Spark",
+"lo": 15,
+"hi": 15,
+"pid": 572503,
+"n": 243,
+"next": 81,
+"cn": 243,
+"title_hi": 15
+},
+"820543121212": {
+"day": "2026-12-30",
+"v": "other",
+"why": "vague title",
+"p": 29.45,
+"shows": "Torchic 056 #56",
+"set": "ME: Mega Evolution Promo",
+"lo": 9,
+"hi": 9,
+"pid": 709970,
+"n": 423,
+"next": 19,
+"cn": 0
+},
+"820542940688": {
+"day": "2026-12-30",
+"v": "other",
+"why": "vague title",
+"p": 39.95,
+"shows": "Mudkip 057 #57",
+"set": "ME: Mega Evolution Promo",
+"lo": 17,
+"hi": 17,
+"pid": 709971,
+"n": 419,
+"next": 20,
+"cn": 0
+},
+"227684914502": {
+"day": "2026-12-30",
+"v": "other",
+"why": "vague title",
+"p": 8.5,
+"shows": "Ionos Bellibolt ex 194 #194",
+"set": "SV: Scarlet & Violet Promo Cards",
+"lo": 3,
+"hi": 3,
+"pid": 628320,
+"n": 420,
+"next": 156,
+"cn": 0
+},
+"318514074279": {
+"day": "2026-12-30",
+"v": "match",
+"why": "vague title",
+"p": 53.99,
+"shows": "Chansey 3/102",
+"set": "Base Set",
+"lo": 72,
+"hi": 72,
+"pid": 42371,
+"n": 205,
+"next": 45,
 "cn": 0
 }
 }
