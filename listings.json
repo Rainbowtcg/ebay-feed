@@ -1,850 +1,11 @@
 {
- "generated": "2026-12-30T19:33+00:00",
+ "generated": "2026-12-30T22:46+00:00",
  "count": 45075,
- "calls": 298,
- "damaged_flagged": 4349,
- "unverified": 6570,
+ "calls": 0,
+ "partial": true,
  "searches_done": "0/368",
- "carried_over": 45075,
- "budget_stop": true,
- "quota_stop": false,
  "bad_lines": [],
- "extra_pages": 0,
- "extra_new": 0,
- "rested": 0,
- "pawn_sellers": [
-  "cashstop",
-  "longjettypawnbrokers",
-  "mega-cash",
-  "megacashselect",
-  "megacashsouthwindsor",
-  "theballaratpawnshop"
- ],
  "query_stats": {
-  "+pokemon bellossom (3/111,\"neo genesis\") (psa,cgc,bgs)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (bellossom,キレイハナ) neo (psa,cgc,bgs)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon rainbow energy (rocket,17/82) (psa,cgc,bgs)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (rainbow energy,レインボーエネルギー) rocket": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon team rocket's zapdos (070/182,\"eb games\") (psa,cgc,bgs)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese pichu (031/070,31/070,\"soulsilver collection\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (cosmog,コスモッグ) (081/sm-p,\"081/sm\",\"sm-p 081\",\"081 sm-p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (gengar,ゲンガー) (033/095,33/095,\"double blaze\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon gengar (70/214,070/214,\"unbroken bonds\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon pikachu (xy95,\"xy 95\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (pikachu,ピカチュウ) (154/xy-p,\"154/xy\",\"xy-p 154\",\"154 xy-p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon lopunny (226/236,\"226 236\",\"#226\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (lopunny,ミミロップ) (104/095,\"104/95\",\"#104\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese mew (dpbp,\"shining darkness\",182)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon mew (\"black star\",wotc) promo (8,9)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese mew (016/036,017/036,cp5,\"dream shine\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese mew (051/087,\"20th anniversary\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese mew (044/171,\"best of xy\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese mew 027/078": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon \"ancient mew\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon mew (97/102,prime,triumphant)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese mew (119/128,expedition,\"e-card\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon mew (\"gold star\",101/101,\"dragon frontiers\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon mew (10/92,\"legend maker\") -88/92": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon mew (15/132,\"secret wonders\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon mew sm215": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese mew ex (014/025,\"25th anniversary\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon kyogre ex 148/160": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese venusaur ex 004/052": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon terrakion (064/059,\"cold flare\") -ex": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon cubone (0407/07,cbb3c,\"gem pack\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon gardevoir ex 116/114": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon virizion 103/101": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon lucario ex 107/111": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon gyarados xy109": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon mr. mime (6/64,\"06/64\",jungle) holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (mr. mime,バリヤード) jungle": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon m lucario ex (55a/111,\"055a/111\",55a)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (m lucario ex,メガルカリオex,メガルカリオ) (176/171,\"best of xy\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon lt. surge's raichu (11/132,\"gym challenge\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (lt. surge's raichu,マチスのライチュウ)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (dragonite ex,カイリューex) (100/096,\"rising fist\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon dragonite ex \"furious fists\" full art": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (\"pokemon center lady\",\"pokémon center lady\") (105/106,flashfire)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon @pawn": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon shining gyarados 65/64": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon charizard (gold star,☆,star) 100/101": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon rayquaza (gold star,☆,star) 107/107": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon charizard 146/144": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (\"plasma storm\",\"plasma freeze\",\"plasma blast\") secret rare": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (\"boundaries crossed\",\"dragons exalted\",\"dark explorers\",\"next destinies\",\"legendary treasures\") secret rare": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (\"black white\",\"emerging powers\",\"noble victories\") secret rare": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (136/135,137/135,138/135) (\"plasma storm\",plasma,2013)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (117/116,118/116,119/116,120/116,121/116,122/116) (\"plasma freeze\",plasma,2013)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (102/101,103/101,104/101,105/101) (\"plasma blast\",plasma,2013) -\"hidden fates\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (150/149,151/149,152/149,153/149) (\"boundaries crossed\",2012,2013)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (125/124,126/124,127/124,128/124) (\"dragons exalted\",2012) -\"fates collide\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (109/108,110/108,111/108) \"dark explorers\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (100/99,101/99,102/99,103/99) \"next destinies\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (114/113,115/113) \"legendary treasures\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (060/059,061/059,062/059,063/059,064/059,065/059,066/059) (bw6,\"cold flare\",\"freeze bolt\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (071/070,072/070,073/070,074/070,075/070,076/070,077/070,078/070,079/070) (bw7,\"plasma gale\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (052/051,053/051,054/051,055/051,056/051,057/051,058/051) (bw8,\"spiral force\",\"thunder knuckle\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (077/076,078/076,079/076,080/076,081/076,082/076,083/076,084/076,085/076,086/076) (bw9,\"megalo cannon\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (bw,\"black white\") (ur,sr) 1st edition -psa -cgc -bgs": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon (\"black white\",\"black & white\") (115/114,\"secret rare\") -\"steam siege\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon \"dragon vault\" 21/20": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (\"black collection\",\"white collection\",\"red collection\",bw1,bw2) (sr,ur)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (\"psycho drive\",\"hail blizzard\",\"dark rush\",\"dragon blast\",\"dragon blade\",bw3,bw4,bw5) (sr,ur)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese \"shiny collection\" (021/020,022/020,023/020,024/020)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon japanese (\"ex battle boost\",\"dragon selection\") (sr,ur)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon \"yuka morii\" @c=AU,NZ,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+pokemon morii (clay,psa,cgc,holo,reverse,promo) @c=AU,NZ,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (elite trainer box,etb) sealed @sealed @c=AU": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (booster box,booster display) sealed @sealed @c=AU": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (binder,folder,album) (vintage,wotc,1999,2000,old,original,holo,holos,childhood) @lots @c=AU,NZ": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (collection,lot,bundle) (1999,2000,wotc,\"base set\",jungle,fossil,\"team rocket\",neo,vintage) @lots @c=AU,NZ": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon cards (childhood,\"old collection\",estate,deceased,\"garage sale\",attic,\"found in\",inherited,nostalgia,\"from the 90s\") @lots @c=AU,NZ": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "\"old pokemon cards\" @lots @c=AU,NZ": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (\"1st edition\",shadowless,\"gold star\",shining,\"lv.x\",prime,\"ex era\",delta) (lot,bundle,collection,binder) @lots @c=AU,NZ": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon japanese (lot,bundle,collection,binder) (\"old back\",vintage,1997,1998,1999,neo,\"e-card\",holo) @lots @c=AU,NZ,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (lot,bundle,collection,binder,cards) @lots @pawn": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (sir,\"special illustration rare\",\"special illustration\") (lot,bundle,bulk,\"job lot\",collection,x3,x5,x10,x20) @bulk @c=AU,NZ,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (sar,\"special art rare\",\"special art\") (lot,bundle,bulk,collection,x3,x5,x10,x20,まとめ) @bulk @c=AU,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon japanese sar (lot,bundle,set,まとめ売り) @bulk @c=JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (sir,sar) (cards,pcs) (lot,bundle,bulk) -mystery -repack @bulk @c=AU,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (ir,\"illustration rare\") (lot,bundle,bulk,collection,x5,x10,x20,x50) -mystery -repack @bulk @c=AU,NZ,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (ar,\"art rare\") (lot,bundle,bulk,collection,x5,x10,x20,x50,まとめ) japanese -mystery -repack @bulk @c=AU,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (\"no symbol\",\"no rarity\",\"missing symbol\") (psa,cgc,\"near mint\",nm) @c=AU,JP @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (misprint,\"error card\",\"grey stamp\",\"ghost stamp\",\"d edition\",crimped) (wotc,1999,2000,2001,2002,2003,psa,cgc) @c=AU,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon japanese (carddass,topsun,bandai) (psa,\"near mint\") @c=AU,JP @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon japanese (\"gift set\",\"quick starter\",\"intro pack\",\"squirtle deck\",\"bulbasaur deck\") (psa,\"near mint\",nm) @c=AU,JP @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon japanese vending (series,sheet) (\"near mint\",nm,psa) @c=AU,JP @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (psa,cgc) (sequential,consecutive) (1996,1997,1998,1999,2000,2001,2002,2003,holo) @c=AU,JP @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon komiya (psa,cgc,\"near mint\",nm) @c=AU,JP @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "pokemon (prerelease,\"pre-release\",staff) (stamped,stamp,promo,holo) (psa,cgc,\"near mint\",nm) @c=AU,JP @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "(charizard,blastoise,venusaur,lugia,umbreon,espeon,rayquaza,gengar,dragonite,mewtwo) holo (1999,2000,wotc,\"1st edition\",shadowless,neo,\"gold star\",psa,\"near mint\") -pokemon -pokémon @c=AU,NZ,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "(celebi,suicune,typhlosion,feraligatr,meganium,tyranitar,houndoom,scizor,latias,latios) holo (2001,2002,2003,\"e-card\",expedition,aquapolis,skyridge,\"gold star\",psa,\"near mint\") -pokemon -pokémon @c=AU,NZ,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+nyoni (auto,autograph,autographed,signed,autos) @sport": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+ngumoha (auto,autograph,autographed,signed,autos) @sport": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+\"florian wirtz\" (auto,autograph,autographed,signed,autos) @sport": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
-  "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
-  },
   "pokemon expedition holo psa 9": {
    "returned": 0,
    "new": 0,
@@ -2964,9 +2125,833 @@
    "filtered": 0,
    "by_country": {},
    "ran": false
+  },
+  "+pokemon bellossom (3/111,\"neo genesis\") (psa,cgc,bgs)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (bellossom,キレイハナ) neo (psa,cgc,bgs)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon rainbow energy (rocket,17/82) (psa,cgc,bgs)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (rainbow energy,レインボーエネルギー) rocket": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon team rocket's zapdos (070/182,\"eb games\") (psa,cgc,bgs)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese pichu (031/070,31/070,\"soulsilver collection\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (cosmog,コスモッグ) (081/sm-p,\"081/sm\",\"sm-p 081\",\"081 sm-p\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (gengar,ゲンガー) (033/095,33/095,\"double blaze\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon gengar (70/214,070/214,\"unbroken bonds\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon pikachu (xy95,\"xy 95\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (pikachu,ピカチュウ) (154/xy-p,\"154/xy\",\"xy-p 154\",\"154 xy-p\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon lopunny (226/236,\"226 236\",\"#226\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (lopunny,ミミロップ) (104/095,\"104/95\",\"#104\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese mew (dpbp,\"shining darkness\",182)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon mew (\"black star\",wotc) promo (8,9)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese mew (016/036,017/036,cp5,\"dream shine\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese mew (051/087,\"20th anniversary\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese mew (044/171,\"best of xy\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese mew 027/078": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon \"ancient mew\"": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon mew (97/102,prime,triumphant)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese mew (119/128,expedition,\"e-card\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon mew (\"gold star\",101/101,\"dragon frontiers\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon mew (10/92,\"legend maker\") -88/92": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon mew (15/132,\"secret wonders\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon mew sm215": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese mew ex (014/025,\"25th anniversary\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon kyogre ex 148/160": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese venusaur ex 004/052": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon terrakion (064/059,\"cold flare\") -ex": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon cubone (0407/07,cbb3c,\"gem pack\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon gardevoir ex 116/114": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon virizion 103/101": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon lucario ex 107/111": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon gyarados xy109": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon mr. mime (6/64,\"06/64\",jungle) holo": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (mr. mime,バリヤード) jungle": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon m lucario ex (55a/111,\"055a/111\",55a)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (m lucario ex,メガルカリオex,メガルカリオ) (176/171,\"best of xy\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon lt. surge's raichu (11/132,\"gym challenge\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (lt. surge's raichu,マチスのライチュウ)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (dragonite ex,カイリューex) (100/096,\"rising fist\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon dragonite ex \"furious fists\" full art": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (\"pokemon center lady\",\"pokémon center lady\") (105/106,flashfire)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon @pawn": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon shining gyarados 65/64": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon charizard (gold star,☆,star) 100/101": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon rayquaza (gold star,☆,star) 107/107": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon charizard 146/144": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (\"plasma storm\",\"plasma freeze\",\"plasma blast\") secret rare": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (\"boundaries crossed\",\"dragons exalted\",\"dark explorers\",\"next destinies\",\"legendary treasures\") secret rare": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (\"black white\",\"emerging powers\",\"noble victories\") secret rare": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (136/135,137/135,138/135) (\"plasma storm\",plasma,2013)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (117/116,118/116,119/116,120/116,121/116,122/116) (\"plasma freeze\",plasma,2013)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (102/101,103/101,104/101,105/101) (\"plasma blast\",plasma,2013) -\"hidden fates\"": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (150/149,151/149,152/149,153/149) (\"boundaries crossed\",2012,2013)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (125/124,126/124,127/124,128/124) (\"dragons exalted\",2012) -\"fates collide\"": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (109/108,110/108,111/108) \"dark explorers\"": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (100/99,101/99,102/99,103/99) \"next destinies\"": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (114/113,115/113) \"legendary treasures\"": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (060/059,061/059,062/059,063/059,064/059,065/059,066/059) (bw6,\"cold flare\",\"freeze bolt\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (071/070,072/070,073/070,074/070,075/070,076/070,077/070,078/070,079/070) (bw7,\"plasma gale\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (052/051,053/051,054/051,055/051,056/051,057/051,058/051) (bw8,\"spiral force\",\"thunder knuckle\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (077/076,078/076,079/076,080/076,081/076,082/076,083/076,084/076,085/076,086/076) (bw9,\"megalo cannon\")": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (bw,\"black white\") (ur,sr) 1st edition -psa -cgc -bgs": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon (\"black white\",\"black & white\") (115/114,\"secret rare\") -\"steam siege\"": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon \"dragon vault\" 21/20": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (\"black collection\",\"white collection\",\"red collection\",bw1,bw2) (sr,ur)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (\"psycho drive\",\"hail blizzard\",\"dark rush\",\"dragon blast\",\"dragon blade\",bw3,bw4,bw5) (sr,ur)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese \"shiny collection\" (021/020,022/020,023/020,024/020)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon japanese (\"ex battle boost\",\"dragon selection\") (sr,ur)": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon \"yuka morii\" @c=AU,NZ,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+pokemon morii (clay,psa,cgc,holo,reverse,promo) @c=AU,NZ,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (elite trainer box,etb) sealed @sealed @c=AU": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (booster box,booster display) sealed @sealed @c=AU": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (binder,folder,album) (vintage,wotc,1999,2000,old,original,holo,holos,childhood) @lots @c=AU,NZ": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (collection,lot,bundle) (1999,2000,wotc,\"base set\",jungle,fossil,\"team rocket\",neo,vintage) @lots @c=AU,NZ": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon cards (childhood,\"old collection\",estate,deceased,\"garage sale\",attic,\"found in\",inherited,nostalgia,\"from the 90s\") @lots @c=AU,NZ": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "\"old pokemon cards\" @lots @c=AU,NZ": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (\"1st edition\",shadowless,\"gold star\",shining,\"lv.x\",prime,\"ex era\",delta) (lot,bundle,collection,binder) @lots @c=AU,NZ": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon japanese (lot,bundle,collection,binder) (\"old back\",vintage,1997,1998,1999,neo,\"e-card\",holo) @lots @c=AU,NZ,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (lot,bundle,collection,binder,cards) @lots @pawn": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (sir,\"special illustration rare\",\"special illustration\") (lot,bundle,bulk,\"job lot\",collection,x3,x5,x10,x20) @bulk @c=AU,NZ,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (sar,\"special art rare\",\"special art\") (lot,bundle,bulk,collection,x3,x5,x10,x20,まとめ) @bulk @c=AU,JP,HK": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon japanese sar (lot,bundle,set,まとめ売り) @bulk @c=JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (sir,sar) (cards,pcs) (lot,bundle,bulk) -mystery -repack @bulk @c=AU,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (ir,\"illustration rare\") (lot,bundle,bulk,collection,x5,x10,x20,x50) -mystery -repack @bulk @c=AU,NZ,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (ar,\"art rare\") (lot,bundle,bulk,collection,x5,x10,x20,x50,まとめ) japanese -mystery -repack @bulk @c=AU,JP,HK": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (\"no symbol\",\"no rarity\",\"missing symbol\") (psa,cgc,\"near mint\",nm) @c=AU,JP @nonm": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (misprint,\"error card\",\"grey stamp\",\"ghost stamp\",\"d edition\",crimped) (wotc,1999,2000,2001,2002,2003,psa,cgc) @c=AU,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon japanese (carddass,topsun,bandai) (psa,\"near mint\") @c=AU,JP @nonm": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon japanese (\"gift set\",\"quick starter\",\"intro pack\",\"squirtle deck\",\"bulbasaur deck\") (psa,\"near mint\",nm) @c=AU,JP @nonm": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon japanese vending (series,sheet) (\"near mint\",nm,psa) @c=AU,JP @nonm": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (psa,cgc) (sequential,consecutive) (1996,1997,1998,1999,2000,2001,2002,2003,holo) @c=AU,JP @nonm": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon komiya (psa,cgc,\"near mint\",nm) @c=AU,JP @nonm": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "pokemon (prerelease,\"pre-release\",staff) (stamped,stamp,promo,holo) (psa,cgc,\"near mint\",nm) @c=AU,JP @nonm": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "(charizard,blastoise,venusaur,lugia,umbreon,espeon,rayquaza,gengar,dragonite,mewtwo) holo (1999,2000,wotc,\"1st edition\",shadowless,neo,\"gold star\",psa,\"near mint\") -pokemon -pokémon @c=AU,NZ,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "(celebi,suicune,typhlosion,feraligatr,meganium,tyranitar,houndoom,scizor,latias,latios) holo (2001,2002,2003,\"e-card\",expedition,aquapolis,skyridge,\"gold star\",psa,\"near mint\") -pokemon -pokémon @c=AU,NZ,JP": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+nyoni (auto,autograph,autographed,signed,autos) @sport": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+ngumoha (auto,autograph,autographed,signed,autos) @sport": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+\"florian wirtz\" (auto,autograph,autographed,signed,autos) @sport": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
+  },
+  "+leoni (giovanni,liverpool) (numbered,ssp,\"case hit\",superfractor,gold,orange,red,black,\"1/1\",psa,bgs,cgc) @sport": {
+   "returned": 0,
+   "new": 0,
+   "dupes": 0,
+   "filtered": 0,
+   "by_country": {},
+   "ran": false
   }
  },
- "note": "Pre-filtered by title and eBay Card Condition. Cheap raw outliers had their item page read (checked=1); others still need a look before buying.",
+ "note": "Saved partway through today's run: searches not reached yet show yesterday's listings (stale=1).",
  "items": [
   {
    "id": "820260364307",
