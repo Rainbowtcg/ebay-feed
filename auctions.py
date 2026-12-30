@@ -134,7 +134,7 @@ def main():
                 v = pc.check(im, t, C, "JP" if JPT.search(t) else "EN", g["word"], [])
                 if v and v["sure"]:
                     near = [v["shown"]] + [p for p, _, m in v["twins"] if abs(m) < 0.15 and p != v["shown"]]
-                    s = C.c[min(near, key=lambda p: C.c[p]["lo"])]           # the least flattering version it could be
+                    s = C.c[C.cheapest(near, t)[0]]           # the least flattering version it could be
                     is_ = f"{s['name']} {s['num']} ({s['set']})"[:90]
                     tt = f"Pokemon {s['name']} {s['num']} {s['set']}" + (" Japanese" if s["lang"] == "JP" else "")
                     named += 1

@@ -119,6 +119,25 @@ class Cards:
         s = re.sub(r"^[a-z0-9 &]+[:\-]\s*", "", self.c[p]["set"].lower())
         return norm(s).lower().strip()
 
+    def cheapest(self, near, title):
+        """(cheapest version the listing could be, words that mark the dearer one or ""). A small print like WINNER or STAFF is
+        easily misread from a photo, so unless the title says it, the plain card with the same set, number and Pokemon counts too."""
+        said = set(re.findall(r"[a-z]{3,}", plain(title)))
+        words = lambda p: [w for w in re.findall(r"[a-z]{3,}", plain(self.c[p]["name"])) if w not in ("the", "and")]
+        s, pool = self.c[near[0]], {}
+        for p in near:
+            mine = words(p)
+            pool.setdefault(p, "")
+            for q in self.by_num.get((self.c[p]["lang"], self.c[p]["num"]), []):
+                if q == p or self.c[q]["set"] != self.c[p]["set"] or sorted(self.c[q]["w"]) != sorted(self.c[p]["w"]):
+                    continue
+                extra = [w for w in mine if w not in words(q)]
+                key = {"staff", "winner"} & set(extra) or set(extra) - {"pokemon", "promo", "holo", "card", "world", "championships"}
+                if extra and not said & key and self.c[q]["lo"] < self.c[p]["lo"]:
+                    pool[q] = " ".join(extra)
+        best = min(pool, key=lambda p: self.c[p]["lo"])
+        return best, pool[best]
+
     def conflict(self, title, lang, word):
         """Why a title contradicts itself, or ''. Only for x/y numbers the card list knows."""
         ids, nums = self.claimed(title, lang, word)

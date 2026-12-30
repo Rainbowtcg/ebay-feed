@@ -91,7 +91,10 @@ def by_photo(rows, V, T, es, tok, call, left, finds, vague, out):
         named += 1
         s = C.c[v["shown"]]
         near = [v["shown"]] + [p for p, _, m in v["twins"] if abs(m) < 0.15 and p != v["shown"]]
-        lo, hi = min(C.c[p]["lo"] for p in near), max(C.c[p]["hi"] for p in near)
+        low, mark = C.cheapest(near, t)
+        if mark:
+            s = C.c[low]                 # priced as the plain card; the photo list still shows what the stamped one is worth
+        lo, hi = min(C.c[p]["lo"] for p in near + [low]), max(C.c[p]["hi"] for p in near)
         b["is"] = f"{s['name']} {s['num']} ({s['set']})"[:90]
         jp = bool(JPT.search(t)) or s["lang"] == "JP"
         b["lo"], b["hi"] = lo, hi
@@ -112,9 +115,12 @@ def by_photo(rows, V, T, es, tok, call, left, finds, vague, out):
                 con.append("no condition given: check the photos closely")
             if num(x["feedback"], 100) < 98:
                 con.append("seller has no feedback yet" if num(x["feedback"]) == 0 else f"seller feedback {x['feedback']}%")
+            n = len(con)
+            if mark:
+                con.append(f"priced as the plain card: worth more (about A${hi:,}) if it has the {mark.title()} mark")
             finds.append(dict(b, g="Raw", v=round(worth), lab=b["is"], fair=round(fair), gap=round(fair - b["pl"]), sw=f"{s['name']} {s['num']}", con=con,
                               pro=["the title doesn't say which card it is, so other buyers may miss it"], look=advice(t + " " + s["num"], "Raw"),
-                              resale=round(worth * SELL_KEEP - b["pl"]), tier=2 if len(con) == 1 else 3, feed=0, photo=1,
+                              resale=round(worth * SELL_KEEP - b["pl"]), tier=2 if n == 1 else 3, feed=0, photo=1,
                               words=1 if re.search("pok[eé]mon", t, re.I) else 0))
         elif hi >= 25 and b["pl"] <= hi:
             page_ok(b, es, tok, call, left) and vague.append(b)
