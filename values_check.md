@@ -1,2 +1,2 @@
-# Card value refresh 2026-12-29
-0 cards refreshed at US$1 = A$1.537; 2422 still due. ⚠️ PriceCharting refused 15 lookups; those cards keep their old values and will be retried.
+# Card value refresh 2026-12-30
+0 cards refreshed at US$1 = A$1.5377; 2368 still due. ⚠️ PriceCharting refused 4 lookups; those cards keep their old values and will be retried.

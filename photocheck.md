@@ -1,5 +1,5 @@
 # Photo check 2026-12-30
-0 photos read this run, 457 on file. Compares each listing's photo with every version of that card.
+0 photos read this run, 456 on file. Compares each listing's photo with every version of that card.
 It can't see 1st Edition stamps, reverse holo, condition or fakes, so open the photos before buying.
 
 ## Photo shows a dearer card than the title or price: 4

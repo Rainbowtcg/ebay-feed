@@ -1,98 +1,14 @@
 # PokeInvest prices 2026-12-30
-80 cards priced with 99 calls (free key); 153 more waiting. US$1 = A$1.5377 (open.er-api.com).
+6 cards priced with 25 calls (free key); 149 more waiting. US$1 = A$1.5377 (open.er-api.com).
 Prices by [PokeInvest](https://www.pokeinvest.io).
 
 ## Priced
-- Jungle Snorlax 11/64 (no symbol): PSA 10 A$28,020, PSA 9 A$1,280, PSA 8 A$449, PSA 7 A$269
-- Jungle Victreebel 14/64 (no symbol): Raw A$28, PSA 10 A$2,153, PSA 9 A$230, PSA 8 A$105, PSA 7 A$85
-- Japanese Legendary Heartbeat Celebi #9   Pokemon Japanese Legendary Heartbeat 9/76: Raw A$38, PSA 10 A$108, PSA 9 A$52, PSA 7 A$18
-- Japanese Classic Charizard Charmander #1   Pokemon Japanese Classic: Charizard 1/32: Raw A$34, PSA 10 A$110, PSA 9 A$54, PSA 8 A$54
-- Japanese Paradise Dragona Latias EX #87   Pokemon Japanese Paradise Dragona 87/64: Raw A$228, PSA 10 A$289, PSA 9 A$177, PSA 8 A$246, PSA 7 A$151
-- Japanese Mega Brave Mega Venusaur ex #87   Pokemon Japanese Mega Brave 87/63: Raw A$56, PSA 10 A$115, PSA 9 A$77, PSA 8 A$65, PSA 7 A$66
-- Japanese Golden Sky Porygon2 #85   Pokemon Japanese Golden Sky, Silvery Ocean 85/106: Raw A$27, PSA 10 A$847, PSA 8 A$106
-- Aquapolis Lugia 149/147 (crystal): Raw A$4,690, PSA 10 A$487,758, PSA 9 A$39,673, PSA 8 A$21,220, PSA 7 A$11,071
-- Japanese Promo Pikachu [Nagaba Holo] #208/S-P   Pokemon Japanese Promo: Raw A$192, PSA 10 A$343, PSA 9 A$187, PSA 8 A$146, PSA 7 A$143
-- Japanese Promo Celebi V #175/S-P   Pokemon Japanese Promo: Raw A$176, PSA 10 A$298, PSA 9 A$139, PSA 8 A$138, PSA 7 A$111
-- Japanese Promo Rayquaza #144/BW-P   Pokemon Japanese Promo: Raw A$177, PSA 10 A$1,058, PSA 9 A$354, PSA 8 A$346, PSA 7 A$246
-- Japanese Promo Celebi #142/XY-P   Pokemon Japanese Promo: PSA 10 A$551, PSA 9 A$142, PSA 8 A$43, PSA 7 A$45
-- Japanese Promo Pikachu #126/S-P   Pokemon Japanese Promo: Raw A$31, PSA 10 A$177, PSA 9 A$40, PSA 8 A$30, PSA 7 A$64
-- Japanese Promo Umbreon #115/BW-P   Pokemon Japanese Promo: Raw A$76, PSA 10 A$1,262, PSA 9 A$289, PSA 8 A$125
-- Japanese Promo Rayquaza #144/BW-P   Pokemon Japanese Promo: Raw A$177, PSA 10 A$1,058, PSA 9 A$354, PSA 8 A$346, PSA 7 A$246
-- Japanese Promo Pikachu #124/S-P   Pokemon Japanese Promo: Raw A$69, PSA 10 A$200, PSA 9 A$85, PSA 8 A$57, PSA 7 A$45
-- Japanese Promo Arceus V #267/S-P   Pokemon Japanese Promo: Raw A$26, PSA 10 A$108, PSA 9 A$40, PSA 8 A$38
-- Japanese Promo Celebi V #175/S-P   Pokemon Japanese Promo: Raw A$176, PSA 10 A$298, PSA 9 A$139, PSA 8 A$138, PSA 7 A$111
-- Japanese Promo Armored Mewtwo #365/SM-P   Pokemon Japanese Promo: Raw A$92, PSA 10 A$955, PSA 9 A$217, PSA 8 A$107, PSA 7 A$132
-- Japanese Promo Hoopa #155/XY-P   Pokemon Japanese Promo: Raw A$126, PSA 10 A$1,804, PSA 9 A$409, PSA 8 A$222, PSA 7 A$194
-- Japanese Gym Venusaur EX #233/XY-P   Pokemon Japanese Promo: PSA 10 A$105, PSA 9 A$32
-- Japanese Promo Pikachu [Holo] #272/S-P   Pokemon Japanese Promo: Raw A$34, PSA 10 A$97, PSA 9 A$46, PSA 8 A$60
-- Japanese Promo Clefairy #381/SM-P   Pokemon Japanese Promo: Raw A$538, PSA 10 A$808, PSA 9 A$550, PSA 8 A$661, PSA 7 A$755
-- Japanese Promo Pikachu #206/XY-P   Pokemon Japanese Promo: PSA 10 A$830, PSA 9 A$255, PSA 8 A$200, PSA 7 A$72
-- Japanese Promo Playing in the Sea Pikachu #392/SM-P   Pokemon Japanese Promo: Raw A$207, PSA 10 A$623, PSA 9 A$260, PSA 7 A$111
-- EX Team Rocket Returns Dark Octillery 8/109: Raw A$34, PSA 10 A$820, PSA 9 A$252, PSA 8 A$112, PSA 7 A$42
-- Expedition Dugtrio 10/165: Raw A$99, PSA 9 A$1,003, PSA 8 A$461, PSA 7 A$231
-- Base Set Blastoise 2/102: Raw A$133, PSA 10 A$14,887, PSA 9 A$1,459, PSA 8 A$531, PSA 7 A$360
-- Base Set Venusaur 15/102: Raw A$106, PSA 10 A$7,535, PSA 9 A$838, PSA 8 A$457, PSA 7 A$282
-- Base Set Raichu 14/102: Raw A$48, PSA 9 A$506, PSA 8 A$226, PSA 7 A$126
-- Base Set Ninetales 12/102: Raw A$23, PSA 10 A$2,594, PSA 9 A$277, PSA 8 A$185, PSA 7 A$86
-- Base Set Nidoking 11/102: Raw A$31, PSA 10 A$2,595, PSA 9 A$354, PSA 8 A$150, PSA 7 A$92
-- Base Set Chansey 3/102: Raw A$29, PSA 10 A$10,456, PSA 9 A$730, PSA 8 A$170, PSA 7 A$77
-- Base Set Wartortle 42/102: Raw A$4, PSA 10 A$504, PSA 9 A$117, PSA 8 A$85, PSA 7 A$75
-- Jungle Vaporeon 12/64 (no symbol): Raw A$26, PSA 10 A$13,233, PSA 9 A$615, PSA 8 A$226, PSA 7 A$115
-- Team Rocket Dark Charizard 4/82: Raw A$308, PSA 10 A$21,220, PSA 9 A$1,350, PSA 8 A$742, PSA 7 A$463
-- Neo Genesis Lugia 9/111: Raw A$552, PSA 9 A$5,337, PSA 8 A$2,114, PSA 7 A$1,099
-- Neo Genesis Pikachu 70/111: Raw A$9, PSA 10 A$1,384, PSA 9 A$121, PSA 8 A$75, PSA 7 A$65
-- Evolutions M Charizard EX 101/108: Raw A$135, PSA 10 A$846, PSA 9 A$208, PSA 8 A$169, PSA 7 A$181
-- Japanese Promo Pikachu #367/SM-P   Pokemon Japanese Promo: Raw A$63, PSA 10 A$312, PSA 9 A$74, PSA 8 A$48
-- Japanese Promo Eevee #399/SM-P   Pokemon Japanese Promo: Raw A$107, PSA 10 A$450, PSA 8 A$100
-- Japanese Promo Pretend Comedian Pikachu #407/SM-P   Pokemon Japanese Promo: Raw A$237, PSA 10 A$1,192, PSA 9 A$334, PSA 8 A$281, PSA 7 A$246
-- Japanese Promo Mimikyu #294/SM-P   Pokemon Japanese Promo: Raw A$44, PSA 9 A$246, PSA 7 A$73
-- Japanese Promo Rayquaza EX [CoroCoro] #123/XY-P   Pokemon Japanese Promo: Raw A$61, PSA 10 A$867, PSA 9 A$254, PSA 8 A$120, PSA 7 A$92
-- Japanese Promo Rayquaza #100/XY-P   Pokemon Japanese Promo: Raw A$384, PSA 10 A$1,049, PSA 9 A$394, PSA 8 A$301
-- Japanese Promo Espeon VMAX #189/S-P   Pokemon Japanese Promo: Raw A$403, PSA 10 A$557, PSA 9 A$327, PSA 8 A$212, PSA 7 A$278
-- Japanese Mega Dream Ex Pikachu ex #234   Pokemon Japanese Mega Dream ex 234/193: Raw A$183, PSA 10 A$299, PSA 9 A$154, PSA 8 A$251, PSA 7 A$128
-- Japanese Shiny Treasure Ex Mew ex #347   Pokemon Japanese Shiny Treasure ex 347/190: Raw A$652, PSA 10 A$1,046, PSA 9 A$538, PSA 8 A$469, PSA 7 A$392
-- Japanese Regigigas Lvx Collection Cresselia #8   Pokemon Japanese Regigigas LV.X Collection 8/12 (deck): Raw A$10, PSA 9 A$88, PSA 8 A$49
-- Japanese Mega Dream Ex Mega Charizard X ex #223   Pokemon Japanese Mega Dream ex 223/193: Raw A$31, PSA 10 A$92, PSA 9 A$40, PSA 8 A$38, PSA 7 A$48
-- Japanese Promo Marshtomp [Meiji] #110/PCG-P   Pokemon Japanese Promo: Raw A$9, PSA 9 A$140, PSA 7 A$29
-- Japanese Shiny Treasure Ex Mew ex #327   Pokemon Japanese Shiny Treasure ex 327/190: Raw A$28, PSA 10 A$99, PSA 9 A$68, PSA 7 A$63
-- Japanese Promo Vaporeon #104/PCG-P   Pokemon Japanese Promo: PSA 10 A$1,399, PSA 9 A$168, PSA 8 A$131
-- Japanese Intense Fight In The Destroyed Sky Machamp LV.X #52   Pokemon Japanese Intense Fight in the Destroyed Sky 52/92: Raw A$123
-- Japanese Promo Piplup #232/S-P   Pokemon Japanese Promo: Raw A$20, PSA 10 A$142, PSA 9 A$43, PSA 8 A$38, PSA 7 A$34
-- Japanese Promo Hoopa #155/XY-P   Pokemon Japanese Promo: Raw A$126, PSA 10 A$1,804, PSA 9 A$409, PSA 8 A$222, PSA 7 A$194
-- Japanese Promo Kanazawa's Pikachu #144/S-P   Pokemon Japanese Promo: Raw A$161, PSA 10 A$388, PSA 9 A$185, PSA 8 A$185, PSA 7 A$148
-- Japanese Mega Symphonia Mega Gardevoir ex #87   Pokemon Japanese Mega Symphonia 87/63: Raw A$111, PSA 10 A$177, PSA 9 A$95, PSA 8 A$161, PSA 7 A$146
-- Japanese Promo Mischievous Pichu #214/S-P   Pokemon Japanese Promo: Raw A$51, PSA 10 A$151, PSA 9 A$77, PSA 8 A$54, PSA 7 A$40
-- Japanese Flight Of Legends Poliwrath #27   Pokemon Japanese Flight of Legends 27/82: Raw A$17, PSA 10 A$141, PSA 9 A$154
-- Japanese Promo Rayquaza V #210/S-P   Pokemon Japanese Promo: Raw A$61, PSA 10 A$123, PSA 9 A$52
-- Japanese Scarlet & Violet 151 Venusaur EX #200   Pokemon Japanese Scarlet & Violet 151 200/165: Raw A$146, PSA 10 A$308, PSA 9 A$192
-- Evolutions M Charizard EX #13   Pokemon Evolutions 13/108: Raw A$43, PSA 10 A$309, PSA 9 A$117, PSA 8 A$69, PSA 7 A$83
-- Supreme Victors Electivire FB LV. X #144   Pokemon Supreme Victors 144/147: Raw A$58, PSA 10 A$21,912, PSA 9 A$923, PSA 7 A$172
-- Jungle Vaporeon #28   Pokemon Jungle 28/64: Raw A$15, PSA 10 A$807, PSA 9 A$187, PSA 8 A$89, PSA 7 A$46
-- Ancient Origins M Sceptile EX #85   Pokemon Ancient Origins 85/98: Raw A$123, PSA 10 A$2,729, PSA 9 A$461, PSA 8 A$261, PSA 7 A$169
-- Southern Islands Tentacruel #10   Pokemon Southern Islands 10/18 (promo): Raw A$62, PSA 10 A$1,646, PSA 9 A$267, PSA 8 A$186, PSA 7 A$77
-- Celestial Storm Latias Prism Star #107   Pokemon Celestial Storm 107/168: Raw A$50, PSA 10 A$8,534, PSA 9 A$417, PSA 8 A$238, PSA 7 A$138
-- Scarlet & Violet Great Tusk ex #246   Pokemon Scarlet & Violet 246/198: Raw A$17, PSA 10 A$131, PSA 9 A$35, PSA 8 A$22, PSA 7 A$35
-- Crystal Guardians Celebi [Gold Star] #100   Pokemon Crystal Guardians 100/100: Raw A$2,191, PSA 9 A$17,991, PSA 8 A$5,743, PSA 7 A$4,613
-- Triumphant Altaria #2   Pokemon Triumphant 2/102: Raw A$18, PSA 9 A$623, PSA 7 A$23
-- Mysterious Treasures Celebi #7   Pokemon Mysterious Treasures 7/123: Raw A$28, PSA 10 A$10,764, PSA 9 A$538, PSA 8 A$457, PSA 7 A$192
-- Supreme Victors Garchomp C LV. X #145   Pokemon Supreme Victors 145/147: Raw A$129, PSA 10 A$66,429, PSA 9 A$3,767
-- Japanese Promo Pikachu #125/S-P   Pokemon Japanese Promo: Raw A$28, PSA 10 A$209, PSA 9 A$61, PSA 8 A$19, PSA 7 A$41
-- Celestial Storm Latios Prism Star #108   Pokemon Celestial Storm 108/168: Raw A$53, PSA 10 A$5,117, PSA 9 A$942, PSA 8 A$500, PSA 7 A$228
-- Pop Series 2 Celebi ex [Holo] #17   Pokemon POP Series 2 17/17: Raw A$158, PSA 10 A$123,816, PSA 9 A$4,794, PSA 8 A$1,324, PSA 7 A$550
-- Neo Destiny Shining Celebi #106   Pokemon Neo Destiny 106/105: Raw A$551, PSA 10 A$13,753, PSA 9 A$2,519, PSA 8 A$1,280, PSA 7 A$1,076
-- Triumphant Celebi #3   Pokemon Triumphant 3/102: Raw A$34, PSA 10 A$7,688, PSA 8 A$384, PSA 7 A$131
-- Team Magma & Team Aqua Entei EX #91   Pokemon Team Magma & Team Aqua 91/95: Raw A$347, PSA 10 A$39,673, PSA 9 A$3,456, PSA 8 A$1,246, PSA 7 A$1,307
-- Secret Wonders Honchkrow LV. X #132   Pokemon Secret Wonders 132/132: Raw A$69, PSA 10 A$12,609, PSA 9 A$1,230, PSA 8 A$666, PSA 7 A$158
-
-## Big jumps not written
-- Jungle Snorlax 11/64 (no symbol) Raw: was A$300, PokeInvest says A$92; kept the old value [Snorlax #11](https://www.pokeinvest.io/card/jungle/snorlax-11)
-- Neo Genesis Lugia 9/111 PSA 10: was A$48,429, PokeInvest says A$295,238; kept the old value [Lugia #9](https://www.pokeinvest.io/card/neo-genesis/lugia-9)
-- Japanese Promo Rayquaza #100/XY-P   Pokemon Japanese Promo PSA 7: was A$175, PokeInvest says A$535; kept the old value [Rayquaza #100/XY-P](https://www.pokeinvest.io/card/japanese-promo/rayquaza-100xy-p)
-- Japanese Promo Marshtomp [Meiji] #110/PCG-P   Pokemon Japanese Promo PSA 10: was A$2,261, PokeInvest says A$638; kept the old value [Marshtomp [Meiji] #110/PCG-P]()
-- Japanese Promo Vaporeon #104/PCG-P   Pokemon Japanese Promo Raw: was A$374, PokeInvest says A$44; kept the old value [Vaporeon #104/PCG-P](https://www.pokeinvest.io/card/japanese-promo/vaporeon-104pcg-p)
-- Supreme Victors Electivire FB LV. X #144   Pokemon Supreme Victors 144/147 PSA 8: was A$213, PokeInvest says A$865; kept the old value [Electivire FB LV. X #144](https://www.pokeinvest.io/card/supreme-victors/electivire-fb-lv-x-144)
-- Supreme Victors Garchomp C LV. X #145   Pokemon Supreme Victors 145/147 PSA 7: was A$48, PokeInvest says A$200; kept the old value [Garchomp C LV. X #145](https://www.pokeinvest.io/card/supreme-victors/garchomp-c-lv-x-145)
-- Triumphant Celebi #3   Pokemon Triumphant 3/102 PSA 9: was A$273, PokeInvest says A$1,153; kept the old value [Celebi #3](https://www.pokeinvest.io/card/triumphant/celebi-3)
+- Plasma Freeze Sigilyph 118/116: Raw A$220, PSA 10 A$4,996, PSA 8 A$723, PSA 7 A$314
+- Evolutions Mewtwo [Cracked Ice Holo] #51   Pokemon Evolutions 51/108: Raw A$27, PSA 10 A$4,152, PSA 9 A$459, PSA 8 A$108, PSA 7 A$136
+- Stormfront Raichu LV. X #99   Pokemon Stormfront 99/100: Raw A$146, PSA 9 A$2,537, PSA 8 A$1,219, PSA 7 A$454
+- Platinum Palkia G LV. X #125   Pokemon Platinum 125/127: Raw A$72, PSA 10 A$15,377, PSA 9 A$3,325, PSA 8 A$745, PSA 7 A$462
+- Ancient Origins Sceptile EX #84   Pokemon Ancient Origins 84/98: Raw A$67, PSA 10 A$4,612, PSA 9 A$452, PSA 8 A$165, PSA 7 A$186
+- Hidden Legends Dark Celebi #4   Pokemon Hidden Legends 4/101: Raw A$75, PSA 10 A$4,652, PSA 9 A$1,307, PSA 8 A$414, PSA 7 A$247
 
 ## Not used
 - Gym Challenge Blaine's Charizard 2/132: answered with Blaine's Charizard #2, not used

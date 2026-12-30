@@ -9852,24 +9852,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 275,
+    "Raw": 220,
     "PSA 9": 1727,
-    "PSA 10": 4218,
-    "PSA 7": 377,
-    "PSA 8": 632,
+    "PSA 10": 4996,
+    "PSA 7": 314,
+    "PSA 8": 723,
     "PSA 4": 83,
     "PSA 5": 98,
     "PSA 6": 164
    },
-   "src": "PriceCharting 2026-11-26 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-plasma-freeze/sigilyph-118",
-   "checked": "2026-11-26",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/plasma-freeze/sigilyph-118"
   },
   {
    "id": "en:119/116",
@@ -44761,24 +44762,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 61,
+    "Raw": 27,
     "PSA 4": 39,
     "PSA 5": 47,
     "PSA 6": 59,
-    "PSA 7": 99,
-    "PSA 8": 70,
-    "PSA 9": 418,
-    "PSA 10": 3266
+    "PSA 7": 136,
+    "PSA 8": 108,
+    "PSA 9": 459,
+    "PSA 10": 4152
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-evolutions/mewtwo-cracked-ice-holo-51",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6"
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": ""
   },
   {
    "id": "auto:EN:/game/pokemon-delta-species/ditto-geodude-reverse-holo-62",
@@ -44870,26 +44874,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 159,
+    "Raw": 146,
     "PSA 4": 77,
     "PSA 5": 91,
     "PSA 6": 304,
-    "PSA 7": 414,
-    "PSA 8": 1008,
-    "PSA 9": 3304,
+    "PSA 7": 454,
+    "PSA 8": 1219,
+    "PSA 9": 2537,
     "PSA 10": 10556
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-stormfront/raichu-lv-x-99",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 7",
-    "PSA 10"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/stormfront/raichu-lv-x-99"
   },
   {
    "id": "auto:EN:/game/pokemon-jungle/clefable-1st-edition-1",
@@ -44939,24 +44943,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 150,
+    "Raw": 72,
     "PSA 4": 122,
     "PSA 5": 142,
     "PSA 6": 152,
-    "PSA 7": 456,
-    "PSA 8": 475,
-    "PSA 9": 2506,
-    "PSA 10": 15189
+    "PSA 7": 462,
+    "PSA 8": 745,
+    "PSA 9": 3325,
+    "PSA 10": 15377
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-platinum/palkia-g-lv-x-125",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/platinum/palkia-g-lv-x-125"
   },
   {
    "id": "auto:EN:/game/pokemon-heartgold-&-soulsilver/typhlosion-prime-110:EN|110/123|typhlosion||||heartgold soulsilver",
@@ -45086,24 +45091,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 99,
+    "Raw": 67,
     "PSA 4": 21,
     "PSA 5": 26,
     "PSA 6": 33,
-    "PSA 7": 106,
-    "PSA 8": 164,
-    "PSA 9": 380,
-    "PSA 10": 3644
+    "PSA 7": 186,
+    "PSA 8": 165,
+    "PSA 9": 452,
+    "PSA 10": 4612
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-ancient-origins/sceptile-ex-84",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6"
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/ancient-origins/sceptile-ex-84"
   },
   {
    "id": "auto:EN:/game/pokemon-expedition/ampharos-reverse-holo-2",
@@ -45301,24 +45309,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 129,
+    "Raw": 75,
     "PSA 4": 49,
     "PSA 5": 138,
     "PSA 6": 153,
-    "PSA 7": 213,
-    "PSA 8": 391,
-    "PSA 9": 896,
-    "PSA 10": 13366
+    "PSA 7": 247,
+    "PSA 8": 414,
+    "PSA 9": 1307,
+    "PSA 10": 4652
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-hidden-legends/dark-celebi-4",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/hidden-legends/dark-celebi-4"
   },
   {
    "id": "auto:EN:/game/pokemon-legends-awakened/mewtwo-lv-x-144",
@@ -93583,7 +93592,7 @@
   }
  ],
  "rate": {
-  "usd_aud": 1.537,
+  "usd_aud": 1.5377,
   "source": "open.er-api.com"
  }
 }

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T18:41+00:00",
- "usd_aud": 1.537,
+ "generated": "2026-12-30T17:46+00:00",
+ "usd_aud": 1.5377,
  "rate_source": "open.er-api.com",
  "source": "PriceCharting sold-price averages (Ungraded, Grade 7, 8, 9, 9.5, PSA 10)",
  "cats": {
@@ -229,7 +229,7 @@
    },
    {
     "label": "FireRed LeafGreen Charizard ex 105/112",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Dragon Frontiers Mew Gold Star 101/101",
@@ -301,19 +301,19 @@
    },
    {
     "label": "Dragon Frontiers Dragonite ex δ",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Dragon Frontiers Tyranitar ex δ",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Unseen Forces Celebi ex",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Holon Phantoms Mew ex",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese Charizard ex 012/052 2004 Starter Deck",
@@ -341,23 +341,23 @@
   "DP & Platinum": [
    {
     "label": "Stormfront Raichu LV.X 99/100",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Supreme Victors Charizard G LV.X",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Supreme Victors Garchomp C LV.X",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Darkrai LV.X",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Arceus Gengar LV.X",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "HGSS & Prime": [
@@ -473,39 +473,39 @@
    },
    {
     "label": "HeartGold SoulSilver Typhlosion Prime 110/123",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "XY Generations": [
    {
     "label": "Sylveon EX RC21",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "M Gardevoir EX RC31",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Charizard RC5",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Charizard EX 11/83",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Celebi / Prism Star / promos": [
    {
     "label": "Neo Destiny Shining Celebi 106/105",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Lost Thunder Ditto Prism Star 154/214",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Unseen Forces Celebi ex",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "WotC classics": [
@@ -623,19 +623,19 @@
   "Japanese vintage": [
    {
     "label": "Japanese Base Set Charizard No.006",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese Neo Destiny Dark Gengar No.094",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese Neo Discovery Umbreon No.197",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese Neo Genesis Lugia No.249",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Undaunted reverse & Scyther": [
@@ -663,7 +663,7 @@
    },
    {
     "label": "Undaunted Scyther 36/90 reverse",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Undaunted Umbreon 10/90 holo",
@@ -691,19 +691,19 @@
   "Want list: other": [
    {
     "label": "FireRed LeafGreen Pidgeot 10/112",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Plasma Freeze Latias EX 112/116",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Ancient Origins Sceptile EX 84/98",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Galarian Ponyta SWSH013",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "XY Evolutions": [
@@ -731,25 +731,25 @@
    },
    {
     "label": "Evolutions Charizard EX 12/108",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Evolutions Blastoise 2/108",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Evolutions Venusaur 15/108",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Shining / Legend / POP": [
    {
     "label": "Neo Destiny Shining Charizard 107/105",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Neo Revelation Shining Magikarp 66/64",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Neo Revelation Shining Gyarados 65/64",
@@ -777,25 +777,25 @@
   "BW & XY era": [
    {
     "label": "Flashfire Charizard EX 100/106 full art",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Roaring Skies M Rayquaza EX 105/108",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "BREAKthrough Mewtwo EX 164/162",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Furious Fists Lucario EX 107/111",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Primes & chase cards": [
    {
     "label": "HeartGold SoulSilver Feraligatr Prime 108/123",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Unleashed Kingdra Prime 85/95",
@@ -957,105 +957,105 @@
   "Promos: WotC & Japanese vintage": [
    {
     "label": "WotC Black Star Mew #8",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "WotC Black Star Mew #9",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese CoroCoro Shining Mew",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Promos: EX / DP / HGSS": [
    {
     "label": "Nintendo Black Star Rayquaza ex 039",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Promos: BW & XY": [
    {
     "label": "Umbreon 115/BW-P",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Rayquaza 144/BW-P",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Reshiram EX 158/BW-P",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Charizard EX XY121",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Promos: SM / SWSH / SV / Mega": [
    {
     "label": "Mew SM215",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Pikachu with Grey Felt Hat SVP 085",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Movie & event promos": [
    {
     "label": "Japanese 10th Movie Mewtwo promo",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese 10th Movie Deoxys promo",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Mew": [
    {
     "label": "Japanese Best of XY Mew 044/171",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Legend Maker Mew 10/92",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Secret Wonders Mew 15/132",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Triumphant Mew Prime 97/102",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese CP5 Dream Shine Mew 016/036",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Southern Islands": [
    {
     "label": "Southern Islands Mew",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Southern Islands Lugia",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Mega Cash list": [
    {
     "label": "Primal Clash Kyogre EX 148/160",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese Cold Flare Terrakion 064/059",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese Rising Fist Dragonite EX 100/096",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Slab play cards": [
@@ -1151,11 +1151,11 @@
   "BW / Plasma-era secret rares": [
    {
     "label": "Plasma Storm Charizard 136/135",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    },
    {
     "label": "Japanese Plasma Gale Charizard 077/070",
-    "error": "PriceCharting is refusing lookups; left alone for the rest of this run"
+    "error": "today's PriceCharting lookups are used up; will retry tomorrow"
    }
   ],
   "Slab plays": [
@@ -1206,107 +1206,107 @@
   ]
  },
  "errors": [
-  "e-Card era | Expedition Charizard 6/165 holo: PriceCharting refused the lookup (403); will retry",
-  "e-Card era | Expedition Dugtrio 10/165 holo: PriceCharting refused the lookup (403); will retry",
-  "e-Card era | Expedition Venusaur 30/165 holo: PriceCharting refused the lookup (403); will retry",
-  "e-Card era | Aquapolis Lugia 149/147 crystal: PriceCharting refused the lookup (403); will retry",
-  "e-Card era | Skyridge Charizard 146/144 crystal: PriceCharting refused the lookup (403); will retry",
-  "e-Card era | Skyridge Gengar H9: PriceCharting refused the lookup (403); will retry",
-  "e-Card era | Skyridge Umbreon H30: PriceCharting refused the lookup (403); will retry",
-  "EX era | Deoxys Rayquaza Gold Star 107/107: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era | Deoxys Latias Gold Star 105/107: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era | POP 5 Umbreon Gold Star 17/17: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era | FireRed LeafGreen Charizard ex 105/112: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era | Dragon Frontiers Mew Gold Star 101/101: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era chase cards | Dragon Frontiers Charizard Gold Star 100/101: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era chase cards | Crystal Guardians Charizard δ 4/100: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era chase cards | Dragon Frontiers Dragonite ex δ: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era chase cards | Dragon Frontiers Tyranitar ex δ: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era chase cards | Unseen Forces Celebi ex: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era chase cards | Holon Phantoms Mew ex: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "EX era chase cards | Japanese Charizard ex 012/052 2004 Starter Deck: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "DP & Platinum | Stormfront Raichu LV.X 99/100: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "DP & Platinum | Supreme Victors Charizard G LV.X: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "DP & Platinum | Supreme Victors Garchomp C LV.X: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "DP & Platinum | Darkrai LV.X: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "DP & Platinum | Arceus Gengar LV.X: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "HGSS & Prime | Undaunted Raichu Prime 83/90: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "HGSS & Prime | Undaunted Scizor Prime 84/90: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "HGSS & Prime | Undaunted Slowking Prime 85/90: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "HGSS & Prime | Triumphant Celebi Prime 92/102: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "HGSS & Prime | Triumphant Magnezone Prime 96/102: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "HGSS & Prime | HeartGold SoulSilver Typhlosion Prime 110/123: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "XY Generations | Sylveon EX RC21: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "XY Generations | M Gardevoir EX RC31: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "XY Generations | Charizard RC5: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "XY Generations | Charizard EX 11/83: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Celebi / Prism Star / promos | Neo Destiny Shining Celebi 106/105: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Celebi / Prism Star / promos | Lost Thunder Ditto Prism Star 154/214: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Celebi / Prism Star / promos | Unseen Forces Celebi ex: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "WotC classics | Base Set Charizard 4/102 (unlimited): PriceCharting is refusing lookups; left alone for the rest of this run",
-  "WotC classics | Neo Discovery Umbreon 13/75: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "WotC classics | Neo Genesis Lugia 9/111: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "WotC classics | Fossil Gengar 5/62: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "WotC classics | Jungle Vaporeon 12/64: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Japanese vintage | Japanese Base Set Charizard No.006: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Japanese vintage | Japanese Neo Destiny Dark Gengar No.094: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Japanese vintage | Japanese Neo Discovery Umbreon No.197: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Japanese vintage | Japanese Neo Genesis Lugia No.249: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Undaunted reverse & Scyther | Undaunted Scizor 7/90 holo: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Undaunted reverse & Scyther | Undaunted Scyther 36/90 reverse: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Undaunted reverse & Scyther | Undaunted Umbreon 10/90 holo: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Want list: other | FireRed LeafGreen Pidgeot 10/112: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Want list: other | Plasma Freeze Latias EX 112/116: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Want list: other | Ancient Origins Sceptile EX 84/98: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Want list: other | Galarian Ponyta SWSH013: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "XY Evolutions | Evolutions Charizard 11/108: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "XY Evolutions | Evolutions Charizard EX 12/108: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "XY Evolutions | Evolutions Blastoise 2/108: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "XY Evolutions | Evolutions Venusaur 15/108: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Shining / Legend / POP | Neo Destiny Shining Charizard 107/105: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Shining / Legend / POP | Neo Revelation Shining Magikarp 66/64: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Shining / Legend / POP | Neo Revelation Shining Gyarados 65/64: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "BW & XY era | Flashfire Charizard EX 100/106 full art: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "BW & XY era | Roaring Skies M Rayquaza EX 105/108: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "BW & XY era | BREAKthrough Mewtwo EX 164/162: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "BW & XY era | Furious Fists Lucario EX 107/111: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Primes & chase cards | HeartGold SoulSilver Feraligatr Prime 108/123: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Primes & chase cards | Unleashed Kingdra Prime 85/95: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Primes & chase cards | Triumphant Absol Prime 91/102: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Under-watched | Neo Discovery Smeargle 11/75: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Under-watched | Neo Discovery Wobbuffet 16/75: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Under-watched | Neo Discovery Scizor 10/75: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Under-watched | Neo Genesis Kingdra 8/111: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Under-watched | Base Set Chansey 3/102: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: WotC & Japanese vintage | WotC Black Star Mew #8: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: WotC & Japanese vintage | WotC Black Star Mew #9: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: WotC & Japanese vintage | Japanese CoroCoro Shining Mew: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: EX / DP / HGSS | Nintendo Black Star Rayquaza ex 039: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: BW & XY | Umbreon 115/BW-P: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: BW & XY | Rayquaza 144/BW-P: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: BW & XY | Reshiram EX 158/BW-P: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: BW & XY | Charizard EX XY121: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: SM / SWSH / SV / Mega | Mew SM215: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Promos: SM / SWSH / SV / Mega | Pikachu with Grey Felt Hat SVP 085: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Movie & event promos | Japanese 10th Movie Mewtwo promo: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Movie & event promos | Japanese 10th Movie Deoxys promo: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Mew | Japanese Best of XY Mew 044/171: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Mew | Legend Maker Mew 10/92: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Mew | Secret Wonders Mew 15/132: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Mew | Triumphant Mew Prime 97/102: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Mew | Japanese CP5 Dream Shine Mew 016/036: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Southern Islands | Southern Islands Mew: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Southern Islands | Southern Islands Lugia: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Mega Cash list | Primal Clash Kyogre EX 148/160: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Mega Cash list | Japanese Cold Flare Terrakion 064/059: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Mega Cash list | Japanese Rising Fist Dragonite EX 100/096: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Slab play cards | Neo Revelation Shining Gyarados 65/64: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Slab play cards | Dragon Frontiers Charizard Gold Star 100/101: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Slab play cards | Deoxys Rayquaza Gold Star 107/107: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Slab play cards | Skyridge Charizard 146/144 crystal: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "BW / Plasma-era secret rares | Plasma Storm Charizard 136/135: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "BW / Plasma-era secret rares | Japanese Plasma Gale Charizard 077/070: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Slab plays | Japanese Charizard ex 012/052 2004 Starter Deck: PriceCharting is refusing lookups; left alone for the rest of this run",
-  "Slab plays | Crystal Guardians Charizard δ 4/100: PriceCharting is refusing lookups; left alone for the rest of this run"
+  "e-Card era | Expedition Charizard 6/165 holo: today's PriceCharting lookups are used up; will retry tomorrow",
+  "e-Card era | Expedition Dugtrio 10/165 holo: today's PriceCharting lookups are used up; will retry tomorrow",
+  "e-Card era | Expedition Venusaur 30/165 holo: today's PriceCharting lookups are used up; will retry tomorrow",
+  "e-Card era | Aquapolis Lugia 149/147 crystal: today's PriceCharting lookups are used up; will retry tomorrow",
+  "e-Card era | Skyridge Charizard 146/144 crystal: today's PriceCharting lookups are used up; will retry tomorrow",
+  "e-Card era | Skyridge Gengar H9: today's PriceCharting lookups are used up; will retry tomorrow",
+  "e-Card era | Skyridge Umbreon H30: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era | Deoxys Rayquaza Gold Star 107/107: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era | Deoxys Latias Gold Star 105/107: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era | POP 5 Umbreon Gold Star 17/17: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era | FireRed LeafGreen Charizard ex 105/112: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era | Dragon Frontiers Mew Gold Star 101/101: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era chase cards | Dragon Frontiers Charizard Gold Star 100/101: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era chase cards | Crystal Guardians Charizard δ 4/100: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era chase cards | Dragon Frontiers Dragonite ex δ: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era chase cards | Dragon Frontiers Tyranitar ex δ: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era chase cards | Unseen Forces Celebi ex: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era chase cards | Holon Phantoms Mew ex: today's PriceCharting lookups are used up; will retry tomorrow",
+  "EX era chase cards | Japanese Charizard ex 012/052 2004 Starter Deck: today's PriceCharting lookups are used up; will retry tomorrow",
+  "DP & Platinum | Stormfront Raichu LV.X 99/100: today's PriceCharting lookups are used up; will retry tomorrow",
+  "DP & Platinum | Supreme Victors Charizard G LV.X: today's PriceCharting lookups are used up; will retry tomorrow",
+  "DP & Platinum | Supreme Victors Garchomp C LV.X: today's PriceCharting lookups are used up; will retry tomorrow",
+  "DP & Platinum | Darkrai LV.X: today's PriceCharting lookups are used up; will retry tomorrow",
+  "DP & Platinum | Arceus Gengar LV.X: today's PriceCharting lookups are used up; will retry tomorrow",
+  "HGSS & Prime | Undaunted Raichu Prime 83/90: today's PriceCharting lookups are used up; will retry tomorrow",
+  "HGSS & Prime | Undaunted Scizor Prime 84/90: today's PriceCharting lookups are used up; will retry tomorrow",
+  "HGSS & Prime | Undaunted Slowking Prime 85/90: today's PriceCharting lookups are used up; will retry tomorrow",
+  "HGSS & Prime | Triumphant Celebi Prime 92/102: today's PriceCharting lookups are used up; will retry tomorrow",
+  "HGSS & Prime | Triumphant Magnezone Prime 96/102: today's PriceCharting lookups are used up; will retry tomorrow",
+  "HGSS & Prime | HeartGold SoulSilver Typhlosion Prime 110/123: today's PriceCharting lookups are used up; will retry tomorrow",
+  "XY Generations | Sylveon EX RC21: today's PriceCharting lookups are used up; will retry tomorrow",
+  "XY Generations | M Gardevoir EX RC31: today's PriceCharting lookups are used up; will retry tomorrow",
+  "XY Generations | Charizard RC5: today's PriceCharting lookups are used up; will retry tomorrow",
+  "XY Generations | Charizard EX 11/83: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Celebi / Prism Star / promos | Neo Destiny Shining Celebi 106/105: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Celebi / Prism Star / promos | Lost Thunder Ditto Prism Star 154/214: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Celebi / Prism Star / promos | Unseen Forces Celebi ex: today's PriceCharting lookups are used up; will retry tomorrow",
+  "WotC classics | Base Set Charizard 4/102 (unlimited): today's PriceCharting lookups are used up; will retry tomorrow",
+  "WotC classics | Neo Discovery Umbreon 13/75: today's PriceCharting lookups are used up; will retry tomorrow",
+  "WotC classics | Neo Genesis Lugia 9/111: today's PriceCharting lookups are used up; will retry tomorrow",
+  "WotC classics | Fossil Gengar 5/62: today's PriceCharting lookups are used up; will retry tomorrow",
+  "WotC classics | Jungle Vaporeon 12/64: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Japanese vintage | Japanese Base Set Charizard No.006: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Japanese vintage | Japanese Neo Destiny Dark Gengar No.094: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Japanese vintage | Japanese Neo Discovery Umbreon No.197: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Japanese vintage | Japanese Neo Genesis Lugia No.249: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Undaunted reverse & Scyther | Undaunted Scizor 7/90 holo: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Undaunted reverse & Scyther | Undaunted Scyther 36/90 reverse: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Undaunted reverse & Scyther | Undaunted Umbreon 10/90 holo: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Want list: other | FireRed LeafGreen Pidgeot 10/112: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Want list: other | Plasma Freeze Latias EX 112/116: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Want list: other | Ancient Origins Sceptile EX 84/98: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Want list: other | Galarian Ponyta SWSH013: today's PriceCharting lookups are used up; will retry tomorrow",
+  "XY Evolutions | Evolutions Charizard 11/108: today's PriceCharting lookups are used up; will retry tomorrow",
+  "XY Evolutions | Evolutions Charizard EX 12/108: today's PriceCharting lookups are used up; will retry tomorrow",
+  "XY Evolutions | Evolutions Blastoise 2/108: today's PriceCharting lookups are used up; will retry tomorrow",
+  "XY Evolutions | Evolutions Venusaur 15/108: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Shining / Legend / POP | Neo Destiny Shining Charizard 107/105: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Shining / Legend / POP | Neo Revelation Shining Magikarp 66/64: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Shining / Legend / POP | Neo Revelation Shining Gyarados 65/64: today's PriceCharting lookups are used up; will retry tomorrow",
+  "BW & XY era | Flashfire Charizard EX 100/106 full art: today's PriceCharting lookups are used up; will retry tomorrow",
+  "BW & XY era | Roaring Skies M Rayquaza EX 105/108: today's PriceCharting lookups are used up; will retry tomorrow",
+  "BW & XY era | BREAKthrough Mewtwo EX 164/162: today's PriceCharting lookups are used up; will retry tomorrow",
+  "BW & XY era | Furious Fists Lucario EX 107/111: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Primes & chase cards | HeartGold SoulSilver Feraligatr Prime 108/123: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Primes & chase cards | Unleashed Kingdra Prime 85/95: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Primes & chase cards | Triumphant Absol Prime 91/102: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Under-watched | Neo Discovery Smeargle 11/75: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Under-watched | Neo Discovery Wobbuffet 16/75: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Under-watched | Neo Discovery Scizor 10/75: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Under-watched | Neo Genesis Kingdra 8/111: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Under-watched | Base Set Chansey 3/102: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: WotC & Japanese vintage | WotC Black Star Mew #8: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: WotC & Japanese vintage | WotC Black Star Mew #9: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: WotC & Japanese vintage | Japanese CoroCoro Shining Mew: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: EX / DP / HGSS | Nintendo Black Star Rayquaza ex 039: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: BW & XY | Umbreon 115/BW-P: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: BW & XY | Rayquaza 144/BW-P: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: BW & XY | Reshiram EX 158/BW-P: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: BW & XY | Charizard EX XY121: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: SM / SWSH / SV / Mega | Mew SM215: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Promos: SM / SWSH / SV / Mega | Pikachu with Grey Felt Hat SVP 085: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Movie & event promos | Japanese 10th Movie Mewtwo promo: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Movie & event promos | Japanese 10th Movie Deoxys promo: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Mew | Japanese Best of XY Mew 044/171: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Mew | Legend Maker Mew 10/92: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Mew | Secret Wonders Mew 15/132: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Mew | Triumphant Mew Prime 97/102: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Mew | Japanese CP5 Dream Shine Mew 016/036: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Southern Islands | Southern Islands Mew: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Southern Islands | Southern Islands Lugia: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Mega Cash list | Primal Clash Kyogre EX 148/160: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Mega Cash list | Japanese Cold Flare Terrakion 064/059: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Mega Cash list | Japanese Rising Fist Dragonite EX 100/096: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Slab play cards | Neo Revelation Shining Gyarados 65/64: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Slab play cards | Dragon Frontiers Charizard Gold Star 100/101: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Slab play cards | Deoxys Rayquaza Gold Star 107/107: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Slab play cards | Skyridge Charizard 146/144 crystal: today's PriceCharting lookups are used up; will retry tomorrow",
+  "BW / Plasma-era secret rares | Plasma Storm Charizard 136/135: today's PriceCharting lookups are used up; will retry tomorrow",
+  "BW / Plasma-era secret rares | Japanese Plasma Gale Charizard 077/070: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Slab plays | Japanese Charizard ex 012/052 2004 Starter Deck: today's PriceCharting lookups are used up; will retry tomorrow",
+  "Slab plays | Crystal Guardians Charizard δ 4/100: today's PriceCharting lookups are used up; will retry tomorrow"
  ]
 }
