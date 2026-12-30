@@ -3,7 +3,7 @@ import ebay_search as es, quota
 from feedlib import land_aud,landed_aud
 C=json.load(open("cards.json"))
 tok=es.token(os.environ["EBAY_CLIENT_ID"],os.environ["EBAY_CLIENT_SECRET"])
-for _ in range(25):
+for _ in range(1):
     sp=quota.spare(tok,"one-off",260)
     if sp>=160: break
     time.sleep(90)
