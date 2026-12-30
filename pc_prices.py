@@ -23,7 +23,7 @@ class Blocked(Exception):
 
 
 REST_AFTER, REST_HOURS = 4, 3
-DAY_MAX = 70                 # page lookups a day across every script and run; it answered 80 to 120 before it began refusing
+DAY_MAX = int(os.environ.get("PC_DAY_MAX", "70"))                 # page lookups a day across every script and run; it answered 80 to 120 before it began refusing
 DAY_FILE = os.path.join(HERE, "pc_day.json")
 
 
