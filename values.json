@@ -119,24 +119,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 46,
-    "PSA 9": 164,
-    "PSA 10": 1055,
-    "PSA 7": 59,
-    "PSA 8": 98,
+    "Raw": 34,
+    "PSA 9": 252,
+    "PSA 10": 820,
+    "PSA 7": 42,
+    "PSA 8": 112,
     "PSA 4": 15,
     "PSA 5": 17,
     "PSA 6": 33
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-team-rocket-returns/dark-octillery-8",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/team-rocket-returns/dark-octillery-8"
   },
   {
    "id": "tg:Stormfront Raichu LV.X 99/100",
@@ -175,24 +175,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 136,
-    "PSA 9": 1007,
+    "Raw": 99,
+    "PSA 9": 1003,
     "PSA 10": 32727,
-    "PSA 7": 226,
-    "PSA 8": 428,
+    "PSA 7": 231,
+    "PSA 8": 461,
     "PSA 4": 59,
     "PSA 5": 69,
     "PSA 6": 87
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-expedition/dugtrio-10",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/expedition/dugtrio-10"
   },
   {
    "id": "tg:Base Set Charizard 4/102",
@@ -286,23 +287,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 294,
-    "PSA 7": 357,
-    "PSA 8": 521,
-    "PSA 9": 1238,
-    "PSA 10": 15087,
+    "Raw": 133,
+    "PSA 7": 360,
+    "PSA 8": 531,
+    "PSA 9": 1459,
+    "PSA 10": 14887,
     "PSA 4": 136,
     "PSA 5": 183,
     "PSA 6": 202
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-base-set/blastoise-2",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/base-set/blastoise-2"
   },
   {
    "id": "tg:Base Set Venusaur 15/102",
@@ -322,23 +324,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 217,
+    "Raw": 106,
     "PSA 7": 282,
-    "PSA 8": 388,
-    "PSA 9": 739,
-    "PSA 10": 6789,
+    "PSA 8": 457,
+    "PSA 9": 838,
+    "PSA 10": 7535,
     "PSA 4": 117,
     "PSA 5": 145,
     "PSA 6": 196
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-base-set/venusaur-15",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/base-set/venusaur-15"
   },
   {
    "id": "tg:Base Set Shadowless Venusaur 15/102",
@@ -431,23 +434,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "PSA 8": 187,
-    "PSA 9": 519,
-    "Raw": 97,
-    "PSA 7": 110,
+    "PSA 8": 226,
+    "PSA 9": 506,
+    "Raw": 48,
+    "PSA 7": 126,
     "PSA 10": 6337,
     "PSA 4": 59,
     "PSA 5": 67,
     "PSA 6": 93
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-base-set/raichu-14",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/base-set/raichu-14"
   },
   {
    "id": "tg:Base Set Ninetales 12/102",
@@ -467,23 +471,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "PSA 8": 153,
-    "PSA 9": 255,
-    "Raw": 49,
-    "PSA 7": 78,
-    "PSA 10": 3017,
+    "PSA 8": 185,
+    "PSA 9": 277,
+    "Raw": 23,
+    "PSA 7": 86,
+    "PSA 10": 2594,
     "PSA 4": 42,
     "PSA 5": 45,
     "PSA 6": 54
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-base-set/ninetales-12",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/base-set/ninetales-12"
   },
   {
    "id": "tg:Base Set Nidoking 11/102",
@@ -503,23 +508,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "PSA 9": 263,
-    "Raw": 57,
-    "PSA 7": 88,
-    "PSA 8": 149,
-    "PSA 10": 3017,
+    "PSA 9": 354,
+    "Raw": 31,
+    "PSA 7": 92,
+    "PSA 8": 150,
+    "PSA 10": 2595,
     "PSA 4": 41,
     "PSA 5": 47,
     "PSA 6": 68
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-base-set/nidoking-11",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/base-set/nidoking-11"
   },
   {
    "id": "tg:Base Set Shadowless Nidoking 11/102",
@@ -575,24 +581,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "PSA 9": 465,
-    "Raw": 75,
-    "PSA 7": 75,
-    "PSA 8": 142,
-    "PSA 10": 11967,
+    "PSA 9": 730,
+    "Raw": 29,
+    "PSA 7": 77,
+    "PSA 8": 170,
+    "PSA 10": 10456,
     "PSA 4": 42,
     "PSA 5": 43,
     "PSA 6": 60
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-base-set/chansey-3",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/base-set/chansey-3"
   },
   {
    "id": "tg:Base Set Magikarp 35/102",
@@ -720,23 +726,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "PSA 10": 479,
-    "Raw": 7,
-    "PSA 7": 56,
-    "PSA 8": 57,
-    "PSA 9": 138,
+    "PSA 10": 504,
+    "Raw": 4,
+    "PSA 7": 75,
+    "PSA 8": 85,
+    "PSA 9": 117,
     "PSA 4": 22,
     "PSA 5": 40,
     "PSA 6": 47
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-base-set/wartortle-42",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/base-set/wartortle-42"
   },
   {
    "id": "tg:Base Set 1st Edition Raichu 14/102",
@@ -790,24 +797,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "PSA 7": 187,
-    "PSA 8": 339,
-    "Raw": 76,
-    "PSA 9": 1429,
-    "PSA 10": 17894,
+    "PSA 7": 115,
+    "PSA 8": 226,
+    "Raw": 26,
+    "PSA 9": 615,
+    "PSA 10": 13233,
     "PSA 4": 77,
     "PSA 5": 91,
     "PSA 6": 91
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-jungle/vaporeon-no-symbol-12",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/jungle/vaporeon-12"
   },
   {
    "id": "tg:Jungle 1st Edition Eevee 51/64",
@@ -859,24 +866,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 561,
-    "PSA 7": 502,
-    "PSA 8": 732,
-    "PSA 9": 1076,
-    "PSA 10": 21906,
+    "Raw": 308,
+    "PSA 7": 463,
+    "PSA 8": 742,
+    "PSA 9": 1350,
+    "PSA 10": 21220,
     "PSA 4": 278,
     "PSA 5": 347,
     "PSA 6": 353
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-team-rocket/dark-charizard-4",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/team-rocket/dark-charizard-4"
   },
   {
    "id": "tg:Team Rocket 1st Edition Dark Charizard 4/82",
@@ -929,24 +936,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 850,
-    "PSA 7": 1241,
-    "PSA 8": 1952,
-    "PSA 9": 3574,
+    "Raw": 552,
+    "PSA 7": 1099,
+    "PSA 8": 2114,
+    "PSA 9": 5337,
     "PSA 10": 48429,
     "PSA 4": 602,
     "PSA 5": 650,
     "PSA 6": 808
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-neo-genesis/lugia-9",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/neo-genesis/lugia-9"
   },
   {
    "id": "tg:Neo Genesis 1st Edition Lugia 9/111",
@@ -999,23 +1007,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "PSA 10": 1584,
-    "Raw": 15,
-    "PSA 7": 64,
+    "PSA 10": 1384,
+    "Raw": 9,
+    "PSA 7": 65,
     "PSA 8": 75,
-    "PSA 9": 112,
+    "PSA 9": 121,
     "PSA 4": 19,
     "PSA 5": 36,
     "PSA 6": 38
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-neo-genesis/pikachu-70",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/neo-genesis/pikachu-70"
   },
   {
    "id": "tg:Neo Genesis 1st Edition Pikachu 70/111",
@@ -1398,23 +1407,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 178,
-    "PSA 7": 169,
-    "PSA 8": 160,
-    "PSA 9": 215,
-    "PSA 10": 839,
+    "Raw": 135,
+    "PSA 7": 181,
+    "PSA 8": 169,
+    "PSA 9": 208,
+    "PSA 10": 846,
     "PSA 4": 95,
     "PSA 5": 112,
     "PSA 6": 128
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-evolutions/m-charizard-ex-101",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6"
-   ]
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
+   ],
+   "pi": "https://www.pokeinvest.io/card/evolutions/m-charizard-ex-101"
   },
   {
    "id": "tg:Ancient Origins Lugia EX 94/98",
@@ -7183,24 +7195,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 2117,
-    "PSA 9": 41817,
-    "PSA 10": 212052,
-    "PSA 7": 15751,
-    "PSA 8": 22224,
+    "Raw": 4690,
+    "PSA 9": 39673,
+    "PSA 10": 487758,
+    "PSA 7": 11071,
+    "PSA 8": 21220,
     "PSA 4": 6652,
     "PSA 5": 7909,
     "PSA 6": 11490
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-aquapolis/lugia-149",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/aquapolis/lugia-149"
   },
   {
    "id": "tg:Aquapolis Kingdra 148/147 (crystal)",
@@ -15898,23 +15910,23 @@
    "rev": false,
    "g": {
     "Raw": 300,
-    "PSA 7": 362,
-    "PSA 8": 616,
-    "PSA 9": 2109,
-    "PSA 10": 11532,
+    "PSA 7": 269,
+    "PSA 8": 449,
+    "PSA 9": 1280,
+    "PSA 10": 28020,
     "PSA 4": 106,
     "PSA 5": 151,
     "PSA 6": 256
    },
-   "src": "PriceCharting 2026-11-27 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-jungle/snorlax-no-symbol-11",
-   "checked": "2026-11-27",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/jungle/snorlax-11"
   },
   {
    "id": "tg:Jungle Venomoth 13/64 (no symbol)",
@@ -15966,25 +15978,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 39,
-    "PSA 7": 101,
-    "PSA 8": 136,
-    "PSA 9": 256,
-    "PSA 10": 2751,
+    "Raw": 28,
+    "PSA 7": 85,
+    "PSA 8": 105,
+    "PSA 9": 230,
+    "PSA 10": 2153,
     "PSA 4": 37,
     "PSA 5": 59,
     "PSA 6": 68
    },
-   "src": "PriceCharting 2026-11-27 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-jungle/victreebel-no-symbol-14",
-   "checked": "2026-11-27",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/jungle/victreebel-14"
   },
   {
    "id": "tg:Jungle Vileplume 15/64 (no symbol)",
@@ -16249,27 +16260,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 36,
+    "Raw": 38,
     "PSA 7": 18,
     "PSA 8": 37,
-    "PSA 9": 43,
-    "PSA 10": 89,
+    "PSA 9": 52,
+    "PSA 10": 108,
     "PSA 4": 11,
     "PSA 5": 12,
     "PSA 6": 15
    },
-   "src": "PriceCharting 2026-11-27 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-legendary-heartbeat/celebi-9",
-   "checked": "2026-11-27",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8",
-    "PSA 9"
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-legendary-heartbeat/celebi-9"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-reviving-legends/tyranitar-1st-edition-44",
@@ -16742,26 +16753,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 44,
+    "Raw": 34,
     "PSA 7": 17,
-    "PSA 8": 38,
-    "PSA 9": 56,
-    "PSA 10": 122,
+    "PSA 8": 54,
+    "PSA 9": 54,
+    "PSA 10": 110,
     "PSA 4": 9,
     "PSA 5": 11,
     "PSA 6": 14
    },
-   "src": "PriceCharting 2026-11-27 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-classic-charizard/charmander-1",
-   "checked": "2026-11-27",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-classic-charizard/charmander-1"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-tag-bolt/celebi-&-venusaur-gx-1",
@@ -19451,26 +19462,28 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 212,
+    "Raw": 228,
     "PSA 4": 63,
     "PSA 5": 74,
     "PSA 6": 92,
-    "PSA 7": 148,
-    "PSA 8": 202,
-    "PSA 9": 185,
-    "PSA 10": 271
+    "PSA 7": 151,
+    "PSA 8": 246,
+    "PSA 9": 177,
+    "PSA 10": 289
    },
-   "src": "PriceCharting 2026-11-27 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-paradise-dragona/latias-ex-87",
-   "checked": "2026-11-27",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8"
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-paradise-dragona/latias-ex-87"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-galactic%27s-conquest/shaymin-lvx-1st-edition-15",
@@ -20764,25 +20777,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 53,
+    "Raw": 56,
     "PSA 4": 44,
     "PSA 5": 51,
     "PSA 6": 63,
-    "PSA 7": 65,
-    "PSA 8": 74,
-    "PSA 9": 79,
-    "PSA 10": 108
+    "PSA 7": 66,
+    "PSA 8": 65,
+    "PSA 9": 77,
+    "PSA 10": 115
    },
-   "src": "PriceCharting 2026-11-28 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-mega-brave/mega-venusaur-ex-87",
-   "checked": "2026-11-28",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7"
+    "PSA 7",
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-mega-brave/mega-venusaur-ex-87"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-melee-pokemon-scramble/mew-10",
@@ -21262,26 +21277,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 20,
+    "Raw": 27,
     "PSA 4": 8,
     "PSA 5": 9,
     "PSA 6": 12,
-    "PSA 8": 67,
+    "PSA 8": 106,
     "PSA 9": 90,
-    "PSA 10": 941
+    "PSA 10": 847
    },
-   "src": "PriceCharting 2026-11-28 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-golden-sky-silvery-ocean/porygon2-85",
-   "checked": "2026-11-28",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 8",
     "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-golden-sky-silvery-ocean/porygon2-85"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-gold-silver-new-world/bellossom-182",
@@ -22208,24 +22223,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 211,
+    "Raw": 192,
     "PSA 4": 60,
     "PSA 5": 73,
     "PSA 6": 91,
-    "PSA 7": 156,
-    "PSA 8": 144,
-    "PSA 9": 189,
-    "PSA 10": 356
+    "PSA 7": 143,
+    "PSA 8": 146,
+    "PSA 9": 187,
+    "PSA 10": 343
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/pikachu-nagaba-holo-208s-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/pikachu-nagaba-holo-208s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/celebi-v-175s-p",
@@ -22508,27 +22524,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 210,
+    "Raw": 176,
     "PSA 4": 53,
     "PSA 5": 62,
     "PSA 6": 77,
-    "PSA 7": 97,
-    "PSA 8": 134,
-    "PSA 9": 151,
-    "PSA 10": 293
+    "PSA 7": 111,
+    "PSA 8": 138,
+    "PSA 9": 139,
+    "PSA 10": 298
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/celebi-v-175s-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/celebi-v-175s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pokepark%27s-mudkip-48pcg-p",
@@ -22651,25 +22667,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 216,
+    "Raw": 177,
     "PSA 4": 139,
     "PSA 5": 163,
     "PSA 6": 204,
-    "PSA 7": 245,
-    "PSA 8": 376,
-    "PSA 9": 650,
-    "PSA 10": 1516
+    "PSA 7": 246,
+    "PSA 8": 346,
+    "PSA 9": 354,
+    "PSA 10": 1058
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/rayquaza-144bw-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/rayquaza-144bw-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/charizard-v-hr-contest-103s-p",
@@ -22928,23 +22945,25 @@
     "PSA 4": 29,
     "PSA 5": 33,
     "PSA 6": 42,
-    "PSA 7": 54,
-    "PSA 9": 140,
-    "PSA 10": 540
+    "PSA 7": 45,
+    "PSA 9": 142,
+    "PSA 10": 551,
+    "PSA 8": 43
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/celebi-142xy-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 9"
+    "PSA 8",
+    "Raw"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/celebi-142xy-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pikachu-126s-p",
@@ -22959,26 +22978,28 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 27,
+    "Raw": 31,
     "PSA 4": 9,
     "PSA 5": 11,
     "PSA 6": 13,
-    "PSA 7": 24,
-    "PSA 8": 29,
-    "PSA 9": 42,
-    "PSA 10": 189
+    "PSA 7": 64,
+    "PSA 8": 30,
+    "PSA 9": 40,
+    "PSA 10": 177
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/pikachu-126s-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8"
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/pikachu-126s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/umbreon-115bw-p:JP|115/BW-P|umbreon||||sealed",
@@ -22993,27 +23014,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 98,
+    "Raw": 76,
     "PSA 4": 41,
     "PSA 5": 48,
     "PSA 6": 60,
     "PSA 7": 112,
-    "PSA 8": 139,
-    "PSA 9": 270,
-    "PSA 10": 1233
+    "PSA 8": 125,
+    "PSA 9": 289,
+    "PSA 10": 1262
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/umbreon-115bw-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/umbreon-115bw-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pikachu-tea-party-325sm-p",
@@ -23093,25 +23114,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 216,
+    "Raw": 177,
     "PSA 4": 139,
     "PSA 5": 163,
     "PSA 6": 204,
-    "PSA 7": 245,
-    "PSA 8": 376,
-    "PSA 9": 650,
-    "PSA 10": 1516
+    "PSA 7": 246,
+    "PSA 8": 346,
+    "PSA 9": 354,
+    "PSA 10": 1058
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/rayquaza-144bw-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/rayquaza-144bw-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pikachu-124s-p",
@@ -23126,25 +23148,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 70,
+    "Raw": 69,
     "PSA 4": 30,
     "PSA 5": 35,
     "PSA 6": 44,
-    "PSA 7": 56,
-    "PSA 8": 82,
-    "PSA 9": 105,
-    "PSA 10": 233
+    "PSA 7": 45,
+    "PSA 8": 57,
+    "PSA 9": 85,
+    "PSA 10": 200
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/pikachu-124s-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 8"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/pikachu-124s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/arceus-v-267s-p",
@@ -23159,26 +23181,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 23,
+    "Raw": 26,
     "PSA 4": 14,
     "PSA 5": 15,
     "PSA 6": 18,
     "PSA 7": 23,
-    "PSA 8": 34,
-    "PSA 9": 38,
-    "PSA 10": 113
+    "PSA 8": 38,
+    "PSA 9": 40,
+    "PSA 10": 108
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/arceus-v-267s-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/arceus-v-267s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-beat-of-the-frontier/rayquaza-c-1st-edition-79:JP|79/100|rayquaza|1st|||",
@@ -23403,27 +23425,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 210,
+    "Raw": 176,
     "PSA 4": 53,
     "PSA 5": 62,
     "PSA 6": 77,
-    "PSA 7": 97,
-    "PSA 8": 134,
-    "PSA 9": 151,
-    "PSA 10": 293
+    "PSA 7": 111,
+    "PSA 8": 138,
+    "PSA 9": 139,
+    "PSA 10": 298
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/celebi-v-175s-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/celebi-v-175s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/cosmog-lillie-&-cosmog-special-box-81sm-p:JP|81/SM-P|cosmog||||",
@@ -24440,24 +24462,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 143,
+    "Raw": 92,
     "PSA 4": 84,
     "PSA 5": 94,
     "PSA 6": 110,
-    "PSA 7": 130,
-    "PSA 8": 153,
-    "PSA 9": 261,
-    "PSA 10": 1134
+    "PSA 7": 132,
+    "PSA 8": 107,
+    "PSA 9": 217,
+    "PSA 10": 955
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/armored-mewtwo-365sm-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6"
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/armored-mewtwo-365sm-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/regigigas-111dp-p",
@@ -25582,24 +25607,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 183,
+    "Raw": 126,
     "PSA 4": 117,
     "PSA 5": 121,
     "PSA 6": 163,
-    "PSA 7": 302,
-    "PSA 8": 316,
-    "PSA 9": 601,
-    "PSA 10": 2123
+    "PSA 7": 194,
+    "PSA 8": 222,
+    "PSA 9": 409,
+    "PSA 10": 1804
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/hoopa-155xy-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/hoopa-155xy-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/arceus-41dpt-p",
@@ -25723,20 +25749,20 @@
     "PSA 4": 23,
     "PSA 5": 27,
     "PSA 6": 33,
-    "PSA 9": 28,
-    "PSA 10": 103
+    "PSA 9": 32,
+    "PSA 10": 105
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/venusaur-ex-233xy-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 9"
+    "Raw"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/venusaur-ex-233xy-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pikachu-95dp-p",
@@ -26054,26 +26080,28 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 38,
+    "Raw": 34,
     "PSA 4": 18,
     "PSA 5": 21,
     "PSA 6": 27,
     "PSA 7": 34,
-    "PSA 8": 62,
-    "PSA 9": 60,
-    "PSA 10": 125
+    "PSA 8": 60,
+    "PSA 9": 46,
+    "PSA 10": 97
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/pikachu-holo-272s-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8"
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/pikachu-holo-272s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/lugia-151s-p",
@@ -28463,18 +28491,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 620,
+    "Raw": 538,
     "PSA 4": 260,
     "PSA 5": 305,
     "PSA 6": 381,
-    "PSA 7": 476,
-    "PSA 8": 595,
-    "PSA 9": 655,
-    "PSA 10": 832
+    "PSA 7": 755,
+    "PSA 8": 661,
+    "PSA 9": 550,
+    "PSA 10": 808
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/clefairy-381sm-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -28483,7 +28511,8 @@
     "PSA 8",
     "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/clefairy-381sm-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/friendly-shop-pikachu-249sm-p",
@@ -28535,23 +28564,22 @@
     "PSA 4": 39,
     "PSA 5": 45,
     "PSA 6": 57,
-    "PSA 7": 71,
-    "PSA 8": 207,
-    "PSA 9": 261,
-    "PSA 10": 946
+    "PSA 7": 72,
+    "PSA 8": 200,
+    "PSA 9": 255,
+    "PSA 10": 830
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/pikachu-206xy-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8",
-    "PSA 9"
+    "PSA 7"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/pikachu-206xy-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/torchic-4adv-p",
@@ -29128,27 +29156,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 213,
+    "Raw": 207,
     "PSA 4": 33,
     "PSA 5": 39,
     "PSA 6": 47,
-    "PSA 7": 50,
+    "PSA 7": 111,
     "PSA 8": 156,
-    "PSA 9": 268,
-    "PSA 10": 680
+    "PSA 9": 260,
+    "PSA 10": 623
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/playing-in-the-sea-pikachu-392sm-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
     "PSA 8"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/playing-in-the-sea-pikachu-392sm-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/detective-pikachu-99s-p",
@@ -29738,23 +29766,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 68,
+    "Raw": 63,
     "PSA 4": 35,
     "PSA 5": 41,
     "PSA 6": 51,
-    "PSA 8": 45,
-    "PSA 9": 53,
-    "PSA 10": 317
+    "PSA 8": 48,
+    "PSA 9": 74,
+    "PSA 10": 312
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/pikachu-367sm-p",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/pikachu-367sm-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/vaporeon-ex-194xy-p",
@@ -30275,13 +30304,13 @@
     "PSA 5": 39,
     "PSA 6": 48,
     "PSA 7": 60,
-    "PSA 8": 98,
+    "PSA 8": 100,
     "PSA 9": 128,
-    "PSA 10": 441
+    "PSA 10": 450
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/eevee-399sm-p",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -30290,7 +30319,8 @@
     "PSA 8",
     "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/eevee-399sm-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/luigi-pikachu-296xy-p",
@@ -31505,25 +31535,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 240,
+    "Raw": 237,
     "PSA 4": 154,
     "PSA 5": 181,
     "PSA 6": 196,
-    "PSA 7": 241,
-    "PSA 8": 275,
-    "PSA 9": 415,
-    "PSA 10": 1282
+    "PSA 7": 246,
+    "PSA 8": 281,
+    "PSA 9": 334,
+    "PSA 10": 1192
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/pretend-comedian-pikachu-407sm-p",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/pretend-comedian-pikachu-407sm-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pikachu-369sm-p",
@@ -32263,26 +32294,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 53,
+    "Raw": 44,
     "PSA 4": 39,
     "PSA 5": 45,
     "PSA 6": 57,
-    "PSA 7": 72,
-    "PSA 9": 204,
+    "PSA 7": 73,
+    "PSA 9": 246,
     "PSA 10": 487
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/mimikyu-294sm-p",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 9",
-    "PSA 10"
+    "PSA 7"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/mimikyu-294sm-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-reviving-legends/espeon-24:JP|No.24|espeon||||heartgold japan legends reviving",
@@ -33959,28 +33990,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 94,
+    "Raw": 61,
     "PSA 4": 38,
     "PSA 5": 44,
     "PSA 6": 54,
-    "PSA 7": 91,
-    "PSA 8": 293,
-    "PSA 9": 358,
-    "PSA 10": 1539
+    "PSA 7": 92,
+    "PSA 8": 120,
+    "PSA 9": 254,
+    "PSA 10": 867
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/rayquaza-ex-corocoro-123xy-p",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8",
-    "PSA 9",
-    "PSA 10"
+    "PSA 7"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/rayquaza-ex-corocoro-123xy-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-rage-of-the-broken-heavens/scizor-ex-86",
@@ -34341,26 +34370,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 539,
+    "Raw": 384,
     "PSA 4": 53,
     "PSA 5": 62,
     "PSA 6": 92,
     "PSA 7": 175,
-    "PSA 8": 219,
-    "PSA 9": 280,
-    "PSA 10": 1094
+    "PSA 8": 301,
+    "PSA 9": 394,
+    "PSA 10": 1049
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/rayquaza-100xy-p",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/rayquaza-100xy-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/lillie-lillie-&-cosmog-special-box-80sm-p",
@@ -34581,27 +34610,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 430,
+    "Raw": 403,
     "PSA 4": 84,
     "PSA 5": 99,
     "PSA 6": 125,
-    "PSA 7": 178,
-    "PSA 8": 223,
-    "PSA 9": 332,
-    "PSA 10": 533
+    "PSA 7": 278,
+    "PSA 8": 212,
+    "PSA 9": 327,
+    "PSA 10": 557
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/espeon-vmax-189s-p",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
     "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/espeon-vmax-189s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-steelix-constructed-starter-deck/scizor-8",
@@ -35229,26 +35258,28 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 197,
+    "Raw": 183,
     "PSA 4": 107,
     "PSA 5": 127,
     "PSA 6": 158,
-    "PSA 7": 198,
-    "PSA 8": 222,
-    "PSA 9": 199,
-    "PSA 10": 293
+    "PSA 7": 128,
+    "PSA 8": 251,
+    "PSA 9": 154,
+    "PSA 10": 299
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-mega-dream-ex/pikachu-ex-234",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8"
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-mega-dream-ex/pikachu-ex-234"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/eevee-63dp-p",
@@ -35930,25 +35961,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 595,
+    "Raw": 652,
     "PSA 4": 161,
     "PSA 5": 190,
     "PSA 6": 238,
-    "PSA 7": 299,
-    "PSA 8": 550,
-    "PSA 9": 678,
-    "PSA 10": 918
+    "PSA 7": 392,
+    "PSA 8": 469,
+    "PSA 9": 538,
+    "PSA 10": 1046
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-shiny-treasure-ex/mew-ex-347",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 7"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-shiny-treasure-ex/mew-ex-347"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pikachu-1s-p",
@@ -36296,29 +36327,28 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 14,
+    "Raw": 10,
     "PSA 4": 9,
     "PSA 5": 11,
     "PSA 6": 14,
     "PSA 7": 17,
-    "PSA 8": 47,
-    "PSA 9": 75,
+    "PSA 8": 49,
+    "PSA 9": 88,
     "PSA 10": 366
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-regigigas-lvx-collection/cresselia-8",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8",
     "PSA 9"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-regigigas-lvx-collection/cresselia-8"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-regigigas-lvx-collection/leafeon-2:JP|No.2|leafeon||||coll regigigas",
@@ -36401,25 +36431,28 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 37,
+    "Raw": 31,
     "PSA 4": 14,
     "PSA 5": 17,
     "PSA 6": 21,
-    "PSA 7": 27,
-    "PSA 8": 30,
-    "PSA 9": 47,
-    "PSA 10": 98
+    "PSA 7": 48,
+    "PSA 8": 38,
+    "PSA 9": 40,
+    "PSA 10": 92
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-mega-dream-ex/mega-charizard-x-ex-223",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7"
+    "PSA 7",
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-mega-dream-ex/mega-charizard-x-ex-223"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-southern-islands/vileplume-45:JP|No.45|vileplume||||island southern",
@@ -36668,27 +36701,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 16,
+    "Raw": 9,
     "PSA 4": 17,
     "PSA 5": 20,
     "PSA 6": 24,
-    "PSA 7": 30,
-    "PSA 9": 143,
+    "PSA 7": 29,
+    "PSA 9": 140,
     "PSA 10": 2261
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/marshtomp-meiji-110pcg-p",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
+    "PSA 10",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 9",
-    "PSA 10"
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": ""
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-scarlet-&-violet-151/mew-ex-205",
@@ -36799,18 +36832,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 30,
+    "Raw": 28,
     "PSA 4": 11,
     "PSA 5": 13,
     "PSA 6": 20,
-    "PSA 7": 24,
+    "PSA 7": 63,
     "PSA 8": 29,
-    "PSA 9": 64,
-    "PSA 10": 118
+    "PSA 9": 68,
+    "PSA 10": 99
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-shiny-treasure-ex/mew-ex-327",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -36818,7 +36851,8 @@
     "PSA 7",
     "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-shiny-treasure-ex/mew-ex-327"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-shiny-treasure-ex/pikachu-55",
@@ -37288,21 +37322,21 @@
     "PSA 5": 38,
     "PSA 6": 47,
     "PSA 7": 77,
-    "PSA 8": 148,
-    "PSA 9": 191,
-    "PSA 10": 1508
+    "PSA 8": 131,
+    "PSA 9": 168,
+    "PSA 10": 1399
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/vaporeon-104pcg-p",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/vaporeon-104pcg-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/olivia-53sm-p",
@@ -37811,7 +37845,7 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 62,
+    "Raw": 123,
     "PSA 4": 35,
     "PSA 5": 41,
     "PSA 6": 51,
@@ -37820,18 +37854,19 @@
     "PSA 9": 399,
     "PSA 10": 2435
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-intense-fight-in-the-destroyed-sky/machamp-lvx-52",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8"
+    "PSA 8",
+    "Raw"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-intense-fight-in-the-destroyed-sky/machamp-lvx-52"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/charizard-366sm-p:JP|366/SM-P|charizard||||eleven evolution mewtwo strikes",
@@ -37882,25 +37917,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 22,
+    "Raw": 20,
     "PSA 4": 18,
     "PSA 5": 21,
     "PSA 6": 26,
-    "PSA 7": 32,
-    "PSA 8": 39,
-    "PSA 9": 36,
-    "PSA 10": 121
+    "PSA 7": 34,
+    "PSA 8": 38,
+    "PSA 9": 43,
+    "PSA 10": 142
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/piplup-232s-p",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 7"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/piplup-232s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-galactic%27s-conquest/palkia-g-lvx-1st-edition-33:JP|No.33|mt palkia||||conquest galactics",
@@ -38289,25 +38324,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 147,
+    "Raw": 126,
     "PSA 4": 87,
     "PSA 5": 103,
     "PSA 6": 154,
-    "PSA 7": 302,
-    "PSA 8": 314,
-    "PSA 9": 599,
-    "PSA 10": 2056
+    "PSA 7": 194,
+    "PSA 8": 222,
+    "PSA 9": 409,
+    "PSA 10": 1804
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/hoopa-155xy-p",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/hoopa-155xy-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-spiral-force/latios-ex-39:JP|39/51|latios ex||||bw8 force spiral",
@@ -38546,27 +38582,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 176,
+    "Raw": 161,
     "PSA 4": 29,
     "PSA 5": 33,
     "PSA 6": 107,
-    "PSA 7": 145,
-    "PSA 8": 161,
-    "PSA 9": 181,
-    "PSA 10": 530
+    "PSA 7": 148,
+    "PSA 8": 185,
+    "PSA 9": 185,
+    "PSA 10": 388
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/kanazawa%27s-pikachu-144s-p",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 6"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/kanazawas-pikachu-144s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/latios-mcdonalds-7adv-p",
@@ -39127,26 +39162,28 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 98,
+    "Raw": 111,
     "PSA 4": 110,
     "PSA 5": 130,
     "PSA 6": 133,
-    "PSA 7": 138,
-    "PSA 8": 160,
-    "PSA 9": 135,
-    "PSA 10": 190
+    "PSA 7": 146,
+    "PSA 8": 161,
+    "PSA 9": 95,
+    "PSA 10": 177
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-mega-symphonia/mega-gardevoir-ex-87",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8"
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-mega-symphonia/mega-gardevoir-ex-87"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/mischievous-pichu-214s-p:JP|214/S-P|pichu||||graniph hajime japan sealed",
@@ -39167,22 +39204,22 @@
     "PSA 4": 21,
     "PSA 5": 24,
     "PSA 6": 30,
-    "PSA 7": 37,
-    "PSA 8": 53,
-    "PSA 9": 71,
-    "PSA 10": 170
+    "PSA 7": 40,
+    "PSA 8": 54,
+    "PSA 9": 77,
+    "PSA 10": 151
    },
-   "src": "PriceCharting 2026-12-03 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/mischievous-pichu-214s-p",
-   "checked": "2026-12-03",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 7"
+    "PSA 6"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/mischievous-pichu-214s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-shiny-treasure-ex/slowpoke-reverse-holo-36",
@@ -39295,26 +39332,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 19,
+    "Raw": 17,
     "PSA 4": 33,
     "PSA 5": 39,
     "PSA 6": 49,
     "PSA 8": 43,
-    "PSA 9": 151,
-    "PSA 10": 159
+    "PSA 9": 154,
+    "PSA 10": 141
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-flight-of-legends/poliwrath-27",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
-    "Raw",
+    "PSA 10",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 8",
-    "PSA 10"
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-flight-of-legends/poliwrath-27"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/lugia-holo-237sm-p:JP|237/SM-P|lugia||||deck starter",
@@ -40378,24 +40416,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 76,
+    "Raw": 61,
     "PSA 4": 21,
     "PSA 5": 26,
     "PSA 6": 32,
     "PSA 8": 85,
-    "PSA 9": 54,
-    "PSA 10": 141
+    "PSA 9": 52,
+    "PSA 10": 123
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/rayquaza-v-210s-p",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 8"
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/rayquaza-v-210s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/hawlucha-ex-38xy-p",
@@ -40775,26 +40815,29 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 148,
+    "Raw": 146,
     "PSA 4": 47,
     "PSA 5": 55,
     "PSA 6": 80,
     "PSA 7": 101,
     "PSA 8": 155,
-    "PSA 9": 143,
-    "PSA 10": 251
+    "PSA 9": 192,
+    "PSA 10": 308
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-scarlet-&-violet-151/venusaur-ex-200",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8"
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-scarlet-and-violet-151/venusaur-ex-200"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/mega-salamence-257xy-p:JP|257/XY-P|salamence ex||||battle corocoro gym mega",
@@ -40914,24 +40957,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 58,
+    "Raw": 43,
     "PSA 4": 29,
     "PSA 5": 33,
     "PSA 6": 42,
-    "PSA 7": 86,
-    "PSA 8": 72,
-    "PSA 9": 80,
-    "PSA 10": 302
+    "PSA 7": 83,
+    "PSA 8": 69,
+    "PSA 9": 117,
+    "PSA 10": 309
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-evolutions/m-charizard-ex-13",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6"
+    "PSA 6",
+    "PSA 7",
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/evolutions/m-charizard-ex-13"
   },
   {
    "id": "auto:EN:/game/pokemon-supreme-victors/electivire-fb-lv-x-144",
@@ -40950,26 +40996,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 94,
+    "Raw": 58,
     "PSA 4": 79,
     "PSA 5": 92,
     "PSA 6": 116,
-    "PSA 7": 136,
+    "PSA 7": 172,
     "PSA 8": 213,
-    "PSA 9": 755,
-    "PSA 10": 17914
+    "PSA 9": 923,
+    "PSA 10": 21912
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-supreme-victors/electivire-fb-lv-x-144",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 8",
-    "PSA 10"
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/supreme-victors/electivire-fb-lv-x-144"
   },
   {
    "id": "auto:EN:/game/pokemon-korean-super-burst-impact/celebi-prism-star-15",
@@ -41018,24 +41064,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 21,
+    "Raw": 15,
     "PSA 4": 26,
     "PSA 5": 31,
     "PSA 6": 39,
-    "PSA 7": 45,
-    "PSA 8": 87,
-    "PSA 9": 204,
-    "PSA 10": 705
+    "PSA 7": 46,
+    "PSA 8": 89,
+    "PSA 9": 187,
+    "PSA 10": 807
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-jungle/vaporeon-28",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/jungle/vaporeon-28"
   },
   {
    "id": "auto:EN:/game/pokemon-lost-thunder/ditto-154",
@@ -41090,24 +41137,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 179,
+    "Raw": 123,
     "PSA 4": 76,
     "PSA 5": 89,
     "PSA 6": 110,
-    "PSA 7": 98,
-    "PSA 8": 220,
-    "PSA 9": 407,
-    "PSA 10": 2605
+    "PSA 7": 169,
+    "PSA 8": 261,
+    "PSA 9": 461,
+    "PSA 10": 2729
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-ancient-origins/m-sceptile-ex-85",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/ancient-origins/m-sceptile-ex-85"
   },
   {
    "id": "auto:EN:/game/pokemon-evolutions/m-charizard-ex-13:EN|13/108|charizard ex||||",
@@ -41268,25 +41316,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 91,
+    "Raw": 62,
     "PSA 4": 32,
     "PSA 5": 38,
     "PSA 6": 61,
-    "PSA 7": 66,
-    "PSA 8": 154,
-    "PSA 9": 228,
-    "PSA 10": 1509
+    "PSA 7": 77,
+    "PSA 8": 186,
+    "PSA 9": 267,
+    "PSA 10": 1646
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-southern-islands/tentacruel-10",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 7"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/southern-islands/tentacruel-10"
   },
   {
    "id": "auto:EN:/game/pokemon-crystal-guardians/charmander-reverse-holo-48",
@@ -41649,24 +41697,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 63,
+    "Raw": 50,
     "PSA 4": 17,
     "PSA 5": 20,
     "PSA 6": 24,
-    "PSA 7": 136,
-    "PSA 8": 284,
-    "PSA 9": 393,
-    "PSA 10": 8382
+    "PSA 7": 138,
+    "PSA 8": 238,
+    "PSA 9": 417,
+    "PSA 10": 8534
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-celestial-storm/latias-prism-star-107",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/celestial-storm/latias-prism-star-107"
   },
   {
    "id": "auto:EN:/game/pokemon-scarlet-&-violet/great-tusk-ex-246",
@@ -41686,25 +41735,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 19,
+    "Raw": 17,
     "PSA 4": 8,
     "PSA 5": 9,
     "PSA 6": 12,
-    "PSA 7": 15,
-    "PSA 8": 20,
-    "PSA 9": 36,
-    "PSA 10": 136
+    "PSA 7": 35,
+    "PSA 8": 22,
+    "PSA 9": 35,
+    "PSA 10": 131
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-scarlet-&-violet/great-tusk-ex-246",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7"
+    "PSA 7",
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/scarlet-and-violet/great-tusk-ex-246"
   },
   {
    "id": "auto:EN:/game/pokemon-scarlet-&-violet-151/charmander-reverse-holo-4",
@@ -41757,25 +41808,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 2265,
+    "Raw": 2191,
     "PSA 4": 2315,
     "PSA 5": 3020,
     "PSA 6": 4078,
-    "PSA 7": 7853,
-    "PSA 8": 12396,
-    "PSA 9": 15102,
+    "PSA 7": 4613,
+    "PSA 8": 5743,
+    "PSA 9": 17991,
     "PSA 10": 25031
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-crystal-guardians/celebi-gold-star-100",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/crystal-guardians/celebi-gold-star-100"
   },
   {
    "id": "auto:EN:/game/pokemon-team-magma-&-team-aqua/squirtle-reverse-holo-46",
@@ -41939,27 +41991,28 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 20,
+    "Raw": 18,
     "PSA 4": 12,
     "PSA 5": 14,
     "PSA 6": 17,
-    "PSA 7": 20,
+    "PSA 7": 23,
     "PSA 8": 38,
-    "PSA 9": 608,
+    "PSA 9": 623,
     "PSA 10": 8879
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-triumphant/altaria-2",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8",
-    "PSA 10"
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/triumphant/altaria-2"
   },
   {
    "id": "auto:EN:/game/pokemon-primal-clash/kyogre-ex-148",
@@ -42302,25 +42355,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 80,
+    "Raw": 28,
     "PSA 4": 30,
     "PSA 5": 35,
     "PSA 6": 63,
-    "PSA 7": 198,
-    "PSA 8": 277,
-    "PSA 9": 1510,
-    "PSA 10": 10571
+    "PSA 7": 192,
+    "PSA 8": 457,
+    "PSA 9": 538,
+    "PSA 10": 10764
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-mysterious-treasures/celebi-7",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/mysterious-treasures/celebi-7"
   },
   {
    "id": "auto:EN:/game/pokemon-supreme-victors/garchomp-c-lv-x-145",
@@ -42338,27 +42391,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 200,
+    "Raw": 129,
     "PSA 4": 14,
     "PSA 5": 16,
     "PSA 6": 23,
     "PSA 7": 48,
     "PSA 8": 61,
-    "PSA 9": 4908,
-    "PSA 10": 22936
+    "PSA 9": 3767,
+    "PSA 10": 66429
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-supreme-victors/garchomp-c-lv-x-145",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8",
-    "PSA 10"
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/supreme-victors/garchomp-c-lv-x-145"
   },
   {
    "id": "auto:EN:/game/pokemon-triumphant/celebi-92",
@@ -42480,27 +42533,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 29,
+    "Raw": 28,
     "PSA 4": 5,
     "PSA 5": 6,
     "PSA 6": 8,
-    "PSA 7": 24,
-    "PSA 8": 31,
-    "PSA 9": 37,
-    "PSA 10": 207
+    "PSA 7": 41,
+    "PSA 8": 19,
+    "PSA 9": 61,
+    "PSA 10": 209
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/pikachu-125s-p",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 8",
-    "PSA 9"
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/pikachu-125s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/poncho-wearing-pikachu-pokemon-center-mega-battle-275xy-p:JP|275/XY-P|poncho pikachu||||battle center mega",
@@ -43311,24 +43364,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 58,
+    "Raw": 53,
     "PSA 4": 5,
     "PSA 5": 5,
     "PSA 6": 6,
-    "PSA 7": 298,
-    "PSA 8": 494,
-    "PSA 9": 365,
-    "PSA 10": 5044
+    "PSA 7": 228,
+    "PSA 8": 500,
+    "PSA 9": 942,
+    "PSA 10": 5117
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-celestial-storm/latios-prism-star-108",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/celestial-storm/latios-prism-star-108"
   },
   {
    "id": "auto:EN:/game/pokemon-pop-series-2/celebi-ex-holo-17",
@@ -43347,25 +43401,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 296,
+    "Raw": 158,
     "PSA 4": 192,
     "PSA 5": 319,
     "PSA 6": 362,
-    "PSA 7": 748,
-    "PSA 8": 3493,
-    "PSA 9": 2918,
-    "PSA 10": 83388
+    "PSA 7": 550,
+    "PSA 8": 1324,
+    "PSA 9": 4794,
+    "PSA 10": 123816
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-pop-series-2/celebi-ex-holo-17",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/pop-series-2/celebi-ex-holo-17"
   },
   {
    "id": "auto:EN:/game/pokemon-diamond-&-pearl/infernape-lv-x-121",
@@ -43424,24 +43479,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 1025,
+    "Raw": 551,
     "PSA 4": 443,
     "PSA 5": 524,
     "PSA 6": 695,
-    "PSA 7": 1048,
-    "PSA 8": 1291,
-    "PSA 9": 2426,
-    "PSA 10": 11010
+    "PSA 7": 1076,
+    "PSA 8": 1280,
+    "PSA 9": 2519,
+    "PSA 10": 13753
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-neo-destiny/shining-celebi-106",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/neo-destiny/shining-celebi-106"
   },
   {
    "id": "auto:EN:/game/pokemon-triumphant/mew-97",
@@ -43961,25 +44017,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 55,
+    "Raw": 34,
     "PSA 4": 15,
     "PSA 5": 18,
     "PSA 6": 23,
-    "PSA 7": 118,
-    "PSA 8": 333,
+    "PSA 7": 131,
+    "PSA 8": 384,
     "PSA 9": 273,
-    "PSA 10": 4634
+    "PSA 10": 7688
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-triumphant/celebi-3",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 10"
+    "PSA 8",
+    "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/triumphant/celebi-3"
   },
   {
    "id": "auto:EN:/game/pokemon-team-magma-&-team-aqua/houndour-reverse-holo-63",
@@ -44043,26 +44101,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 646,
+    "Raw": 347,
     "PSA 4": 327,
     "PSA 5": 485,
     "PSA 6": 599,
-    "PSA 7": 656,
-    "PSA 8": 1823,
-    "PSA 9": 3493,
-    "PSA 10": 53313
+    "PSA 7": 1307,
+    "PSA 8": 1246,
+    "PSA 9": 3456,
+    "PSA 10": 39673
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-team-magma-&-team-aqua/entei-ex-91",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
     "PSA 7",
-    "PSA 10"
+    "PSA 8"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/team-magma-and-team-aqua/entei-ex-91"
   },
   {
    "id": "auto:EN:/game/pokemon-mysterious-treasures/celebi-reverse-holo-7",
@@ -44192,25 +44251,26 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 106,
+    "Raw": 69,
     "PSA 4": 15,
     "PSA 5": 18,
     "PSA 6": 65,
-    "PSA 7": 156,
-    "PSA 8": 239,
-    "PSA 9": 1223,
-    "PSA 10": 12455
+    "PSA 7": 158,
+    "PSA 8": 666,
+    "PSA 9": 1230,
+    "PSA 10": 12609
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-secret-wonders/honchkrow-lv-x-132",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
+    "PSA 10",
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
+    "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/secret-wonders/honchkrow-lv-x-132"
   },
   {
    "id": "auto:EN:/game/pokemon-triumphant/celebi-92:EN|92/102|celebi||||triumphant",
