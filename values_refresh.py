@@ -18,9 +18,9 @@ sys.path.insert(0, HERE)
 from pc_prices import usd_aud, Blocked  # noqa: E402
 from pc_more import find_card, read_page, value  # noqa: E402
 
-MAX_REFRESH = int(os.environ.get("VALUES_MAX", "120"))
+MAX_REFRESH = int(os.environ.get("VALUES_MAX", "50"))
 STALE_DAYS = 6
-AUTO_SRC = re.compile(r"^(Finder benchmark|PriceCharting)", re.I)
+AUTO_SRC = re.compile(r"^(Finder benchmark|PriceCharting|PokeInvest)", re.I)
 # PSA 4-6 are read too (from PriceCharting's full price guide; they have no sales list there, so they're marked thin):
 # they let enrich.py judge Excellent / Lightly Played raw copies as slab plays
 GRADES = [("Raw", "raw"), ("PSA 4", "g4"), ("PSA 5", "g5"), ("PSA 6", "g6"), ("PSA 7", "g7"), ("PSA 8", "g8"), ("PSA 9", "g9"), ("PSA 10", "g10")]
@@ -124,7 +124,7 @@ def main():
         except Blocked:
             blocked += 1          # not the card's fault: leave "checked" alone so it is retried
             in_a_row += 1
-            if in_a_row >= 15:
+            if in_a_row >= 4:
                 break             # the site has had enough for now: stop asking until the next run
             time.sleep(1.5)
             continue

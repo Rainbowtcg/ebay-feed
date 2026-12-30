@@ -1,0 +1,30 @@
+name: Sold prices
+# Runs pi_prices.py by itself: by hand, or when it changes. The daily run is part of "eBay feed".
+on:
+  workflow_dispatch: {}
+  push:
+    paths: ["pi_prices.py"]
+permissions:
+  contents: write
+concurrency:
+  group: feed-data
+  cancel-in-progress: false
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Ask PokeInvest
+        env:
+          POKEINVEST_KEY: ${{ secrets.POKEINVEST_KEY }}
+          PI_SHOW: "1"
+        run: python pi_prices.py
+      - run: |
+          git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
+          git add values.json pi_state.json pi_prices.md
+          git diff --cached --quiet || git commit -qm "Sold prices $(date -u +'%F %H:%M')"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 8; done

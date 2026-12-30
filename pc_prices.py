@@ -22,7 +22,25 @@ class Blocked(Exception):
     "not found": the card keeps its old value and is looked up again on a later run."""
 
 
-REST_AFTER, REST_HOURS = 15, 3
+REST_AFTER, REST_HOURS = 4, 3
+DAY_MAX = 70                 # page lookups a day across every script and run; it answered 80 to 120 before it began refusing
+DAY_FILE = os.path.join(HERE, "pc_day.json")
+
+
+def day_used(add=0, refused=0):
+    """Counts today's PriceCharting lookups in pc_day.json, which each run saves with its results."""
+    d, t = {}, datetime.now(timezone.utc).date().isoformat()
+    try:
+        d = json.load(open(DAY_FILE, encoding="utf-8"))
+    except Exception:
+        pass
+    if d.get("day") != t:
+        d = {"day": t, "asked": 0, "refused": 0}
+    if add or refused:
+        d["asked"] += add
+        d["refused"] += refused
+        json.dump(d, open(DAY_FILE, "w", encoding="utf-8"))
+    return d
 REST_FILE = os.path.join(tempfile.gettempdir(), "pricecharting_rest")
 _refused = 0
 
@@ -32,6 +50,11 @@ def get(url):
     pc = url.startswith(BASE)
     if pc and os.path.exists(REST_FILE) and time.time() - os.path.getmtime(REST_FILE) < REST_HOURS * 3600:
         raise Blocked("PriceCharting is refusing lookups; left alone for the rest of this run")
+    if pc:
+        d = day_used()
+        if d["asked"] >= DAY_MAX or d["refused"] >= 2 * REST_AFTER:
+            raise Blocked("today's PriceCharting lookups are used up; will retry tomorrow")
+        day_used(add=1)
     req = urllib.request.Request(url, headers=UA)
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
@@ -43,6 +66,7 @@ def get(url):
         if e.code in (403, 429):
             if pc:
                 _refused += 1
+                day_used(refused=1)
                 if _refused >= REST_AFTER:
                     open(REST_FILE, "w").close()
             raise Blocked(f"PriceCharting refused the lookup ({e.code}); will retry") from e
