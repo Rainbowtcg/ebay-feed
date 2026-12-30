@@ -12,7 +12,7 @@ def g(u,key=True):
 for k,q in M["q"].items(): R["q"][k]=g("search?q="+urllib.parse.quote(q),False)
 for k,i in M["ids"]: R["p"][k]=g("prices/"+i)
 for k,i in M["sales"]: R["s"][k]=g("sales/"+i)
-json.dump(R,open("out/more.json","w"),ensure_ascii=False,indent=0);print("pi",R["calls"])
+json.dump(R,open("out/more2.json","w"),ensure_ascii=False,indent=0);print("pi",R["calls"])
 C=json.load(open("cards.json"))
 tok=es.token(os.environ["EBAY_CLIENT_ID"],os.environ["EBAY_CLIENT_SECRET"])
 sp=quota.spare(tok,"one-off",260);print("spare",sp)
