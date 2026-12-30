@@ -169,6 +169,16 @@ def main():
             print(f"seller watch: {len(st.get('watch') or {})} listings known, {len(w)} new")
         except Exception as e:
             print("::warning::seller watch failed:", str(e)[:200])
+        if "--quick" not in sys.argv:            # cards being watched, whatever their year (cardwatch.py): 2 calls a full look
+            try:
+                import cardwatch
+                before = dict(st.get("cards") or {})
+                w = cardwatch.run(es, tok, call, st)
+                if w and not cardwatch.alert(w):
+                    st["cards"] = before
+                print(f"card watch: {len(st.get('cards') or {})} listings known, {len(w)} new")
+            except Exception as e:
+                print("::warning::card watch failed:", str(e)[:200])
 
     # 1. newest listings
     first_run = not st["seen"]

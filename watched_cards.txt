@@ -1,0 +1,6 @@
+# Cards looked for every half hour (cardwatch.py, run by fresh.py), whatever their year, auctions included.
+# A phone alert goes out for each new copy at or under the price limit, and when a known one drops 10% or more to under it.
+# name | countries | eBay search | title must match | most delivered in A$ for raw, a slab under 10, a 10 | count as new from (UTC)
+# Limits are about market value (30 Dec 2026), so an alert means "worth a look", not "buy".
+Mega Lopunny & Jigglypuff GX 226/236 alt art | AU,JP | lopunny (jigglypuff,gx) | \b226\b|\balt\b(?!.*\b104\b)|alternat(?!.*\b104\b) | 460,420,1600 | 2026-12-30T05:24:21Z
+Mega Lopunny & Jigglypuff GX 104/095 (Japanese) | AU,JP | lopunny (jigglypuff,gx) | \b104\b | 290,330,480 | 2026-12-30T05:24:21Z
