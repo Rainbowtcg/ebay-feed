@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:00+00:00",
+ "generated": "2026-12-30T23:13+00:00",
  "usd_aud": 1.5377,
  "rate_source": "open.er-api.com",
  "lookups_this_run": 250,
@@ -1807,11 +1807,11 @@
    "signal": "UNPRICED",
    "why": "no value yet, will be looked up on a later run",
    "rough": {
-    "aud": 38,
+    "aud": 39,
     "card": "Raichu 61",
     "set": "Expedition",
     "halved": false,
-    "gap": 0.34
+    "gap": 0.31
    },
    "psa8_rough": -60,
    "psa7_rough": -81,
@@ -8585,11 +8585,11 @@
    "signal": "UNPRICED",
    "why": "no value yet, will be looked up on a later run",
    "rough": {
-    "aud": 158,
+    "aud": 159,
     "card": "Pikachu 26 83 Toys R Us",
     "set": "Miscellaneous Cards & Products",
     "halved": false,
-    "gap": -0.11
+    "gap": -0.12
    }
   },
   {

@@ -2,9 +2,24 @@
  "generated": "2026-12-30T22:46+00:00",
  "count": 45075,
  "calls": 0,
- "partial": true,
+ "damaged_flagged": 4349,
+ "unverified": 6570,
  "searches_done": "0/368",
+ "carried_over": 45075,
+ "budget_stop": true,
+ "quota_stop": false,
  "bad_lines": [],
+ "extra_pages": 0,
+ "extra_new": 0,
+ "rested": 0,
+ "pawn_sellers": [
+  "cashstop",
+  "longjettypawnbrokers",
+  "mega-cash",
+  "megacashselect",
+  "megacashsouthwindsor",
+  "theballaratpawnshop"
+ ],
  "query_stats": {
   "pokemon expedition holo psa 9": {
    "returned": 0,
@@ -2951,7 +2966,7 @@
    "ran": false
   }
  },
- "note": "Saved partway through today's run: searches not reached yet show yesterday's listings (stale=1).",
+ "note": "Pre-filtered by title and eBay Card Condition. Cheap raw outliers had their item page read (checked=1); others still need a look before buying.",
  "items": [
   {
    "id": "820260364307",

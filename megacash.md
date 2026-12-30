@@ -75,7 +75,7 @@ US$1 = A$1.5377. Value = median of the last 90 days' sales at the card's grade (
 - **A$171** [Pokemon - Venusaur Ex 141/146 XY Base](https://megacash.com.au/products/pokemon-venusaur-ex-141-146-xy-base) · rough A$203 (-16%, XY Base Set)
 - **A$91** [Pokemon - Zapdos 44/147 Aquapolis](https://megacash.com.au/products/pokemon-zapdos-44-147-aquapolis) · rough A$105 (-13%, Aquapolis)
 - **A$91** [Pokemon - Suicune 37/147 Aquapolis](https://megacash.com.au/products/pokemon-suicune-37-147-aquapolis) · rough A$103 (-12%, Aquapolis)
-- **A$140** [Pokemon TCG Pikachu Holo 26/83 - 20th Promo Sealed](https://www.ebay.com.au/itm/188841030109) · rough A$158 (-11%, Miscellaneous Cards & Products)
+- **A$140** [Pokemon TCG Pikachu Holo 26/83 - 20th Promo Sealed](https://www.ebay.com.au/itm/188841030109) · rough A$159 (-12%, Miscellaneous Cards & Products)
 - **A$161** [Pokemon - Dark Charmeleon 32/82 W Stamped WOTC Promo](https://megacash.com.au/products/pokemon-dark-charmeleon-32-82-w-stamped-wotc-promo-1) · rough A$181 (-11%, WoTC Promo)
 - **A$161** [Pokemon - Houndoom 15/147 Aquapolis](https://megacash.com.au/products/pokemon-houndoom-15-147-aquapolis) · rough A$177 (-9%, Aquapolis)
 - **A$111** [Pokemon - Cubone 103/165 Expedition](https://megacash.com.au/products/pokemon-cubine-103-165-expedition) · rough A$120 (-7%, Expedition)
