@@ -1,5 +1,5 @@
 # Best buys 2026-12-30
-12,845 valued listings compared; 1 finalists dropped after their eBay page was read.
+12,811 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$611 landed, fair price A$994 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: price · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
@@ -34,7 +34,7 @@
 ## Sitting 60+ days and open to offers
 - start A$4,890, up to A$6,205 on A$9,788, 70 days — PSA 9 Umbreon Prime 86/90 HGSS Undaunted 2010 Holo Pokemon Card Low Pop MINT (PSA 9, AU, the_bunk) · careful: no other live copy to compare with https://www.ebay.com.au/itm/407304985050
 - start A$1,825, up to A$2,435 on A$2,999, 65 days — Pokémon TCG 2010 Japanese Promo Lugia 047/L-P Holo PSA 10 World Champs (PSA 10, AU, snorlaxtcg1) · careful: value last checked 29 days ago: look at recent sales https://www.ebay.com.au/itm/407316064144
-- start A$1,010, up to A$1,350 on A$1,259, 68 days — 2003 Pokémon TCG Sneasel ex 103/109 EX Ruby & Sapphire Holo PSA 9 (PSA 9, AU, pokejullz) · careful: postage not shown https://www.ebay.com.au/itm/267821469244
+- start A$1,010, up to A$1,350 on A$1,467, 68 days — 2003 Pokémon TCG Sneasel ex 103/109 EX Ruby & Sapphire Holo PSA 9 (PSA 9, AU, pokejullz) · careful: postage not shown https://www.ebay.com.au/itm/267821469244
 - start A$2,605, up to A$3,465 on A$5,211, 79 days —  Kingdra Crystal Holo 148/147 PSA 9 Aquapolis Pokemon (PSA 9, AU, admon-57) · careful: no other live copy to compare with; postage not shown https://www.ebay.com.au/itm/377563794534
 - start A$925, up to A$1,235 on A$1,300, 242 days — Full-Art Dragonite EX Pokemon 2014 Rising Fist SR 1st Japanese 100/096 PSA 10 (PSA 10, AU, bitsandb_3) · careful: nothing found https://www.ebay.com.au/itm/306913730437
 - start A$1,185, up to A$1,585 on A$2,000, 228 days — Sabrina’s Gengar No. 094 •PSA 9 MINT• Gym Challenge 1999 Japanese Pokémon  (PSA 9, AU, calgrails) · careful: nothing found https://www.ebay.com.au/itm/336586017018
@@ -61,8 +61,8 @@
 ## Auctions ending soon
 - top bid A$70 before postage, now A$13 with 8 bids — Pokemon PSA 9 Giovanni's Machamp Holo 1999 No.068 Gym 2 Japanese (PSA 9, CN) ends 2026-12-31T02:05:54.000Z https://www.ebay.com.au/itm/801090666886
 - top bid A$125 before postage, now A$13 with 5 bids — Pokemon PSA 9 Typhlosion Holo 2000 No.157 Neo Japanese (PSA 9, CN) ends 2026-12-31T02:06:50.000Z https://www.ebay.com.au/itm/801090668856
+- top bid A$115 before postage, now A$78 with 7 bids — 2005 Pokemon CLEFFA #21/115 Ex Unseen Forces Stamped Reverse Holo Rare English (Raw, SG) ends 2026-12-31T02:43:01.000Z https://www.ebay.com.au/itm/307347677850
 - top bid A$155 before postage, now A$102 with 15 bids — Darkrai LV.X DP19 Diamond & Pearl Promos Holo Black Star Promo - Pokemon TCG (Raw, AU) ends 2026-12-31T09:45:00.000Z https://www.ebay.com.au/itm/198885490152
-- top bid A$805 before postage, now A$610 with 8 bids — Nintendo Pokémon TCG Pikachu Japanese Promo Card 227/S-P 2021 Mitsuhiro Arita (Raw, AU) ends 2027-01-02T00:12:42.000Z https://www.ebay.com.au/itm/820525931110
 - top bid A$795 before postage, now A$114 with 9 bids — Pokemon Card Umbreon 115/BW-P Dark Rush Promo Japanese PSA 10 GEM MINT (PSA 10, AU) ends 2027-01-02T04:24:35.000Z https://www.ebay.com.au/itm/801084192211
 - top bid A$440 before postage, now A$202 with 11 bids — Rowlet 290/SM-P BGS 8.5 Edvard Munch's Scream Promo 2018 Pokemon Card Japanese (BGS 8.5 (valued at 70% of PSA 8), AU) ends 2027-01-02T08:05:01.000Z https://www.ebay.com.au/itm/267884126570
 

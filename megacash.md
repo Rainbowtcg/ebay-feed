@@ -1,9 +1,13 @@
 # Shop pricer 2026-12-30
 US$1 = A$1.5377. Value = median of the last 90 days' sales at the card's grade (raw = NM), or of the last 30 days when lower, or PriceCharting's average marked ⚠️THIN when there were under 3 sales. Cost = shop price + post. Graded net = value x 0.90 (Australian resale) less eBay fees, minus A$90 all-in grading.
 
-## Mega Cash movement, last 7 days: 1 price cuts, 61 sold or removed
+## Mega Cash movement, last 7 days: 1 price cuts, 66 sold or removed
 - ⬇️ -38% **A$499** (was A$799) [Pokemon- Ditto ( Charmander ) 012/086 - PSA 9 (JPN)](https://megacash.com.au/products/pokemon-ditto-charmander-012-086-psa-9-jpn) · listed 2026-10-23
+- ✔️ gone: Pokémon - Mewtwo 56/165 Rev Holo Expedition · last A$599 · listed 2026-10-23
+- ✔️ gone: Pokémon - PSA 9 Magikarp - 203/193 - Paldea Evolved · last A$499 · listed 2026-08-17
+- ✔️ gone: Pokémon- Primal Groudon Ex 97/98 Ancient Origins · last A$499 · listed 2026-11-05
 - ✔️ gone: Pokémon- Poliwrath H24/H32 Skyridge · last A$389 · listed 2026-11-06
+- ✔️ gone: Pokemon - Dark Charmeleon 32/82 W Stamped WOTC Promo · last A$349 · listed 2026-11-30
 - ✔️ gone: Pokémon - Dragonair 181/165 S&V 151 PSA 10 · last A$329 · listed 2026-12-21
 - ✔️ gone: Pokémon - Charmander 46/102 1ST Edition Base Set · last A$289 · listed 2026-11-30
 - ✔️ gone: Pokémon - Pikachu 016/128 Expedition 1ST Edition PSA 9 (JPN) · last A$269 · listed 2026-11-09
@@ -11,6 +15,7 @@ US$1 = A$1.5377. Value = median of the last 90 days' sales at the card's grade (
 - ✔️ gone: Pokémon - Machamp 16/165 Holo Expedition · last A$239 · listed 2026-10-26
 - ✔️ gone: Pokemon- Vivid Voltage ETB Sword & Shield · last A$239 · listed 
 - ✔️ gone: Pokémon -Machoke 177/165 S&V 151 PSA 10 · last A$229 · listed 2026-12-21
+- ✔️ gone: Pokemon - PSA 7 1st Edition JP Pidgeot 123/128 Expedition · last A$199 · listed 2026-10-29
 - ✔️ gone: Pokemon- Vileplume GX 062/049   PSA 10- Dream League (JPN) · last A$189 · listed 2026-07-20
 - ✔️ gone: Pokémon - Blastoise Ex XY122 Black Star Promo PSA 3 · last A$179 · listed 2026-12-23
 - ✔️ gone: Pokémon - Pikachu 291/SV-P PSA 10 · last A$149 · listed 2026-12-16
@@ -18,12 +23,7 @@ US$1 = A$1.5377. Value = median of the last 90 days' sales at the card's grade (
 - ✔️ gone: Pokémon - Arbok Ex 185/165 S&V 151 PSA 10 · last A$139 · listed 2026-12-21
 - ✔️ gone: Pokemon - Charmeleon - 169/165 PSA 9 - 151 · last A$139 · listed 2026-09-25
 - ✔️ gone: Pokemon PSA 9 Rainbow Energy Holo Team Rocket Japanese · last A$129 · listed 2026-08-19
-- ✔️ gone: Pokémon - PSA 10 Ethan’s Magcargo 222/217 Ascended Hereos · last A$129 · listed 2026-08-13
-- ✔️ gone: Pokémon - PSA 10 Medicham V 186/203 Evolving Skies · last A$129 · listed 2026-07-08
-- ✔️ gone: Pokémon - PSA 10 Iono 350/190 Shiny Treasures (JPN) · last A$129 · listed 2026-06-10
-- ✔️ gone: Pokémon - Team Rocket’s Crobat Ex 242/182 Destined Rivals PSA 10 · last A$119 · listed 2026-12-19
-- ✔️ gone: Pokémon - Hisuian Typhlosion Vstar 054/189 Astral Radiance PSA 10 · last A$119 · listed 2026-11-24
-- 📦 stock lot 443774: 213 still listed (A$95,282), 2 gone
+- 📦 stock lot 443774: 212 still listed (A$94,683), 3 gone
 - 📦 stock lot 98243: 20 still listed (A$5,790), 0 gone
 - 📦 stock lot 448398: 11 still listed (A$3,919), 5 gone
 - 📦 stock lot 441303: 10 still listed (A$5,262), 0 gone

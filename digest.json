@@ -2,11 +2,11 @@
  "day": "2026-12-30",
  "generated": "2026-12-29T18:00+00:00",
  "totals": {
-  "listings": 87184,
+  "listings": 86910,
   "new": 2100,
-  "drops": 841,
-  "relisted": 5784,
-  "valued": 14196
+  "drops": 846,
+  "relisted": 5580,
+  "valued": 14160
  },
  "first_day": false,
  "warnings": [],
@@ -14,9 +14,9 @@
   {
    "cat": "Grade plays",
    "want": true,
-   "total": 27,
-   "new": 3,
-   "drops": 2,
+   "total": 25,
+   "new": 2,
+   "drops": 1,
    "relisted": 0,
    "under": 0,
    "hi": [
@@ -33,34 +33,6 @@
      "shop": 0,
      "post?": 1,
      "ck": "288/SM-P|||Raw|JP|pikachu"
-    },
-    {
-     "id": "407462037303",
-     "t": "Pokemon Card Pikachu 090/XY-P Battle Festa 2014 Promo Japanese",
-     "p": 1634.37,
-     "pl": 1634.37,
-     "cc": "JP",
-     "seller": "isseic-0",
-     "url": "https://www.ebay.com.au/itm/407462037303",
-     "why": "grade play: A$1,634 landed raw → PSA 7 ~A$3,251 · PSA 8 ~A$4,158 · PSA 9 ~A$4,762 · PSA 10 ~A$13,002; net after A$90 grading and fees: PSA 7 +A$821 · PSA 8 +A$1,531 · PSA 9 +A$2,004 · expected +A$1,413 — private seller · also lists graded 10s (likely grades their own) — PriceCharting 2026-12-01. Check the photos: raw 'NM' is the seller's word",
-     "auc": false,
-     "shop": 0,
-     "post?": 0,
-     "ck": "90/XY-P|||raw?|JP|pikachu"
-    },
-    {
-     "id": "840253283171",
-     "t": "Nintendo Pokémon TCG Charizard 4/102 Holo Rare Base Set English 1999 HP120",
-     "p": 204.99,
-     "pl": 204.99,
-     "cc": "AU",
-     "seller": "soumo007",
-     "url": "https://www.ebay.com.au/itm/840253283171",
-     "why": "gem target: A$205 landed raw, at or under the A$715 max → PSA 8 ~A$1,828 · PSA 9 ~A$4,560 · PSA 10 ~A$53,905; net: PSA 7 +A$602 · PSA 8 +A$1,136 · PSA 9 +A$3,275 · expected +A$1,101 — private seller; gem rate 0% (493 PSA 10s of 107,536 graded) — weekly gem-rate list (2026-11-23). Only buy a copy that looks clean in the photos",
-     "auc": false,
-     "shop": 0,
-     "post?": 1,
-     "ck": "4/102|BS||raw?|EN|nintendo"
     },
     {
      "id": "377686148214",
@@ -189,6 +161,34 @@
      "shop": 0,
      "post?": 0,
      "ck": "100/106|FLF||raw?|EN|nintendo"
+    },
+    {
+     "id": "800453156963",
+     "t": "Zekrom (Full Art Secret Rare) 115/113 Holo Legendary Treasures Pokemon NM",
+     "p": 467.09,
+     "pl": 467.09,
+     "cc": "AU",
+     "seller": "rngmart",
+     "url": "https://www.ebay.com.au/itm/800453156963",
+     "why": "10 hunt: A$467 landed raw, at or under the A$836 max → PSA 8 ~A$763 · PSA 9 ~A$2,052 · PSA 10 ~A$46,014; net: PSA 7 −A$122 · PSA 8 +A$40 · PSA 9 +A$1,050 · expected +A$194 — private seller; gem rate 2% (41 PSA 10s of 2,000 graded) — weekly gem-rate list (2026-12-13). Only buy a copy that looks clean in the photos",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "115/113|LTR||Raw|EN|zekrom"
+    },
+    {
+     "id": "820538267962",
+     "t": "Giratina Ultra Prism 58/156 Prism Star Holo Rare Pokémon TCG",
+     "p": 125.0,
+     "pl": 125.0,
+     "cc": "AU",
+     "seller": "jadi-7276",
+     "url": "https://www.ebay.com.au/itm/820538267962",
+     "why": "grade play: A$125 landed raw → PSA 7 ~A$196 · PSA 8 ~A$575 · PSA 9 ~A$684 · PSA 10 ~A$7,179; net after A$90 grading and fees: PSA 7 −A$62 · PSA 8 +A$235 · PSA 9 +A$321 · expected +A$163 — private seller (PSA 7 rest on few sales) — PriceCharting 2026-12-09. Check the photos: raw 'NM' is the seller's word",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "58/156|||raw?|EN|giratina"
     }
    ]
   },
@@ -247,10 +247,10 @@
   {
    "cat": "e-Card era",
    "want": false,
-   "total": 1246,
+   "total": 1243,
    "new": 27,
    "drops": 7,
-   "relisted": 93,
+   "relisted": 90,
    "under": 12,
    "hi": [
     {
@@ -370,10 +370,10 @@
   {
    "cat": "EX era",
    "want": true,
-   "total": 1534,
+   "total": 1532,
    "new": 44,
    "drops": 31,
-   "relisted": 140,
+   "relisted": 138,
    "under": 5,
    "hi": [
     {
@@ -447,10 +447,10 @@
   {
    "cat": "DP & Platinum",
    "want": true,
-   "total": 1869,
+   "total": 1867,
    "new": 52,
    "drops": 26,
-   "relisted": 176,
+   "relisted": 174,
    "under": 4,
    "hi": [
     {
@@ -606,8 +606,8 @@
   {
    "cat": "Celebi / Prism Star / promos",
    "want": true,
-   "total": 2277,
-   "new": 52,
+   "total": 2276,
+   "new": 51,
    "drops": 56,
    "relisted": 221,
    "under": 14,
@@ -732,26 +732,12 @@
   {
    "cat": "WotC classics",
    "want": false,
-   "total": 3589,
+   "total": 3587,
    "new": 109,
-   "drops": 51,
+   "drops": 50,
    "relisted": 229,
-   "under": 4,
+   "under": 3,
    "hi": [
-    {
-     "id": "840253283171",
-     "t": "Nintendo Pokémon TCG Charizard 4/102 Holo Rare Base Set English 1999 HP120",
-     "p": 204.99,
-     "pl": 204.99,
-     "cc": "AU",
-     "seller": "soumo007",
-     "url": "https://www.ebay.com.au/itm/840253283171",
-     "why": "A$205 landed, 60% under A$507 value, A$456 at Australian resale (Raw, PokeInvest 2026-12-30)",
-     "auc": false,
-     "shop": 0,
-     "post?": 1,
-     "ck": "4/102|BS||raw?|EN|nintendo"
-    },
     {
      "id": "407428690651",
      "t": "Muk #13/62 - PSA 9 | Damaged - Sun Faded  | Pokemon TCG Fossil Holo",
@@ -845,11 +831,25 @@
      "cc": "AU",
      "seller": "Mint Collectables",
      "url": "https://mintcollectables.com.au/products/1997-pokemon-japanese-jungle-143-snorlax-holo-psa-9-10009156-1i8l17",
-     "why": "37% under the next-cheapest other seller; A$532 landed is 90% of A$588 value (PSA 9, PriceCharting 2026-11-23) · shop listing, last checked 30 Dec 5:57pm",
+     "why": "37% under the next-cheapest other seller; A$532 landed is 90% of A$588 value (PSA 9, PriceCharting 2026-11-23) · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
      "ck": "No.143|JU||PSA 9|JP|snorlax"
+    },
+    {
+     "id": "257888913838",
+     "t": "PSA 10 MEW HOLO 027/078 1ST EDITION AWAKENING PSYCHIC KING POKEMON JAPANESE",
+     "p": 567.0,
+     "pl": 567.0,
+     "cc": "AU",
+     "seller": "dencollectables",
+     "url": "https://www.ebay.com.au/itm/257888913838",
+     "why": "relisted cheaper (A$717 → A$567); A$567 landed is 94% of A$603 value (PSA 10, PriceCharting 2026-11-27)",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "27/78||1st|PSA 10|JP|mew"
     }
    ]
   },
@@ -857,9 +857,9 @@
    "cat": "Japanese vintage",
    "want": false,
    "total": 2183,
-   "new": 71,
+   "new": 72,
    "drops": 75,
-   "relisted": 177,
+   "relisted": 176,
    "under": 1,
    "hi": [
     {
@@ -926,7 +926,7 @@
      "cc": "AU",
      "seller": "Mint Collectables",
      "url": "https://mintcollectables.com.au/products/2000-pokemon-japanese-neo-184-azumarill-holo-psa-9",
-     "why": "no sold value yet — A$122 landed, 27% under the next-cheapest other seller A$167, typical asking A$249 across 5 sellers · shop listing, last checked 30 Dec 5:57pm",
+     "why": "no sold value yet — A$122 landed, 27% under the next-cheapest other seller A$167, typical asking A$249 across 5 sellers · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1175,10 +1175,10 @@
   {
    "cat": "Want list: other",
    "want": true,
-   "total": 453,
+   "total": 452,
    "new": 15,
    "drops": 8,
-   "relisted": 33,
+   "relisted": 32,
    "under": 5,
    "hi": [
     {
@@ -1263,7 +1263,7 @@
   {
    "cat": "BW & XY era",
    "want": false,
-   "total": 907,
+   "total": 905,
    "new": 18,
    "drops": 12,
    "relisted": 43,
@@ -1370,7 +1370,7 @@
   {
    "cat": "Under-watched",
    "want": true,
-   "total": 1192,
+   "total": 1191,
    "new": 29,
    "drops": 24,
    "relisted": 115,
@@ -1412,7 +1412,7 @@
      "cc": "AU",
      "seller": "Mint Collectables",
      "url": "https://mintcollectables.com.au/products/1997-pokemon-japanese-jungle-134-vaporeon-holo-psa-9",
-     "why": "26% under the next-cheapest other seller; A$412 landed is 96% of A$431 value (PSA 9, PriceCharting 2026-11-23) · shop listing, last checked 30 Dec 5:57pm",
+     "why": "26% under the next-cheapest other seller; A$412 landed is 96% of A$431 value (PSA 9, PriceCharting 2026-11-23) · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -1423,10 +1423,10 @@
   {
    "cat": "Promos: WotC & Japanese vintage",
    "want": true,
-   "total": 1197,
+   "total": 1195,
    "new": 29,
    "drops": 18,
-   "relisted": 106,
+   "relisted": 104,
    "under": 4,
    "hi": [
     {
@@ -1548,10 +1548,10 @@
   {
    "cat": "Promos: EX / DP / HGSS",
    "want": true,
-   "total": 1120,
+   "total": 1113,
    "new": 37,
    "drops": 15,
-   "relisted": 161,
+   "relisted": 154,
    "under": 12,
    "hi": [
     {
@@ -1659,10 +1659,10 @@
   {
    "cat": "Promos: BW & XY",
    "want": true,
-   "total": 1536,
+   "total": 1520,
    "new": 29,
    "drops": 12,
-   "relisted": 207,
+   "relisted": 191,
    "under": 21,
    "hi": [
     {
@@ -1784,10 +1784,10 @@
   {
    "cat": "Promos: SM / SWSH / SV / Mega",
    "want": true,
-   "total": 3357,
-   "new": 97,
+   "total": 3341,
+   "new": 96,
    "drops": 30,
-   "relisted": 253,
+   "relisted": 239,
    "under": 42,
    "hi": [
     {
@@ -1932,10 +1932,10 @@
   {
    "cat": "Mew",
    "want": true,
-   "total": 875,
+   "total": 873,
    "new": 21,
    "drops": 11,
-   "relisted": 86,
+   "relisted": 84,
    "under": 1,
    "hi": [
     {
@@ -2041,10 +2041,10 @@
   {
    "cat": "Southern Islands",
    "want": true,
-   "total": 337,
+   "total": 336,
    "new": 21,
    "drops": 6,
-   "relisted": 37,
+   "relisted": 36,
    "under": 0,
    "hi": [
     {
@@ -2196,10 +2196,10 @@
   {
    "cat": "BW / Plasma-era secret rares",
    "want": true,
-   "total": 429,
+   "total": 425,
    "new": 8,
    "drops": 8,
-   "relisted": 28,
+   "relisted": 24,
    "under": 1,
    "hi": [
     {
@@ -2246,11 +2246,11 @@
   {
    "cat": "Sealed: ETBs & booster boxes",
    "want": false,
-   "total": 761,
+   "total": 759,
    "new": 26,
-   "drops": 10,
-   "relisted": 50,
-   "under": 31,
+   "drops": 12,
+   "relisted": 49,
+   "under": 30,
    "hi": [
     {
      "id": "138027589089",
@@ -2302,7 +2302,7 @@
      "cc": "AU",
      "seller": "Pokeworld Australia",
      "url": "https://pwatcg.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-box",
-     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 30 Dec 5:57pm",
+     "why": "at or under RRP: A$280 vs A$306 Booster box (36 packs) RRP (8% under) · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2369,7 +2369,7 @@
   {
    "cat": "Binders & lots",
    "want": false,
-   "total": 225,
+   "total": 224,
    "new": 83,
    "drops": 5,
    "relisted": 0,
@@ -2590,7 +2590,7 @@
   {
    "cat": "Modern SIR/SAR & IR/AR bulk",
    "want": false,
-   "total": 570,
+   "total": 569,
    "new": 34,
    "drops": 10,
    "relisted": 2,
@@ -2825,7 +2825,7 @@
      "cc": "AU",
      "seller": "Urban Empire Collectables",
      "url": "https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt",
-     "why": "A$611 landed, 45% under A$1,104 value, A$994 at Australian resale (PSA 8, PriceCharting 2026-12-27) · shop listing, last checked 30 Dec 5:57pm",
+     "why": "A$611 landed, 45% under A$1,104 value, A$994 at Australian resale (PSA 8, PriceCharting 2026-12-27) · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2971,10 +2971,10 @@
   {
    "cat": "Not in a category",
    "want": false,
-   "total": 24690,
-   "new": 252,
-   "drops": 30,
-   "relisted": 200,
+   "total": 24638,
+   "new": 256,
+   "drops": 34,
+   "relisted": 202,
    "under": 3,
    "hi": [
     {
@@ -2985,7 +2985,7 @@
      "cc": "JP",
      "seller": "Hareruya 2",
      "url": "https://www.hareruya2.com/en/products/9063437893952",
-     "why": "A$127 landed incl. GST, 40% under A$211 value, A$190 at Australian resale (Raw, TCGplayer market price 2026-12-29) · shop listing, last checked 30 Dec 5:57pm",
+     "why": "A$127 landed incl. GST, 40% under A$211 value, A$190 at Australian resale (Raw, TCGplayer market price 2026-12-29) · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -2999,7 +2999,7 @@
      "cc": "AU",
      "seller": "Mint Collectables",
      "url": "https://mintcollectables.com.au/products/1996-pokemon-japanes-basic-no-009-blastoise-holo-psa-9",
-     "why": "A$562 landed, 32% under A$829 value, A$746 at Australian resale (PSA 9, PriceCharting 2026-11-23) · shop listing, last checked 30 Dec 5:57pm",
+     "why": "A$562 landed, 32% under A$829 value, A$746 at Australian resale (PSA 9, PriceCharting 2026-11-23) · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -3013,7 +3013,7 @@
      "cc": "JP",
      "seller": "Hareruya 2",
      "url": "https://www.hareruya2.com/en/products/9063554220352",
-     "why": "A$52 landed incl. GST, 30% under A$74 value, A$67 at Australian resale (Raw, TCGplayer market price 2026-12-29) · shop listing, last checked 30 Dec 5:57pm",
+     "why": "A$52 landed incl. GST, 30% under A$74 value, A$67 at Australian resale (Raw, TCGplayer market price 2026-12-29) · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -3027,25 +3027,11 @@
      "cc": "NZ",
      "seller": "Cardbard",
      "url": "https://cardbard.co.nz/products/pikachu-26-83-20th-anniversary-xy-generations",
-     "why": "no sold value yet — A$108 landed incl. GST, 57% under the next-cheapest other seller A$254, typical asking A$267 across 4 sellers · shop listing, last checked 30 Dec 5:57pm",
+     "why": "no sold value yet — A$108 landed incl. GST, 57% under the next-cheapest other seller A$254, typical asking A$267 across 4 sellers · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
      "ck": "26/83|GEN|reprint|Raw|EN|pikachu"
-    },
-    {
-     "id": "s-clickandcollectables.com.au-15505521049763",
-     "t": "Pokemon TCG: Gengar 035/083 Near Mint - Generations [Near Mint]",
-     "p": 56.95,
-     "pl": 56.95,
-     "cc": "AU",
-     "seller": "Click and Collectables",
-     "url": "https://clickandcollectables.com.au/products/gengar-035-083-generations",
-     "why": "no sold value yet — A$57 landed, 44% under the next-cheapest other seller A$103, typical asking A$103 across 3 sellers · shop listing, last checked 30 Dec 5:57pm",
-     "auc": false,
-     "shop": 1,
-     "post?": 0,
-     "ck": "35/83|GEN||Raw|EN|gengar"
     },
     {
      "id": "s-urbanempirecollectables.com-8206432174269",
@@ -3055,11 +3041,25 @@
      "cc": "AU",
      "seller": "Urban Empire Collectables",
      "url": "https://urbanempirecollectables.com/products/pokemon-tcg-mew-xy110-mythical-collection-black-star-promo-nm",
-     "why": "no sold value yet — A$211 landed, 44% under the next-cheapest other seller A$380, typical asking A$476 across 3 sellers · shop listing, last checked 30 Dec 5:57pm",
+     "why": "no sold value yet — A$211 landed, 45% under the next-cheapest other seller A$381, typical asking A$476 across 3 sellers · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
      "ck": "XY110|||Raw|EN|mew"
+    },
+    {
+     "id": "s-clickandcollectables.com.au-15505521049763",
+     "t": "Pokemon TCG: Gengar 035/083 Near Mint - Generations [Near Mint]",
+     "p": 56.95,
+     "pl": 56.95,
+     "cc": "AU",
+     "seller": "Click and Collectables",
+     "url": "https://clickandcollectables.com.au/products/gengar-035-083-generations",
+     "why": "no sold value yet — A$57 landed, 44% under the next-cheapest other seller A$103, typical asking A$103 across 3 sellers · shop listing, last checked 30 Dec 11:29pm",
+     "auc": false,
+     "shop": 1,
+     "post?": 0,
+     "ck": "35/83|GEN||Raw|EN|gengar"
     },
     {
      "id": "s-www.trollaustralia.com.au-10567224164608",
@@ -3069,7 +3069,7 @@
      "cc": "AU",
      "seller": "Troll Australia",
      "url": "https://www.trollaustralia.com.au/products/psa-10-mega-charizard-x-094-080-japanese-inferno-x",
-     "why": "new, cheapest of 12 copies seen in 30 days; no sold value yet — A$72 landed, 41% under the next-cheapest other seller A$123, typical asking A$170 across 5 sellers · shop listing, last checked 30 Dec 5:57pm",
+     "why": "new, cheapest of 12 copies seen in 30 days; no sold value yet — A$72 landed, 41% under the next-cheapest other seller A$123, typical asking A$170 across 5 sellers · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -3083,7 +3083,7 @@
      "cc": "AU",
      "seller": "Urban Empire Collectables",
      "url": "https://urbanempirecollectables.com/products/pokemon-umbreon-ex-55124-fates-collide-holo-nm",
-     "why": "no sold value yet — A$91 landed, 27% under the next-cheapest other seller A$125, typical asking A$126 across 3 sellers · shop listing, last checked 30 Dec 5:57pm",
+     "why": "no sold value yet — A$91 landed, 27% under the next-cheapest other seller A$125, typical asking A$126 across 3 sellers · shop listing, last checked 30 Dec 11:29pm",
      "auc": false,
      "shop": 1,
      "post?": 0,
@@ -5003,25 +5003,6 @@
   ],
   "/game/pokemon-base-set/charizard-4": [
    {
-    "id": "840253283171",
-    "t": "Nintendo Pokémon TCG Charizard 4/102 Holo Rare Base Set English 1999 HP120",
-    "pl": 205,
-    "cc": "AU",
-    "seller": "soumo007",
-    "url": "https://www.ebay.com.au/itm/840253283171",
-    "shop": 0,
-    "new": 0,
-    "drop": 1,
-    "post?": 1,
-    "stock": 0,
-    "net7": 602,
-    "ev": 1101,
-    "who": "private",
-    "rank": 1,
-    "who_txt": "private seller",
-    "ok": 1
-   },
-   {
     "id": "137891481545",
     "t": "Charizard 4/102 Holo Rare Base Set (EN) 1999 Wizards of the Coast 120HP",
     "pl": 1265,
@@ -5474,46 +5455,6 @@
     "who": "shop",
     "rank": 2,
     "who_txt": "card shop",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-roaring-skies/dragonite-52": [
-   {
-    "id": "267491689171",
-    "t": "Dragonite 52/108 XY Roaring Skies Full Art Holo Rare Pokemon Card Near Mint",
-    "pl": 60,
-    "cc": "AU",
-    "seller": "kuroh_k64",
-    "url": "https://www.ebay.com.au/itm/267491689171",
-    "shop": 0,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 0,
-    "net7": -49,
-    "ev": 79,
-    "who": "private",
-    "rank": 1,
-    "who_txt": "private seller",
-    "ok": 1
-   },
-   {
-    "id": "s-spellboundgames.co.nz-4641898528834-32316449390658",
-    "t": "Dragonite (52/108) [XY: Roaring Skies] [NM / SP Holofoil]",
-    "pl": 86,
-    "cc": "NZ",
-    "seller": "Spellbound Games",
-    "url": "https://spellboundgames.co.nz/products/pokemon-dragonite-52-deltaxy-roaring-skies?variant=32316449390658",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -75,
-    "ev": -53,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
     "ok": 0
    }
   ],
@@ -9876,7 +9817,7 @@
     "post?": 0,
     "stock": 1,
     "net7": -128,
-    "ev": -125,
+    "ev": -126,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -10182,7 +10123,7 @@
    {
     "id": "s-www.trollaustralia.com.au-7718038339840",
     "t": "Flying Pikachu (110/108) [XY: Evolutions] [Near Mint Non Holo]",
-    "pl": 31,
+    "pl": 30,
     "cc": "AU",
     "seller": "Troll Australia",
     "url": "https://www.trollaustralia.com.au/products/flying-pikachu-110-108-xy-evolutions",
@@ -10191,8 +10132,8 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -92,
-    "ev": -91,
+    "net7": -91,
+    "ev": -90,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -10630,7 +10571,7 @@
     "post?": 0,
     "stock": 1,
     "net7": -245,
-    "ev": -219,
+    "ev": -220,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -12754,7 +12695,7 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -135,
+    "net7": -134,
     "ev": -119,
     "who": "shop",
     "rank": 3,
@@ -12865,7 +12806,7 @@
    {
     "id": "s-www.trollaustralia.com.au-7717643223296",
     "t": "Lugia LEGEND (113/123) [HeartGold & SoulSilver: Base Set] [Near Mint Holofoil]",
-    "pl": 680,
+    "pl": 682,
     "cc": "AU",
     "seller": "Troll Australia",
     "url": "https://www.trollaustralia.com.au/products/lugia-legend-113-123-heartgold-soulsilver-base-set",
@@ -12874,8 +12815,8 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -320,
-    "ev": -222,
+    "net7": -321,
+    "ev": -223,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -13008,7 +12949,7 @@
    {
     "id": "s-shuffled.com.au-9151668125861",
     "t": "Crobat (2/113) (Delta Species) [EX: Delta Species] [Near Mint Holofoil]",
-    "pl": 72,
+    "pl": 73,
     "cc": "AU",
     "seller": "Shuffled",
     "url": "https://shuffled.com.au/products/crobat-2-113-delta-species-ex-delta-species",
@@ -13018,7 +12959,7 @@
     "post?": 0,
     "stock": 1,
     "net7": -100,
-    "ev": -75,
+    "ev": -76,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -13419,27 +13360,6 @@
     "stock": 1,
     "net7": -110,
     "ev": -79,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-team-rocket-returns/dark-magneton-reverse-holo-39": [
-   {
-    "id": "s-urbanempirecollectables.com-8397124567229",
-    "t": "Pokémon Dark Magneton 39/109 EX Team Rocket Returns Reverse Holo Uncommon NM",
-    "pl": 161,
-    "cc": "AU",
-    "seller": "Urban Empire Collectables",
-    "url": "https://urbanempirecollectables.com/products/2004-pokemon-dark-magneton-39109-team-rocket-returns-reverse-holo-nm",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -220,
-    "ev": -122,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -14955,7 +14875,7 @@
     "drop": 0,
     "post?": 0,
     "stock": 1,
-    "net7": -132,
+    "net7": -131,
     "ev": -121,
     "who": "shop",
     "rank": 3,
@@ -15375,27 +15295,6 @@
     "stock": 1,
     "net7": -167,
     "ev": -170,
-    "who": "shop",
-    "rank": 3,
-    "who_txt": "card shop, stock / single photo",
-    "ok": 0
-   }
-  ],
-  "/game/pokemon-team-rocket-returns/dark-tyranitar-19": [
-   {
-    "id": "s-goodgamesmorley.com.au-10525377200320",
-    "t": "Dark Tyranitar 2005 Takashi Yoneda 19/109 (World Championship Decks) [NM]",
-    "pl": 67,
-    "cc": "AU",
-    "seller": "Good Games Morley",
-    "url": "https://goodgamesmorley.com.au/products/dark-tyranitar-2005-takashi-yoneda-19-109-world-championship-decks",
-    "shop": 1,
-    "new": 0,
-    "drop": 0,
-    "post?": 0,
-    "stock": 1,
-    "net7": -110,
-    "ev": -86,
     "who": "shop",
     "rank": 3,
     "who_txt": "card shop, stock / single photo",
@@ -15837,6 +15736,27 @@
     "ok": 0
    }
   ],
+  "/game/pokemon-roaring-skies/dragonite-52": [
+   {
+    "id": "s-spellboundgames.co.nz-4641898528834-32316449390658",
+    "t": "Dragonite (52/108) [XY: Roaring Skies] [NM / SP Holofoil]",
+    "pl": 86,
+    "cc": "NZ",
+    "seller": "Spellbound Games",
+    "url": "https://spellboundgames.co.nz/products/pokemon-dragonite-52-deltaxy-roaring-skies?variant=32316449390658",
+    "shop": 1,
+    "new": 0,
+    "drop": 0,
+    "post?": 0,
+    "stock": 1,
+    "net7": -75,
+    "ev": -53,
+    "who": "shop",
+    "rank": 3,
+    "who_txt": "card shop selling raw at under 1/5 of the PSA 9 price: likely already passed over for grading",
+    "ok": 0
+   }
+  ],
   "/game/pokemon-legendary-treasures/charizard-reverse-holo-19": [
    {
     "id": "s-spellboundgames.co.nz-4641938309186",
@@ -15923,41 +15843,6 @@
   ]
  },
  "gem_buys": [
-  {
-   "id": "840253283171",
-   "t": "Nintendo Pokémon TCG Charizard 4/102 Holo Rare Base Set English 1999 HP120",
-   "pl": 205,
-   "cc": "AU",
-   "seller": "soumo007",
-   "url": "https://www.ebay.com.au/itm/840253283171",
-   "shop": 0,
-   "new": 0,
-   "drop": 1,
-   "post?": 1,
-   "stock": 0,
-   "net7": 602,
-   "ev": 1101,
-   "who": "private",
-   "rank": 1,
-   "who_txt": "private seller",
-   "ok": 1,
-   "pc": "/game/pokemon-base-set/charizard-4",
-   "name": "Charizard #4   Pokemon Base Set",
-   "set": "pokemon-base-set",
-   "kind": "SAFE",
-   "max_raw": 715,
-   "room": 510,
-   "gem": 0.005,
-   "v": {
-    "Raw": 564,
-    "PSA 7": 1145,
-    "PSA 8": 1828,
-    "PSA 9": 4560,
-    "PSA 10": 53905
-   },
-   "net8": 1136,
-   "net9": 3275
-  },
   {
    "id": "168868317520",
    "t": "Latios EX 113/116 XY Full Art Holo Ultra Rare English HP170 40 ATK",
@@ -16342,41 +16227,6 @@
    },
    "net8": 198,
    "net9": 906
-  },
-  {
-   "id": "267491689171",
-   "t": "Dragonite 52/108 XY Roaring Skies Full Art Holo Rare Pokemon Card Near Mint",
-   "pl": 60,
-   "cc": "AU",
-   "seller": "kuroh_k64",
-   "url": "https://www.ebay.com.au/itm/267491689171",
-   "shop": 0,
-   "new": 0,
-   "drop": 0,
-   "post?": 0,
-   "stock": 0,
-   "net7": -49,
-   "ev": 79,
-   "who": "private",
-   "rank": 1,
-   "who_txt": "private seller",
-   "ok": 1,
-   "pc": "/game/pokemon-roaring-skies/dragonite-52",
-   "name": "Dragonite #52   Pokemon Roaring Skies",
-   "set": "pokemon-roaring-skies",
-   "kind": "SAFE",
-   "max_raw": 63,
-   "room": 3,
-   "gem": 0.014,
-   "v": {
-    "Raw": 38,
-    "PSA 7": 129,
-    "PSA 8": 199,
-    "PSA 9": 769,
-    "PSA 10": 3134
-   },
-   "net8": 6,
-   "net9": 452
   },
   {
    "id": "327457295988",
@@ -22152,33 +22002,6 @@
    "post?": 0,
    "vs": null,
    "score": 1.766,
-   "best": 0
-  },
-  {
-   "id": "407463529082",
-   "t": "Clefairy AR 086/080 Perfect Order Munikis Nihil Zero M3 Pokemon Japanese X10",
-   "pl": 21.93,
-   "n": 10,
-   "each": 2.19,
-   "filler": 0,
-   "lang": "JP",
-   "tier": "IR/AR",
-   "chase": [],
-   "lp": 0,
-   "mix": 1,
-   "cc": "JP",
-   "seller": "jpnpokecards",
-   "url": "https://www.ebay.com.au/itm/407463529082",
-   "auc": 1,
-   "bids": 0,
-   "ends_h": 15.4,
-   "new": 0,
-   "drop": 0,
-   "first": "2026-12-30",
-   "graded": 0,
-   "post?": 0,
-   "vs": null,
-   "score": 1.84,
    "best": 0
   },
   {
