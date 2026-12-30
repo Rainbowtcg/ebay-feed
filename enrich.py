@@ -696,6 +696,14 @@ BULK_CHASE = re.compile(r"\b(charizard|pikachu|umbreon|espeon|eevee|sylveon|vapo
                         r"snorlax|blastoise|venusaur|gyarados|ho-oh|suicune|tyranitar|milotic|lucario|zoroark|celebi|jirachi)\b", re.I)
 
 
+# the count covers lesser cards too: other rarities named beside SAR/AR, one card number for the whole lot, "incl.", evolution-line sets
+BULK_MIX = re.compile(r"\b(sr|rr|rrr|rrk|ur|hr|rh|chr|csr|ssr|ma|ace|ace spec|vmax|vstar|v|gx)\b|ultra rare|mega bulk|\bincl?\b|including|collection bundle|master ?ball", re.I)
+
+
+def bulk_mixed(title, n):
+    return bool(BULK_MIX.search(title) or (n or 0) > 3 and re.search(r"\b\d{3}\s?/\s?\d{3}\b", title))
+
+
 def bulk_count(title):
     """(cards the title says the bundle has, True if that count is of SIR/SAR/IR/AR cards) or (None, False).
     151 (the set) and card numbers don't count."""
@@ -1274,7 +1282,7 @@ def main():
             BULK.append({"id": i, "t": t[:110], "pl": round(pl, 2), "n": n_cards,
                          "each": round(pl / n_cards, 2) if each_ok else None, "filler": 1 if filler else 0,
                          "lang": bulk_lang(t, x.get("country")), "tier": bulk_tier(t), "chase": bulk_chase(t),
-                         "lp": 1 if played_grade(t, flag) else 0,
+                         "lp": 1 if played_grade(t, flag) else 0, "mix": 1 if bulk_mixed(t, n_cards) else 0,
                          "cc": x.get("country") or "", "seller": x.get("seller") or "",
                          "url": x.get("url") or f"https://www.ebay.com.au/itm/{i}", "auc": 1 if auc else 0,
                          "bids": x.get("bids") or 0, "ends_h": round(hours, 1) if (auc and hours is not None and hours > 0) else None,
@@ -1436,19 +1444,19 @@ def main():
     # GST), buy now (auctions climb), chase Pokemon in it, Near Mint. Best value = the cheapest quarter of its group.
     groups = {}
     for b in BULK:
-        if b["each"] and b["n"] >= 3 and b["lang"] in ("EN", "JP"):
+        if b["each"] and b["n"] >= 3 and not b["mix"] and b["lang"] in ("EN", "JP"):
             groups.setdefault((b["tier"], b["lang"]), []).append(b["each"])
     med = {k: sorted(v)[len(v) // 2] for k, v in groups.items() if len(v) >= 4}
     q1 = {k: sorted(v)[max(0, len(v) // 4 - 1)] for k, v in groups.items() if len(v) >= 8}
     for b in BULK:
         k = (b["tier"], b["lang"])
-        b["vs"] = round(b["each"] / med[k], 2) if b["each"] and k in med else None    # 0.6 = 40% under the typical bundle
+        b["vs"] = round(b["each"] / med[k], 2) if b["each"] and not b["mix"] and k in med else None    # 0.6 = 40% under the typical bundle
         sc = b["vs"] if b["vs"] is not None else 1.6 if b["each"] else 2.5
         sc *= (1.15 if b["auc"] else 1) * (0.92 if b["cc"] in ("AU", "NZ") else 1) * (0.9 if b["chase"] else 1)
         sc *= (2.0 if b["lp"] else 1) * (1.05 if b["post?"] else 1) * (1.2 if (b["n"] or 0) < 3 else 1)
         sc *= (1.6 if b["lang"] in ("CN", "KR", "other") else 1)
         b["score"] = round(sc, 3)
-        b["best"] = 1 if (k in q1 and b["each"] and b["each"] <= q1[k] and not b["auc"] and not b["lp"]
+        b["best"] = 1 if (k in q1 and b["each"] and b["each"] <= q1[k] and not b["mix"] and not b["auc"] and not b["lp"]
                           and b["lang"] in ("EN", "JP") and (b["n"] or 0) >= 3) else 0
         x_, p_, pl_, auc_, hours_ = b.pop("_h")
         why = ""

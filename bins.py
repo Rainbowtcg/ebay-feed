@@ -47,8 +47,8 @@ def main():
         print("bins: done less than 20 hours ago")
         return
     tok = es.token(os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"])
-    MAX = min(MAX_CALLS, quota.spare(tok, "buy now", MAX_CALLS))
-    if MAX < 400:
+    MAX = min(MAX_CALLS, quota.spare(tok, "buy now", MAX_CALLS) - 150)      # 150 left for the auction sweep
+    if MAX < 300:
         print("bins: saving eBay calls for the morning feed, trying again later")
         return
     items, calls, big = {}, 0, []

@@ -154,6 +154,11 @@ def usd_aud():
 def main():
     rate, rate_src = usd_aud()
     cats, errors, seen = {}, [], {}
+    try:
+        was = json.load(open(os.path.join(HERE, "guide.json"), encoding="utf-8"))
+        last = {(c, r["label"]): {**r, "asof": r.get("asof") or was["generated"][:10]} for c, rs in was["cats"].items() for r in rs if r.get("aud")}
+    except Exception:
+        last = {}
     for line in open(os.path.join(HERE, "guide.txt"), encoding="utf-8"):
         if not line.strip() or line.lstrip().startswith("#"):
             continue
@@ -176,7 +181,7 @@ def main():
                 "usd": prices, "aud": {k: (round(v * rate) if v else None) for k, v in prices.items()}})
         except Exception as e:
             errors.append(f"{cat} | {label}: {e}")
-            cats.setdefault(cat, []).append({"label": label, "error": str(e)})
+            cats.setdefault(cat, []).append(last.get((cat, label)) or {"label": label, "error": str(e)})      # keep the last good price, with its date
     out = {"generated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "usd_aud": rate, "rate_source": rate_src,
            "source": "PriceCharting sold-price averages (Ungraded, Grade 7, 8, 9, 9.5, PSA 10)", "cats": cats, "errors": errors}
     json.dump(out, open(os.path.join(HERE, "guide.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

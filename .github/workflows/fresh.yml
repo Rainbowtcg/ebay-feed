@@ -52,7 +52,7 @@ jobs:
             git pull -q --rebase -X theirs origin main || git rebase --abort || true
             timeout 900 python fresh.py || echo "::warning::look $look failed"
             save      # finds go up straight away, before the slower sweeps
-            if [ $(( look % 5 )) = 1 ]; then timeout 900 python auctions.py || echo "::warning::auction sweep failed"; fi   # every two and a half hours
+            timeout 900 python auctions.py || echo "::warning::auction sweep failed"   # every two to three hours, skips itself otherwise
             timeout 1500 python bins.py || echo "::warning::Buy It Now sweep failed"   # once a day, skips itself otherwise
             python sweepalert.py || echo "::warning::sweep alert failed"
             save

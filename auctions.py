@@ -6,7 +6,7 @@ the ones where the bid is still well under the most to pay. The finalists' eBay 
 
 Most to pay = the higher of 70% of the cautious ungraded value, and what still breaks even if the card comes back a PSA 7
 (never more than the cautious ungraded value itself, so a disappointing copy can be sold on without much loss).
-Runs from fresh.yml every second hour. Read only: it never bids.
+Runs from fresh.yml every two to three hours, on whatever eBay calls are spare. Read only: it never bids.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -17,6 +17,7 @@ from bestbuys import JPT, PLAYED_CC, RAW_OK, THIN, advice, load, num, odd_value,
 from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 
 HOURS, PAGES, CHECKS = 96, 40, 60
+NEED, EVERY = 110, 2.3                      # fewest eBay calls worth starting with; hours between sweeps
 FAR, FAR_EVERY, NB_CHECKS = 240, 11, 60      # auctions nobody has bid on: up to 10 days ahead, that longer look every 11 hours
 NB_AT = 0.9                                  # an opening bid at or under 90% of the cautious value, delivered
 Z = "%Y-%m-%dT%H:%M:%SZ"
@@ -63,12 +64,16 @@ def main():
     now = datetime.now(timezone.utc)
     end = (now + timedelta(hours=HOURS)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     tok = es.token(os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"])
-    if quota.spare(tok, "auctions", 260) < 260:
-        print("auctions: saving eBay calls for the morning feed, skipped")
+    old = load("auctions.json", {})
+    if old.get("at") and "--force" not in sys.argv and (now - datetime.fromisoformat(old["at"].replace("Z", "+00:00"))).total_seconds() < EVERY * 3600:
+        print(f"auctions: done less than {EVERY} hours ago")
+        return
+    can = quota.spare(tok, "auctions", 260)
+    if can < NEED:
+        print("auctions: saving eBay calls for the morning feed, trying again later")
         return
     items, calls = {}, 0
-    old = load("auctions.json", {})
-    far = (now - (datetime.fromisoformat(old["far_at"].replace("Z", "+00:00")) if old.get("far_at") else now - timedelta(days=9))).total_seconds() / 3600 >= FAR_EVERY
+    far = (now - (datetime.fromisoformat(old["far_at"].replace("Z", "+00:00")) if old.get("far_at") else now - timedelta(days=9))).total_seconds() / 3600 >= FAR_EVERY and can >= 200
     iso = lambda h: (now + timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     windows = [("", end)] + ([(end, iso((HOURS + FAR) / 2)), (iso((HOURS + FAR) / 2), iso(FAR))] if far else [])   # eBay pages through 10,000 at most
     for start, end_, q in [(a, b, q) for a, b in windows for q in ("pokemon", "(charizard,pikachu,mewtwo,lugia,umbreon,gengar,rayquaza,dragonite) -pokemon -pokémon")]:
@@ -173,6 +178,7 @@ def main():
                      "tcg": 0 if c.get("checked") else 1, "thin": 1 if base_g(g) in thin else 0, "day": c.get("checked") or "", "sw": search_words(c), "raw": raw, "feed": 1 if es.keep(t) else 0})
     rows.sort(key=lambda r: -(r["cap"] - r["bid"]))
     rows = [r for r in rows if r["under"]][:CHECKS] + sorted((r for r in rows if not r["under"]), key=lambda r: -(r["fair"] - r["open"]))[:NB_CHECKS]
+    rows = rows[:max(20, can - calls)]           # on a short allowance the auctions under their limit are read first
     keep, wrong = [], []
     for r in rows:
         cond, wat = "", None

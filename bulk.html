@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='2' width='20' height='28' rx='3' fill='%2358a6ff'/%3E%3Crect x='9' y='9' width='14' height='17' rx='1' fill='%230d1117'/%3E%3C/svg%3E">
 <title>SIR/SAR & IR/AR bulk · Vintage Slab Finder</title>
 <style>
   :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --dim:#8b949e; --acc:#58a6ff;
@@ -21,6 +23,7 @@
   input[type=search], select, input[type=number] { background:var(--card); color:var(--text); border:1px solid var(--line);
          border-radius:8px; padding:7px 9px; font-size:15px; }
   input[type=search] { flex:1; min-width:0; }
+  select { min-width:0; max-width:100%; } li { overflow-wrap:anywhere; } .nums { min-width:0; }
   input[type=number] { width:86px; }
   label.tg { font-size:13px; color:var(--dim); display:flex; align-items:center; gap:4px; }
   .help { color:var(--dim); font-size:12px; padding:6px 14px 0; }
@@ -43,11 +46,13 @@
   .links a { color:var(--acc); margin-right:12px; text-decoration:none; font-size:13px; }
   .empty, .err { color:var(--dim); padding:18px 14px; }
   .err { color:var(--bad); }
+  .pages { line-height:2; }
 </style>
 </head>
 <body>
 <header>
   <h1>SIR/SAR &amp; IR/AR bulk</h1>
+  <div class="sub pages"><a href="index.html">Finder</a> · <a href="best.html">Best buys</a> · <a href="gems.html">Gem buys</a> · <a href="jpshops.html">Japanese shops</a> · <a href="hollowlog.html">Hollowlog NZ</a></div>
   <div class="sub" id="meta">Loading…</div>
 </header>
 <div class="bar">
@@ -113,7 +118,7 @@ function render() {
   $("count").textContent = `${L.length} shown`;
   $("list").innerHTML = L.length ? L.map(b => `<li>
     <a class="t" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.t)}</a>
-    <div class="nums">${b.best ? '<span class="tag best">⭐ best value</span>' : ""}${b.each != null ? `<span class="each">${aud(b.each)} each</span>` : `<span class="noc">${b.filler ? "includes other cards: per-card price unclear" : "count not in title"}</span>`}
+    <div class="nums">${b.best ? '<span class="tag best">⭐ best value</span>' : ""}${b.each != null ? `<span class="each">${aud(b.each)} each</span>` : `<span class="noc">${b.filler ? "includes other cards: per-card price unclear" : "count not in title"}</span>`}${b.mix ? '<span class="noc">mixed rarities: not all SIR/SAR/AR</span>' : ""}
       ${b.vs != null ? `<span class="under">${b.vs < 1 ? Math.round((1 - b.vs) * 100) + "% under" : Math.round((b.vs - 1) * 100) + "% over"} typical</span>` : ""}
       <span><b>${aud(b.pl)}</b>${b.n ? ` for ${b.n}` : ""}</span>
       <span>${esc(b.tier || "SIR/SAR")} · ${esc({ "?": "EN/JP?", CN: "Chinese", KR: "Korean", other: "other language" }[b.lang] || b.lang)}</span>
@@ -147,8 +152,7 @@ fetch("digest.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw new Err
   const when = d.generated ? new Date(d.generated).toLocaleString("en-AU", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : "?";
   const counted = ALL.filter(b => b.n).length;
   const eb = q => `https://www.ebay.com.au/sch/i.html?_nkw=${encodeURIComponent(q)}`;
-  $("meta").innerHTML = `${ALL.length} bundles live (${counted} with a card count) · listings ${esc(when)} · ` +
-    `<a href="index.html">Slab Finder</a> · <a href="gems.html#buy">Gem buys</a><br>` +
+  $("meta").innerHTML = `${ALL.length} bundles live (${counted} with a card count) · listings ${esc(when)}<br>` +
     `eBay: <a href="${eb("pokemon sir (lot,bundle,bulk)")}&LH_PrefLoc=1" target="_blank" rel="noopener">AU SIR</a> · ` +
     `<a href="${eb("pokemon (ir,\"illustration rare\") (lot,bundle,bulk)")}&LH_PrefLoc=1" target="_blank" rel="noopener">AU IR</a> · ` +
     `<a href="${eb("pokemon (ar,\"art rare\") (lot,bundle,bulk,まとめ) japanese")}&LH_LocatedIn=1&_salic=104" target="_blank" rel="noopener">JP AR</a> · ` +

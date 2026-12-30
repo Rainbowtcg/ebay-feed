@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='2' width='20' height='28' rx='3' fill='%2358a6ff'/%3E%3Crect x='9' y='9' width='14' height='17' rx='1' fill='%230d1117'/%3E%3C/svg%3E">
 <title>Japanese shops · Vintage Slab Finder</title>
 <style>
   :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --dim:#8b949e; --acc:#58a6ff; --red:#e60012; --gold:#d29922; }
@@ -35,12 +37,14 @@
   .links a.h { border-color:var(--red); color:#ff8a8a; }
   .links a.c { border-color:#1f6feb; }
   .grp { color:var(--gold); font-size:12px; margin:12px 14px 0; text-transform:uppercase; letter-spacing:.04em; }
+  .pages { line-height:2; }
 </style>
 </head>
 <body>
 <header>
   <h1>🇯🇵 Japanese shops</h1>
-  <div class="sub">Quick searches for Hareruya 2 and Card Rush. <a href="index.html">← Finder</a> · ¥100 ≈ A$1 · prices include Japanese tax; add shipping and 10% GST</div>
+  <div class="sub">Quick searches for Hareruya 2 and Card Rush. <span id="yen">¥100 ≈ A$1</span> · prices include Japanese tax; add shipping and 10% GST</div>
+  <div class="sub pages"><a href="index.html">Finder</a> · <a href="best.html">Best buys</a> · <a href="gems.html">Gem buys</a> · <a href="hollowlog.html">Hollowlog NZ</a> · <a href="bulk.html">Bulk</a></div>
 </header>
 
 <h2>Try filters</h2>
@@ -77,7 +81,7 @@
   </div>
   <div class="q" id="sCount"></div>
 </div>
-<ul id="stock"></ul>
+<ul id="stockList"></ul>
 
 <h2>Desirables (want list)</h2>
 <div class="sub" style="padding:0 14px">Each card: Card Rush raw / PSA 10 and Hareruya 2. Card Rush is the retail ceiling; Hareruya's condition A is the raw-play source.</div>
@@ -194,7 +198,7 @@ function sDraw() {
   rows.sort(so === "p" ? (a, b) => a.pl - b.pl : so === "n" ? (a, b) => (b.new - a.new) || (a.pl - b.pl)
                        : (a, b) => (a.r || 99) - (b.r || 99));
   document.getElementById("sCount").textContent = `${rows.length} of ${STOCK.length} shown`;
-  const ul = document.getElementById("stock"); ul.innerHTML = "";
+  const ul = document.getElementById("stockList"); ul.innerHTML = "";
   for (const r of rows.slice(0, 150)) {
     const li = document.createElement("li");
     const pct = r.r ? Math.round(r.r * 100) + "% of value" : "no value yet";
@@ -211,6 +215,7 @@ function sDraw() {
 for (const [id, f] of [["sUnder", () => sUnder = !sUnder], ["sValued", () => sValued = !sValued], ["sGraded", () => sGraded = !sGraded]])
   document.getElementById(id).onclick = () => { f(); document.getElementById(id).className = "chip" + ((id === "sUnder" ? sUnder : id === "sValued" ? sValued : sGraded) ? " on" : ""); sDraw(); };
 for (const id of ["sq", "sMax", "sSort"]) document.getElementById(id).oninput = sDraw;
+fetch("rates.json?" + Date.now()).then(r => r.json()).then(d => { const y = d.aud_per_unit && d.aud_per_unit.JPY; if (y) document.getElementById("yen").textContent = `¥1,000 ≈ A$${(y * 1000).toFixed(2)}`; }).catch(() => {});
 fetch("jpstock.json?" + Date.now()).then(r => r.json()).then(d => { STOCK = d.items || []; sDraw(); })
   .catch(() => { document.getElementById("sCount").textContent = "Shop stock not built yet: it appears after the next shop scan."; });
 </script>
