@@ -72,6 +72,12 @@ def read(d, rate):
     return g, thin
 
 
+def out_of_order(g):
+    """Grades whose price is above a higher grade's: one of the two rests on an odd sale, so both count as thin."""
+    k = [x for x in ("PSA 7", "PSA 8", "PSA 9", "PSA 10") if g.get(x)]
+    return {x for i, a in enumerate(k) for b in k[i + 1:] if g[a] > g[b] for x in (a, b)}
+
+
 def plain(d):
     """True when the answer is for the ordinary printing, not a reverse holo, 1st Edition, stamped or jumbo one."""
     return not re.search(r"reverse|1st|first ed|jumbo|stamp|staff|error", str(d.get("name") or ""), re.I)
@@ -160,7 +166,7 @@ def main():
             bad.append(f"- {c['label']}: no usable sales")
             continue
         c["g"].update(keep)
-        c["thin"] = sorted(({t for t in c.get("thin") or [] if t not in keep}) | {t for t in thin if t in keep})
+        c["thin"] = sorted(({t for t in c.get("thin") or [] if t not in keep}) | {t for t in thin if t in keep} | out_of_order(c["g"]))
         c["checked"], c["src"], c["pi"] = today.isoformat(), f"PokeInvest {today.isoformat()} (sold-price medians)", d.get("page_url") or ""
         if new:
             data["cards"].append(c)
