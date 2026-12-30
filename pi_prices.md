@@ -1,15 +1,113 @@
 # PokeInvest prices 2026-12-30
-6 cards priced with 8 calls (no key: 10 calls a day at most); 340 more waiting. US$1 = A$1.5377 (open.er-api.com).
+90 cards priced with 99 calls (free key); 243 more waiting. US$1 = A$1.5377 (open.er-api.com).
 Prices by [PokeInvest](https://www.pokeinvest.io).
 
 ## Priced
-- Japanese Promo Eevee [7-11 Holo] #235/BW-P   Pokemon Japanese Promo: Raw A$61, PSA 10 A$1,261, PSA 9 A$215, PSA 8 A$118, PSA 7 A$117
-- Japanese Promo Umbreon #115/BW-P   Pokemon Japanese Promo (dark): Raw A$76, PSA 10 A$1,262, PSA 9 A$289, PSA 8 A$125
-- Japanese Promo Lugia V #324/S-P   Pokemon Japanese Promo: Raw A$44, PSA 10 A$215, PSA 9 A$83, PSA 8 A$38
-- Japanese Promo Lugia VSTAR #325/S-P   Pokemon Japanese Promo: Raw A$71, PSA 10 A$246, PSA 9 A$61, PSA 8 A$32
-- Flashfire M Charizard EX #69   Pokemon Flashfire 69/106: Raw A$161, PSA 10 A$2,599, PSA 9 A$584, PSA 8 A$369, PSA 7 A$267
-- Base Set Charizard 4/102: Raw A$507, PSA 10 A$53,512, PSA 9 A$4,917, PSA 8 A$1,920, PSA 7 A$1,104
+- Venusaur 13/147: Raw A$34, PSA 7 A$121
+- Lickitung 16/18: Raw A$49, PSA 10 A$876, PSA 8 A$160, PSA 7 A$85
+- Tyranitar 17/123: Raw A$33, PSA 10 A$2,559, PSA 9 A$2,820, PSA 8 A$969, PSA 7 A$173
+- Ancient Origins Primal Kyogre EX Shiny Full Art 96/98: Raw A$286, PSA 10 A$10,197, PSA 9 A$1,461, PSA 8 A$753, PSA 7 A$487
+- Misty 18 18/132: Raw A$68, PSA 10 A$2,430, PSA 9 A$225, PSA 8 A$161, PSA 7 A$90
+- Reshiram 113 Full Art 113/114: Raw A$83, PSA 10 A$8,919, PSA 9 A$519, PSA 8 A$312, PSA 7 A$177
+- Neo Discovery Umbreon 13/75: Raw A$584, PSA 10 A$47,054, PSA 9 A$2,922, PSA 8 A$1,576, PSA 7 A$1,076
+- Reshiram EX 95 Full Art 95/99: Raw A$215, PSA 10 A$5,374, PSA 8 A$3,633, PSA 7 A$923
+- Dark Typhlosion 10/105: Raw A$72, PSA 10 A$5,536, PSA 9 A$922, PSA 8 A$269, PSA 7 A$185
+- Arcanine 1/123: Raw A$46, PSA 8 A$562
+- Flashfire M Charizard EX Y 13/106: Raw A$45, PSA 10 A$2,845, PSA 9 A$254, PSA 8 A$142, PSA 7 A$118
+- Mawile 24/106: Raw A$7
+- Base Set Alakazam 1/102: Raw A$54, PSA 10 A$5,174, PSA 9 A$600, PSA 8 A$259, PSA 7 A$152
+- Base Set Clefairy 5/102: Raw A$31, PSA 10 A$7,498, PSA 9 A$368, PSA 8 A$148, PSA 7 A$91
+- Base Set Gyarados 6/102: Raw A$29, PSA 9 A$481, PSA 8 A$188, PSA 7 A$130
+- Base Set Hitmonchan 7/102: Raw A$16, PSA 10 A$4,628, PSA 9 A$330, PSA 8 A$138, PSA 7 A$77
+- Base Set Magneton 9/102: Raw A$22, PSA 10 A$3,690, PSA 9 A$323, PSA 8 A$138, PSA 7 A$77
+- Base Set Mewtwo 10/102: Raw A$42, PSA 10 A$8,457, PSA 9 A$587, PSA 8 A$284, PSA 7 A$180
+- Base Set Poliwrath 13/102: Raw A$26, PSA 10 A$2,376, PSA 9 A$224, PSA 8 A$154, PSA 7 A$100
+- Base Set Zapdos 16/102: Raw A$34, PSA 10 A$3,344, PSA 9 A$332, PSA 8 A$192, PSA 7 A$105
+- Jungle Clefable 1/64: Raw A$26, PSA 10 A$7,688, PSA 9 A$305, PSA 8 A$140, PSA 7 A$82
+- Jungle Electrode 2/64: Raw A$23, PSA 9 A$211, PSA 8 A$88, PSA 7 A$73
+- Jungle Flareon 3/64: Raw A$64, PSA 10 A$5,705, PSA 9 A$426, PSA 8 A$215, PSA 7 A$148
+- Jungle Jolteon 4/64: Raw A$61, PSA 10 A$4,613, PSA 9 A$729, PSA 8 A$234, PSA 7 A$192
+- Jungle Nidoqueen 7/64: Raw A$28, PSA 9 A$281, PSA 8 A$123, PSA 7 A$73
+- Jungle Pidgeot 8/64: Raw A$32, PSA 10 A$3,306, PSA 9 A$354, PSA 8 A$154, PSA 7 A$92
+- Jungle Pinsir 9/64: Raw A$25, PSA 9 A$248, PSA 8 A$120, PSA 7 A$78
+- Jungle Scyther 10/64: Raw A$31, PSA 10 A$2,942, PSA 9 A$284, PSA 8 A$181, PSA 7 A$92
+- Jungle Snorlax 11/64: Raw A$92, PSA 10 A$28,020, PSA 9 A$1,280, PSA 8 A$449, PSA 7 A$269
+- Jungle Vaporeon 12/64: Raw A$26, PSA 10 A$13,233, PSA 9 A$615, PSA 8 A$226, PSA 7 A$115
+- Jungle Venomoth 13/64: Raw A$25, PSA 10 A$2,653, PSA 9 A$192, PSA 8 A$100, PSA 7 A$61
+- Jungle Victreebel 14/64: Raw A$28, PSA 10 A$2,153, PSA 9 A$230, PSA 8 A$105, PSA 7 A$85
+- Jungle Vileplume 15/64: Raw A$26, PSA 10 A$2,931, PSA 9 A$251, PSA 8 A$122, PSA 7 A$65
+- Jungle Wigglytuff 16/64: Raw A$30, PSA 10 A$4,613, PSA 9 A$279, PSA 8 A$100, PSA 7 A$78
+- Fossil Aerodactyl 1/62: Raw A$31, PSA 10 A$2,037, PSA 9 A$258, PSA 8 A$137, PSA 7 A$81
+- Fossil Articuno 2/62: Raw A$45, PSA 10 A$6,920, PSA 9 A$484, PSA 8 A$196, PSA 7 A$123
+- Fossil Dragonite 4/62: Raw A$124, PSA 10 A$27,065, PSA 9 A$892, PSA 8 A$400, PSA 7 A$277
+- Fossil Haunter 6/62: Raw A$31, PSA 10 A$4,690, PSA 9 A$254, PSA 8 A$146, PSA 7 A$88
+- Fossil Lapras 10/62: Raw A$18, PSA 10 A$9,226, PSA 9 A$308, PSA 8 A$153, PSA 7 A$84
+- Japanese Mega Dream Ex Mega Dragonite ex #246   Pokemon Japanese Mega Dream ex 246/193: Raw A$203, PSA 10 A$277, PSA 9 A$171, PSA 8 A$169, PSA 7 A$240
+- Fossil Moltres 12/62: Raw A$51, PSA 10 A$6,150, PSA 9 A$381, PSA 8 A$185, PSA 7 A$105
+- Fossil Muk 13/62: Raw A$9, PSA 10 A$1,111, PSA 9 A$106, PSA 8 A$74, PSA 7 A$49
+- Fossil Raichu 14/62: Raw A$38, PSA 9 A$365, PSA 8 A$168, PSA 7 A$88
+- Team Rocket Dark Alakazam 1/82: Raw A$71, PSA 10 A$7,097, PSA 9 A$338, PSA 8 A$231, PSA 7 A$120
+- Team Rocket Dark Arbok 2/82: Raw A$17, PSA 10 A$3,229, PSA 9 A$192, PSA 8 A$100, PSA 7 A$53
+- Team Rocket Dark Blastoise 3/82: Raw A$169, PSA 10 A$21,528, PSA 9 A$1,128, PSA 8 A$429, PSA 7 A$253
+- Team Rocket Dark Dragonite 5/82: PSA 10 A$23,142, PSA 9 A$306, PSA 7 A$122
+- Team Rocket Dark Weezing 14/82: Raw A$12, PSA 10 A$867, PSA 9 A$138, PSA 8 A$75, PSA 7 A$46
+- Team Rocket Dark Raichu 83/82: Raw A$115, PSA 10 A$9,226, PSA 9 A$592, PSA 8 A$304, PSA 7 A$231
+- Neo Genesis Ampharos 1/111: Raw A$40, PSA 10 A$1,974
+- Neo Genesis Bellossom 3/111: Raw A$31, PSA 9 A$164, PSA 8 A$125, PSA 7 A$60
+- Neo Genesis Feraligatr 4/111: Raw A$108, PSA 10 A$5,040, PSA 9 A$553, PSA 8 A$269, PSA 7 A$174
+- Neo Genesis Kingdra 8/111: Raw A$22, PSA 10 A$6,151, PSA 9 A$295, PSA 8 A$111, PSA 7 A$61
+- Neo Discovery Espeon 1/75: Raw A$292, PSA 9 A$1,338, PSA 8 A$638, PSA 7 A$472
+- Neo Discovery Hitmontop 3/75: Raw A$20, PSA 10 A$523, PSA 9 A$200, PSA 8 A$115, PSA 7 A$69
+- Neo Discovery Houndour 5/75: Raw A$102, PSA 9 A$1,021, PSA 8 A$373, PSA 7 A$179
+- Neo Discovery Scizor 10/75: Raw A$68, PSA 10 A$1,172, PSA 9 A$532, PSA 8 A$246, PSA 7 A$149
+- Neo Discovery Smeargle 11/75: Raw A$51, PSA 10 A$3,491, PSA 9 A$1,076, PSA 8 A$209, PSA 7 A$140
+- Neo Discovery Unown A 14/75: Raw A$20, PSA 10 A$1,449, PSA 9 A$203, PSA 8 A$130, PSA 7 A$62
+- Neo Discovery Wobbuffet 16/75: Raw A$43, PSA 10 A$3,844, PSA 9 A$570, PSA 8 A$172, PSA 7 A$69
+- Aquapolis Kingdra 148/147 (crystal): Raw A$701, PSA 10 A$15,761, PSA 9 A$4,535, PSA 8 A$1,999, PSA 7 A$1,349
+- Expedition Venusaur 30/165: Raw A$216, PSA 10 A$8,696, PSA 9 A$1,807, PSA 8 A$1,080, PSA 7 A$528
+- EX FireRed & LeafGreen Charizard ex 105/112: Raw A$1,118, PSA 10 A$83,036, PSA 9 A$8,611, PSA 8 A$6,289, PSA 7 A$3,729
+- Generations Charizard EX 11/83: Raw A$28, PSA 10 A$3,417, PSA 9 A$186, PSA 8 A$60
+- Generations M Charizard EX 12/83: Raw A$116, PSA 10 A$5,764, PSA 9 A$316, PSA 8 A$215, PSA 7 A$138
+- EX Unseen Forces Celebi ex 117/115: Raw A$1,046, PSA 10 A$19,221, PSA 8 A$6,305, PSA 7 A$3,690
+- Japanese Classic Blastoise Blastoise #3   Pokemon Japanese Classic: Blastoise 3/32: Raw A$77, PSA 10 A$167, PSA 9 A$77, PSA 8 A$47, PSA 7 A$43
+- EX Ruby & Sapphire Sneasel ex 103/109: Raw A$92, PSA 10 A$9,161, PSA 9 A$1,768, PSA 8 A$700, PSA 7 A$345
+- Black & White Pikachu 115/114: Raw A$123, PSA 10 A$9,457, PSA 9 A$1,192, PSA 8 A$538, PSA 7 A$308
+- Next Destinies Hydreigon 103/99: Raw A$261, PSA 9 A$2,411, PSA 7 A$231
+- Dark Explorers Gardevoir 109/108: Raw A$886, PSA 10 A$15,377, PSA 9 A$4,655, PSA 8 A$2,411, PSA 7 A$1,384
+- Dragons Exalted Serperior 125/124: Raw A$215, PSA 10 A$11,244, PSA 8 A$492, PSA 7 A$186
+- Dragons Exalted Reuniclus 126/124: Raw A$246, PSA 10 A$16,146, PSA 9 A$1,307, PSA 8 A$308
+- Dragons Exalted Krookodile 127/124: Raw A$251, PSA 10 A$9,995, PSA 9 A$1,693, PSA 8 A$719
+- Dragons Exalted Rayquaza 128/124: Raw A$1,211, PSA 9 A$12,148, PSA 8 A$6,827, PSA 7 A$3,352
+- Boundaries Crossed Golurk 150/149: Raw A$269, PSA 10 A$13,839, PSA 9 A$863, PSA 8 A$815, PSA 7 A$394
+- Plasma Storm Charizard 136/135: Raw A$1,418, PSA 10 A$105,878, PSA 9 A$6,920, PSA 8 A$3,052, PSA 7 A$2,246
+- Plasma Storm Blastoise 137/135: Raw A$620, PSA 10 A$20,990, PSA 9 A$4,344, PSA 8 A$2,230, PSA 7 A$792
+- Plasma Freeze Ultra Ball 122/116: Raw A$923, PSA 10 A$5,074, PSA 9 A$927, PSA 8 A$1,076, PSA 7 A$884
+- Japanese Black Collection Reshiram 055/053: Raw A$183, PSA 10 A$2,926, PSA 9 A$1,075, PSA 8 A$284, PSA 7 A$160
+- Japanese White Collection Zekrom 055/053: Raw A$136, PSA 10 A$2,907, PSA 9 A$438, PSA 8 A$288, PSA 7 A$231
+- Japanese Mega Brave Mega Lucario ex #88   Pokemon Japanese Mega Brave 88/63: Raw A$77, PSA 10 A$161, PSA 9 A$74
+- Japanese Freeze Bolt Cresselia-EX 060/059: Raw A$77, PSA 10 A$1,430, PSA 9 A$275, PSA 8 A$154, PSA 7 A$65
+- Japanese Best of XY Mew 044/171: Raw A$36, PSA 10 A$254, PSA 9 A$115, PSA 8 A$60, PSA 7 A$31
+- Neo Revelation Shining Gyarados 65/64: Raw A$1,000, PSA 10 A$51,667, PSA 9 A$4,614, PSA 8 A$2,836, PSA 7 A$1,957
+- Jungle Clefable 1/64 (no symbol): Raw A$26, PSA 10 A$7,688, PSA 9 A$305, PSA 8 A$140, PSA 7 A$82
+- Jungle Mr. Mime 6/64 (no symbol): PSA 9 A$261, PSA 8 A$121, PSA 7 A$66
+- Jungle Nidoqueen 7/64 (no symbol): Raw A$28, PSA 9 A$281, PSA 8 A$123, PSA 7 A$73
+- Jungle Pidgeot 8/64 (no symbol): Raw A$32, PSA 9 A$354, PSA 8 A$154, PSA 7 A$92
+- Jungle Scyther 10/64 (no symbol): Raw A$31, PSA 10 A$2,942, PSA 9 A$284, PSA 8 A$181, PSA 7 A$92
+
+## Big jumps not written
+- Team Rocket Dark Dragonite 5/82 Raw: was A$258, PokeInvest says A$38; kept the old value [Dark Dragonite #5](https://www.pokeinvest.io/card/team-rocket/dark-dragonite-5)
+- Neo Discovery Houndour 5/75 PSA 10: was A$73,517, PokeInvest says A$2,962; kept the old value [Houndour #5](https://www.pokeinvest.io/card/neo-discovery/houndour-5)
+- Dragons Exalted Rayquaza 128/124 PSA 10: was A$16,373, PokeInvest says A$123,111; kept the old value [Rayquaza #128](https://www.pokeinvest.io/card/dragons-exalted/rayquaza-128)
+- Jungle Mr. Mime 6/64 (no symbol) Raw: was A$105, PokeInvest says A$29; kept the old value [Mr. Mime #6](https://www.pokeinvest.io/card/jungle/mr-mime-6)
+- Jungle Pidgeot 8/64 (no symbol) PSA 10: was A$10,776, PokeInvest says A$3,306; kept the old value [Pidgeot #8](https://www.pokeinvest.io/card/jungle/pidgeot-8)
 
 ## Not used
 - Gym Challenge Blaine's Charizard 2/132: answered with Blaine's Charizard #2, not used
 - Japanese Promo Cramorant #226/S-P   Pokemon Japanese Promo: HTTP 404
+- Articuno EX Team Plasma 132 Full Art 132/135: answered with Articuno EX #132, not used
+- Latias 9 20 Dragon Vault 9/20: HTTP 404
+- Weavile 40 132 40/132: HTTP 404
+- Zapdos EX Team Plasma 48/135: answered with Zapdos EX #48, not used
+- Gabite 48 123 48/123: answered with Gabite [Snowflake Stamped] #48, not used
+- Jungle Kangaskhan 5/64: answered with Kangaskhan [1st Edition] #5, not used
+- Jungle Mr. Mime 6/64: answered with Mr. Mime #6, not used
