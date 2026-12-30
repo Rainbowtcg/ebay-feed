@@ -1,4 +1,5 @@
 import json,re,time,urllib.request,html,sys
+import os; os.makedirs("out",exist_ok=True)
 B="https://urbanempirecollectables.com"
 def get(u):
     for k in range(4):
