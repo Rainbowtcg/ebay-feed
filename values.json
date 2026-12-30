@@ -1,6 +1,6 @@
 {
  "note": "Card values in A$ by grade. tg: rows come from the Slab Finder's TG benchmarks; others from PriceCharting (US$ x 1.4232). Edit or add entries freely: num = card number as printed (leading zeros dropped, or No.151 for old Japanese), words = name words that must all be in the title, keys = set words (any one must be in the title; empty = number is enough), first = 1st Edition only, rev = reverse/mirror only. slab = played-copy grading targets: low = typical low-grade (lowg) sale A$, mid = PSA 7 sale A$; the feed lists raw copies where grading clears fees.",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "cards": [
   {
    "id": "tg:Fossil 1st Edition Hypno 8/62",
@@ -212,23 +212,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 981,
-    "PSA 7": 1094,
-    "PSA 8": 1678,
-    "PSA 9": 3021,
-    "PSA 10": 49707,
+    "Raw": 507,
+    "PSA 7": 1104,
+    "PSA 8": 1920,
+    "PSA 9": 4917,
+    "PSA 10": 53512,
     "PSA 4": 521,
     "PSA 5": 588,
     "PSA 6": 764
    },
-   "src": "PriceCharting 2026-12-02 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-base-set/charizard-4",
-   "checked": "2026-12-02",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/base-set/charizard-4"
   },
   {
    "id": "tg:Base Set Shadowless Charizard 4/102",
@@ -24342,24 +24343,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 64,
+    "Raw": 61,
     "PSA 4": 47,
     "PSA 5": 54,
     "PSA 6": 67,
-    "PSA 7": 133,
-    "PSA 8": 124,
-    "PSA 9": 246,
-    "PSA 10": 1448
+    "PSA 7": 117,
+    "PSA 8": 118,
+    "PSA 9": 215,
+    "PSA 10": 1261
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/eevee-7-11-holo-235bw-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/eevee-7-11-holo-235bw-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/eevee-&-snorlax-gx-297sm-p",
@@ -25475,27 +25477,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 98,
+    "Raw": 76,
     "PSA 4": 41,
     "PSA 5": 48,
     "PSA 6": 60,
     "PSA 7": 112,
-    "PSA 8": 139,
-    "PSA 9": 270,
-    "PSA 10": 1233
+    "PSA 8": 125,
+    "PSA 9": 289,
+    "PSA 10": 1262
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/umbreon-115bw-p",
-   "checked": "2026-12-01",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/umbreon-115bw-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pokepark%27s-torchic-47pcg-p",
@@ -41195,24 +41197,25 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 323,
+    "Raw": 161,
     "PSA 4": 143,
     "PSA 5": 169,
     "PSA 6": 228,
-    "PSA 7": 279,
-    "PSA 8": 378,
-    "PSA 9": 611,
-    "PSA 10": 3238
+    "PSA 7": 267,
+    "PSA 8": 369,
+    "PSA 9": 584,
+    "PSA 10": 2599
    },
-   "src": "PriceCharting 2026-12-04 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-flashfire/m-charizard-ex-69",
-   "checked": "2026-12-04",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/flashfire/m-charizard-ex-69"
   },
   {
    "id": "auto:EN:/game/pokemon-southern-islands/tentacruel-10",
@@ -42789,27 +42792,27 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 69,
+    "Raw": 71,
     "PSA 4": 14,
     "PSA 5": 17,
     "PSA 6": 21,
     "PSA 7": 27,
-    "PSA 8": 31,
-    "PSA 9": 99,
-    "PSA 10": 305
+    "PSA 8": 32,
+    "PSA 9": 61,
+    "PSA 10": 246
    },
-   "src": "PriceCharting 2026-12-05 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/lugia-vstar-325s-p",
-   "checked": "2026-12-05",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6",
-    "PSA 7",
-    "PSA 8"
+    "PSA 7"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/lugia-vstar-325s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/ditto-108pcg-p:JP|108/PCG-P|ditto||||japan meiji morii pcg",
@@ -55696,19 +55699,20 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 43,
-    "PSA 8": 34,
-    "PSA 9": 105,
-    "PSA 10": 251
+    "Raw": 44,
+    "PSA 8": 38,
+    "PSA 9": 83,
+    "PSA 10": 215
    },
-   "src": "PriceCharting 2026-12-09 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/lugia-v-324s-p",
-   "checked": "2026-12-19",
+   "checked": "2026-12-30",
    "thin": [
     "PSA 8"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/lugia-v-324s-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/zekrom-111bw-p",
