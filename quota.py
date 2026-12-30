@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 
 FEED_NEEDS = 3200          # one morning feed: about 2,900 calls, plus room to spare
 FLOOR = 250                # always left over for the shop scans' live checks
-WATCH_HOUR = 50            # calls an hour kept for the just-listed watcher until eBay's count restarts, so nothing else can blind it
+WATCH_HOUR = 65            # calls an hour kept for the just-listed watcher until eBay's count restarts, so nothing else can blind it
 
 
 def left(tok):
@@ -35,7 +35,9 @@ def spare(tok, name, need):
         ran = False
     keep = FLOOR if ran else FEED_NEEDS
     if name == "just listed":
-        keep = 10 if ran else FEED_NEEDS           # the watcher may use its own share
+        # eBay's refill can come hours late (30 Dec 2026: nine). A count this low before the morning feed means it hasn't
+        # refilled yet, and what is left can't run a feed anyway, so the watcher keeps going on it instead of pausing all night.
+        keep = 10 if ran or n < 1500 else FEED_NEEDS
     else:
         keep += round(WATCH_HOUR * max(0, (reset - datetime.now(timezone.utc)).total_seconds() / 3600))
     s = max(0, n - keep)

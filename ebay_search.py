@@ -510,11 +510,14 @@ def main():
         import quota
         n, reset = quota.left(tok)
         if n is not None:
-            watch = min(400, round(quota.WATCH_HOUR * max(0, (reset - datetime.now(timezone.utc)).total_seconds() / 3600)))
+            watch = min(1100, round(quota.WATCH_HOUR * max(0, (reset - datetime.now(timezone.utc)).total_seconds() / 3600)))
             SEARCH_MAX = min(SEARCH_MAX, max(0, n - DEEP_MAX - watch))
             print(f"quota: {n} eBay calls left, {watch} kept for the just-listed watcher")
     except Exception as e:
         print("quota: not checked:", str(e)[:120], file=sys.stderr)
+    if SEARCH_MAX < 100:  # a late or repeated run with nothing left to spend: keep the last results and their record as they are
+        print(f"::warning::eBay search skipped: only {SEARCH_MAX} calls to spare today, keeping the last results")
+        return
     pawns = pawn_sellers()
     trusted = trusted_sellers()
     print(f"pawn-shop sellers: {len(pawns)}; trusted sellers: {len(trusted)}; search budget {SEARCH_MAX} calls")

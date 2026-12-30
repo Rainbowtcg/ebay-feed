@@ -482,8 +482,23 @@ pokemon (prerelease,"pre-release",staff) (stamped,stamp,promo,holo) (psa,cgc,"ne
 # ---------- Soccer: Nyoni, Rio & Wirtz autos (want list) ----------
 # "@sport" lines search all of eBay (not just Pokemon cards) for Liverpool players' autographs (added 24 Nov 2026;
 # Florian Wirtz added 26 Nov 2026; Giovanni Leoni added 26 Dec 2026: autographs, plus low-numbered, SSP and graded cards).
-+nyoni (auto,autograph,autographed,signed,autos) @sport
-+ngumoha (auto,autograph,autographed,signed,autos) @sport
++nyoni (auto,autograph,autographed,signed,autos) @sport @c=AU,JP,CN
++ngumoha (auto,autograph,autographed,signed,autos) @sport @c=AU,JP,CN
 +"florian wirtz" (auto,autograph,autographed,signed,autos) @sport
-+leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport
-+leoni (giovanni,liverpool) (numbered,ssp,"case hit",superfractor,gold,orange,red,black,"1/1",psa,bgs,cgc) @sport
++leoni (giovanni,liverpool) (auto,autograph,autographed,signed,autos) @sport @c=AU,JP,CN
++leoni (giovanni,liverpool) (numbered,ssp,"case hit",superfractor,gold,orange,red,black,"1/1",psa,bgs,cgc) @sport @c=AU,JP,CN
+
+# ---------- Promos: Black & White (want list) ----------
+# Asked for 31 Dec 2026: every BW-era promo, English BW01-BW101 by number and Japanese xxx/BW-P split up, because eBay shows
+# only 200 results a search and the two broad lines under "Promos: BW & XY" fill up. This is the promos only, not the secret rares.
++pokemon (bw01,bw02,bw03,bw04,bw05,bw06,bw07,bw08,bw09,bw10,bw11,bw12,bw13,bw14,bw15,bw16,bw17) @c=AU
++pokemon (bw18,bw19,bw20,bw21,bw22,bw23,bw24,bw25,bw26,bw27,bw28,bw29,bw30,bw31,bw32,bw33,bw34) @c=AU
++pokemon (bw35,bw36,bw37,bw38,bw39,bw40,bw41,bw42,bw43,bw44,bw45,bw46,bw47,bw48,bw49,bw50,bw51) @c=AU
++pokemon (bw52,bw53,bw54,bw55,bw56,bw57,bw58,bw59,bw60,bw61,bw62,bw63,bw64,bw65,bw66,bw67,bw68) @c=AU
++pokemon (bw69,bw70,bw71,bw72,bw73,bw74,bw75,bw76,bw77,bw78,bw79,bw80,bw81,bw82,bw83,bw84,bw85) @c=AU
++pokemon (bw86,bw87,bw88,bw89,bw90,bw91,bw92,bw93,bw94,bw95,bw96,bw97,bw98,bw99,bw100,bw101) @c=AU
++pokemon (bw,"black white") promo (staff,prerelease,"pre-release",stamped) @c=AU,JP @nonm
++pokemon (bw-p,"bw/p") (psa,cgc,bgs) @c=AU,JP,CN @nonm
++pokemon (bw-p,"bw/p") (eevee,umbreon,espeon,jolteon,flareon,vaporeon,leafeon,glaceon) @c=AU,JP @nonm
++pokemon (bw-p,"bw/p") (pikachu,mew,mewtwo,charmander,squirtle,psyduck,magikarp,"pokemon center") @c=AU,JP @nonm
++pokemon (bw-p,"bw/p") (rayquaza,reshiram,zekrom,kyurem,victini,genesect,keldeo,meloetta,lucario) @c=AU,JP @nonm

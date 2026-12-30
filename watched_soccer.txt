@@ -1,0 +1,7 @@
+# Liverpool players watched by soccerwatch.py (run by fresh.yml): eBay Australia every 5 minutes (half-hourly overnight),
+# Japan and China hourly, and Australian shops' own websites every half hour. An alert means "worth a look", not "buy".
+# Limits are the most to pay delivered, in A$, estimated 31 Dec 2026 from the sold copies that could be found. Edit freely.
+# name | eBay search word | title must match | autographs: numbered to 10, 25, 50, 99, anything else | not signed: to 10, 25, 50, 99 | graded autograph: under 10, a 10
+Trey Nyoni | nyoni | nyoni | 600,400,320,240,210 | 350,150,90,45 | 380,650
+Rio Ngumoha | ngumoha | ngumoha | 1200,900,550,340,280 | 900,300,130,75 | 480,1100
+Giovanni Leoni | leoni | ^(?=.*\bleoni\b)(?=.*(giovanni|liverpool)) | 200,160,110,80,60 | 120,90,45,25 | 150,260

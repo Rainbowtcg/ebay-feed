@@ -26,7 +26,7 @@ from bestbuys import (JPT, MIN_VALUE, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN
 from enrich import AU_RESALE, MODERN, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
 from feedlib import land_aud, landed_aud
 
-FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "1400"))
+FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "1500"))
 PAGES_AU = 4                     # up to 800 newest Australian singles a run; stops at listings already looked at
 UNDER = 0.80                     # a find costs 80% or less of the fair price ...
 PHOTO_SECS = int(os.environ.get("PHOTO_SECS", "300"))                 # time for naming cards from photos in one look
