@@ -17,10 +17,7 @@ def left(tok):
             for s in a.get("resources") or []:
                 if s.get("name") == "buy.browse":
                     x = max(s["rates"], key=lambda k: k.get("timeWindow", 0) if k.get("timeWindow", 0) <= 86400 else 0)
-                    n, reset = int(x["remaining"]), datetime.fromisoformat(x["reset"].replace("Z", "+00:00"))
-                    if reset <= datetime.now(timezone.utc):      # eBay goes on showing yesterday's count for a while after it restarts
-                        n, reset = int(x.get("limit") or 5000) - 100, reset + timedelta(days=1)
-                    return n, reset
+                    return int(x["remaining"]), datetime.fromisoformat(x["reset"].replace("Z", "+00:00"))
     except Exception as e:
         print("quota: eBay didn't say how many calls are left:", str(e)[:120], file=sys.stderr)
     return None, None
@@ -42,5 +39,5 @@ def spare(tok, name, need):
     else:
         keep += round(WATCH_HOUR * max(0, (reset - datetime.now(timezone.utc)).total_seconds() / 3600))
     s = max(0, n - keep)
-    print(f"quota: {n} eBay calls left until {reset:%d %b %H:%M} UTC (now {datetime.now(timezone.utc):%d %b %H:%M}); {name} may use {s}, wants {need}")
+    print(f"quota: {n} eBay calls left until {reset:%H:%M} UTC; {name} may use {s}, wants {need}")
     return s
