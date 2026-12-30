@@ -2,7 +2,10 @@ import json,re,time,os,sys
 import ebay_search as es, quota
 from feedlib import land_aud,landed_aud
 C=json.load(open("cards.json"))
+import urllib.request
 tok=es.token(os.environ["EBAY_CLIENT_ID"],os.environ["EBAY_CLIENT_SECRET"])
+r=urllib.request.Request("https://api.ebay.com/developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy",headers={"Authorization":"Bearer "+tok})
+for x in json.load(urllib.request.urlopen(r))["rateLimits"]: print("quota raw",json.dumps(x)[:900])
 for _ in range(1):
     sp=quota.spare(tok,"one-off",260)
     if sp>=160: break

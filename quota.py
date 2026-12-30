@@ -42,5 +42,5 @@ def spare(tok, name, need):
     else:
         keep += round(WATCH_HOUR * max(0, (reset - datetime.now(timezone.utc)).total_seconds() / 3600))
     s = max(0, n - keep)
-    print(f"quota: {n} eBay calls left until {reset:%H:%M} UTC; {name} may use {s}, wants {need}")
+    print(f"quota: {n} eBay calls left until {reset:%d %b %H:%M} UTC (now {datetime.now(timezone.utc):%d %b %H:%M}); {name} may use {s}, wants {need}")
     return s
