@@ -1,8 +1,8 @@
 # Best buys 2027-01-01
-10,908 valued listings compared; 3 finalists dropped after their eBay page was read.
+10,905 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
-- A$613 landed, fair price A$849 (PSA 10) — 2016 Pokemon Japanese Dream Shine Collection Celebi-Holo #001 1st Edition PSA 10 (JP, sado-japan) · for: photo matches the card; lowest price seen in 30 days · careful: no other live copy to compare with; value last checked 23 days ago: look at recent sales https://www.ebay.com.au/itm/128278223619
+- A$666 landed, fair price A$849 (PSA 10) — 2016 Pokemon Japanese Dream Shine Collection Celebi-Holo #001 1st Edition PSA 10 (JP, sado-japan) · for: photo matches the card; lowest price seen in 30 days · careful: no other live copy to compare with; value last checked 23 days ago: look at recent sales https://www.ebay.com.au/itm/128278223619
 - A$815 landed, fair price A$1,094 (PSA 9) — Absol #15 PSA 9 Pokemon EX Legend Maker Reverse Stamped Holo 2006 15/92 (AU, yarran123) · for: lowest price seen in 30 days; cut from A$1,898 · careful: no other live copy to compare with; unsold for 61+ days: look for the reason https://www.ebay.com.au/itm/860103507702
 - A$112 landed, fair price A$178 (Raw) — Pokemon TCG Red Gyarados [Holo] 004/L-P Pokemon Japanese Promo JP (AU, pwcollections_4) · for: 72% under the next-cheapest live copy (A$400); photo matches the card; eBay condition field says Near Mint; lowest price seen in 30 days · careful: unsold for 122+ days: look for the reason; few or stock photos https://www.ebay.com.au/itm/287546176340
 - A$120 landed, fair price A$147 (Raw) — Ditto 51/144 Skyridge 2003 Pokémon E-Reader Non Holo Tomokazu Komiya Vintage (AU, geohayes_0) · for: 20% under the next-cheapest live copy (A$150); photo matches the card; eBay condition field says Near Mint; lowest price seen in 30 days; cut from A$166 · careful: value is TCGplayer's alone and can run high: check sold copies; seller has no feedback yet; postage not shown https://www.ebay.com.au/itm/407461373314
@@ -61,10 +61,10 @@
 
 ## Auctions ending soon
 - top bid A$795 before postage, now A$224 with 13 bids — Pokemon Card Umbreon 115/BW-P Dark Rush Promo Japanese PSA 10 GEM MINT (PSA 10, AU) ends 2027-01-02T04:24:35.000Z https://www.ebay.com.au/itm/801084192211
-- top bid A$440 before postage, now A$400 with 17 bids — Rowlet 290/SM-P BGS 8.5 Edvard Munch's Scream Promo 2018 Pokemon Card Japanese (BGS 8.5 (valued at 70% of PSA 8), AU) ends 2027-01-02T08:05:01.000Z https://www.ebay.com.au/itm/267884126570
+- top bid A$440 before postage, now A$355 with 17 bids — Rowlet 290/SM-P BGS 8.5 Edvard Munch's Scream Promo 2018 Pokemon Card Japanese (BGS 8.5 (valued at 70% of PSA 8), AU) ends 2027-01-02T08:05:01.000Z https://www.ebay.com.au/itm/267884126570
 - top bid A$350 before postage, now A$287 with 28 bids — PSA 9 Mega Charizard X ex MUR 116/080 Inferno X M2 Japanese Pokemon $1 Auction (PSA 9, JP) ends 2027-01-03T02:30:37.000Z https://www.ebay.com.au/itm/820529803557
 - top bid A$180 before postage, now A$130 with 17 bids — 2010 Pokemon CELEBI #92/102 Triumphant Holo Rare Minor Miscut English CGC 8.5 (CGC 8.5 (valued at 60% of PSA 8), SG) ends 2027-01-03T23:39:00.000Z https://www.ebay.com.au/itm/307349202414
-- top bid A$205 before postage, now A$157 with 6 bids — The Pokémon Company 2021 Japanese Pikachu 208/S-P Holo Promo PSA 10 (PSA 10, AU) ends 2027-01-04T04:40:52.000Z https://www.ebay.com.au/itm/168952885811
+- top bid A$205 before postage, now A$153 with 6 bids — The Pokémon Company 2021 Japanese Pikachu 208/S-P Holo Promo PSA 10 (PSA 10, AU) ends 2027-01-04T04:40:52.000Z https://www.ebay.com.au/itm/168952885811
 - top bid A$200 before postage, now A$107 with 1 bids — Wizards of the Coast 1999 English Magneton 9/102 Base Set Holo Rare PSA 9 (PSA 9, AU) ends 2027-01-04T04:45:57.000Z https://www.ebay.com.au/itm/168952889876
 - top bid A$70 before postage, now A$8 with 2 bids — NM) Pokemon Card Celebi No.251 Japanese Old-Back Era Premium File Holo-Rare 1999 (Raw, JP) ends 2027-01-04T05:12:01.000Z https://www.ebay.com.au/itm/880225302920
 

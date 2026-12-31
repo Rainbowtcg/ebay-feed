@@ -47,6 +47,8 @@ US$1 = A$1.5448. Value = median of the last 90 days' sales at the card's grade (
 ## Over (dearer than importing): 8 (0 new)
 - …8 older, in megacash.json
 
-## Unpriced (check by hand): 17 (1 new)
+## Unpriced (check by hand): 17 (3 new)
+- **A$35** [Pokemon TCG - Bulbasaur - MEP 037 - Black Star Promo](https://www.ebay.com.au/itm/840263525885) · raw · Mega Cash eBay (Best Offer) · no value yet, will be looked up on a later run
+- **A$45** [Pokemon TCG - Charmander - MEP 038 - Black Star Promo](https://www.ebay.com.au/itm/840263526095) · raw · Mega Cash eBay (Best Offer) · no value yet, will be looked up on a later run
 - **A$60** [PSA Graded - 2000 Pokemon Neo Genesis Oddish 1st Edition - PSA 8](https://www.ebay.com.au/itm/840255302960) · PSA 8 · Mega Cash eBay (Best Offer) · no value yet, will be looked up on a later run
-- …16 older, in megacash.json
+- …14 older, in megacash.json
