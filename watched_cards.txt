@@ -4,3 +4,5 @@
 # Limits are about market value (30 Dec 2026), so an alert means "worth a look", not "buy".
 Mega Lopunny & Jigglypuff GX 226/236 alt art | AU,JP | lopunny (jigglypuff,gx) | \b226\b|\balt\b(?!.*\b104\b)|alternat(?!.*\b104\b) | 460,420,1600 | 2026-12-30T05:24:21Z
 Mega Lopunny & Jigglypuff GX 104/095 (Japanese) | AU,JP | lopunny (jigglypuff,gx) | \b104\b | 290,330,480 | 2026-12-30T05:24:21Z
+Zapdos 15/62 Fossil 1st Edition holo, 8 or better | AU,JP | (zapdos,moltres) (1st,first) (psa,cgc,bgs,tag,graded) | ^(?=.*\bzapdos\b)(?=.*(\b1st\b|first))(?=.*(\b0?15/62|#\s?15\b|\b15\b(?!/)|fossil))(?!.*(\b30/62|#\s?30\b|non.?holo|japan|italian|french|german|spanish|jungle|base set))(?=.*\b(psa|cgc|bgs|tag|graded?)\b.{0,25}?\b(8|8\.5|9|9\.5|10)\b(?!/)) | 0,510,3000 | 2026-12-31T01:36:00Z
+Moltres 12/62 Fossil 1st Edition holo, 8 or better | AU,JP | (zapdos,moltres) (1st,first) (psa,cgc,bgs,tag,graded) | ^(?=.*\bmoltres\b)(?=.*(\b1st\b|first))(?=.*(\b0?12/62|#\s?12\b|\b12\b(?!/)|fossil))(?!.*(\b27/62|#\s?27\b|non.?holo|japan|italian|french|german|spanish|gym|rocket|blaine))(?=.*\b(psa|cgc|bgs|tag|graded?)\b.{0,25}?\b(8|8\.5|9|9\.5|10)\b(?!/)) | 0,450,3000 | 2026-12-31T01:36:00Z
