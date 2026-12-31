@@ -14,7 +14,7 @@ import auctions as au
 import ebay_search as es
 import quota
 from bestbuys import JPT, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN, advice, load, num, odd_value, save, wrong_print
-from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, corrections, search_words, with_tcg
+from enrich import AU_GRADER, AU_RESALE, CLASSIC, GRADE_COST, MODERN, OTHER_SLAB, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TCG_ONLY, TcgPrices, Values, base_g, corrections, search_words, with_tcg
 
 MAX_CALLS = int(os.environ.get("BINS_CALLS", "600"))
 WORLDS = re.compile(r"world\s*(series|championship)|\bWCD\b|championship deck", re.I)     # tournament deck copies: a different back, worth little
@@ -133,7 +133,7 @@ def main():
             vage = 0
         f = AU_RESALE * (THIN if base_g(g) in thin else 1) * (STALE if vage > STALE_DAYS else 1)
         if not c.get("checked"):
-            f *= 0.5 if JPT.search(t) or re.search("reverse", c["label"], re.I) else 0.8
+            f *= TCG_ONLY
         fair = v * f
         at = lambda k: gv[k] * SELL_KEEP * (THIN if k in thin else 1) * (STALE if vage > STALE_DAYS else 1) - GRADE_COST - pl if gv.get(k) else None
         a7, a8 = (at("PSA 7"), at("PSA 8")) if raw else (None, None)

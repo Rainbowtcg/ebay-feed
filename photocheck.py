@@ -46,7 +46,7 @@ GENERIC = set("""pokemon card cards holo rare promo japanese english the of and 
  metal championship championships world worlds holofoil non pattern master ball poke with build bear""".split())
 NUM = re.compile(r"\b([A-Z]{0,3}\d{1,3}[a-z]?)\s*/\s*([A-Z]{0,3}\d{1,3}|[A-Z]{1,4}-?P)\b", re.I)
 PROMO = re.compile(r"\b(SWSH|SVP?|MEP|SM|XY|BW|HGSS|DP)[\s#-]*0*\d{1,3}\b|\bRC\d|\b(TG|GG|SV)\d+/|\bno\.?\s*\d|#\s*\d", re.I)   # has a card number, just not x/y
-SLAB = re.compile(r"\b(PSA|CGC|BGS|SGC|TAG|ACE|CGA|OCE|graded)\b", re.I)
+SLAB = re.compile(r"\b(PSA|CGC|BGS|SGC|TAG|ACE|CGA|OCE|graded)(?=\d|\b)", re.I)
 SIDE_SET = re.compile(r"classic collection|celebration|world championship|prize pack|miscellaneous|deck exclusive|trick or trade|tcg classic", re.I)
 
 

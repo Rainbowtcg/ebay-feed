@@ -194,7 +194,7 @@ def pre_of(text):
     return {m.lower() for m in PRE.findall(SET_PRE.sub(" ", re.sub(r"light(ly)?[ -]?play(ed)?", "", text, flags=re.I)))}
 NOSYM = re.compile(r"no[- ]?((set|jungle)[- ]?)?symbol|no[- ]?rarity|(without|missing) ((set|jungle) )?symbol|symbol[- ]?less", re.I)  # Jungle no-symbol, JP no-rarity
 ODD = re.compile(r"premium file|vending|carddass|\bdeck\b|\bpromo\b|topsun|bandai|sticker|jumbo|oversized", re.I)
-SLAB = re.compile(r"\b(PSA|CGC|BGS|BECKETT|ACE|TAG|SGC)\b", re.I)
+SLAB = re.compile(r"\b(PSA|CGC|BGS|BECKETT|ACE|TAG|SGC)(?=\d|\b)", re.I)   # "PSA10" counts too
 REV = dict(VARIANTS)["rev"]
 FIRST = dict(VARIANTS)["1st"]
 
@@ -823,6 +823,9 @@ class TcgPrices:
         return f[4], f"{f[1]} ({f[2]}{', ' + f[3] if f[3] else ''})", f"https://www.tcgplayer.com/product/{f[5]}"
 
 
+TCG_ONLY = 0.65   # measured 1 Jan 2027 on 187 cards from 2003 on or Japanese with both prices: about three in four sell above 65% of TCGplayer's price
+
+
 def with_tcg(val, title, nm, T):
     """Raw NM value with TCGplayer as the second opinion: the lower of PriceCharting and TCGplayer, or TCGplayer alone."""
     if not nm or (val and val[1] != "Raw") or grade_of(title) not in ("", "Raw"):
@@ -833,6 +836,8 @@ def with_tcg(val, title, nm, T):
     aud, label, url = t
     if val:
         c, g, v = val
+        if max(aud, v) > 2 * min(aud, v):
+            c = dict(c, split=max(aud, v))        # the two sources disagree by more than half: say so
         if aud < v:
             return dict(c, src=f"TCGplayer market {T.date}, under PriceCharting's A${v:,} ({c.get('src', '')})", tcg=url), g, aud
         return dict(c, src=f"{c.get('src', '')}; TCGplayer market A${aud:,}", tcg=url), g, v

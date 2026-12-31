@@ -47,7 +47,7 @@ DEEP_RATIO = float(os.environ.get("DEEP_RATIO", "0.6"))  # "suspiciously cheap" 
 # searches that didn't run keep yesterday's results (like a quota stop), and the summary says so.
 DAILY_CALLS = int(os.environ.get("DAILY_CALLS", "5000"))
 SEARCH_MAX = int(os.environ.get("SEARCH_MAX", str(DAILY_CALLS - DEEP_MAX - 50)))
-SLAB = re.compile(r"\b(PSA|CGC|BGS|BECKETT|ACE|TAG|SGC)\b", re.I)
+SLAB = re.compile(r"\b(PSA|CGC|BGS|BECKETT|ACE|TAG|SGC)(?=\d|\b)", re.I)   # "PSA10" counts too
 STOP = set(("pokemon pokémon card cards tcg japanese japan english psa cgc bgs gem mint mt nm near holo rare promo the 1st edition ed graded jp jpn of in game "
              "base set jungle fossil team rocket gym heroes challenge neo genesis discovery revelation destiny expedition aquapolis skyridge "
              "legendary collection unlimited shadowless generations radiant evolutions celebrations dragon frontiers crystal guardians "

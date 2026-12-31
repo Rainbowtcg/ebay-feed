@@ -19,7 +19,7 @@ import sys
 import urllib.error
 from datetime import date, datetime, timedelta, timezone
 
-from enrich import (AU_RESALE, CLASSIC, GRADE_COST, MODERN, PLAYED_T, SELL_KEEP, SKIP_CC, SLAB, SV_MEP, base_g, corrections,
+from enrich import (AU_RESALE, CLASSIC, GRADE_COST, MODERN, PLAYED_T, SELL_KEEP, SKIP_CC, SLAB, SV_MEP, TCG_ONLY, base_g, corrections,
                     seller_type, stock_photos)
 from feedlib import land_aud, landed_aud, unproven
 
@@ -249,7 +249,7 @@ def main():
         # TCGplayer's price with no PriceCharting sales behind it: often far over real sales for Japanese promos and old
         # reverse holos (Yokohama's Pikachu 283/SM-P: US$460 there, sells about US$200)
         r["tcg"] = not r["vday"]
-        r["tcg_f"] = 1 if not r["tcg"] else 0.5 if (JPT.search(r["t"]) or re.search(r"reverse", r["lab"], re.I)) else 0.8
+        r["tcg_f"] = 1 if not r["tcg"] else TCG_ONLY
         r["auv"] = r["tcg_f"] * r["v"] * AU_RESALE * (THIN if r["thin"] else 1) * (STALE if r["vage"] > STALE_DAYS else 1)
         r["next"] = next((a[0] for a in asks.get((r["lab"], r["g"]), []) if a[1] != r["seller"].lower()), None)
         r["fair"] = min(r["auv"], r["next"]) if r["next"] else r["auv"]
@@ -323,6 +323,16 @@ def main():
             out.append(r)
         return out[:n]
 
+    # cards with no sold price: well under every other live copy (noprice.py)
+    leads, asks = [], {}
+    try:
+        import noprice
+        leads, asks = noprice.find(niche_pool)
+        for r in leads:
+            r["fair"], r["gap"] = r["np"][0][0], r["np"][0][0] - r["pl"]
+    except Exception as e:
+        print("::warning::no-price comparison failed:", str(e)[:200])
+
     # live check of the finalists
     from_page, calls = 0, 0
     cid, sec = os.environ.get("EBAY_CLIENT_ID"), os.environ.get("EBAY_CLIENT_SECRET")
@@ -336,7 +346,7 @@ def main():
         fresh = (now - timedelta(hours=RECHECK_H)).strftime("%Y-%m-%dT%H:%MZ")
         # the daily summary's raw highlights get the same condition check with whatever calls are left
         hi = {str(h.get("id")) for c in load("digest.json", {}).get("categories", []) for h in c.get("hi", [])}
-        queue = [r for r in uniq(buys, 60, 25) + uniq(offers, 30, 10) + uniq(sit, 45, 5) + aucs[:30] + [r for r in rows if r["id"] in hi and r["g"] == "Raw"]
+        queue = [r for r in uniq(buys, 60, 25) + uniq(offers, 30, 10) + uniq(sit, 45, 5) + leads[:40] + aucs[:30] + [r for r in rows if r["id"] in hi and r["g"] == "Raw"]
                  if not r["shop"] and (r["checked"] < fresh)]
         queue = list({r["id"]: r for r in queue}.values())
         for r in queue[:BEST_CHECKS] if tok else []:
@@ -421,6 +431,8 @@ def main():
         o = {"id": r["id"], "t": r["t"][:120], "u": r["url"], "pl": round(r["pl"]), "cc": r["cc"], "s": r["seller"], "g": r["g"],
              "age": r["age"], "pro": pro, "con": con, "look": advice(r["t"], r["g"] or "Raw"), "bo": 1 if r["bo"] else 0}
         if r["v"] and r["lab"]:
+            if r.get("tcg"):
+                o["tcg"] = 1             # pi_prices.py asks for a sold price first
             o.update(v=r["v"], lab=re.sub(r"\s+", " ", r["lab"])[:80], fair=round(r["fair"]), gap=round(r["gap"]), sw=r["sw"],
                      resale=round(r["v"] * r.get("tcg_f", 1) * (THIN if r["thin"] else 1) * SELL_KEEP - r["pl"]))
         serious = [c for c in con if not c.startswith("postage")]
@@ -435,6 +447,16 @@ def main():
         serious = [c for c in z["con"] if not c.startswith("postage")]
         z["tier"] = 1 if not serious else 2 if len(serious) == 1 else 3
     A = [dict(entry(r), cap=r["cap"], bid=round(num(r["x"].get("price")), 2), bids=r["x"].get("bids") or 0, ends=r["x"].get("ends")) for r in aucs[:50]]
+
+    NP = []
+    for r in leads:
+        hit = None if r.get("drop") else noprice.judge(r["pl"], r["seller"], r["others"])
+        if hit:
+            o = entry(r)
+            e = noprice.entry(r["t"], r["pl"], hit)
+            NP.append(dict(o, **{k: e[k] for k in ("next", "n", "sw", "tier")}, pro=e["pro"] + o["pro"], con=e["con"]
+                           + o["con"]
+                           + ([f"unsold for {r['age']}+ days: look for the reason"] if r["age"] >= OLD_DAYS else [])))
 
     # several fair cards from one seller: one postage bill, and a reason to ask for a combined price
     by = {}
@@ -508,9 +530,9 @@ def main():
     gen = {"day": today.isoformat(), "at": now.strftime("%Y-%m-%dT%H:%MZ"), "ebay": L.get("generated")}
     counts = {"looked": len(rows), "listings": len(niche_pool), "checked": sum(1 for b in B if "eBay condition field says Near Mint" in b["pro"] or CHECK.get(b["id"])),
               "calls": calls, "dropped": len(dropped)}
-    save("best.json", {**gen, "counts": counts, "buys": B, "offers": O, "sitting": Z, "auctions": A, "bundles": Bn[:25], "niche": N,
+    save("best.json", {**gen, "counts": counts, "buys": B, "offers": O, "sitting": Z, "auctions": A, "bundles": Bn[:25], "niche": N, "noprice": NP[:60],
                        "dropped": [{"t": r["t"][:90], "why": r["drop"], "u": r["url"]} for r in dropped if r["drop"] not in ("sold", "sold or ended")][:15]})
-    save("prices.json", {**gen, "cards": PB})
+    save("prices.json", {**gen, "cards": PB, "asks": asks})
 
     f = lambda n: f"A${n:,.0f}"
     md = [f"# Best buys {today.isoformat()}", f"{counts['looked']:,} valued listings compared; {counts['dropped']} finalists dropped after their eBay page was read.", ""]
@@ -523,6 +545,9 @@ def main():
     md.append(f"\n## Sitting {SIT_DAYS}+ days and open to offers")
     for b in Z[:25]:
         md.append(f"- start {f(b['start'])}, up to {f(b['offer'])} on {f(b['ask'])}, {b['age']} days — {b['t']} ({b['g']}, {b['cc']}, {b['s']}) · careful: {'; '.join(b['con']) or 'nothing found'} {b['u']}")
+    md.append("\n## No sold price on file: well under every other copy (check sold prices first)")
+    for b in [b for b in NP if b["pl"] <= BUDGET][:20]:
+        md.append(f"- {f(b['pl'])} landed, next copy {f(b['next'])} from {b['n']} other sellers — {b['t']} ({b['g']}, {b['cc']}, {b['s']}) {b['u']}")
     md.append("\n## Auctions ending soon")
     for b in A[:20]:
         md.append(f"- top bid {f(b['cap'])} before postage, now {f(b['bid'])} with {b['bids']} bids — {b['t']} ({b['g']}, {b['cc']}) ends {b['ends']} {b['u']}")

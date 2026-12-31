@@ -6,8 +6,9 @@ API that is meant for programs instead. With a free key (GitHub secret POKEINVES
 over the days left; with no key it allows 10 calls a day, and this uses at most KEYLESS of them.
 
 One call per card: median sold price ungraded and at PSA 7, 8, 9 and 10, with the number of sales behind each. The calls go to
-  1 cards about to be recommended (best.json, auctions.json, bins.json), including ones only TCGplayer has a price for so far
-  2 cards with a live copy near their value, oldest price first
+  1 new finds only TCGplayer has priced, and cards with no sold price that are far under other copies (fresh.json, best.json)
+  2 cards about to be recommended (best.json, auctions.json, bins.json), including ones only TCGplayer has a price for so far
+  3 cards with a live copy near their value, oldest price first
 Safety, as in values_refresh.py: hand-researched rows are left alone, a grade with fewer than 3 sales is marked thin, estimates are
 not used, and a price more than 3x or under a third of the old one is not written but listed in pi_prices.md.
 
@@ -19,7 +20,7 @@ from datetime import date, datetime, timedelta, timezone
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from enrich import TcgPrices, Values  # noqa: E402
-from feedlib import lang_of  # noqa: E402
+from feedlib import SETS, lang_of, set_of  # noqa: E402
 from pc_prices import usd_aud  # noqa: E402
 
 API = "https://www.pokeinvest.io/api/prices/"
@@ -84,7 +85,7 @@ def plain(d):
 
 
 def new_row(title, hit, num):
-    """A values.json row for a card only TCGplayer priced until now."""
+    """A values.json row for a card without a sold price until now."""
     aud, label, url = hit
     name = label.split(" (")[0]
     words = [w for w in re.findall(r"[a-z]+", name.lower().replace("'", "")) if len(w) >= 2 and w not in ("shiny", "full", "art", "holo", "secret", "alpha", "omega")]
@@ -96,7 +97,9 @@ def todo(cards, T, today):
     """[(values row, TCGplayer id, is new)] in the order worth asking."""
     stale = (today - timedelta(days=STALE)).isoformat()
     best, au, bn = load("best.json", {}), load("auctions.json", {}), load("bins.json", {})
-    hot = [x for k in ("buys", "auctions", "offers") for x in best.get(k) or []] + (au.get("items") or []) + (au.get("nobid") or []) + (bn.get("items") or [])
+    fr = load("fresh.json", {})
+    hot = [x for x in fr.get("finds") or [] if x.get("tcg")] + [dict(x, np=1) for x in (fr.get("leads") or []) + (best.get("noprice") or [])]
+    hot += [x for k in ("buys", "auctions", "offers") for x in best.get(k) or []] + (au.get("items") or []) + (au.get("nobid") or []) + (bn.get("items") or [])
     V, out, seen = Values(cards), [], set()
     by_lab = {re.sub(r"\s+", " ", c["label"])[:80]: c for c in cards}
 
@@ -107,16 +110,34 @@ def todo(cards, T, today):
         if hit:
             seen.add(c.get("id"))
             out.append((c, hit[2].rsplit("/", 1)[-1], False))
+    def jp_row(t):
+        """(row, TCGplayer id) for a Japanese card: only when a promo code (179/SM-P) or a named set makes the number unique."""
+        hit, nums, code = T.find(t), Values.nums(t), set_of(t)
+        if not hit or len(nums) != 1 or re.search(r"reverse|mirror|1st|staff|stamp|error", t, re.I):
+            return None
+        num = next(iter(nums))
+        promo = num.upper().endswith("-P")
+        keys = [] if promo else [k for k, c in SETS if c == code and k in t.lower()]
+        if num.startswith("No.") or not promo and not keys:
+            return None
+        row = dict(new_row(t, hit, num), lang="JP", keys=keys, id="pi:JP:" + hit[2].rsplit("/", 1)[-1])
+        row["label"] = f"Japanese {keys[0].strip().title() + ' ' if keys else ''}{hit[1].split(' (')[0]} {num}" + (" promo" if re.search(r"\bpromo\b", t, re.I) else "")
+        return row, hit[2].rsplit("/", 1)[-1]
     label = lambda c: c["label"] + (" Japanese" if c["lang"] == "JP" and "apan" not in c["label"] else "")
     for x in hot:
         c = by_lab.get(re.sub(r"\s+", " ", x.get("lab") or "")[:80])
         if c:
             add(c, label(c))
-        elif x.get("tcg") and lang_of(x.get("t") or "") == "EN" and not re.search(r"reverse|1st|staff|stamp|error|prerelease", x["t"], re.I):
+        elif (x.get("tcg") or x.get("np")) and lang_of(x.get("t") or "") == "JP":
+            z = jp_row(x["t"])
+            if z and z[0]["words"] and z[0]["id"] not in seen and not V.find(x["t"], True) and Values([dict(z[0], g=dict.fromkeys(("Raw", *WANT.values()), 1))]).find(x["t"], True):
+                seen.add(z[0]["id"])
+                out.append((z[0], z[1], True))
+        elif (x.get("tcg") or x.get("np")) and lang_of(x.get("t") or "") == "EN" and not re.search(r"reverse|1st|staff|stamp|error|prerelease", x["t"], re.I):
             hit, nums = T.find(x["t"]), re.findall(r"\b(\d{1,3})/(\d{2,3})\b", x["t"])
             if hit and len(nums) == 1 and not V.find(x["t"], True):
                 row = new_row(x["t"], hit, f"{int(nums[0][0])}/{int(nums[0][1])}")
-                if row["words"] and row["id"] not in seen and (Values([dict(row, g={"Raw": 1})]).find(x["t"], True)):
+                if row["words"] and row["id"] not in seen and (Values([dict(row, g=dict.fromkeys(("Raw", *WANT.values()), 1))]).find(x["t"], True)):
                     seen.add(row["id"])
                     out.append((row, row["id"].rsplit(":", 1)[-1], True))
     try:
@@ -137,6 +158,9 @@ def main():
     rate, src = usd_aud()
     jobs = todo(data["cards"], T, today) if n > 0 else []
     done, held, bad, calls, note, first = [], [], [], 0, "", None
+    gone = (today - timedelta(days=14)).isoformat()      # cards it had no usable answer for aren't asked again for two weeks
+    no = state["no"] = {k: v for k, v in (state.get("no") or {}).items() if v >= gone}
+    jobs = [j for j in jobs if str(j[1]) not in no]
     for c, pid, new in jobs[:n]:
         calls += 1
         try:
@@ -146,6 +170,8 @@ def main():
                 note = {429: "the call limit was reached", 401: "the key was not accepted", 403: "the request was refused"}[e.code]
                 break
             bad.append(f"- {c['label']}: HTTP {e.code}")
+            if e.code == 404:
+                no[str(pid)] = today.isoformat()
             continue
         except Exception as e:
             bad.append(f"- {c['label']}: {str(e)[:120]}")
@@ -153,6 +179,7 @@ def main():
         first = first or {k: (v if not isinstance(v, list) else v[:3]) for k, v in d.items()}
         if not plain(d) or not all(w in re.sub(r"[^a-z ]", "", str(d.get("name") or "").lower()) for w in c["words"][-2:] if len(w) > 2 and w not in ("fa", "lv")):
             bad.append(f"- {c['label']}: answered with {str(d.get('name'))[:60]}, not used")
+            no[str(pid)] = today.isoformat()
             continue
         g, thin = read(d, rate)
         keep = {}
@@ -164,6 +191,7 @@ def main():
                 keep[k] = v
         if not keep:
             bad.append(f"- {c['label']}: no usable sales")
+            no[str(pid)] = today.isoformat()
             continue
         c["g"].update(keep)
         c["thin"] = sorted(({t for t in c.get("thin") or [] if t not in keep}) | {t for t in thin if t in keep} | out_of_order(c["g"]))

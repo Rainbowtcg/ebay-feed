@@ -23,7 +23,7 @@ from datetime import datetime, timedelta, timezone
 import ebay_search as es
 import quota
 from bestbuys import (JPT, MIN_VALUE, PLAYED_CC, RAW_OK, STALE, STALE_DAYS, THIN, advice, load, num, odd_value, save, wrong_print)
-from enrich import AU_RESALE, MODERN, PLAYED_T, SELL_KEEP, SLAB, SV_MEP, TcgPrices, Values, base_g, search_words, with_tcg
+from enrich import AU_RESALE, MODERN, PLAYED_T, SELL_KEEP, SLAB, REV, SV_MEP, TCG_ONLY, TcgPrices, Values, base_g, search_words, with_tcg
 from feedlib import land_aud, landed_aud
 
 FRESH_DAILY = int(os.environ.get("FRESH_DAILY", "1500"))
@@ -104,7 +104,7 @@ def by_photo(rows, V, T, es, tok, call, left, finds, vague, out):
         except Exception:
             pass
         worth = min(lo, val[2]) if val and val[1] == "Raw" else lo
-        fair = worth * AU_RESALE * (0.5 if jp else 0.8)
+        fair = worth * AU_RESALE * TCG_ONLY
         if v["sure"] and worth >= MIN_VALUE and b["pl"] <= UNDER * fair and fair - b["pl"] >= MIN_SAVE:
             cond = page_ok(b, es, tok, call, left)
             if not cond:
@@ -145,12 +145,12 @@ def live_copy(es, tok, call, left, lab, t, raw, g, me, cc):
         its = call(es.search, tok, f"{name} ({','.join(nums)})"[:100], cc, limit=50).get("itemSummaries") or []
     except Exception:
         return None
-    rows, rev, first = [], bool(re.search("reverse", t + lab, re.I)), bool(re.search(r"\b1st\b|first ed", t, re.I))
+    rows, rev, first = [], bool(REV.search(t) or "reverse" in lab.lower()), bool(re.search(r"\b1st\b|first ed", t, re.I))
     for it in its:
         i = it.get("legacyItemId") or ((it.get("itemId") or "").split("|") + ["", ""])[1]
         x = it.get("title") or ""
         if (i == me or not same.search(x) or "FIXED_PRICE" not in (it.get("buyingOptions") or []) or it.get("itemGroupHref") or es.reprint_hit(x) or es.JUNK.search(x)
-                or (it.get("itemLocation") or {}).get("country") != cc or bool(re.search("reverse", x, re.I)) != rev or bool(re.search(r"\b1st\b|first ed", x, re.I)) != first):
+                or (it.get("itemLocation") or {}).get("country") != cc or bool(REV.search(x)) != rev or bool(re.search(r"\b1st\b|first ed", x, re.I)) != first):
             continue
         if raw and (SLAB.search(x) or es.PLAYED.search(x)) or not raw and not re.search(r"\b" + re.escape(g).replace(r"\ ", r"\s*") + r"\b(?!\.)", x, re.I):
             continue
@@ -167,6 +167,39 @@ def live_copy(es, tok, call, left, lab, t, raw, g, me, cc):
                 continue
         return round(pl), f"https://www.ebay.com.au/itm/{i}", len(rows)
     return None, None, len(rows)
+
+
+def unpriced(es, tok, call, left, t, pl, x, asks, base, raw):
+    """A new listing with no sold price, well under at least two other sellers' live copies of the same card (noprice.py): a lead to
+    check, not a find. The other copies come from the last full scan, so the cheapest is opened to make sure it's still for sale."""
+    import noprice
+    from feedlib import grade_of
+    if pl < noprice.MIN_PRICE or x["country"] not in noprice.HOME or left[0] <= 12:
+        return None
+    try:
+        k = noprice.key(t, grade_of(t) or ("Raw" if raw else ""))
+        if not k or k not in asks:
+            return None
+        o, code = [a for a in asks[k] if a[2] != base["id"]], noprice.set_of(t) or ""
+        hit = noprice.judge(pl, x["seller"] or "", o, code)
+        b = dict(base)
+        if not hit or not page_ok(b, es, tok, call, left) or raw and not b.get("nm"):
+            return None
+        while hit:                               # drop copies that have sold since the scan, and compare again
+            try:
+                q = call(es.get_item, tok, hit[0][2])
+                if "OUT_OF_STOCK" not in [a.get("estimatedAvailabilityStatus") for a in q.get("estimatedAvailabilities") or []]:
+                    break
+            except Exception:
+                pass
+            if left[0] <= 5:
+                return None
+            o = [a for a in o if a[2] != hit[0][2]]
+            hit = noprice.judge(pl, x["seller"] or "", o, code)
+        return noprice.entry(t, pl, hit, **{k2: v for k2, v in b.items() if k2 not in ("t", "pl")}, g=k.rsplit("|", 1)[-1]) if hit else None
+    except Exception as e:
+        print("fresh: no-price comparison failed:", str(e)[:120], file=sys.stderr)
+        return None
 
 
 def page_ok(b, es, tok, call, left):
@@ -257,7 +290,8 @@ def main():
                 break
     V = Values(load("values.json", {"cards": []})["cards"])
     T = TcgPrices(load("tcg.json", {}))
-    book = {(r[0], r[1]): (r[5] or [0])[0] for r in load("prices.json", {"cards": []})["cards"]}
+    PB = load("prices.json", {"cards": []})
+    book, asks, leads = {(r[0], r[1]): (r[5] or [0])[0] for r in PB["cards"]}, PB.get("asks") or {}, []
     sus = {(c.get("label"), c.get("grade")) for c in load("values_suspect.json", {}).get("cards", [])}
     today = now.date()
     finds, vague, valued, ages, why, nameless = [], [], 0, [], {}, []
@@ -302,7 +336,12 @@ def main():
                     and not re.search(r"\b(proxy|custom|gold metal|sticker|energy|orica|choose|pick|select|digimon|yu-?gi-?oh|magic|one piece|lorcana)\b", t, re.I)):
                 nameless.append((dict(base, img=img), x))
             else:
-                out("no value on file")
+                hit = None if played and raw else unpriced(es, tok, call, left, t, pl, x, asks, base, raw)
+                if hit:
+                    leads.append(hit)
+                    out("no value on file, but well under other copies")
+                else:
+                    out("no value on file")
             continue
         valued += 1
         card, g, v = val
@@ -315,7 +354,7 @@ def main():
             vage = 0
         f = AU_RESALE * (THIN if thin else 1) * (STALE if vage > STALE_DAYS else 1)
         if tcg_only:
-            f *= 0.5 if JPT.search(t) or re.search("reverse", lab, re.I) else 0.8
+            f *= TCG_ONLY
         nxt = book.get((lab, g))
         fair = min(v * f, nxt) if nxt else v * f
         r = {"t": t, "lab": lab, "v": v, "g": g, "photo": None, "pl": pl}
@@ -357,6 +396,8 @@ def main():
             con.append("value rests on few sales")
         if tcg_only:
             con.append("value is TCGplayer's alone and can run high: check sold copies")
+        if card.get("split"):
+            con.append(f"two price sources disagree by more than half (the other says A${card['split']:,}): check sold copies")
         if vage > STALE_DAYS:
             con.append(f"value last checked {vage} days ago: look at recent sales")
         if num(x["feedback"], 100) < 98:
@@ -364,7 +405,7 @@ def main():
         if x["post"] in (None, ""):
             con.append("postage not shown")
         n = len([k for k in con if not k.startswith("postage")])
-        finds.append(dict(base, g=g, v=v, lab=lab, fair=round(fair), gap=round(fair - pl), sw=search_words(card), pro=pro, con=con, look=advice(t, g),
+        finds.append(dict(base, **({"tcg": 1} if tcg_only else {}), g=g, v=v, lab=lab, fair=round(fair), gap=round(fair - pl), sw=search_words(card), pro=pro, con=con, look=advice(t, g),
                           resale=round(v * f / AU_RESALE * SELL_KEEP - pl), tier=1 if not n else 2 if n == 1 else 3,
                           feed=1 if es.keep(t) else 0, words=1 if re.search("pok[eé]mon", t, re.I) else 0))
 
@@ -420,7 +461,8 @@ def main():
     stats = {"followed": len(done), "gone24": sum(1 for L in done if L.get("gone") and L["gone"] <= 24), "runs24": sum(ts(r["at"]) > now - timedelta(days=1) for r in st["runs"]),
              "new24": sum(r["new"] for r in st["runs"] if ts(r["at"]) > now - timedelta(days=1))}
     save("fresh_log.json", st)
-    save("fresh.json", {"at": now.strftime(Z), "finds": allf[:60], "vague": vg, "stats": stats})
+    ld = (sorted(leads, key=lambda f: f["pl"] / f["next"]) + [f for f in old.get("leads") or [] if ts(f["seen"]) > now - timedelta(days=2) and f["id"] not in {q["id"] for q in leads}])[:40]
+    save("fresh.json", {"at": now.strftime(Z), "finds": allf[:60], "leads": ld, "vague": vg, "stats": stats})
     print(f"fresh: {looked} looked at, {len(new)} new, {valued} valued, {len(finds)} finds, {len(vague)} vague; median age {med}h; {calls} calls ({used + calls} today); left out: {why}")
 
     # 4. phone alert, best-supported first; anything with more than one doubt says so

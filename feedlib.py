@@ -177,7 +177,7 @@ SETS = [
 VARIANTS = [
     ("1st", re.compile(r"\b1st\b|first ed|1ed\b|初版", re.I)),
     ("shadowless", re.compile(r"shadowless", re.I)),
-    ("rev", re.compile(r"reverse|rev\.? ?holo|mirror|master ?ball|poke ?ball|パラレル|ミラー", re.I)),
+    ("rev", re.compile(r"(?<!non[- ])(?<!non)(?<!not )(?<!not a )(?:reverse|rev\.? ?holo|mirror|master ?ball|poke ?ball|パラレル|ミラー)", re.I)),   # "Non-Reverse" is the plain card
     ("stamp", re.compile(r"stamp(ed)?\b|staff|prerelease|pre-release|league|winner", re.I)),
     ("goldstar", re.compile(r"gold ?star|☆", re.I)),
     ("nonholo", re.compile(r"non[- ]?holo", re.I)),
