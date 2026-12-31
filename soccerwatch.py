@@ -44,6 +44,7 @@ def players():
 
 def serial(t):
     """How many copies exist, from the title (04/10, /99, 1/1), or None. Seasons such as 2025-26 or 25/26 don't count."""
+    t = re.sub(r"[≈~=]\s*1\s*/\s*1(?!\d)", " ", t)      # "50/50≈1/1" is a sales pitch for the last of 50, not a one-off
     t = SEASON.sub(lambda m: " " if (int(m[1]) + 1) % 100 == int(m[2]) else m[0], t)
     n = [int(next(g for g in m.groups() if g)) for m in SERIAL.finditer(t)]
     n = [x for x in n if x > 0]
