@@ -130,6 +130,45 @@ def by_photo(rows, V, T, es, tok, call, left, finds, vague, out):
     return named
 
 
+def live_copy(es, tok, call, left, lab, t, raw, g, me, cc):
+    """The cheapest other live copy a buyer here could really choose: same card and number, same finish, same grade (or, when raw,
+    a condition field that says Near Mint), in the same country as the find and never from the US, UK or Canada.
+    (price delivered, link, how many titles matched) - price None when nothing qualifies; None when it couldn't look."""
+    n = re.search(r"\b([a-z]{0,3}\d+)\s*/\s*([a-z]{0,3}\d+)\b", t, re.I)
+    name = re.sub(r"[^a-z' ]", " ", re.split(r"[(\[#]|\d", lab)[0].lower()).strip()
+    if not n or not name or left[0] <= 12 or cc in ("US", "GB", "CA"):
+        return None
+    a, b = n[1], n[2]
+    nums = list(dict.fromkeys([f"{a}/{b}"] + ([f"{int(a)}/{int(b)}", f"{a.zfill(3)}/{b.zfill(3)}"] if a.isdigit() and b.isdigit() else [])))
+    same = re.compile(r"(?<![\da-z])0*%s\s*/\s*0*%s(?!\d)" % (re.escape(a.lstrip("0") or a), re.escape(b.lstrip("0") or b)), re.I)
+    try:
+        its = call(es.search, tok, f"{name} ({','.join(nums)})"[:100], cc, limit=50).get("itemSummaries") or []
+    except Exception:
+        return None
+    rows, rev, first = [], bool(re.search("reverse", t + lab, re.I)), bool(re.search(r"\b1st\b|first ed", t, re.I))
+    for it in its:
+        i = it.get("legacyItemId") or ((it.get("itemId") or "").split("|") + ["", ""])[1]
+        x = it.get("title") or ""
+        if (i == me or not same.search(x) or "FIXED_PRICE" not in (it.get("buyingOptions") or []) or it.get("itemGroupHref") or es.reprint_hit(x) or es.JUNK.search(x)
+                or (it.get("itemLocation") or {}).get("country") != cc or bool(re.search("reverse", x, re.I)) != rev or bool(re.search(r"\b1st\b|first ed", x, re.I)) != first):
+            continue
+        if raw and (SLAB.search(x) or es.PLAYED.search(x)) or not raw and not re.search(r"\b" + re.escape(g).replace(r"\ ", r"\s*") + r"\b(?!\.)", x, re.I):
+            continue
+        pr, sh = it.get("price") or {}, (it.get("shippingOptions") or [{}])[0].get("shippingCost") or {}
+        y = {"price": pr.get("value"), "currency": pr.get("currency"), "post": sh.get("value"), "postCurrency": sh.get("currency"), "options": it.get("buyingOptions"), "country": cc}
+        p = land_aud(y)
+        if p:
+            rows.append((landed_aud(y, p), i))
+    rows.sort()
+    for pl, i in rows[:4]:                      # a raw copy only counts when its own page says Near Mint
+        if raw:
+            b2 = {"id": i}
+            if left[0] <= 5 or not page_ok(b2, es, tok, call, [99]) or not b2.get("nm"):
+                continue
+        return round(pl), f"https://www.ebay.com.au/itm/{i}", len(rows)
+    return None, None, len(rows)
+
+
 def page_ok(b, es, tok, call, left):
     """Reads the listing's condition field. False when it says played."""
     if left[0] <= 40:
@@ -299,6 +338,13 @@ def main():
         if es.REPRINT_SET.search(asp.get("set", "")) and not es.REPRINT_SET.search(t):
             continue
         pro, con = [], []
+        live = live_copy(es, tok, call, left, lab, t, raw, g, i, x["country"])
+        if live and live[0]:                    # judge it against that copy too, not only the price guide
+            nxt = min(nxt or live[0], live[0])
+            fair = min(fair, nxt)
+            if pl > UNDER * fair or fair - pl < MIN_SAVE:
+                out("another copy as good costs about the same")
+                continue
         if nxt and pl < nxt:
             pro.append(f"{round(100 * (1 - pl / nxt))}% under the cheapest other copy (A${nxt:,})")
         if raw and RAW_OK.search(cond):
@@ -306,7 +352,7 @@ def main():
         elif raw:
             con.append("no condition given: check the photos closely")
         if not nxt:
-            con.append("no other live copy to compare with")
+            con.append(("no other Near Mint copy" if raw else "no other copy in this grade") + " for sale in that country to compare with" if live else "no other live copy to compare with")
         if thin:
             con.append("value rests on few sales")
         if tcg_only:
