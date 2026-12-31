@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "ebay-feed-bot"; git config user.email "ebay-feed-bot@users.noreply.github.com"
           save() {
-            git add fresh.json fresh_log.json; for f in soccer.json auctions.json bins.json bins_unpriced.json sweeps_seen.json; do [ -f $f ] && git add $f; done
+            git add fresh.json fresh_log.json; for f in soccer.json auctions.json bins.json bins_unpriced.json sweeps_seen.json cardstars.json cardstars_seen.json; do [ -f $f ] && git add $f; done
             if ! git diff --cached --quiet; then
               git commit -qm "Just listed $(date -u +'%F %H:%M')"
               for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 8; done
@@ -52,6 +52,7 @@ jobs:
             git pull -q --rebase -X theirs origin main || git rebase --abort || true
             timeout 900 python fresh.py || echo "::warning::look $look failed"
             timeout 600 python soccerwatch.py || echo "::warning::soccer watch failed"     # watched_soccer.txt: eBay and shop websites
+            timeout 200 python cardstars.py --hourly || echo "::warning::Card Stars check failed"   # Card Stars' price feed, once an hour
             save      # finds go up straight away, before the slower sweeps
             timeout 900 python auctions.py || echo "::warning::auction sweep failed"   # every two to three hours, skips itself otherwise
             timeout 1500 python bins.py || echo "::warning::Buy It Now sweep failed"   # once a day, skips itself otherwise
