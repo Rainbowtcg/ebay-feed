@@ -1,7 +1,8 @@
 # Best buys 2027-01-01
-10,905 valued listings compared; 0 finalists dropped after their eBay page was read.
+11,247 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
+- A$611 landed, fair price A$994 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: lowest price seen in 30 days · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
 - A$666 landed, fair price A$849 (PSA 10) — 2016 Pokemon Japanese Dream Shine Collection Celebi-Holo #001 1st Edition PSA 10 (JP, sado-japan) · for: photo matches the card; lowest price seen in 30 days · careful: no other live copy to compare with; value last checked 23 days ago: look at recent sales https://www.ebay.com.au/itm/128278223619
 - A$815 landed, fair price A$1,094 (PSA 9) — Absol #15 PSA 9 Pokemon EX Legend Maker Reverse Stamped Holo 2006 15/92 (AU, yarran123) · for: lowest price seen in 30 days; cut from A$1,898 · careful: no other live copy to compare with; unsold for 61+ days: look for the reason https://www.ebay.com.au/itm/860103507702
 - A$112 landed, fair price A$178 (Raw) — Pokemon TCG Red Gyarados [Holo] 004/L-P Pokemon Japanese Promo JP (AU, pwcollections_4) · for: 72% under the next-cheapest live copy (A$400); photo matches the card; eBay condition field says Near Mint; lowest price seen in 30 days · careful: unsold for 122+ days: look for the reason; few or stock photos https://www.ebay.com.au/itm/287546176340
