@@ -1,10 +1,10 @@
 {
  "generated": "2026-12-30T22:46+00:00",
  "count": 45059,
- "calls": 0,
+ "calls": 3500,
  "damaged_flagged": 4349,
  "unverified": 6570,
- "searches_done": "0/368",
+ "searches_done": "265/368",
  "carried_over": 45075,
  "budget_stop": true,
  "quota_stop": false,
@@ -22,884 +22,1307 @@
  ],
  "query_stats": {
   "pokemon expedition holo psa 9": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 349,
+   "new": 261,
+   "dupes": 56,
+   "filtered": 32,
+   "by_country": {
+    "AU": 67,
+    "JP": 183,
+    "CN": 8,
+    "SG": 3
+   },
+   "ran": true
   },
   "pokemon expedition holo psa 10": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 340,
+   "new": 283,
+   "dupes": 29,
+   "filtered": 28,
+   "by_country": {
+    "AU": 40,
+    "JP": 221,
+    "CN": 20,
+    "HK": 1,
+    "KR": 1
+   },
+   "ran": true
   },
   "pokemon expedition (cgc,bgs) holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 23,
+   "new": 9,
+   "dupes": 6,
+   "filtered": 8,
+   "by_country": {
+    "AU": 9
+   },
+   "ran": true
   },
   "pokemon expedition holo near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 925,
+   "new": 320,
+   "dupes": 519,
+   "filtered": 86,
+   "by_country": {
+    "AU": 152,
+    "JP": 101,
+    "CN": 64,
+    "SG": 1,
+    "KR": 2
+   },
+   "ran": true
   },
   "pokemon aquapolis holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 93,
+   "new": 34,
+   "dupes": 4,
+   "filtered": 55,
+   "by_country": {
+    "AU": 24,
+    "JP": 10
+   },
+   "ran": true
   },
   "pokemon aquapolis crystal": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 71,
+   "new": 6,
+   "dupes": 7,
+   "filtered": 58,
+   "by_country": {
+    "AU": 6
+   },
+   "ran": true
   },
   "pokemon aquapolis holo near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 370,
+   "new": 113,
+   "dupes": 129,
+   "filtered": 128,
+   "by_country": {
+    "AU": 101,
+    "JP": 3,
+    "SG": 9
+   },
+   "ran": true
   },
   "pokemon skyridge holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 167,
+   "new": 83,
+   "dupes": 18,
+   "filtered": 66,
+   "by_country": {
+    "AU": 52,
+    "JP": 29,
+    "SG": 2
+   },
+   "ran": true
   },
   "pokemon skyridge crystal": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 31,
+   "new": 5,
+   "dupes": 8,
+   "filtered": 18,
+   "by_country": {
+    "AU": 4,
+    "JP": 1
+   },
+   "ran": true
   },
   "pokemon skyridge holo near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 332,
+   "new": 130,
+   "dupes": 164,
+   "filtered": 38,
+   "by_country": {
+    "AU": 113,
+    "JP": 10,
+    "SG": 7
+   },
+   "ran": true
   },
   "pokemon legendary collection holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 622,
+   "new": 389,
+   "dupes": 63,
+   "filtered": 170,
+   "by_country": {
+    "AU": 109,
+    "JP": 254,
+    "CN": 25,
+    "KR": 1
+   },
+   "ran": true
   },
   "pokemon legendary collection reverse holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 389,
+   "new": 37,
+   "dupes": 114,
+   "filtered": 238,
+   "by_country": {
+    "AU": 26,
+    "JP": 11
+   },
+   "ran": true
   },
   "pokemon japanese (e-series,\"e series\",e-card) 1st edition psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 227,
+   "new": 136,
+   "dupes": 56,
+   "filtered": 35,
+   "by_country": {
+    "JP": 136
+   },
+   "ran": true
   },
   "pokemon japanese (\"split earth\",\"mysterious mountains\",\"wind from the sea\",\"town on no map\",\"base expansion pack\") holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 548,
+   "new": 271,
+   "dupes": 33,
+   "filtered": 244,
+   "by_country": {
+    "AU": 45,
+    "JP": 194,
+    "CN": 27,
+    "SG": 5
+   },
+   "ran": true
   },
   "pokemon japanese crystal holo (psa,cgc) 1st edition": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 39,
+   "new": 19,
+   "dupes": 8,
+   "filtered": 12,
+   "by_country": {
+    "AU": 4,
+    "JP": 15
+   },
+   "ran": true
   },
   "pokemon ex ruby sapphire holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 111,
+   "new": 44,
+   "dupes": 21,
+   "filtered": 46,
+   "by_country": {
+    "AU": 42,
+    "JP": 1,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon ex sandstorm holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 56,
+   "new": 24,
+   "dupes": 7,
+   "filtered": 25,
+   "by_country": {
+    "AU": 23,
+    "JP": 1
+   },
+   "ran": true
   },
   "pokemon ex dragon holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1571,
+   "new": 617,
+   "dupes": 212,
+   "filtered": 742,
+   "by_country": {
+    "AU": 164,
+    "JP": 207,
+    "CN": 131,
+    "SG": 3,
+    "KR": 112
+   },
+   "ran": true
   },
   "pokemon ex (magma,aqua) holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 66,
+   "new": 36,
+   "dupes": 14,
+   "filtered": 16,
+   "by_country": {
+    "AU": 8,
+    "JP": 28
+   },
+   "ran": true
   },
   "+pokemon \"team magma\" (psa,cgc,bgs)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 279,
+   "new": 181,
+   "dupes": 23,
+   "filtered": 75,
+   "by_country": {
+    "AU": 29,
+    "JP": 150,
+    "SG": 2
+   },
+   "ran": true
   },
   "+pokemon \"team aqua\" (psa,cgc,bgs)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 212,
+   "new": 159,
+   "dupes": 53,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 17,
+    "JP": 142
+   },
+   "ran": true
   },
   "pokemon ex hidden legends psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 133,
+   "new": 72,
+   "dupes": 53,
+   "filtered": 8,
+   "by_country": {
+    "AU": 65,
+    "JP": 6,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon ex firered leafgreen holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 158,
+   "new": 81,
+   "dupes": 36,
+   "filtered": 41,
+   "by_country": {
+    "AU": 68,
+    "JP": 13
+   },
+   "ran": true
   },
   "pokemon ex team rocket returns holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 158,
+   "new": 76,
+   "dupes": 29,
+   "filtered": 53,
+   "by_country": {
+    "AU": 48,
+    "JP": 25,
+    "KR": 3
+   },
+   "ran": true
   },
   "pokemon team rocket returns dark (psa,cgc)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 39,
+   "new": 9,
+   "dupes": 13,
+   "filtered": 17,
+   "by_country": {
+    "AU": 9
+   },
+   "ran": true
   },
   "pokemon ex deoxys holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 304,
+   "new": 114,
+   "dupes": 36,
+   "filtered": 154,
+   "by_country": {
+    "AU": 45,
+    "JP": 68,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon ex emerald holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 510,
+   "new": 360,
+   "dupes": 79,
+   "filtered": 71,
+   "by_country": {
+    "AU": 39,
+    "JP": 306,
+    "CN": 14,
+    "KR": 1
+   },
+   "ran": true
   },
   "pokemon ex unseen forces holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 117,
+   "new": 44,
+   "dupes": 21,
+   "filtered": 52,
+   "by_country": {
+    "AU": 44
+   },
+   "ran": true
   },
   "pokemon ex delta species holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 430,
+   "new": 141,
+   "dupes": 79,
+   "filtered": 210,
+   "by_country": {
+    "AU": 57,
+    "JP": 84
+   },
+   "ran": true
   },
   "pokemon ex legend maker holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 80,
+   "new": 33,
+   "dupes": 12,
+   "filtered": 35,
+   "by_country": {
+    "AU": 30,
+    "JP": 3
+   },
+   "ran": true
   },
   "pokemon ex holon phantoms holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 132,
+   "new": 33,
+   "dupes": 32,
+   "filtered": 67,
+   "by_country": {
+    "AU": 28,
+    "JP": 5
+   },
+   "ran": true
   },
   "pokemon ex crystal guardians holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 120,
+   "new": 48,
+   "dupes": 25,
+   "filtered": 47,
+   "by_country": {
+    "AU": 47,
+    "JP": 1
+   },
+   "ran": true
   },
   "pokemon ex dragon frontiers holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 201,
+   "new": 12,
+   "dupes": 95,
+   "filtered": 94,
+   "by_country": {
+    "AU": 9,
+    "JP": 3
+   },
+   "ran": true
   },
   "pokemon ex power keepers holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 115,
+   "new": 61,
+   "dupes": 25,
+   "filtered": 29,
+   "by_country": {
+    "AU": 61
+   },
+   "ran": true
   },
   "pokemon ex holo near mint (2003,2004,2005,2006,2007)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 30,
+   "new": 12,
+   "dupes": 16,
+   "filtered": 2,
+   "by_country": {
+    "AU": 6,
+    "JP": 6
+   },
+   "ran": true
   },
   "pokemon ex ultra rare psa 9": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 659,
+   "new": 202,
+   "dupes": 53,
+   "filtered": 404,
+   "by_country": {
+    "AU": 80,
+    "JP": 116,
+    "CN": 1,
+    "HK": 1,
+    "SG": 3,
+    "KR": 1
+   },
+   "ran": true
   },
   "pokemon ex ultra rare psa 10": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 840,
+   "new": 266,
+   "dupes": 72,
+   "filtered": 502,
+   "by_country": {
+    "AU": 92,
+    "JP": 139,
+    "CN": 26,
+    "NZ": 1,
+    "HK": 1,
+    "KR": 7
+   },
+   "ran": true
   },
   "pokemon delta species psa 10": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 384,
+   "new": 275,
+   "dupes": 81,
+   "filtered": 28,
+   "by_country": {
+    "AU": 10,
+    "JP": 251,
+    "CN": 13,
+    "NZ": 1
+   },
+   "ran": true
   },
   "pokemon gold star psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 539,
+   "new": 80,
+   "dupes": 52,
+   "filtered": 407,
+   "by_country": {
+    "AU": 10,
+    "JP": 68,
+    "KR": 2
+   },
+   "ran": true
   },
   "pokemon gold star cgc": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 79,
+   "new": 5,
+   "dupes": 4,
+   "filtered": 70,
+   "by_country": {
+    "AU": 3,
+    "JP": 1,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon gold star near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 725,
+   "new": 80,
+   "dupes": 225,
+   "filtered": 420,
+   "by_country": {
+    "AU": 33,
+    "JP": 42,
+    "CN": 2,
+    "KR": 3
+   },
+   "ran": true
   },
   "pokemon pop series promo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 24,
+   "new": 11,
+   "dupes": 8,
+   "filtered": 5,
+   "by_country": {
+    "AU": 4,
+    "JP": 7
+   },
+   "ran": true
   },
   "pokemon japanese pcg 1st edition holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 326,
+   "new": 159,
+   "dupes": 131,
+   "filtered": 36,
+   "by_country": {
+    "AU": 4,
+    "JP": 154,
+    "CN": 1
+   },
+   "ran": true
   },
   "pokemon japanese pcg gold star": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 137,
+   "new": 3,
+   "dupes": 69,
+   "filtered": 65,
+   "by_country": {
+    "JP": 3
+   },
+   "ran": true
   },
   "pokemon japanese (\"holon research tower\",\"holon phantom\",\"miracle crystal\",\"offense and defense\",\"golden sky\",\"clash of the blue sky\",\"rocket gang strikes back\") psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 370,
+   "new": 191,
+   "dupes": 98,
+   "filtered": 81,
+   "by_country": {
+    "AU": 33,
+    "JP": 152,
+    "CN": 5,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon japanese adv 1st edition holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 227,
+   "new": 124,
+   "dupes": 36,
+   "filtered": 67,
+   "by_country": {
+    "JP": 124
+   },
+   "ran": true
   },
   "pokemon dragonite ex dragon frontiers": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 85,
+   "new": 6,
+   "dupes": 14,
+   "filtered": 65,
+   "by_country": {
+    "AU": 4,
+    "JP": 2
+   },
+   "ran": true
   },
   "pokemon tyranitar ex dragon frontiers": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 30,
+   "new": 4,
+   "dupes": 2,
+   "filtered": 24,
+   "by_country": {
+    "AU": 3,
+    "JP": 1
+   },
+   "ran": true
   },
   "pokemon charizard delta crystal guardians": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 32,
+   "new": 4,
+   "dupes": 2,
+   "filtered": 26,
+   "by_country": {
+    "JP": 4
+   },
+   "ran": true
   },
   "pokemon charizard ex firered leafgreen": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 38,
+   "new": 2,
+   "dupes": 7,
+   "filtered": 29,
+   "by_country": {
+    "AU": 2
+   },
+   "ran": true
   },
   "pokemon celebi ex unseen forces": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 11,
+   "new": 2,
+   "dupes": 1,
+   "filtered": 8,
+   "by_country": {
+    "JP": 2
+   },
+   "ran": true
   },
   "pokemon mew ex holon phantoms": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 31,
+   "new": 3,
+   "dupes": 3,
+   "filtered": 25,
+   "by_country": {
+    "AU": 3
+   },
+   "ran": true
   },
   "+pokemon (charizard,リザードン) (012/052,\"12/52\") japanese": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 117,
+   "new": 108,
+   "dupes": 8,
+   "filtered": 1,
+   "by_country": {
+    "AU": 7,
+    "JP": 101
+   },
+   "ran": true
   },
   "+pokemon lv.x holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 645,
+   "new": 489,
+   "dupes": 55,
+   "filtered": 101,
+   "by_country": {
+    "AU": 162,
+    "JP": 316,
+    "CN": 6,
+    "SG": 2,
+    "KR": 3
+   },
+   "ran": true
   },
   "+pokemon lv.x holo near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 898,
+   "new": 207,
+   "dupes": 358,
+   "filtered": 333,
+   "by_country": {
+    "AU": 106,
+    "JP": 86,
+    "CN": 4,
+    "SG": 9,
+    "KR": 2
+   },
+   "ran": true
   },
   "+pokemon japanese lv.x 1st edition psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 437,
+   "new": 200,
+   "dupes": 224,
+   "filtered": 13,
+   "by_country": {
+    "AU": 11,
+    "JP": 189
+   },
+   "ran": true
   },
   "pokemon raichu lv.x stormfront": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 53,
+   "new": 22,
+   "dupes": 21,
+   "filtered": 10,
+   "by_country": {
+    "AU": 1,
+    "JP": 21
+   },
+   "ran": true
   },
   "pokemon japanese gl 1st edition psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 263,
+   "new": 174,
+   "dupes": 48,
+   "filtered": 41,
+   "by_country": {
+    "AU": 9,
+    "JP": 155,
+    "CN": 10
+   },
+   "ran": true
   },
   "+pokemon heartgold soulsilver holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 310,
+   "new": 257,
+   "dupes": 39,
+   "filtered": 14,
+   "by_country": {
+    "AU": 107,
+    "JP": 149,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon prime holo psa (heartgold,soulsilver,unleashed,undaunted,triumphant,\"call of legends\") -primeape": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 75,
+   "new": 22,
+   "dupes": 35,
+   "filtered": 18,
+   "by_country": {
+    "AU": 11,
+    "JP": 11
+   },
+   "ran": true
   },
   "pokemon prime cgc (unleashed,undaunted,triumphant) -primeape": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 9,
+   "new": 3,
+   "dupes": 1,
+   "filtered": 5,
+   "by_country": {
+    "AU": 3
+   },
+   "ran": true
   },
   "pokemon (celebi,absol,mew,gengar) prime triumphant": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 53,
+   "new": 8,
+   "dupes": 29,
+   "filtered": 16,
+   "by_country": {
+    "AU": 7,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon call of legends shiny holo psa": {
-   "returned": 0,
-   "new": 0,
+   "returned": 19,
+   "new": 12,
    "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "filtered": 7,
+   "by_country": {
+    "AU": 11,
+    "CN": 1
+   },
+   "ran": true
   },
   "+pokemon japanese (l1,l2,l3,\"heartgold collection\",\"soulsilver collection\",\"reviving legends\",\"clash at the summit\") 1st edition holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 248,
+   "new": 227,
+   "dupes": 21,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 11,
+    "JP": 211,
+    "CN": 5
+   },
+   "ran": true
   },
   "pokemon generations radiant collection psa 9": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 33,
+   "new": 25,
+   "dupes": 8,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 24,
+    "NZ": 1
+   },
+   "ran": true
   },
   "pokemon generations radiant collection psa 10": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 4,
+   "new": 3,
+   "dupes": 1,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 3
+   },
+   "ran": true
   },
   "pokemon generations radiant collection near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 401,
+   "new": 187,
+   "dupes": 199,
+   "filtered": 15,
+   "by_country": {
+    "AU": 184,
+    "JP": 2,
+    "CN": 1
+   },
+   "ran": true
   },
   "pokemon generations charizard ex psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 70,
+   "new": 14,
+   "dupes": 7,
+   "filtered": 49,
+   "by_country": {
+    "AU": 12,
+    "JP": 1,
+    "CN": 1
+   },
+   "ran": true
   },
   "pokemon generations (m charizard,sylveon,gardevoir,pikachu,flareon) ex psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 100,
+   "new": 28,
+   "dupes": 30,
+   "filtered": 42,
+   "by_country": {
+    "AU": 1,
+    "JP": 27
+   },
+   "ran": true
   },
   "pokemon generations holo ex near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 798,
+   "new": 271,
+   "dupes": 341,
+   "filtered": 186,
+   "by_country": {
+    "AU": 110,
+    "JP": 148,
+    "CN": 1,
+    "KR": 12
+   },
+   "ran": true
   },
   "+pokemon celebi holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 654,
+   "new": 498,
+   "dupes": 124,
+   "filtered": 32,
+   "by_country": {
+    "AU": 115,
+    "JP": 319,
+    "CN": 61,
+    "HK": 1,
+    "SG": 2
+   },
+   "ran": true
   },
   "+pokemon celebi holo near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1266,
+   "new": 457,
+   "dupes": 574,
+   "filtered": 235,
+   "by_country": {
+    "AU": 178,
+    "JP": 121,
+    "CN": 133,
+    "HK": 2,
+    "SG": 3,
+    "KR": 20
+   },
+   "ran": true
   },
   "+pokemon celebi (cgc,bgs) holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 18,
+   "new": 9,
+   "dupes": 9,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 6,
+    "JP": 1,
+    "CN": 1,
+    "SG": 1
+   },
+   "ran": true
   },
   "+pokemon celebi (001/036,cp5,\"dream shine\") (psa,cgc,bgs,tag) 10": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 87,
+   "new": 57,
+   "dupes": 30,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 4,
+    "JP": 52,
+    "CN": 1
+   },
+   "ran": true
   },
   "+charizard ex 100/106 flashfire": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 41,
+   "new": 32,
+   "dupes": 9,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 32
+   },
+   "ran": true
   },
   "+charizard ex full art flashfire psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 37,
+   "new": 14,
+   "dupes": 22,
+   "filtered": 1,
+   "by_country": {
+    "AU": 11,
+    "JP": 2,
+    "KR": 1
+   },
+   "ran": true
   },
   "+galarian ponyta swsh013": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 42,
+   "new": 23,
+   "dupes": 19,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 18,
+    "JP": 5
+   },
+   "ran": true
   },
   "+pokemon prism star psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 373,
+   "new": 310,
+   "dupes": 62,
+   "filtered": 1,
+   "by_country": {
+    "AU": 11,
+    "JP": 283,
+    "CN": 16
+   },
+   "ran": true
   },
   "+pokemon prism star near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1067,
+   "new": 470,
+   "dupes": 593,
+   "filtered": 4,
+   "by_country": {
+    "AU": 186,
+    "JP": 160,
+    "CN": 106,
+    "SG": 12,
+    "KR": 6
+   },
+   "ran": true
   },
   "+pokemon best of game promo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 40,
+   "new": 36,
+   "dupes": 4,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 32,
+    "JP": 4
+   },
+   "ran": true
   },
   "+pokemon black star promo psa 10": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 586,
+   "new": 449,
+   "dupes": 64,
+   "filtered": 73,
+   "by_country": {
+    "AU": 258,
+    "JP": 176,
+    "CN": 6,
+    "SG": 2,
+    "KR": 7
+   },
+   "ran": true
   },
   "pokemon wotc black star promo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 148,
+   "new": 37,
+   "dupes": 51,
+   "filtered": 60,
+   "by_country": {
+    "AU": 30,
+    "JP": 7
+   },
+   "ran": true
   },
   "pokemon japanese promo psa 10 (1998,1999,2000,2001)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 336,
+   "new": 281,
+   "dupes": 49,
+   "filtered": 6,
+   "by_country": {
+    "AU": 18,
+    "JP": 257,
+    "CN": 3,
+    "KR": 3
+   },
+   "ran": true
   },
   "pokemon base set holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 795,
+   "new": 314,
+   "dupes": 165,
+   "filtered": 316,
+   "by_country": {
+    "AU": 125,
+    "JP": 179,
+    "CN": 4,
+    "KR": 6
+   },
+   "ran": true
   },
   "pokemon base set holo near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 956,
+   "new": 340,
+   "dupes": 469,
+   "filtered": 147,
+   "by_country": {
+    "AU": 180,
+    "JP": 139,
+    "CN": 1,
+    "SG": 5,
+    "KR": 15
+   },
+   "ran": true
   },
   "pokemon shadowless holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 583,
+   "new": 85,
+   "dupes": 99,
+   "filtered": 399,
+   "by_country": {
+    "AU": 54,
+    "JP": 29,
+    "KR": 2
+   },
+   "ran": true
   },
   "pokemon 1st edition holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1417,
+   "new": 640,
+   "dupes": 346,
+   "filtered": 431,
+   "by_country": {
+    "AU": 183,
+    "JP": 194,
+    "CN": 216,
+    "NZ": 2,
+    "HK": 3,
+    "SG": 12,
+    "KR": 30
+   },
+   "ran": true
   },
   "pokemon jungle holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 581,
+   "new": 283,
+   "dupes": 89,
+   "filtered": 209,
+   "by_country": {
+    "AU": 81,
+    "JP": 193,
+    "CN": 4,
+    "NZ": 1,
+    "SG": 4
+   },
+   "ran": true
   },
   "pokemon fossil holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 653,
+   "new": 304,
+   "dupes": 88,
+   "filtered": 261,
+   "by_country": {
+    "AU": 98,
+    "JP": 191,
+    "CN": 9,
+    "KR": 6
+   },
+   "ran": true
   },
   "pokemon team rocket holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1053,
+   "new": 451,
+   "dupes": 209,
+   "filtered": 393,
+   "by_country": {
+    "AU": 123,
+    "JP": 235,
+    "CN": 50,
+    "SG": 3,
+    "KR": 40
+   },
+   "ran": true
   },
   "pokemon gym heroes holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 324,
+   "new": 147,
+   "dupes": 79,
+   "filtered": 98,
+   "by_country": {
+    "AU": 61,
+    "JP": 86
+   },
+   "ran": true
   },
   "pokemon gym challenge holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 452,
+   "new": 264,
+   "dupes": 77,
+   "filtered": 111,
+   "by_country": {
+    "AU": 65,
+    "JP": 184,
+    "CN": 15
+   },
+   "ran": true
   },
   "pokemon neo genesis holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 438,
+   "new": 222,
+   "dupes": 68,
+   "filtered": 148,
+   "by_country": {
+    "AU": 52,
+    "JP": 168,
+    "SG": 2
+   },
+   "ran": true
   },
   "pokemon neo discovery holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 306,
+   "new": 168,
+   "dupes": 42,
+   "filtered": 96,
+   "by_country": {
+    "AU": 35,
+    "JP": 133
+   },
+   "ran": true
   },
   "pokemon neo revelation holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 349,
+   "new": 175,
+   "dupes": 81,
+   "filtered": 93,
+   "by_country": {
+    "AU": 27,
+    "JP": 145,
+    "CN": 1,
+    "NZ": 1,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon neo destiny holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 354,
+   "new": 171,
+   "dupes": 95,
+   "filtered": 88,
+   "by_country": {
+    "AU": 32,
+    "JP": 138,
+    "CN": 1
+   },
+   "ran": true
   },
   "pokemon wotc holo cgc 9": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 18,
+   "new": 6,
+   "dupes": 5,
+   "filtered": 7,
+   "by_country": {
+    "AU": 6
+   },
+   "ran": true
   },
   "pokemon wotc holo bgs 9": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 6,
+   "new": 4,
+   "dupes": 2,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 4
+   },
+   "ran": true
   },
   "pokemon japanese old back holo psa 9": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 341,
+   "new": 172,
+   "dupes": 148,
+   "filtered": 21,
+   "by_country": {
+    "AU": 6,
+    "JP": 165,
+    "HK": 1
+   },
+   "ran": true
   },
   "pokemon japanese old back holo psa 10": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 409,
+   "new": 175,
+   "dupes": 210,
+   "filtered": 24,
+   "by_country": {
+    "AU": 1,
+    "JP": 172,
+    "CN": 2
+   },
+   "ran": true
   },
   "pokemon japanese no rarity psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 450,
+   "new": 214,
+   "dupes": 64,
+   "filtered": 172,
+   "by_country": {
+    "AU": 9,
+    "JP": 203,
+    "CN": 1,
+    "KR": 1
+   },
+   "ran": true
   },
   "pokemon japanese neo holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 707,
+   "new": 290,
+   "dupes": 295,
+   "filtered": 122,
+   "by_country": {
+    "AU": 142,
+    "JP": 128,
+    "CN": 17,
+    "SG": 1,
+    "KR": 2
+   },
+   "ran": true
   },
   "pokemon japanese gym holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 701,
+   "new": 315,
+   "dupes": 227,
+   "filtered": 159,
+   "by_country": {
+    "AU": 94,
+    "JP": 186,
+    "CN": 31,
+    "KR": 4
+   },
+   "ran": true
   },
   "pokemon japanese rocket gang psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 321,
+   "new": 145,
+   "dupes": 72,
+   "filtered": 104,
+   "by_country": {
+    "AU": 7,
+    "JP": 137,
+    "CN": 1
+   },
+   "ran": true
   },
   "pokemon japanese vending psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 660,
+   "new": 421,
+   "dupes": 104,
+   "filtered": 135,
+   "by_country": {
+    "AU": 118,
+    "JP": 251,
+    "CN": 49,
+    "NZ": 1,
+    "SG": 2
+   },
+   "ran": true
   },
   "pokemon japanese holo near mint 1996": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 780,
+   "new": 253,
+   "dupes": 466,
+   "filtered": 61,
+   "by_country": {
+    "AU": 143,
+    "JP": 108,
+    "KR": 2
+   },
+   "ran": true
   },
   "(venasaur,venusuar,venusour,venasuar,venusar,venesaur) holo @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 12,
+   "new": 2,
+   "dupes": 2,
+   "filtered": 8,
+   "by_country": {
+    "AU": 2
+   },
+   "ran": true
   },
   "(pokeman,pokemom,pokmon,pokemn,pokemen,pokeomn,pokemone) holo (psa,cgc,bgs,\"near mint\") @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 6,
+   "new": 2,
+   "dupes": 2,
+   "filtered": 2,
+   "by_country": {
+    "AU": 2
+   },
+   "ran": true
   },
   "(pikachew,pickachu,pikchu,pikacu,picachu,pikachue) (psa,cgc,promo,holo) @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 34,
+   "new": 2,
+   "dupes": 2,
+   "filtered": 30,
+   "by_country": {
+    "AU": 2
+   },
+   "ran": true
   },
   "(mewto,mewtoo,mewtow,mewtwoo,mewtu) holo @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 2,
+   "new": 1,
+   "dupes": 1,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 1
+   },
+   "ran": true
   },
   "(umbrion,umbreeon,umbrean,espion,esspeon,espeeon) (holo,ex,gx) @c=AU,NZ,JP,HK": {
    "returned": 0,
@@ -907,167 +1330,212 @@
    "dupes": 0,
    "filtered": 0,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "(rayquasa,rayqauza,rayquaze,raquaza,rayqaza,rayquazza) (holo,ex) @c=AU,NZ,JP,HK": {
-   "returned": 0,
+   "returned": 7,
    "new": 0,
    "dupes": 0,
-   "filtered": 0,
+   "filtered": 7,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "(gyrados,gyarodos,garados,dragonight,dragnite,dragonit) holo @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 24,
+   "new": 4,
+   "dupes": 3,
+   "filtered": 17,
+   "by_country": {
+    "AU": 3,
+    "JP": 1
+   },
+   "ran": true
   },
   "(alakazan,alakasam,alakazm,gardavoir,gardevior,gardevoire,gardivoir) (holo,ex) @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 9,
+   "new": 2,
+   "dupes": 2,
+   "filtered": 5,
+   "by_country": {
+    "AU": 2
+   },
+   "ran": true
   },
   "(flarion,sylvion,artikuno,articono,zapados,moltress,molters) (holo,ex) @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 18,
+   "new": 3,
+   "dupes": 3,
+   "filtered": 12,
+   "by_country": {
+    "AU": 3
+   },
+   "ran": true
   },
   "pokemon (expidition,expedtion,expeditoin,expediton,\"expidition base\") holo @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 4,
+   "new": 1,
+   "dupes": 2,
+   "filtered": 1,
+   "by_country": {
+    "AU": 1
+   },
+   "ran": true
   },
   "pokemon (evolutons,evoultions,evolutoins,\"generation radiant\",\"radiant colection\") (psa,\"near mint\") @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
+   "returned": 1,
+   "new": 1,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 1
+   },
+   "ran": true
   },
   "pokemon (\"gem mnt\",\"psa 1o\",\"mint 1o\",\"gem mnit\") holo -\"psa 9\" @c=AU,NZ,JP,HK": {
-   "returned": 0,
+   "returned": 3,
    "new": 0,
    "dupes": 0,
-   "filtered": 0,
+   "filtered": 3,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "(lizardon,rizadon,kamex,kamekkusu,fushigibana,nidokuin,kyukon) (holo,psa,\"old back\") pokemon @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 123,
+   "new": 52,
+   "dupes": 21,
+   "filtered": 50,
+   "by_country": {
+    "AU": 2,
+    "JP": 50
+   },
+   "ran": true
   },
   "(kyuukon,fuudin,foodin,kairyu,kairyuu,rougela,kabigon) (holo,psa,\"old back\") pokemon @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 100,
+   "new": 37,
+   "dupes": 14,
+   "filtered": 49,
+   "by_country": {
+    "JP": 37
+   },
+   "ran": true
   },
   "(blacky,eifie,hassam,nyula,happinas,bangiras) (holo,psa,\"old back\") pokemon @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 77,
+   "new": 14,
+   "dupes": 9,
+   "filtered": 54,
+   "by_country": {
+    "AU": 1,
+    "JP": 13
+   },
+   "ran": true
   },
   "(bakphoon,bakuphoon,ordile,okutank,myuutsu,myuu) (holo,psa,\"old back\") pokemon @c=AU,NZ,JP,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 16,
+   "new": 1,
+   "dupes": 1,
+   "filtered": 14,
+   "by_country": {
+    "JP": 1
+   },
+   "ran": true
   },
   "pokemon (cga,oce,tga,gag) (holo,\"1st edition\",promo,\"black star\",reverse) @c=AU,NZ @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 200,
+   "new": 129,
+   "dupes": 3,
+   "filtered": 68,
+   "by_country": {
+    "AU": 129
+   },
+   "ran": true
   },
   "pokemon japanese (cga,oce,tga,gag) @c=AU,NZ @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 200,
+   "new": 81,
+   "dupes": 18,
+   "filtered": 101,
+   "by_country": {
+    "AU": 81
+   },
+   "ran": true
   },
   "pokemon (\"card grading australia\",\"tcg grading australia\",\"game addict\",\"oce grading\") @c=AU @nonm": {
-   "returned": 0,
-   "new": 0,
+   "returned": 2,
+   "new": 1,
    "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "filtered": 1,
+   "by_country": {
+    "AU": 1
+   },
+   "ran": true
   },
   "pokemon (\"cracked ice\",\"crackle holo\",\"crkd ice\",\"cracked-ice\") holo @c=AU,NZ,JP,CN,HK": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 486,
+   "new": 141,
+   "dupes": 72,
+   "filtered": 273,
+   "by_country": {
+    "AU": 122,
+    "JP": 19
+   },
+   "ran": true
   },
   "pokemon (\"cracked ice\",\"crackle holo\",\"cracked-ice\") (psa,cgc,bgs,tag) @c=AU,NZ,JP,CN,HK @nonm": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 74,
+   "new": 26,
+   "dupes": 12,
+   "filtered": 36,
+   "by_country": {
+    "AU": 13,
+    "JP": 11,
+    "CN": 2
+   },
+   "ran": true
   },
   "pokemon holo @trusted @c=JP,AU": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1097,
+   "new": 206,
+   "dupes": 10,
+   "filtered": 881,
+   "by_country": {
+    "JP": 18,
+    "AU": 188
+   },
+   "ran": true
   },
   "pokemon (psa,cgc,bgs,1st,promo) @trusted @c=JP,AU": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 975,
+   "new": 318,
+   "dupes": 208,
+   "filtered": 449,
+   "by_country": {
+    "JP": 310,
+    "AU": 8
+   },
+   "ran": true
   },
   "+pokemon undaunted reverse holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 6,
+   "new": 3,
+   "dupes": 3,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 2,
+    "JP": 1
+   },
+   "ran": true
   },
   "+pokemon undaunted reverse holo near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 75,
+   "new": 37,
+   "dupes": 34,
+   "filtered": 4,
+   "by_country": {
+    "AU": 37
+   },
+   "ran": true
   },
   "+pokemon undaunted reverse (cgc,bgs)": {
    "returned": 0,
@@ -1075,863 +1543,1244 @@
    "dupes": 0,
    "filtered": 0,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "+pokemon scyther 36/90": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 27,
+   "new": 19,
+   "dupes": 6,
+   "filtered": 2,
+   "by_country": {
+    "AU": 15,
+    "JP": 4
+   },
+   "ran": true
   },
   "+pokemon scyther undaunted (holo,reverse)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 14,
+   "new": 6,
+   "dupes": 8,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 6
+   },
+   "ran": true
   },
   "+togetic swsh276": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 78,
+   "new": 41,
+   "dupes": 35,
+   "filtered": 2,
+   "by_country": {
+    "AU": 37,
+    "JP": 4
+   },
+   "ran": true
   },
   "+lapras swsh051": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 49,
+   "new": 28,
+   "dupes": 21,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 28
+   },
+   "ran": true
   },
   "pokemon pidgeot 10/112": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 20,
+   "new": 5,
+   "dupes": 5,
+   "filtered": 10,
+   "by_country": {
+    "AU": 5
+   },
+   "ran": true
   },
   "pokemon pidgeot firered leafgreen": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 24,
+   "new": 2,
+   "dupes": 12,
+   "filtered": 10,
+   "by_country": {
+    "AU": 2
+   },
+   "ran": true
   },
   "pokemon japanese pidgeot 064/082": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 23,
+   "new": 7,
+   "dupes": 7,
+   "filtered": 9,
+   "by_country": {
+    "AU": 1,
+    "JP": 6
+   },
+   "ran": true
   },
   "pokemon pidgeot \"flight of legends\"": {
-   "returned": 0,
+   "returned": 4,
    "new": 0,
-   "dupes": 0,
-   "filtered": 0,
+   "dupes": 2,
+   "filtered": 2,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "+latias ex 053/051": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 94,
+   "new": 79,
+   "dupes": 15,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 5,
+    "JP": 69,
+    "CN": 4,
+    "SG": 1
+   },
+   "ran": true
   },
   "+latias ex 112/116": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 15,
+   "new": 13,
+   "dupes": 2,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 12,
+    "JP": 1
+   },
+   "ran": true
   },
   "pokemon latias ex plasma freeze full art": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 28,
+   "new": 5,
+   "dupes": 20,
+   "filtered": 3,
+   "by_country": {
+    "AU": 3,
+    "JP": 2
+   },
+   "ran": true
   },
   "+sceptile ex 84/98": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 11,
+   "new": 10,
+   "dupes": 1,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 10
+   },
+   "ran": true
   },
   "pokemon sceptile ex ancient origins full art": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 20,
+   "new": 4,
+   "dupes": 8,
+   "filtered": 8,
+   "by_country": {
+    "AU": 4
+   },
+   "ran": true
   },
   "+poliwrath 068/106": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 60,
+   "new": 52,
+   "dupes": 6,
+   "filtered": 2,
+   "by_country": {
+    "AU": 10,
+    "JP": 41,
+    "CN": 1
+   },
+   "ran": true
   },
   "+poliwrath (11/115,011/115)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 9,
+   "new": 4,
+   "dupes": 5,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 4
+   },
+   "ran": true
   },
   "pokemon dpbp psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 333,
+   "new": 255,
+   "dupes": 37,
+   "filtered": 41,
+   "by_country": {
+    "AU": 15,
+    "JP": 239,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon dpbp near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 842,
+   "new": 389,
+   "dupes": 399,
+   "filtered": 54,
+   "by_country": {
+    "AU": 185,
+    "JP": 187,
+    "CN": 2,
+    "SG": 12,
+    "KR": 3
+   },
+   "ran": true
   },
   "pokemon japanese dpbp holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 961,
+   "new": 232,
+   "dupes": 264,
+   "filtered": 465,
+   "by_country": {
+    "AU": 108,
+    "JP": 124
+   },
+   "ran": true
   },
   "pokemon japanese (\"space-time creation\",\"secret of the lakes\",\"shining darkness\") holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 321,
+   "new": 182,
+   "dupes": 117,
+   "filtered": 22,
+   "by_country": {
+    "AU": 12,
+    "JP": 161,
+    "CN": 9
+   },
+   "ran": true
   },
   "pokemon japanese (\"moonlit pursuit\",\"dawn dash\",\"cry from the mysterious\",\"temple of anger\") holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 296,
+   "new": 132,
+   "dupes": 148,
+   "filtered": 16,
+   "by_country": {
+    "AU": 3,
+    "JP": 123,
+    "CN": 6
+   },
+   "ran": true
   },
   "pokemon japanese (dp1,dp2,dp3,dp4,dp5,dp6) near mint": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 242,
+   "new": 73,
+   "dupes": 167,
+   "filtered": 2,
+   "by_country": {
+    "AU": 5,
+    "JP": 68
+   },
+   "ran": true
   },
   "+pokemon xy evolutions holo psa -prismatic": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 103,
+   "new": 70,
+   "dupes": 18,
+   "filtered": 15,
+   "by_country": {
+    "AU": 63,
+    "JP": 5,
+    "CN": 2
+   },
+   "ran": true
   },
   "+pokemon xy evolutions near mint -prismatic": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 185,
+   "new": 85,
+   "dupes": 85,
+   "filtered": 15,
+   "by_country": {
+    "AU": 85
+   },
+   "ran": true
   },
   "pokemon legend (top,bottom) (unleashed,undaunted,triumphant,\"call of legends\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 14,
+   "new": 3,
+   "dupes": 4,
+   "filtered": 7,
+   "by_country": {
+    "AU": 3
+   },
+   "ran": true
   },
   "pokemon shining (neo,revelation,destiny) psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 243,
+   "new": 36,
+   "dupes": 96,
+   "filtered": 111,
+   "by_country": {
+    "AU": 4,
+    "JP": 32
+   },
+   "ran": true
   },
   "pokemon \"pop series\" holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 33,
+   "new": 9,
+   "dupes": 13,
+   "filtered": 11,
+   "by_country": {
+    "AU": 9
+   },
+   "ran": true
   },
   "pokemon (\"next destinies\",\"dark explorers\",\"dragons exalted\",\"boundaries crossed\") full art": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 72,
+   "new": 13,
+   "dupes": 12,
+   "filtered": 47,
+   "by_country": {
+    "AU": 9,
+    "JP": 2,
+    "KR": 2
+   },
+   "ran": true
   },
   "pokemon (\"plasma storm\",\"plasma freeze\",\"plasma blast\",\"legendary treasures\") full art": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 139,
+   "new": 38,
+   "dupes": 47,
+   "filtered": 54,
+   "by_country": {
+    "AU": 32,
+    "JP": 6
+   },
+   "ran": true
   },
   "pokemon (\"phantom forces\",\"primal clash\",\"roaring skies\",breakthrough,breakpoint) full art": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 317,
+   "new": 93,
+   "dupes": 93,
+   "filtered": 131,
+   "by_country": {
+    "AU": 87,
+    "JP": 1,
+    "NZ": 1,
+    "SG": 2,
+    "KR": 2
+   },
+   "ran": true
   },
   "pokemon \"team plasma\" holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 271,
+   "new": 61,
+   "dupes": 48,
+   "filtered": 162,
+   "by_country": {
+    "AU": 38,
+    "JP": 23
+   },
+   "ran": true
   },
   "pokemon \"legendary treasures\" radiant collection": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 311,
+   "new": 99,
+   "dupes": 73,
+   "filtered": 139,
+   "by_country": {
+    "AU": 96,
+    "HK": 3
+   },
+   "ran": true
   },
   "pokemon japanese (bw1,bw2,bw3,bw4,bw5,bw6,bw7,bw8,bw9) sr 1st edition psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 238,
+   "new": 139,
+   "dupes": 77,
+   "filtered": 22,
+   "by_country": {
+    "JP": 139
+   },
+   "ran": true
   },
   "pokemon (\"black white\",\"emerging powers\",\"noble victories\",\"next destinies\",\"dark explorers\",\"dragons exalted\",\"boundaries crossed\") secret rare": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 31,
+   "new": 7,
+   "dupes": 9,
+   "filtered": 15,
+   "by_country": {
+    "AU": 6,
+    "SG": 1
+   },
+   "ran": true
   },
   "pokemon (\"plasma storm\",\"plasma freeze\",\"plasma blast\",\"legendary treasures\") secret rare": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 37,
+   "new": 6,
+   "dupes": 12,
+   "filtered": 19,
+   "by_country": {
+    "AU": 6
+   },
+   "ran": true
   },
   "pokemon japanese (bw,\"black white\",\"black collection\",\"white collection\") (ur,\"gold secret\") psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 217,
+   "new": 131,
+   "dupes": 36,
+   "filtered": 50,
+   "by_country": {
+    "JP": 131
+   },
+   "ran": true
   },
   "pokemon japanese (xy1,xy2,xy3,xy4,xy5,xy6,xy7,xy8,xy9,xy10,xy11) sr 1st edition psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 333,
+   "new": 245,
+   "dupes": 88,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 4,
+    "JP": 241
+   },
+   "ran": true
   },
   "pokemon japanese (vs,web) 1st edition psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 577,
+   "new": 407,
+   "dupes": 135,
+   "filtered": 35,
+   "by_country": {
+    "AU": 85,
+    "JP": 297,
+    "CN": 21,
+    "HK": 3,
+    "SG": 1
+   },
+   "ran": true
   },
   "+pokemon undaunted reverse holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 236,
+   "new": 146,
+   "dupes": 83,
+   "filtered": 7,
+   "by_country": {
+    "AU": 143,
+    "JP": 3
+   },
+   "ran": true
   },
   "+pokemon raichu prime undaunted": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 10,
+   "new": 8,
+   "dupes": 2,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 8
+   },
+   "ran": true
   },
   "+pokemon scizor prime undaunted": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 8,
+   "new": 5,
+   "dupes": 3,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 3,
+    "JP": 2
+   },
+   "ran": true
   },
   "+pokemon slowking prime undaunted": {
-   "returned": 0,
-   "new": 0,
+   "returned": 4,
+   "new": 4,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 4
+   },
+   "ran": true
   },
   "+pokemon kingdra prime unleashed": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 5,
+   "new": 4,
+   "dupes": 1,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 3,
+    "JP": 1
+   },
+   "ran": true
   },
   "+pokemon absol prime triumphant": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 21,
+   "new": 4,
+   "dupes": 17,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 2,
+    "JP": 1,
+    "CN": 1
+   },
+   "ran": true
   },
   "+pokemon celebi prime triumphant": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 16,
+   "new": 5,
+   "dupes": 11,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 5
+   },
+   "ran": true
   },
   "+pokemon feraligatr prime heartgold": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 32,
+   "new": 27,
+   "dupes": 5,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 9,
+    "JP": 18
+   },
+   "ran": true
   },
   "+pokemon typhlosion prime heartgold": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 23,
+   "new": 11,
+   "dupes": 12,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 8,
+    "JP": 2,
+    "CN": 1
+   },
+   "ran": true
   },
   "+pokemon japanese (raichu,scizor,slowking,kingdra,absol,celebi,feraligatr,typhlosion) prime": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 63,
+   "new": 37,
+   "dupes": 26,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 7,
+    "JP": 30
+   },
+   "ran": true
   },
   "+pokemon expedition dugtrio 10/165": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 10,
+   "new": 4,
+   "dupes": 6,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 3,
+    "JP": 1
+   },
+   "ran": true
   },
   "+pokemon expedition venusaur 30/165": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 19,
+   "new": 14,
+   "dupes": 5,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 11,
+    "JP": 2,
+    "CN": 1
+   },
+   "ran": true
   },
   "+pokemon japanese dugtrio (e-series,\"e series\",expedition)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 39,
+   "new": 28,
+   "dupes": 10,
+   "filtered": 1,
+   "by_country": {
+    "AU": 7,
+    "JP": 21
+   },
+   "ran": true
   },
   "+pokemon japanese venusaur (e-series,\"e series\",expedition)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 110,
+   "new": 64,
+   "dupes": 45,
+   "filtered": 1,
+   "by_country": {
+    "AU": 5,
+    "JP": 59
+   },
+   "ran": true
   },
   "+pokemon dragonite ex 91/101": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 18,
+   "new": 13,
+   "dupes": 5,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 5,
+    "JP": 3,
+    "CN": 4,
+    "KR": 1
+   },
+   "ran": true
   },
   "+pokemon tyranitar ex 99/101": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 15,
+   "new": 11,
+   "dupes": 4,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 6,
+    "JP": 4,
+    "KR": 1
+   },
+   "ran": true
   },
   "+pokemon japanese (dragonite,tyranitar) ex \"dragon frontiers\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 24,
+   "new": 16,
+   "dupes": 8,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 2,
+    "JP": 14
+   },
+   "ran": true
   },
   "+pokemon dark dragonite (15/109,015/109)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 19,
+   "new": 15,
+   "dupes": 4,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 14,
+    "JP": 1
+   },
+   "ran": true
   },
   "+pokemon (dark dragonite,わるいカイリュー) (014/020,14/020) @c=JP,AU": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 58,
+   "new": 55,
+   "dupes": 3,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 46,
+    "AU": 9
+   },
+   "ran": true
   },
   "+pokemon charizard 4/100 crystal guardians": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 15,
+   "new": 11,
+   "dupes": 4,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 10,
+    "JP": 1
+   },
+   "ran": true
   },
   "+pokemon japanese charizard delta \"miracle crystal\"": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 56,
+   "new": 52,
+   "dupes": 4,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 1,
+    "JP": 51
+   },
+   "ran": true
   },
   "+pokemon raichu lv.x 99/100": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 7,
+   "new": 5,
+   "dupes": 2,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 5
+   },
+   "ran": true
   },
   "+pokemon japanese raichu lv.x stormfront": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 121,
+   "new": 69,
+   "dupes": 51,
+   "filtered": 1,
+   "by_country": {
+    "JP": 69
+   },
+   "ran": true
   },
   "+pokemon sylveon ex rc21": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 47,
+   "new": 13,
+   "dupes": 30,
+   "filtered": 4,
+   "by_country": {
+    "AU": 13
+   },
+   "ran": true
   },
   "+pokemon m gardevoir ex rc31": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 73,
+   "new": 31,
+   "dupes": 37,
+   "filtered": 5,
+   "by_country": {
+    "AU": 31
+   },
+   "ran": true
   },
   "+pokemon charizard rc5": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 101,
+   "new": 51,
+   "dupes": 50,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 51
+   },
+   "ran": true
   },
   "+pokemon charizard ex 11/83": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 74,
+   "new": 45,
+   "dupes": 29,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 44,
+    "JP": 1
+   },
+   "ran": true
   },
   "+pokemon sceptile ex ancient origins": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 66,
+   "new": 34,
+   "dupes": 32,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 32,
+    "JP": 2
+   },
+   "ran": true
   },
   "+pokemon japanese sceptile ex sr": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 208,
+   "new": 117,
+   "dupes": 86,
+   "filtered": 5,
+   "by_country": {
+    "AU": 21,
+    "JP": 91,
+    "CN": 3,
+    "HK": 1,
+    "KR": 1
+   },
+   "ran": true
   },
   "+pokemon neo discovery (smeargle,wobbuffet) holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 113,
+   "new": 76,
+   "dupes": 37,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 22,
+    "JP": 54
+   },
+   "ran": true
   },
   "+pokemon neo discovery (scizor,hitmontop) holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 126,
+   "new": 101,
+   "dupes": 23,
+   "filtered": 2,
+   "by_country": {
+    "AU": 38,
+    "JP": 63
+   },
+   "ran": true
   },
   "+pokemon neo discovery unown a holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 46,
+   "new": 31,
+   "dupes": 15,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 25,
+    "JP": 6
+   },
+   "ran": true
   },
   "+pokemon neo genesis kingdra 8/111": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 78,
+   "new": 60,
+   "dupes": 18,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 56,
+    "JP": 3,
+    "SG": 1
+   },
+   "ran": true
   },
   "+pokemon jungle (vaporeon,clefable) holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 406,
+   "new": 331,
+   "dupes": 69,
+   "filtered": 6,
+   "by_country": {
+    "AU": 170,
+    "JP": 160,
+    "CN": 1
+   },
+   "ran": true
   },
   "+pokemon fossil lapras 10/62": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 110,
+   "new": 92,
+   "dupes": 16,
+   "filtered": 2,
+   "by_country": {
+    "AU": 84,
+    "JP": 6,
+    "SG": 2
+   },
+   "ran": true
   },
   "+pokemon base set chansey 3/102": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 113,
+   "new": 91,
+   "dupes": 22,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 85,
+    "JP": 6
+   },
+   "ran": true
   },
   "+pokemon ex reverse holo psa 9": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 475,
+   "new": 228,
+   "dupes": 245,
+   "filtered": 2,
+   "by_country": {
+    "AU": 24,
+    "JP": 203,
+    "SG": 1
+   },
+   "ran": true
   },
   "+pokemon ex reverse holo psa 10": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 570,
+   "new": 422,
+   "dupes": 148,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 48,
+    "JP": 329,
+    "CN": 33,
+    "KR": 12
+   },
+   "ran": true
   },
   "+pokemon (expedition,aquapolis,skyridge) reverse holo psa": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 88,
+   "new": 26,
+   "dupes": 61,
+   "filtered": 1,
+   "by_country": {
+    "AU": 25,
+    "SG": 1
+   },
+   "ran": true
   },
   "+pokemon ex (delta species,holon phantoms,dragon frontiers) reverse holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 227,
+   "new": 155,
+   "dupes": 68,
+   "filtered": 4,
+   "by_country": {
+    "AU": 150,
+    "CN": 1,
+    "SG": 4
+   },
+   "ran": true
   },
   "+pokemon ex (legend maker,unseen forces,crystal guardians) reverse holo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 220,
+   "new": 148,
+   "dupes": 68,
+   "filtered": 4,
+   "by_country": {
+    "AU": 145,
+    "SG": 3
+   },
+   "ran": true
   },
   "+pokemon wotc black star promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 452,
+   "new": 285,
+   "dupes": 141,
+   "filtered": 26,
+   "by_country": {
+    "AU": 252,
+    "JP": 31,
+    "KR": 2
+   },
+   "ran": true
   },
   "+pokemon japanese promo (1997,1998,1999,2000,2001,2002)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 746,
+   "new": 594,
+   "dupes": 132,
+   "filtered": 20,
+   "by_country": {
+    "AU": 211,
+    "JP": 334,
+    "CN": 43,
+    "SG": 6
+   },
+   "ran": true
   },
   "+pokemon nintendo black star promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 913,
+   "new": 533,
+   "dupes": 295,
+   "filtered": 85,
+   "by_country": {
+    "AU": 234,
+    "JP": 241,
+    "CN": 26,
+    "HK": 1,
+    "SG": 6,
+    "KR": 25
+   },
+   "ran": true
   },
   "+pokemon (pcg-p,\"pcg/p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 722,
+   "new": 634,
+   "dupes": 77,
+   "filtered": 11,
+   "by_country": {
+    "AU": 238,
+    "JP": 368,
+    "CN": 16,
+    "SG": 10,
+    "KR": 2
+   },
+   "ran": true
   },
   "+pokemon (adv-p,\"adv/p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 588,
+   "new": 537,
+   "dupes": 49,
+   "filtered": 2,
+   "by_country": {
+    "AU": 140,
+    "JP": 379,
+    "CN": 15,
+    "SG": 3
+   },
+   "ran": true
   },
   "+pokemon diamond pearl black star promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 154,
+   "new": 106,
+   "dupes": 41,
+   "filtered": 7,
+   "by_country": {
+    "AU": 92,
+    "JP": 14
+   },
+   "ran": true
   },
   "+pokemon (dp-p,\"dp/p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 710,
+   "new": 561,
+   "dupes": 85,
+   "filtered": 64,
+   "by_country": {
+    "AU": 210,
+    "JP": 330,
+    "CN": 15,
+    "SG": 2,
+    "KR": 4
+   },
+   "ran": true
   },
   "+pokemon (dpt-p,\"dpt/p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 469,
+   "new": 323,
+   "dupes": 81,
+   "filtered": 65,
+   "by_country": {
+    "AU": 53,
+    "JP": 264,
+    "CN": 1,
+    "SG": 5
+   },
+   "ran": true
   },
   "+pokemon hgss black star promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 81,
+   "new": 61,
+   "dupes": 19,
+   "filtered": 1,
+   "by_country": {
+    "AU": 57,
+    "JP": 1,
+    "CN": 1,
+    "KR": 2
+   },
+   "ran": true
   },
   "+pokemon l-p promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 511,
+   "new": 399,
+   "dupes": 73,
+   "filtered": 39,
+   "by_country": {
+    "AU": 54,
+    "JP": 327,
+    "CN": 15,
+    "HK": 1,
+    "SG": 1,
+    "KR": 1
+   },
+   "ran": true
   },
   "+pokemon black white black star promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 440,
+   "new": 240,
+   "dupes": 182,
+   "filtered": 18,
+   "by_country": {
+    "AU": 188,
+    "JP": 45,
+    "CN": 1,
+    "KR": 6
+   },
+   "ran": true
   },
   "+pokemon (bw-p,\"bw/p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 720,
+   "new": 563,
+   "dupes": 134,
+   "filtered": 23,
+   "by_country": {
+    "AU": 200,
+    "JP": 315,
+    "CN": 31,
+    "SG": 8,
+    "KR": 9
+   },
+   "ran": true
   },
   "+pokemon xy black star promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 661,
+   "new": 431,
+   "dupes": 191,
+   "filtered": 39,
+   "by_country": {
+    "AU": 299,
+    "JP": 106,
+    "HK": 1,
+    "SG": 10,
+    "KR": 15
+   },
+   "ran": true
   },
   "+pokemon (xy-p,\"xy/p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1305,
+   "new": 916,
+   "dupes": 277,
+   "filtered": 112,
+   "by_country": {
+    "AU": 271,
+    "JP": 338,
+    "CN": 113,
+    "NZ": 1,
+    "HK": 8,
+    "SG": 7,
+    "KR": 178
+   },
+   "ran": true
   },
   "+pokemon sm black star promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 516,
+   "new": 307,
+   "dupes": 174,
+   "filtered": 35,
+   "by_country": {
+    "AU": 249,
+    "JP": 37,
+    "CN": 5,
+    "HK": 1,
+    "KR": 15
+   },
+   "ran": true
   },
   "+pokemon (sm-p,\"sm/p\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1521,
+   "new": 1084,
+   "dupes": 375,
+   "filtered": 62,
+   "by_country": {
+    "AU": 269,
+    "JP": 339,
+    "CN": 257,
+    "HK": 6,
+    "SG": 62,
+    "KR": 151
+   },
+   "ran": true
   },
   "+pokemon swsh black star promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 537,
+   "new": 226,
+   "dupes": 254,
+   "filtered": 57,
+   "by_country": {
+    "AU": 183,
+    "JP": 32,
+    "CN": 5,
+    "HK": 2,
+    "SG": 3,
+    "KR": 1
+   },
+   "ran": true
   },
   "+pokemon s-p promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 1723,
+   "new": 1058,
+   "dupes": 506,
+   "filtered": 159,
+   "by_country": {
+    "AU": 251,
+    "JP": 251,
+    "CN": 209,
+    "NZ": 1,
+    "HK": 17,
+    "SG": 80,
+    "KR": 249
+   },
+   "ran": true
   },
   "+pokemon svp black star promo @c=AU,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 519,
+   "new": 211,
+   "dupes": 294,
+   "filtered": 14,
+   "by_country": {
+    "AU": 152,
+    "JP": 59
+   },
+   "ran": true
   },
   "+pokemon (sv-p,\"sv/p\") @c=AU,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 800,
+   "new": 465,
+   "dupes": 306,
+   "filtered": 29,
+   "by_country": {
+    "AU": 246,
+    "JP": 219
+   },
+   "ran": true
   },
   "+pokemon mep black star promo @c=AU,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 412,
+   "new": 138,
+   "dupes": 187,
+   "filtered": 87,
+   "by_country": {
+    "AU": 132,
+    "JP": 6
+   },
+   "ran": true
   },
   "+pokemon m-p promo @c=AU,JP": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 800,
+   "new": 297,
+   "dupes": 220,
+   "filtered": 283,
+   "by_country": {
+    "AU": 199,
+    "JP": 98
+   },
+   "ran": true
   },
   "+pokemon japanese 10th movie (promo,commemoration)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 460,
+   "new": 294,
+   "dupes": 96,
+   "filtered": 70,
+   "by_country": {
+    "AU": 119,
+    "JP": 175
+   },
+   "ran": true
   },
   "+pokemon japanese 11th movie (promo,commemoration)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 298,
+   "new": 253,
+   "dupes": 44,
+   "filtered": 1,
+   "by_country": {
+    "AU": 49,
+    "JP": 199,
+    "CN": 3,
+    "KR": 2
+   },
+   "ran": true
   },
   "+pokemon umbreon 115/bw-p": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 201,
+   "new": 81,
+   "dupes": 67,
+   "filtered": 53,
+   "by_country": {
+    "AU": 1,
+    "JP": 80
+   },
+   "ran": true
   },
   "+pokemon phanpy 009/l-p": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 95,
+   "new": 66,
+   "dupes": 27,
+   "filtered": 2,
+   "by_country": {
+    "JP": 66
+   },
+   "ran": true
   },
   "+pokemon victini (234/bw-p,\"234/bw\",\"mewtwo vs genesect\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 32,
+   "new": 24,
+   "dupes": 8,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 24
+   },
+   "ran": true
   },
   "+pokemon raichu (\"entry pack\",\"lv.37\",\"lv 37\",\"lv37\") japanese": {
-   "returned": 0,
-   "new": 0,
+   "returned": 8,
+   "new": 6,
    "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "filtered": 2,
+   "by_country": {
+    "JP": 6
+   },
+   "ran": true
   },
   "+pokemon raichu japanese holo (2007,2008) dp -dpbp": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 62,
+   "new": 40,
+   "dupes": 22,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 2,
+    "JP": 38
+   },
+   "ran": true
   },
   "+ライチュウ エントリーパック": {
    "returned": 0,
@@ -1939,15 +2788,17 @@
    "dupes": 0,
    "filtered": 0,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "+pokemon raikou (\"cracked ice\",\"crkd ice\",shattered,\"let's play\",\"lets play\",\"theme deck\") 32/73": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 6,
+   "new": 3,
+   "dupes": 3,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 3
+   },
+   "ran": true
   },
   "+pokemon raikou 32/73 (cracked,\"let's play\") psa": {
    "returned": 0,
@@ -1955,47 +2806,63 @@
    "dupes": 0,
    "filtered": 0,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "+pokemon zapdos ex (011/play,\"11/play\",\"players club\",\"player's club\",\"play promo\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 35,
+   "new": 28,
+   "dupes": 7,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 28
+   },
+   "ran": true
   },
   "+pokemon japanese (\"players club\",\"player's club\",\"play promo\",\"play promos\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 294,
+   "new": 251,
+   "dupes": 43,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 9,
+    "JP": 234,
+    "CN": 8
+   },
+   "ran": true
   },
   "+pokemon mew (corocoro,\"coro coro\",\"coro-coro\",korokoro,\"koro koro\",corocorro,corrocorro,korocoro) -mewtwo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 298,
+   "new": 264,
+   "dupes": 34,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 20,
+    "JP": 241,
+    "CN": 1,
+    "KR": 2
+   },
+   "ran": true
   },
   "+mew (corocoro,\"coro coro\",korokoro,\"koro koro\") promo -mewtwo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 314,
+   "new": 66,
+   "dupes": 248,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 13,
+    "JP": 53
+   },
+   "ran": true
   },
   "+pokemon mew (\"corocoro comic\",\"coro coro comic\",\"corocoro ichiban\",\"coro coro ichiban\",\"comic promo\",\"magazine promo\") -mewtwo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 251,
+   "new": 105,
+   "dupes": 146,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 105
+   },
+   "ran": true
   },
   "+ミュウ (コロコロ,コロコロコミック,コロコロイチバン)": {
    "returned": 0,
@@ -2003,111 +2870,151 @@
    "dupes": 0,
    "filtered": 0,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "+ポケモンカード ミュウ コロコロ": {
-   "returned": 0,
-   "new": 0,
+   "returned": 1,
+   "new": 1,
    "dupes": 0,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 1
+   },
+   "ran": true
   },
   "+pokemon mew (old back,\"no.151\",\"no. 151\") promo japanese -mewtwo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 270,
+   "new": 131,
+   "dupes": 139,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 8,
+    "JP": 123
+   },
+   "ran": true
   },
   "+pokemon mew japanese promo -mewtwo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 605,
+   "new": 201,
+   "dupes": 278,
+   "filtered": 126,
+   "by_country": {
+    "AU": 37,
+    "JP": 156,
+    "CN": 4,
+    "SG": 3,
+    "KR": 1
+   },
+   "ran": true
   },
   "+pokemon (\"lily mew\",\"glossy mew\",\"mew glossy\") -mewtwo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 206,
+   "new": 139,
+   "dupes": 67,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 139
+   },
+   "ran": true
   },
   "+pokemon \"shining mew\" (corocoro,\"coro coro\",promo,151,japanese)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 288,
+   "new": 82,
+   "dupes": 205,
+   "filtered": 1,
+   "by_country": {
+    "AU": 1,
+    "JP": 74,
+    "CN": 7
+   },
+   "ran": true
   },
   "+ひかるミュウ": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 10,
+   "new": 8,
+   "dupes": 2,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 8
+   },
+   "ran": true
   },
   "+pokemon eevee (bw94,\"bw 94\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 6,
+   "new": 5,
+   "dupes": 1,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "AU": 3,
+    "JP": 2
+   },
+   "ran": true
   },
   "+pokemon porygon2 085/106": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 33,
+   "new": 28,
+   "dupes": 4,
+   "filtered": 1,
+   "by_country": {
+    "AU": 7,
+    "JP": 21
+   },
+   "ran": true
   },
   "+pokemon charizard ex (xy121,\"xy 121\")": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 34,
+   "new": 19,
+   "dupes": 14,
+   "filtered": 1,
+   "by_country": {
+    "AU": 17,
+    "JP": 2
+   },
+   "ran": true
   },
   "+pokemon southern islands (holo,promo,psa,cgc)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 340,
+   "new": 247,
+   "dupes": 81,
+   "filtered": 12,
+   "by_country": {
+    "AU": 63,
+    "JP": 183,
+    "CN": 1
+   },
+   "ran": true
   },
   "+pokemon japanese (southern island,southern islands) promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 313,
+   "new": 78,
+   "dupes": 232,
+   "filtered": 3,
+   "by_country": {
+    "AU": 2,
+    "JP": 76
+   },
+   "ran": true
   },
   "+pokemon mew (southern island,southern islands,\"r.i.\",\"no.151\") -mewtwo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 371,
+   "new": 119,
+   "dupes": 230,
+   "filtered": 22,
+   "by_country": {
+    "AU": 13,
+    "JP": 106
+   },
+   "ran": true
   },
   "+pokemon japanese (r.i.,\"rainbow island\",\"tropical island\") promo 1999": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 55,
+   "new": 7,
+   "dupes": 48,
    "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "by_country": {
+    "JP": 7
+   },
+   "ran": true
   },
   "+南の島 ポケモンカード": {
    "returned": 0,
@@ -2115,23 +3022,32 @@
    "dupes": 0,
    "filtered": 0,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "+pokemon japanese (\"striking back mewtwo\",逆襲のミュウツー) (10th,movie,promo)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 57,
+   "new": 25,
+   "dupes": 23,
+   "filtered": 9,
+   "by_country": {
+    "AU": 2,
+    "JP": 23
+   },
+   "ran": true
   },
   "+pokemon korean (ditto,metamong) promo": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
-   "filtered": 0,
-   "by_country": {},
-   "ran": false
+   "returned": 444,
+   "new": 251,
+   "dupes": 183,
+   "filtered": 10,
+   "by_country": {
+    "AU": 8,
+    "JP": 55,
+    "CN": 2,
+    "SG": 1,
+    "KR": 185
+   },
+   "ran": true
   },
   "+메타몽 (프로모,promo) 포켓몬": {
    "returned": 0,
@@ -2139,14 +3055,16 @@
    "dupes": 0,
    "filtered": 0,
    "by_country": {},
-   "ran": false
+   "ran": true
   },
   "+pokemon bellossom (3/111,\"neo genesis\") (psa,cgc,bgs)": {
-   "returned": 0,
-   "new": 0,
-   "dupes": 0,
+   "returned": 8,
+   "new": 3,
+   "dupes": 5,
    "filtered": 0,
-   "by_country": {},
+   "by_country": {
+    "AU": 3
+   },
    "ran": false
   },
   "+pokemon japanese (bellossom,キレイハナ) neo (psa,cgc,bgs)": {
