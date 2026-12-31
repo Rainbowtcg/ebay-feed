@@ -1,6 +1,6 @@
 {
  "note": "Card values in A$ by grade. tg: rows come from the Slab Finder's TG benchmarks; others from PriceCharting (US$ x 1.4232). Edit or add entries freely: num = card number as printed (leading zeros dropped, or No.151 for old Japanese), words = name words that must all be in the title, keys = set words (any one must be in the title; empty = number is enough), first = 1st Edition only, rev = reverse/mirror only. slab = played-copy grading targets: low = typical low-grade (lowg) sale A$, mid = PSA 7 sale A$; the feed lists raw copies where grading clears fees.",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "cards": [
   {
    "id": "tg:Fossil 1st Edition Hypno 8/62",
@@ -93699,10 +93699,36 @@
    "checked": "2026-12-30",
    "src": "PokeInvest 2026-12-30 (sold-price medians)",
    "pi": "https://www.pokeinvest.io/card/furious-fists/hawlucha-ex-64"
+  },
+  {
+   "id": "pi:EN:84573",
+   "label": "Dark Charizard 21 21/82",
+   "lang": "EN",
+   "num": "21/82",
+   "words": [
+    "dark",
+    "charizard"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 77,
+    "PSA 10": 2899,
+    "PSA 9": 416,
+    "PSA 8": 204,
+    "PSA 7": 168
+   },
+   "auto": 1,
+   "thin": [],
+   "checked": "2026-12-31",
+   "src": "PokeInvest 2026-12-31 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/team-rocket/dark-charizard-21"
   }
  ],
  "rate": {
-  "usd_aud": 1.5377,
+  "usd_aud": 1.5448,
   "source": "open.er-api.com"
  }
 }

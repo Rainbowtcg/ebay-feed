@@ -1,9 +1,9 @@
 {
-"generated": "2026-12-30T23:23+00:00",
+"generated": "2026-12-31T18:15+00:00",
 "waiting": [
-1,
-0,
-0
+3,
+5,
+4
 ],
 "items": {
 "800933810303": {
@@ -380,21 +380,6 @@
 "next": 97,
 "cn": 268,
 "title_hi": 3
-},
-"168562753378": {
-"day": "2026-12-27",
-"v": "match",
-"why": "under value",
-"p": 199.0,
-"shows": "Flareon 3 3/64",
-"set": "Jungle",
-"lo": 162,
-"hi": 520,
-"pid": 45129,
-"n": 291,
-"next": 302,
-"cn": 291,
-"title_hi": 520
 },
 "168936736559": {
 "day": "2026-12-27",
@@ -1112,20 +1097,6 @@
 "next": 0,
 "cn": 0
 },
-"801018544915": {
-"day": "2026-12-27",
-"v": "other",
-"why": "title: 135/103 is Mega Golisopod ex 135 103, not Mew",
-"p": 35.0,
-"shows": "Mew ex 158 128 158/128",
-"set": "ME: 30th Celebration",
-"lo": 40,
-"hi": 40,
-"pid": 696688,
-"n": 110,
-"next": 31,
-"cn": 0
-},
 "336851701001": {
 "day": "2026-12-27",
 "v": "match",
@@ -1382,34 +1353,6 @@
 "next": 30,
 "cn": 0
 },
-"960054595531": {
-"day": "2026-12-27",
-"v": "other",
-"why": "title: 1/25 is Bulbasaur 1 25, not Charizard",
-"p": 95.0,
-"shows": "Charizard and Braixen GX 22/236",
-"set": "SM - Cosmic Eclipse",
-"lo": 62,
-"hi": 62,
-"pid": 200351,
-"n": 227,
-"next": 71,
-"cn": 0
-},
-"800333993094": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 46/217 is Snorunt 046 217, not Ducklett",
-"p": 4.45,
-"shows": "Ducklett 46/196",
-"set": "SWSH11: Lost Origin",
-"lo": 3,
-"hi": 3,
-"pid": 283920,
-"n": 382,
-"next": 72,
-"cn": 0
-},
 "860193252140": {
 "day": "2026-12-27",
 "v": "other",
@@ -1466,34 +1409,6 @@
 "next": 54,
 "cn": 0
 },
-"800333993070": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 24/217 is Ethans Magcargo 024 217, not Litwick",
-"p": 4.45,
-"shows": "Litwick 24/196",
-"set": "SWSH11: Lost Origin",
-"lo": 3,
-"hi": 3,
-"pid": 283895,
-"n": 332,
-"next": 124,
-"cn": 0
-},
-"800333993127": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 86/217 is Mismagius, not Machop",
-"p": 4.45,
-"shows": "Machop 86/196",
-"set": "SWSH11: Lost Origin",
-"lo": 3,
-"hi": 3,
-"pid": 283971,
-"n": 316,
-"next": 128,
-"cn": 0
-},
 "820085802372": {
 "day": "2026-12-27",
 "v": "other",
@@ -1534,40 +1449,6 @@
 "pid": 87382,
 "n": 418,
 "next": 83,
-"cn": 0
-},
-"278435158063": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "title: 183/165 is Charizard ex 183 165, not Mewtwo",
-"p": 129.95
-},
-"800545780926": {
-"day": "2026-12-27",
-"v": "other",
-"why": "title: 71/147 is Lucario, not Minun",
-"p": 74.9,
-"shows": "Minun 37/100",
-"set": "Pt3: Beat of the Frontier",
-"lo": 20,
-"hi": 20,
-"pid": 607466,
-"n": 160,
-"next": 65,
-"cn": 0
-},
-"800333993158": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 114/217 is Stunfisk ex 114 217, not Murkrow",
-"p": 4.45,
-"shows": "Murkrow 114/196",
-"set": "SWSH11: Lost Origin",
-"lo": 3,
-"hi": 3,
-"pid": 284011,
-"n": 399,
-"next": 171,
 "cn": 0
 },
 "397864277085": {
@@ -1638,20 +1519,6 @@
 "next": 48,
 "cn": 0
 },
-"178262592007": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 13/146 is Quilladin, not Chandelure",
-"p": 5.09,
-"shows": "Chandelure 13/145",
-"set": "SM - Guardians Rising",
-"lo": 3,
-"hi": 3,
-"pid": 130759,
-"n": 298,
-"next": 95,
-"cn": 0
-},
 "267755454053": {
 "day": "2026-12-27",
 "v": "unsure",
@@ -1712,20 +1579,6 @@
 "next": 57,
 "cn": 0
 },
-"800333993060": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 11/217 is Wurmple, not Seedot",
-"p": 4.45,
-"shows": "Seedot 11/196",
-"set": "SWSH11: Lost Origin",
-"lo": 3,
-"hi": 3,
-"pid": 283875,
-"n": 340,
-"next": 90,
-"cn": 0
-},
 "840016717094": {
 "day": "2026-12-27",
 "v": "match",
@@ -1766,20 +1619,6 @@
 "pid": 89601,
 "n": 633,
 "next": 51,
-"cn": 0
-},
-"800431955880": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 6/88 is Serperior, not Spinarak",
-"p": 4.45,
-"shows": "Spinarak 6/78",
-"set": "Pokemon GO",
-"lo": 3,
-"hi": 3,
-"pid": 276944,
-"n": 187,
-"next": 76,
 "cn": 0
 },
 "257022204290": {
@@ -2012,20 +1851,6 @@
 "next": 24,
 "cn": 0
 },
-"406889142366": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 27/78 is Pikachu 27, not Mew",
-"p": 276.4,
-"shows": "Mew 27/78",
-"set": "XY10: Awakening Psychic King",
-"lo": 70,
-"hi": 70,
-"pid": 602911,
-"n": 154,
-"next": 156,
-"cn": 0
-},
 "128202675098": {
 "day": "2026-12-27",
 "v": "other",
@@ -2038,20 +1863,6 @@
 "pid": 234284,
 "n": 469,
 "next": 128,
-"cn": 0
-},
-"406889027493": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 27/78 is Pikachu 27, not Mew",
-"p": 276.01,
-"shows": "Mew 27/78",
-"set": "XY10: Awakening Psychic King",
-"lo": 70,
-"hi": 70,
-"pid": 602911,
-"n": 154,
-"next": 156,
 "cn": 0
 },
 "377677659596": {
@@ -2710,12 +2521,6 @@
 "why": "vague title",
 "p": 8.94
 },
-"128267952364": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "vague title",
-"p": 214.99
-},
 "920282197169": {
 "day": "2026-12-27",
 "v": "unsure",
@@ -3325,20 +3130,6 @@
 "cn": 178,
 "title_hi": 198
 },
-"168938900267": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 80/100 is Voltorb 80, not Noibat",
-"p": 3.19,
-"shows": "Noibat 80/100",
-"set": "SV9: Battle Partners",
-"lo": 3,
-"hi": 3,
-"pid": 614931,
-"n": 487,
-"next": 72,
-"cn": 0
-},
 "407457314992": {
 "day": "2026-12-27",
 "v": "other",
@@ -3352,21 +3143,6 @@
 "n": 100,
 "next": 23,
 "cn": 0
-},
-"920290476881": {
-"day": "2026-12-27",
-"v": "unsure",
-"why": "under value",
-"p": 23.0,
-"shows": "Palkia LVX DP18 DP18",
-"set": "Diamond and Pearl Promos",
-"lo": 115,
-"hi": 115,
-"pid": 87920,
-"n": 159,
-"next": 209,
-"cn": 204,
-"title_hi": 355
 },
 "840252982268": {
 "day": "2026-12-27",
@@ -3402,20 +3178,6 @@
 "next": 270,
 "cn": 270,
 "title_hi": 198
-},
-"198885661842": {
-"day": "2026-12-27",
-"v": "match",
-"why": "vague title",
-"p": 19.95,
-"shows": "Gardevoir 57/99",
-"set": "Next Destinies",
-"lo": 41,
-"hi": 59,
-"pid": 85637,
-"n": 94,
-"next": 39,
-"cn": 0
 },
 "407458704768": {
 "day": "2026-12-27",
@@ -3517,20 +3279,6 @@
 "next": 34,
 "cn": 0
 },
-"820419479000": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 33/95 is Snorlax, not Gengar",
-"p": 598.69,
-"shows": "Gengar 33/95",
-"set": "SM10: Double Blaze",
-"lo": 33,
-"hi": 33,
-"pid": 573631,
-"n": 198,
-"next": 89,
-"cn": 0
-},
 "801087588226": {
 "day": "2026-12-27",
 "v": "match",
@@ -3572,20 +3320,6 @@
 "pid": 573631,
 "n": 330,
 "next": 119,
-"cn": 0
-},
-"358805750454": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 26.99,
-"shows": "Zarude 090 081 90/81",
-"set": "M5: Abyss Eye",
-"lo": 3,
-"hi": 3,
-"pid": 695004,
-"n": 75,
-"next": 32,
 "cn": 0
 },
 "880238743131": {
@@ -3643,20 +3377,6 @@
 "pid": 573631,
 "n": 233,
 "next": 73,
-"cn": 0
-},
-"147584148994": {
-"day": "2026-12-27",
-"v": "other",
-"why": "vague title",
-"p": 11.5,
-"shows": "Quaquaval 054 198 Sparkle Holo 54/198",
-"set": "Miscellaneous Cards & Products",
-"lo": 7,
-"hi": 7,
-"pid": 620555,
-"n": 196,
-"next": 66,
 "cn": 0
 },
 "920193013434": {
@@ -3727,20 +3447,6 @@
 "pid": 609406,
 "n": 38,
 "next": 28,
-"cn": 0
-},
-"198892417042": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 35/92 is Haunter, not Budew",
-"p": 96.9,
-"shows": "Budew 35/92",
-"set": "Intense Fight in the Destroyed Sky",
-"lo": 11,
-"hi": 15,
-"pid": 608116,
-"n": 181,
-"next": 34,
 "cn": 0
 },
 "206785101520": {
@@ -3853,48 +3559,6 @@
 "pid": 608440,
 "n": 43,
 "next": 30,
-"cn": 0
-},
-"206792413315": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 33/95 is Snorlax, not Gengar",
-"p": 140.77,
-"shows": "Gengar 33/95",
-"set": "SM10: Double Blaze",
-"lo": 33,
-"hi": 33,
-"pid": 573631,
-"n": 169,
-"next": 44,
-"cn": 0
-},
-"406888734112": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 33/95 is Snorlax, not Gengar",
-"p": 136.99,
-"shows": "Gengar 33/95",
-"set": "SM10: Double Blaze",
-"lo": 33,
-"hi": 33,
-"pid": 573631,
-"n": 320,
-"next": 124,
-"cn": 0
-},
-"406888501349": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 33/95 is Snorlax, not Gengar",
-"p": 136.99,
-"shows": "Gengar 33/95",
-"set": "SM10: Double Blaze",
-"lo": 33,
-"hi": 33,
-"pid": 573631,
-"n": 320,
-"next": 124,
 "cn": 0
 },
 "800482246246": {
@@ -4135,34 +3799,6 @@
 "next": 143,
 "cn": 0
 },
-"138027539521": {
-"day": "2026-12-27",
-"v": "other",
-"why": "title: 44/82 is Dark Rapidash, not Slowpoke",
-"p": 112.87,
-"shows": "Slowpoke 80/112",
-"set": "EX FireRed & LeafGreen",
-"lo": 31,
-"hi": 159,
-"pid": 89327,
-"n": 190,
-"next": 25,
-"cn": 0
-},
-"377700343339": {
-"day": "2026-12-27",
-"v": "match",
-"why": "title: 34/193 is Fuecoco 034 193, not Articuno",
-"p": 434.1,
-"shows": "Team Rockets Articuno Team Rocket Pattern 34/193",
-"set": "M2a: High Class Pack: MEGA Dream ex",
-"lo": 3,
-"hi": 3,
-"pid": 665950,
-"n": 178,
-"next": 54,
-"cn": 0
-},
 "377612360966": {
 "day": "2026-12-27",
 "v": "match",
@@ -4191,21 +3827,6 @@
 "next": 82,
 "cn": 0
 },
-"168952882260": {
-"day": "2026-12-28",
-"v": "cheaper",
-"why": "under value",
-"p": 30.0,
-"shows": "Shining Celebi 106/105",
-"set": "ME: 30th Celebration Classic Collection",
-"lo": 22,
-"hi": 22,
-"pid": 716205,
-"n": 137,
-"next": 24,
-"cn": 105,
-"title_hi": 1459
-},
 "366908756024": {
 "day": "2026-12-28",
 "v": "other",
@@ -4233,21 +3854,6 @@
 "n": 57,
 "next": 39,
 "cn": 0
-},
-"820535309689": {
-"day": "2026-12-28",
-"v": "unsure",
-"why": "under value",
-"p": 49.91,
-"shows": "Palkia LVX 106/106",
-"set": "ME: 30th Celebration Classic Collection",
-"lo": 10,
-"hi": 10,
-"pid": 716203,
-"n": 261,
-"next": 288,
-"cn": 288,
-"title_hi": 356
 },
 "358620448462": {
 "day": "2026-12-28",
@@ -4722,34 +4328,6 @@
 "next": 66,
 "cn": 0
 },
-"138032587297": {
-"day": "2026-12-29",
-"v": "other",
-"why": "title: 31/70 is Wishiwashi, not Kyogre",
-"p": 197.76,
-"shows": "Kyogre EX 8/49",
-"set": "M Master Deck Build Box Speed Style",
-"lo": 3,
-"hi": 3,
-"pid": 606475,
-"n": 338,
-"next": 103,
-"cn": 0
-},
-"147584310904": {
-"day": "2026-12-29",
-"v": "unsure",
-"why": "vague title",
-"p": 9.9,
-"shows": "Revavroom 008 Prerelease Staff #8",
-"set": "SV: Scarlet & Violet Promo Cards",
-"lo": 68,
-"hi": 68,
-"pid": 515203,
-"n": 154,
-"next": 171,
-"cn": 0
-},
 "389925806390": {
 "day": "2026-12-29",
 "v": "match",
@@ -4855,20 +4433,6 @@
 "next": 24,
 "cn": 0
 },
-"801099902459": {
-"day": "2026-12-30",
-"v": "other",
-"why": "title: 237/193 is Bellibolt ex 237 193, not Mewtwo",
-"p": 529.03,
-"shows": "Team Rockets Mewtwo ex 125 098 125/98",
-"set": "SV10: The Glory of Team Rocket",
-"lo": 525,
-"hi": 525,
-"pid": 629066,
-"n": 116,
-"next": 49,
-"cn": 0
-},
 "227684821303": {
 "day": "2026-12-30",
 "v": "other",
@@ -4897,20 +4461,6 @@
 "next": 39,
 "cn": 300,
 "title_hi": 3
-},
-"801099902932": {
-"day": "2026-12-30",
-"v": "other",
-"why": "title: 237/193 is Bellibolt ex 237 193, not Mewtwo",
-"p": 554.59,
-"shows": "Team Rockets Mewtwo ex 125 098 125/98",
-"set": "SV10: The Glory of Team Rocket",
-"lo": 525,
-"hi": 525,
-"pid": 629066,
-"n": 110,
-"next": 47,
-"cn": 0
 },
 "920307867360": {
 "day": "2026-12-30",
@@ -5140,6 +4690,176 @@
 "next": 214,
 "cn": 214,
 "title_hi": 79
+},
+"287800640724": {
+"day": "2026-12-31",
+"v": "unsure",
+"why": "under value",
+"p": 20.0,
+"shows": "Machamp 15/110",
+"set": "Legendary Collection",
+"lo": 89,
+"hi": 618,
+"pid": 86957,
+"n": 328,
+"next": 388,
+"cn": 388,
+"title_hi": 176
+},
+"168959216373": {
+"day": "2026-12-31",
+"v": "other",
+"why": "title: 1/25 is Bulbasaur 1 25, not Charizard",
+"p": 95.0,
+"shows": "Charizard and Braixen GX 22/236",
+"set": "SM - Cosmic Eclipse",
+"lo": 63,
+"hi": 63,
+"pid": 200351,
+"n": 227,
+"next": 71,
+"cn": 0
+},
+"880172682685": {
+"day": "2026-12-31",
+"v": "match",
+"why": "vague title",
+"p": 49.99,
+"shows": "Mew 8 8/53",
+"set": "WoTC Promo",
+"lo": 16,
+"hi": 16,
+"pid": 87394,
+"n": 68,
+"next": 17,
+"cn": 0
+},
+"801054157212": {
+"day": "2026-12-31",
+"v": "match",
+"why": "under value",
+"p": 2442.45,
+"shows": "Snorlax LVX 127 DP P 127/DP-P",
+"set": "DP-P Promotional cards",
+"lo": 3,
+"hi": 3,
+"pid": 613327,
+"n": 301,
+"next": 75,
+"cn": 301,
+"title_hi": 3
+},
+"820546558433": {
+"day": "2026-12-31",
+"v": "other",
+"why": "title: RC9/RC32 is Raichu, not Swirlix",
+"p": 29.95,
+"shows": "Swirlix RC19/RC32",
+"set": "Generations: Radiant Collection",
+"lo": 29,
+"hi": 29,
+"pid": 113761,
+"n": 250,
+"next": 100,
+"cn": 0
+},
+"168956686283": {
+"day": "2026-12-31",
+"v": "match",
+"why": "vague title",
+"p": 18.95,
+"shows": "Mew 8 8/53",
+"set": "WoTC Promo",
+"lo": 16,
+"hi": 16,
+"pid": 87394,
+"n": 279,
+"next": 68,
+"cn": 0
+},
+"128278223619": {
+"day": "2026-12-31",
+"v": "match",
+"why": "under value",
+"p": 661.05,
+"shows": "Celebi 001 036 1/36",
+"set": "CP5: Mythical & Legendary Dream Shine Collection",
+"lo": 3,
+"hi": 3,
+"pid": 606026,
+"n": 424,
+"next": 172,
+"cn": 0
+},
+"920223960208": {
+"day": "2026-12-31",
+"v": "match",
+"why": "title: 4/90 is Gliscor, not Tangrowth",
+"p": 50.52,
+"shows": "Tangrowth LVX 4/90",
+"set": "Pt4: Advent of Arceus",
+"lo": 15,
+"hi": 15,
+"pid": 607726,
+"n": 299,
+"next": 86,
+"cn": 0
+},
+"168906853448": {
+"day": "2026-12-31",
+"v": "other",
+"why": "vague title",
+"p": 209.52,
+"shows": "Ancient Mew #1",
+"set": "Miscellaneous Cards & Products",
+"lo": 192,
+"hi": 192,
+"pid": 108589,
+"n": 233,
+"next": 17,
+"cn": 0
+},
+"336968964471": {
+"day": "2026-12-31",
+"v": "match",
+"why": "title: 86/78 is Mewtwo VSTAR 86 Secret, not Drowzee",
+"p": 292.28,
+"shows": "Drowzee 086 078 86/78",
+"set": "SV1V: Violet ex",
+"lo": 22,
+"hi": 22,
+"pid": 568312,
+"n": 197,
+"next": 86,
+"cn": 0
+},
+"128279162832": {
+"day": "2026-12-31",
+"v": "other",
+"why": "vague title",
+"p": 209.99,
+"shows": "Ancient Mew #1",
+"set": "Miscellaneous Cards & Products",
+"lo": 192,
+"hi": 192,
+"pid": 108589,
+"n": 55,
+"next": 32,
+"cn": 0
+},
+"336972129343": {
+"day": "2026-12-31",
+"v": "unsure",
+"why": "title: 79/193 is Bellibolt ex 079 193, not Mimikyu",
+"p": 202.21,
+"shows": "Team Rockets Mimikyu 097 217 Team Rocket 97/217",
+"set": "ME: Ascended Heroes",
+"lo": 3,
+"hi": 3,
+"pid": 676929,
+"n": 68,
+"next": 116,
+"cn": 0
 }
 }
 }

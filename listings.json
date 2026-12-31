@@ -1,10 +1,25 @@
 {
- "generated": "2026-12-31T17:56+00:00",
+ "generated": "2026-12-31T17:59+00:00",
  "count": 43650,
- "calls": 2877,
- "partial": true,
+ "calls": 3175,
+ "damaged_flagged": 4358,
+ "unverified": 6259,
  "searches_done": "253/380",
+ "carried_over": 17480,
+ "budget_stop": true,
+ "quota_stop": false,
  "bad_lines": [],
+ "extra_pages": 0,
+ "extra_new": 0,
+ "rested": 0,
+ "pawn_sellers": [
+  "cashstop",
+  "longjettypawnbrokers",
+  "mega-cash",
+  "megacashselect",
+  "megacashsouthwindsor",
+  "theballaratpawnshop"
+ ],
  "query_stats": {
   "+pokemon (zapdos,moltres) (15/62,12/62) (1st,first) @c=AU,JP": {
    "returned": 10,
@@ -3873,7 +3888,7 @@
    "ran": false
   }
  },
- "note": "Saved partway through today's run: searches not reached yet show yesterday's listings (stale=1).",
+ "note": "Pre-filtered by title and eBay Card Condition. Cheap raw outliers had their item page read (checked=1); others still need a look before buying.",
  "items": [
   {
    "id": "820260364307",
@@ -5156,7 +5171,9 @@
    "made": "2026-10-19",
    "imgs": 7,
    "img": "hzAAAeSwm4FrBl7U",
-   "flag": ""
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "880146865600",
@@ -9358,7 +9375,9 @@
    "made": "2026-11-09",
    "imgs": 4,
    "img": "tz8AAeSwMllq8cio",
-   "flag": ""
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "307310262679",
@@ -12885,7 +12904,9 @@
    "made": "2026-07-15",
    "imgs": 4,
    "img": "YJQAAeSw~F1p~a4I",
-   "flag": ""
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "178045293864",
@@ -12909,7 +12930,9 @@
    "made": "2026-04-13",
    "imgs": 3,
    "img": "IuQAAeSwAaFp3Kr3",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "880016599530",
@@ -22106,7 +22129,9 @@
    "made": "2026-10-25",
    "imgs": 5,
    "img": "mtIAAeSwDVlrEAek",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "840047220378",
@@ -27251,7 +27276,9 @@
    "made": "2026-11-30",
    "imgs": 2,
    "img": "baoAAeSwiwZrNJlS",
-   "flag": ""
+   "flag": "damage: played",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "168802570627",
@@ -28692,7 +28719,9 @@
    "made": "2026-11-08",
    "imgs": 3,
    "img": "fUcAAeSwKnFq8JrJ",
-   "flag": ""
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "800815648563",
@@ -30625,7 +30654,9 @@
    "made": "2026-12-05",
    "imgs": 2,
    "img": "5DkAAeSweQFrFDJy",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "880064957340",
@@ -30650,7 +30681,9 @@
    "made": "2026-10-30",
    "imgs": 5,
    "img": "GH4AAeSw26lq5JLz",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "880186481067",
@@ -30675,7 +30708,9 @@
    "made": "2026-12-07",
    "imgs": 6,
    "img": "OzMAAeSwVoBrFpDf",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "307262833599",
@@ -33350,7 +33385,9 @@
    "made": "2026-12-21",
    "imgs": 2,
    "img": "9n8AAeSw8XFq6Und",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 7"
   },
   {
    "id": "820156633970",
@@ -33650,7 +33687,9 @@
    "made": "2026-10-30",
    "imgs": 2,
    "img": "B8wAAeSwrVJrAdIh",
-   "flag": ""
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "880028221431",
@@ -34732,7 +34771,8 @@
    "made": "2026-11-16",
    "imgs": 2,
    "img": "y8MAAeSwL~lq-5Ny",
-   "flag": ""
+   "flag": "",
+   "checked": 1
   },
   {
    "id": "940098054667",
@@ -36776,7 +36816,9 @@
    "made": "2026-11-06",
    "imgs": 2,
    "img": "EugAAeSw87Vq7Ynq",
-   "flag": ""
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "880133054625",
@@ -37047,7 +37089,9 @@
    "made": "2026-10-30",
    "imgs": 3,
    "img": "JjkAAeSw0A1q5I7x",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "880041027167",
@@ -37148,7 +37192,9 @@
    "made": "2026-11-06",
    "imgs": 2,
    "img": "-RUAAeSw67hq7YhQ",
-   "flag": ""
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "880251091546",
@@ -37650,7 +37696,9 @@
    "made": "2026-11-09",
    "imgs": 2,
    "img": "mPcAAeSw0GhrC8Wh",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "314519261641",
@@ -91737,7 +91785,9 @@
    "made": "2026-12-28",
    "imgs": 2,
    "img": "e4AAAeSwzOhrMiCI",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "137847407679",
@@ -92336,7 +92386,9 @@
    "made": "2026-12-19",
    "imgs": 2,
    "img": "wN0AAeSwZftrJr3q",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better:"
   },
   {
    "id": "137888899061",
@@ -93793,7 +93845,9 @@
    "made": "2026-12-28",
    "imgs": 6,
    "img": "Wi4AAeSwl5trMiy5",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "407461373314",
@@ -93818,7 +93872,9 @@
    "made": "2026-12-28",
    "imgs": 6,
    "img": "0zYAAeSwkJFrMidk",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "227138414934",
@@ -93843,7 +93899,9 @@
    "made": "2025-12-19",
    "imgs": 2,
    "img": "gqEAAeSwGtBpRWiW",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "227585118515",
@@ -93893,7 +93951,9 @@
    "made": "2026-11-30",
    "imgs": 10,
    "img": "WcEAAeSwSexrDXRl",
-   "flag": ""
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "336893717417",
@@ -97444,7 +97504,9 @@
    "made": "2026-12-27",
    "imgs": 2,
    "img": "kl0AAeSwdDtrMKsR",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly Played (Excellent):"
   },
   {
    "id": "198900672915",
@@ -103314,7 +103376,9 @@
    "made": "2026-11-19",
    "imgs": 2,
    "img": "4sMAAeSw3L5q~xgg",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "287490880616",
@@ -106306,7 +106370,9 @@
    "made": "2026-11-20",
    "imgs": 2,
    "img": "KQAAAeSwCZ5rBs6y",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better:"
   },
   {
    "id": "307138922851",
@@ -108103,7 +108169,9 @@
    "made": "2026-07-26",
    "imgs": 2,
    "img": "jT0AAeSwNwVqZcOO",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "800492134545",
@@ -108250,7 +108318,9 @@
    "made": "2026-11-18",
    "imgs": 2,
    "img": "5y4AAeSwUXpqkULb",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "168902194889",
@@ -113632,7 +113702,9 @@
    "made": "2026-12-28",
    "imgs": 1,
    "img": "ejgAAeSwnsNrMtOC",
-   "flag": ""
+   "flag": "damage: damage",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "198836612208",
@@ -113657,7 +113729,9 @@
    "made": "2026-12-01",
    "imgs": 2,
    "img": "Nu0AAeSwS6FrDj5k",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "237253195247",
@@ -113731,7 +113805,9 @@
    "made": "2026-12-15",
    "imgs": 10,
    "img": "mQEAAeSw3dJrIdHC",
-   "flag": ""
+   "flag": "damage: wear",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "227657188795",
@@ -113780,7 +113856,9 @@
    "made": "2026-12-10",
    "imgs": 6,
    "img": "i-cAAeSwQlhrGxDa",
-   "flag": "unverified"
+   "flag": "damage: lp",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "128261412289",
@@ -113804,7 +113882,9 @@
    "made": "2026-12-20",
    "imgs": 2,
    "img": "NBoAAeSwoa1rJ9eV",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "327525850718",
@@ -113853,7 +113933,9 @@
    "made": "2026-12-20",
    "imgs": 2,
    "img": "OnoAAeSwhfFrKFvb",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "800777517982",
@@ -113878,7 +113960,9 @@
    "made": "2026-10-10",
    "imgs": 2,
    "img": "~DEAAeSw0~tqyZZI",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "287700268369",
@@ -115391,7 +115475,9 @@
    "made": "2026-12-07",
    "imgs": 10,
    "img": "AagAAeSw8Q9rFkla",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "178324126668",
@@ -128622,7 +128708,9 @@
    "made": "2026-09-26",
    "imgs": 2,
    "img": "ENkAAeSwGAhqt5F6",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "117588021497",
@@ -131680,7 +131768,9 @@
    "made": "2025-10-28",
    "imgs": 1,
    "img": "ql8AAeSwyj9pAFHZ",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "287688314788",
@@ -134975,7 +135065,9 @@
    "made": "2025-06-28",
    "imgs": 2,
    "img": "pdMAAeSwJR5oX9is",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "960309617167",
@@ -137287,7 +137379,9 @@
    "made": "2026-12-27",
    "imgs": 2,
    "img": "STQAAeSwwtRrMKsQ",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly Played (Excellent):"
   },
   {
    "id": "147703198808",
@@ -137312,7 +137406,9 @@
    "made": "2026-11-29",
    "imgs": 10,
    "img": "nAoAAeSwTh1rC492",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "336937526346",
@@ -139015,7 +139111,9 @@
    "made": "2026-04-06",
    "imgs": 2,
    "img": "T08AAeSwk4pp00Vc",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "398313208622",
@@ -143171,7 +143269,8 @@
    "made": "2026-12-20",
    "imgs": 22,
    "img": "60sAAeSwz6hq9rtJ",
-   "flag": "unverified"
+   "flag": "unverified",
+   "checked": 1
   },
   {
    "id": "277657317564",
@@ -147136,7 +147235,9 @@
    "made": "2026-11-30",
    "imgs": 4,
    "img": "VrEAAeSwizZqXG0X",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "168911001236",
@@ -147258,7 +147359,9 @@
    "made": "2026-10-19",
    "imgs": 12,
    "img": "68QAAeSwQV1q1Wv3",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "801039992871",
@@ -147307,7 +147410,9 @@
    "made": "2026-07-06",
    "imgs": 2,
    "img": "-AYAAeSwBoFqS72B",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily Played (Poor):"
   },
   {
    "id": "158076541405",
@@ -147403,7 +147508,9 @@
    "made": "2026-03-23",
    "imgs": 2,
    "img": "l2gAAeSwaItpwMpC",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better:"
   },
   {
    "id": "287824921752",
@@ -148586,7 +148693,9 @@
    "made": "2026-10-26",
    "imgs": 4,
    "img": "Uj4AAeSw0VRq3z5a",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "237144263517",
@@ -152321,7 +152430,9 @@
    "made": "2026-10-24",
    "imgs": 14,
    "img": "VQIAAeSwirxq3BFg",
-   "flag": "unverified"
+   "flag": "damage: creas",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "327306752155",
@@ -153112,7 +153223,9 @@
    "made": "2026-10-30",
    "imgs": 2,
    "img": "TKsAAeSwKLdq5CsX",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "137957796289",
@@ -153136,7 +153249,9 @@
    "made": "2026-11-24",
    "imgs": 2,
    "img": "HM0AAeSwEmJrBRF3",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "128162041287",
@@ -153161,7 +153276,9 @@
    "made": "2026-10-29",
    "imgs": 2,
    "img": "wmsAAeSwLLRq4uXA",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "168881884852",
@@ -153212,7 +153329,9 @@
    "made": "2026-09-22",
    "imgs": 2,
    "img": "TfkAAeSwPepqsguh",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better:"
   },
   {
    "id": "227446891062",
@@ -153237,7 +153356,9 @@
    "made": "2026-07-25",
    "imgs": 5,
    "img": "tcsAAeSwE55qZHRq",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "407451595109",
@@ -153261,7 +153382,9 @@
    "made": "2026-12-23",
    "imgs": 2,
    "img": "~j4AAeSwFYRrKz7E",
-   "flag": ""
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "237237318365",
@@ -153311,7 +153434,9 @@
    "made": "2026-09-05",
    "imgs": 2,
    "img": "CLYAAeSw9TBqrgiA",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "800612079356",
@@ -153336,7 +153461,9 @@
    "made": "2026-09-04",
    "imgs": 2,
    "img": "A1gAAeSwNXNqmtQY",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "880034574047",
@@ -153360,7 +153487,9 @@
    "made": "2026-10-20",
    "imgs": 2,
    "img": "ueIAAeSwbM1q12ty",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better"
   },
   {
    "id": "204917712179",
@@ -153410,7 +153539,9 @@
    "made": "2026-12-17",
    "imgs": 7,
    "img": "Xq0AAeSwC-xrI6Xa",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "398313866590",
@@ -155720,7 +155851,9 @@
    "made": "2026-08-07",
    "imgs": 2,
    "img": "7egAAeSw1WFqdZ3D",
-   "flag": ""
+   "flag": "damage: creas",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better:"
   },
   {
    "id": "820310249095",
@@ -158509,7 +158642,9 @@
    "made": "2026-12-06",
    "imgs": 4,
    "img": "lLMAAeSw9nFrFUtV",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "227152491440",
@@ -162669,7 +162804,9 @@
    "made": "2026-11-09",
    "imgs": 2,
    "img": "krcAAeSww45qmBfd",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "940199943235",
@@ -169467,7 +169604,9 @@
    "made": "2026-12-30",
    "imgs": 10,
    "img": "hsgAAeSwYf9rNMfe",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "128258010724",
@@ -173445,7 +173584,9 @@
    "made": "2026-06-28",
    "imgs": 2,
    "img": "s-MAAeSw7uhqQLFd",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately Played (Very Good):"
   },
   {
    "id": "860124475538",
@@ -173469,7 +173610,9 @@
    "made": "2026-11-08",
    "imgs": 2,
    "img": "aqsAAeSwcI9q8GYL",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately Played (Very Good):"
   },
   {
    "id": "117582189845",
@@ -177295,7 +177438,9 @@
    "made": "2026-10-29",
    "imgs": 3,
    "img": "NvUAAeSweZpq4xPw",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "127707996785",
@@ -178121,7 +178266,9 @@
    "made": "2026-12-08",
    "imgs": 2,
    "img": "2GIAAeSwAahrF2kr",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "168951779061",
@@ -178705,7 +178852,9 @@
    "made": "2026-12-23",
    "imgs": 2,
    "img": "BFoAAeSwGJhrK0o3",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "820219423822",
@@ -185758,7 +185907,9 @@
    "made": "2026-11-01",
    "imgs": 11,
    "img": "kdYAAeSwpbJq8yBn",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "155883575998",
@@ -224555,7 +224706,9 @@
    "made": "2026-09-29",
    "imgs": 6,
    "img": "VYAAAeSwZ2Zquybj",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "127943142845",
@@ -229950,7 +230103,9 @@
    "made": "2026-08-07",
    "imgs": 2,
    "img": "cJkAAeSwfDJqdWsW",
-   "flag": ""
+   "flag": "damage: played",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "313964619843",
@@ -230584,7 +230739,9 @@
    "made": "2026-08-04",
    "imgs": 2,
    "img": "NfoAAeSwINxqcbU7",
-   "flag": "unverified"
+   "flag": "damage: wear",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "314755159790",
@@ -240773,7 +240930,9 @@
    "made": "2026-05-26",
    "imgs": 2,
    "img": "FIYAAeSweGNqFh4m",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "840241008033",
@@ -242152,7 +242311,9 @@
    "made": "2023-02-12",
    "imgs": 2,
    "img": "kI4AAOSwlM9j6Dwj",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "407430954044",
@@ -251125,7 +251286,9 @@
    "made": "2026-12-29",
    "imgs": 2,
    "img": "82wAAeSw6HFrM47A",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "800369782785",
@@ -251149,7 +251312,9 @@
    "made": "2026-07-19",
    "imgs": 2,
    "img": "x8cAAeSw-~pqXIH3",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "147703034838",
@@ -260112,7 +260277,9 @@
    "made": "2026-12-21",
    "imgs": 2,
    "img": "u2oAAeSwDNBrKJ1P",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "168877670898",
@@ -262464,7 +262631,9 @@
    "made": "2026-12-21",
    "imgs": 3,
    "img": "9oEAAeSwH35peyDe",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "307320800899",
@@ -262514,7 +262683,9 @@
    "made": "2026-12-27",
    "imgs": 3,
    "img": "jfEAAeSwJilpgwCw",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "377583796982",
@@ -274359,7 +274530,9 @@
    "made": "2026-12-26",
    "imgs": 2,
    "img": "Nt0AAeSwx2ZrL3PO",
-   "flag": ""
+   "flag": "damage: lp",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "128272925036",
@@ -276377,7 +276550,9 @@
    "made": "2026-10-15",
    "imgs": 2,
    "img": "6FYAAeSwEjBq0EbB",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better"
   },
   {
    "id": "168911169492",
@@ -277506,7 +277681,9 @@
    "made": "2025-09-06",
    "imgs": 10,
    "img": "VnMAAeSw~Btou3to",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "168441076112",
@@ -280091,7 +280268,9 @@
    "made": "2026-11-04",
    "imgs": 10,
    "img": "CvIAAeSwbd9q6u2p",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "147509686514",
@@ -282624,7 +282803,9 @@
    "made": "2026-10-01",
    "imgs": 4,
    "img": "ZDUAAeSwajdqvjuv",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "186842085077",
@@ -287750,7 +287931,9 @@
    "made": "2026-11-23",
    "imgs": 8,
    "img": "1ooAAeSwuwtrA7g5",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "117551522077",
@@ -297499,7 +297682,9 @@
    "made": "2026-09-28",
    "imgs": 8,
    "img": "QLQAAeSwq2VqulLj",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "407463076578",
@@ -299254,7 +299439,9 @@
    "made": "2026-09-21",
    "imgs": 3,
    "img": "rLEAAeSwKYJqsMaX",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "860041018654",
@@ -300110,7 +300297,9 @@
    "made": "2026-09-04",
    "imgs": 10,
    "img": "AO8AAeSw4C1qmrhB",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "960328917555",
@@ -301774,7 +301963,9 @@
    "made": "2026-12-18",
    "imgs": 2,
    "img": "QdEAAeSwU6xrJKUF",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better"
   },
   {
    "id": "206759993539",
@@ -310156,7 +310347,9 @@
    "made": "2026-12-31",
    "imgs": 4,
    "img": "KKMAAeSwoHtrNhO2",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "407463228264",
@@ -310979,7 +311172,9 @@
    "made": "2026-12-28",
    "imgs": 1,
    "img": "OQUAAeSwKfRrMuuL",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "920029296369",
@@ -311832,7 +312027,9 @@
    "made": "2026-12-13",
    "imgs": 1,
    "img": "7IAAAeSwkWRrHqL9",
-   "flag": ""
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "407374549318",
@@ -312060,7 +312257,9 @@
    "made": "2026-05-22",
    "imgs": 4,
    "img": "IScAAeSwKuRqD~RK",
-   "flag": ""
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "158283312056",
@@ -313817,7 +314016,9 @@
    "made": "2026-11-22",
    "imgs": 4,
    "img": "vvcAAeSwfvBq9-z8",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "287429576987",
@@ -314065,7 +314266,9 @@
    "made": "2026-07-14",
    "imgs": 12,
    "img": "MQIAAeSwaStqVfip",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "336942900399",
@@ -314468,7 +314671,9 @@
    "made": "2026-11-28",
    "imgs": 8,
    "img": "cXUAAeSwkeRrCoJ-",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "920063670387",
@@ -324462,7 +324667,9 @@
    "made": "2026-12-19",
    "imgs": 2,
    "img": "CCgAAeSwivVrJr3r",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better:"
   },
   {
    "id": "307340726526",
@@ -329932,7 +330139,9 @@
    "made": "2026-05-03",
    "imgs": 16,
    "img": "ErQAAeSwPIZp9tgE",
-   "flag": "unverified"
+   "flag": "damage: dmg",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "407399080278",
@@ -330033,7 +330242,9 @@
    "made": "2026-07-02",
    "imgs": 14,
    "img": "v1gAAeSwjKBqRkDr",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "128247169686",
@@ -342115,7 +342326,9 @@
    "made": "2026-12-30",
    "imgs": 2,
    "img": "4MYAAeSwupJrNKhx",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "257918946201",
@@ -344130,7 +344343,9 @@
    "made": "2026-12-20",
    "imgs": 2,
    "img": "LRgAAeSwqTxrJ6vh",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "940165385287",
@@ -344155,7 +344370,9 @@
    "made": "2026-12-13",
    "imgs": 8,
    "img": "GfkAAeSwFhprHiNL",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "137803932707",
@@ -346119,7 +346336,9 @@
    "made": "2026-12-23",
    "imgs": 4,
    "img": "biUAAeSw63drKyli",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "147738088998",
@@ -352075,7 +352294,9 @@
    "made": "2026-09-28",
    "imgs": 6,
    "img": "XwMAAeSwmdlque9h",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "287642441014",
@@ -357925,7 +358146,9 @@
    "made": "2026-12-27",
    "imgs": 2,
    "img": "BHoAAeSwjGdrMNZ5",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "128273457484",
@@ -370846,7 +371069,9 @@
    "made": "2025-12-21",
    "imgs": 5,
    "img": "aW4AAeSwwHBqtGhQ",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "801087588036",
@@ -371518,7 +371743,9 @@
    "made": "2026-11-29",
    "imgs": 2,
    "img": "VYAAAeSwvVZrDEzv",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "820514271045",
@@ -372476,7 +372703,9 @@
    "made": "2026-11-13",
    "imgs": 2,
    "img": "OJoAAeSwB9NrBs61",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better:"
   },
   {
    "id": "137847657784",
@@ -373435,7 +373664,9 @@
    "made": "2026-12-27",
    "imgs": 2,
    "img": "lPkAAeSwWoFrMKsP",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly Played (Excellent):"
   },
   {
    "id": "920107154389",
@@ -373685,7 +373916,9 @@
    "made": "2026-11-07",
    "imgs": 10,
    "img": "-jMAAeSwxXlq7wY-",
-   "flag": ""
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "920016687639",
@@ -381467,7 +381700,9 @@
    "made": "2026-08-03",
    "imgs": 2,
    "img": "NqkAAeSwlslqbtsR",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "237263156599",
@@ -381663,7 +381898,9 @@
    "made": "2026-05-07",
    "imgs": 12,
    "img": "xzcAAeSw-Bhp~Fxc",
-   "flag": "unverified"
+   "flag": "damage: creas",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "115994595649",
@@ -384613,7 +384850,9 @@
    "made": "2026-09-08",
    "imgs": 2,
    "img": "dtMAAeSwvqJqcFHV",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "227632618667",
@@ -398267,7 +398506,9 @@
    "made": "2026-10-10",
    "imgs": 12,
    "img": "9tUAAeSwHyBqykEV",
-   "flag": ""
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "137106708062",
@@ -418739,7 +418980,9 @@
    "made": "2026-12-07",
    "imgs": 6,
    "img": "4Q8AAeSw-1FrFzGx",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "168911997324",
@@ -418861,7 +419104,9 @@
    "made": "2026-12-29",
    "imgs": 6,
    "img": "BkYAAeSwXu5rM3~P",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "407449208829",
@@ -419349,7 +419594,9 @@
    "made": "2026-12-28",
    "imgs": 6,
    "img": "fJcAAeSweatrMqXY",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "188310101887",
@@ -420210,7 +420457,9 @@
    "made": "2026-12-28",
    "imgs": 6,
    "img": "9NMAAeSwnsNrMgVI",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "377770717339",
@@ -420235,7 +420484,9 @@
    "made": "2026-12-28",
    "imgs": 6,
    "img": "9NMAAeSwnsNrMgVI",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "880155317578",
@@ -428542,7 +428793,9 @@
    "made": "2026-12-20",
    "imgs": 10,
    "img": "iZ0AAeSwqp1rJ~fH",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "860202043960",
@@ -429339,7 +429592,9 @@
    "made": "2026-11-27",
    "imgs": 6,
    "img": "L6oAAeSwCoZrGRcW",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "206384964213",
@@ -436548,7 +436803,9 @@
    "made": "2026-04-27",
    "imgs": 6,
    "img": "EqYAAeSw0lVp6mPC",
-   "flag": ""
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Excellent to Near Mint"
   },
   {
    "id": "801094709814",
@@ -438522,7 +438779,9 @@
    "made": "2026-11-03",
    "imgs": 10,
    "img": "3coAAeSwI6FrJkxr",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "801098251783",
@@ -445191,7 +445450,9 @@
    "made": "2026-12-30",
    "imgs": 10,
    "img": "GsMAAeSwtWFrNSfi",
-   "flag": "unverified"
+   "flag": "damage: damaged",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "407454393460",
@@ -445215,7 +445476,9 @@
    "made": "2026-12-24",
    "imgs": 11,
    "img": "fukAAeSw57BrLRIy",
-   "flag": "unverified"
+   "flag": "damage: creas",
+   "checked": 1,
+   "cardCondition": "Heavily Played (Poor)"
   },
   {
    "id": "147693919420",
@@ -466812,7 +467075,9 @@
    "made": "2026-12-13",
    "imgs": 14,
    "img": "ca0AAeSwZehrHfu2",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "377768770747",
@@ -469965,7 +470230,9 @@
    "made": "2026-12-28",
    "imgs": 6,
    "img": "1vYAAeSw7aRrMsFH",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Moderately Played (Very Good)"
   },
   {
    "id": "206664636296",
@@ -469990,7 +470257,9 @@
    "made": "2026-10-31",
    "imgs": 9,
    "img": "hSMAAeSwTQhrHATZ",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately Played (Very Good)"
   },
   {
    "id": "206664663223",
@@ -470015,7 +470284,9 @@
    "made": "2026-10-31",
    "imgs": 9,
    "img": "hSMAAeSwTQhrHATZ",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately Played (Very Good)"
   },
   {
    "id": "820528945763",
@@ -477738,7 +478009,9 @@
    "made": "2026-12-12",
    "imgs": 12,
    "img": "UDIAAeSwnqprHZVn",
-   "flag": "unverified"
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "801080398878",
@@ -481158,7 +481431,9 @@
    "made": "2026-10-02",
    "imgs": 5,
    "img": "GwwAAeSwBk1qv7xM",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 9"
   },
   {
    "id": "800907992395",
@@ -481506,7 +481781,9 @@
    "made": "2026-09-29",
    "imgs": 4,
    "img": "rv4AAeSwElZqu4Tx",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily Played (Poor):"
   },
   {
    "id": "236780230124",
@@ -481531,7 +481808,9 @@
    "made": "2026-04-26",
    "imgs": 10,
    "img": "LkYAAeSw1Clp7Zin",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "820434271710",
@@ -481628,7 +481907,9 @@
    "made": "2021-01-05",
    "imgs": 12,
    "img": "crAAAOSwKIBf9AQC",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Moderately Played (Very Good)"
   },
   {
    "id": "376052475000",
@@ -482140,7 +482421,9 @@
    "made": "2021-03-18",
    "imgs": 11,
    "img": "o98AAOSwzGFgU0CU",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "920291999030",
@@ -495662,7 +495945,9 @@
    "made": "2026-12-03",
    "imgs": 11,
    "img": "TyAAAeSwVqhrEPYu",
-   "flag": "unverified"
+   "flag": "damage: damage",
+   "checked": 1,
+   "cardCondition": "Heavily Played"
   },
   {
    "id": "407467121340",
@@ -495686,7 +495971,9 @@
    "made": "2026-12-31",
    "imgs": 14,
    "img": "6s0AAeSwjXZrNavg",
-   "flag": "unverified"
+   "flag": "damage: creas",
+   "checked": 1,
+   "cardCondition": "Heavily Played (Poor)"
   },
   {
    "id": "307248788946",
@@ -495760,7 +496047,9 @@
    "made": "2026-12-31",
    "imgs": 4,
    "img": "8TYAAeSwjf5rNhL8",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "960248397756",
@@ -495858,7 +496147,9 @@
    "made": "2026-10-12",
    "imgs": 7,
    "img": "g0MAAeSw0B5rKpW-",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "407287956786",
@@ -495882,7 +496173,9 @@
    "made": "2026-10-13",
    "imgs": 7,
    "img": "g0MAAeSw0B5rKpW-",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "860241769323",
@@ -495931,7 +496224,9 @@
    "made": "2026-12-04",
    "imgs": 5,
    "img": "1u0AAeSwB2VrEjYi",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "366521131209",
@@ -496103,7 +496398,9 @@
    "made": "2026-11-27",
    "imgs": 8,
    "img": "00sAAeSwEMxrDBdW",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Lightly Played (Excellent)"
   },
   {
    "id": "407468017927",
@@ -496763,7 +497060,9 @@
    "made": "2026-11-10",
    "imgs": 8,
    "img": "UbYAAeSwQ4JrFrV3",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "317213594849",
@@ -497012,7 +497311,9 @@
    "made": "2026-12-03",
    "imgs": 2,
    "img": "7nEAAeSw9k9rELSC",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "206433121837",
@@ -498280,7 +498581,9 @@
    "made": "2026-10-25",
    "imgs": 2,
    "img": "Fe0AAeSwYsZq3iie",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "387864254926",
@@ -498305,7 +498608,9 @@
    "made": "2025-01-27",
    "imgs": 13,
    "img": "cLAAAOSwEr5nlxC0",
-   "flag": ""
+   "flag": "damage: damage",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "840257136992",
@@ -498572,7 +498877,9 @@
    "made": "2026-11-09",
    "imgs": 2,
    "img": "VWgAAOSw1JphDG~s",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "124881532519",
@@ -498596,7 +498903,9 @@
    "made": "2021-09-02",
    "imgs": 2,
    "img": "VWgAAOSw1JphDG~s",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "800973875286",
@@ -501426,7 +501735,9 @@
    "made": "2024-09-24",
    "imgs": 5,
    "img": "W0QAAeSwhKtpcCVJ",
-   "flag": ""
+   "flag": "damage: creas",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better"
   },
   {
    "id": "136481368096",
@@ -501450,7 +501761,9 @@
    "made": "2025-09-18",
    "imgs": 5,
    "img": "W0QAAeSwhKtpcCVJ",
-   "flag": ""
+   "flag": "damage: creas",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better"
   },
   {
    "id": "168950821170",
@@ -501475,7 +501788,9 @@
    "made": "2026-12-27",
    "imgs": 13,
    "img": "rMYAAeSwjf5rMI9F",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "336748064341",
@@ -502115,7 +502430,9 @@
    "made": "2026-10-20",
    "imgs": 2,
    "img": "tcEAAeSwiR5q13kN",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "840048394849",
@@ -502845,7 +503162,9 @@
    "made": "2026-11-21",
    "imgs": 2,
    "img": "Wj4AAeSwN-FrAcQp",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "205649490504",
@@ -507569,7 +507888,9 @@
    "made": "2026-01-14",
    "imgs": 8,
    "img": "WpoAAOSwTPdnLvUy",
-   "flag": ""
+   "flag": "damage: marked",
+   "checked": 1,
+   "cardCondition": "Excellent to Near Mint"
   },
   {
    "id": "186769724107",
@@ -507593,7 +507914,9 @@
    "made": "2024-11-08",
    "imgs": 8,
    "img": "WpoAAOSwTPdnLvUy",
-   "flag": ""
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Excellent to Near Mint"
   },
   {
    "id": "860185213371",
@@ -508763,7 +509086,9 @@
    "made": "2025-07-21",
    "imgs": 5,
    "img": "IUsAAeSwvBFrAwPN",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "206433127495",
@@ -508788,7 +509113,9 @@
    "made": "2026-07-22",
    "imgs": 5,
    "img": "IUsAAeSwvBFrAwPN",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "801059355610",
@@ -516687,7 +517014,9 @@
    "made": "2026-09-04",
    "imgs": 2,
    "img": "yNsAAeSwo5Fqmqm8",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 10"
   },
   {
    "id": "880027007134",
@@ -571815,7 +572144,9 @@
    "made": "2026-12-21",
    "imgs": 3,
    "img": "TLUAAeSw5JFrKLhG",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "PSA 10"
   },
   {
    "id": "336928584799",
@@ -571865,7 +572196,9 @@
    "made": "2026-12-21",
    "imgs": 3,
    "img": "TLUAAeSw5JFrKLhG",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "PSA 10"
   },
   {
    "id": "820468065623",
@@ -602719,7 +603052,9 @@
    "made": "2026-12-26",
    "imgs": 1,
    "img": "OdkAAeSwE3RrMEUc",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 10"
   },
   {
    "id": "820490054639",
@@ -631935,7 +632270,9 @@
    "made": "2026-11-29",
    "imgs": 11,
    "img": "OxQAAeSwK9Nq4JCc",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 10"
   },
   {
    "id": "860271763383",
@@ -679680,7 +680017,9 @@
    "made": "2026-12-26",
    "imgs": 5,
    "img": "U5UAAeSwZ4trL63v",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 6"
   },
   {
    "id": "147738217063",
@@ -721339,7 +721678,9 @@
    "made": "2026-12-14",
    "imgs": 2,
    "img": "tNUAAeSwozJrIHHG",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 9"
   },
   {
    "id": "820355561165",
@@ -794084,7 +794425,9 @@
    "made": "2025-06-20",
    "imgs": 11,
    "img": "QQgAAeSwLxhoVWFd",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "820539073278",
@@ -794132,7 +794475,9 @@
    "made": "2025-10-12",
    "imgs": 4,
    "img": "QA4AAeSw4g9o7DNQ",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "317406805283",
@@ -794156,7 +794501,9 @@
    "made": "2025-10-12",
    "imgs": 4,
    "img": "QA4AAeSw4g9o7DNQ",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "820409317008",
@@ -813184,7 +813531,9 @@
    "made": "2026-12-28",
    "imgs": 11,
    "img": "NKYAAeSwwZRrMoTP",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "366909873878",
@@ -814212,7 +814561,9 @@
    "made": "2026-12-18",
    "imgs": 12,
    "img": "FT8AAeSw0QJrJSAD",
-   "flag": ""
+   "flag": "damage: poor",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "820470504700",
@@ -815355,7 +815706,9 @@
    "made": "2025-11-25",
    "imgs": 8,
    "img": "3-UAAeSwsYppJaXS",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "407398937298",
@@ -817731,7 +818084,9 @@
    "made": "2026-09-21",
    "imgs": 18,
    "img": "crsAAeSwmc1qBTgn",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "206572845961",
@@ -817756,7 +818111,9 @@
    "made": "2026-09-21",
    "imgs": 18,
    "img": "crsAAeSwmc1qBTgn",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "267879438025",
@@ -823184,7 +823541,9 @@
    "made": "2026-11-22",
    "imgs": 3,
    "img": "2QcAAeSw3g9rAnHi",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "287769386929",
@@ -825983,7 +826342,9 @@
    "made": "2026-11-19",
    "imgs": 2,
    "img": "EJcAAeSwywxq~gGD",
-   "flag": "unverified"
+   "flag": "damage: wear",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "801076697808",
@@ -829127,7 +829488,9 @@
    "made": "2026-12-30",
    "imgs": 2,
    "img": "sWgAAeSw-zBrNTKR",
-   "flag": "unverified"
+   "flag": "damage: ink",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "801061842238",
@@ -839042,7 +839405,9 @@
    "made": "2026-12-25",
    "imgs": 10,
    "img": "Xk8AAeSwWV1rLknm",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "801091308260",
@@ -841383,7 +841748,9 @@
    "made": "2026-12-24",
    "imgs": 1,
    "img": "fewAAeSwvBxrLSIh",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better"
   },
   {
    "id": "138043130849",
@@ -841503,7 +841870,9 @@
    "made": "2026-12-23",
    "imgs": 10,
    "img": "DJQAAeSwGRlrK4K0",
-   "flag": ""
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "860277523104",
@@ -841754,7 +842123,9 @@
    "made": "2026-10-06",
    "imgs": 10,
    "img": "-VsAAeSwhoBqoQ9H",
-   "flag": ""
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Near Mint"
   },
   {
    "id": "336651090821",
@@ -841778,7 +842149,9 @@
    "made": "2026-06-22",
    "imgs": 10,
    "img": "-VsAAeSwhoBqoQ9H",
-   "flag": ""
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Near Mint"
   },
   {
    "id": "287605857172",
@@ -841828,7 +842201,9 @@
    "made": "2026-10-24",
    "imgs": 4,
    "img": "Z5wAAeSwP~RrAsrU",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "407313373254",
@@ -841853,7 +842228,9 @@
    "made": "2026-10-24",
    "imgs": 4,
    "img": "Z5wAAeSwP~RrAsrU",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "267872315466",
@@ -842051,7 +842428,9 @@
    "made": "2026-08-12",
    "imgs": 16,
    "img": "~w8AAeSwr-1qe9uC",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "800743423861",
@@ -844867,8 +845246,10 @@
    "made": "2026-11-15",
    "imgs": 10,
    "img": "bngAAeSwVExq-cxk",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "damage: wear",
+   "stale": 1,
+   "checked": 1,
+   "cardCondition": "Very Good"
   },
   {
    "id": "366902218362",
@@ -844967,7 +845348,9 @@
    "made": "2026-12-26",
    "imgs": 6,
    "img": "laoAAeSwqxhrL09x",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "198825321289",
@@ -861547,7 +861930,9 @@
    "made": "2026-12-19",
    "imgs": 10,
    "img": "-bUAAeSwa8RrJpcx",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "PSA 9"
   },
   {
    "id": "307350047688",
@@ -864864,7 +865249,9 @@
    "made": "2026-10-18",
    "imgs": 16,
    "img": "B0MAAeSwKxxq1MCN",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "860057837767",
@@ -864888,7 +865275,9 @@
    "made": "2026-10-18",
    "imgs": 16,
    "img": "B0MAAeSwKxxq1MCN",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "800898965005",
@@ -864912,7 +865301,9 @@
    "made": "2026-11-12",
    "imgs": 22,
    "img": "q4EAAeSwfotq8r1L",
-   "flag": "unverified"
+   "flag": "damage: damage",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "366887026446",
@@ -867463,7 +867854,9 @@
    "made": "2026-12-06",
    "imgs": 2,
    "img": "OpQAAeSwdV1q6vey",
-   "flag": "unverified"
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "197854833157",
@@ -869052,7 +869445,9 @@
    "made": "2026-12-30",
    "imgs": 3,
    "img": "kCgAAeSwLrRrNJh2",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "138036945806",
@@ -871918,8 +872313,10 @@
    "made": "2026-12-27",
    "imgs": 1,
    "img": "oG8AAeSwp1ZrMF1V",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "damage: heavily",
+   "stale": 1,
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "138021403276",
@@ -872368,7 +872765,9 @@
    "made": "2026-11-23",
    "imgs": 8,
    "img": "Pb0AAeSwq6prBD9J",
-   "flag": "unverified"
+   "flag": "damage: damage",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "920175556032",
@@ -872393,7 +872792,9 @@
    "made": "2026-11-23",
    "imgs": 8,
    "img": "Pb0AAeSwq6prBD9J",
-   "flag": "unverified"
+   "flag": "damage: damage",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "366905045557",
@@ -875569,7 +875970,9 @@
    "made": "2026-09-10",
    "imgs": 1,
    "img": "oWQAAeSw7BNqoqyc",
-   "flag": ""
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "800915010202",
@@ -881421,8 +881824,10 @@
    "made": "2026-12-26",
    "imgs": 11,
    "img": "ZZkAAeSwENlrLz7G",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "damage: scratch",
+   "stale": 1,
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "407453629473",
@@ -884146,7 +884551,9 @@
    "made": "2026-12-25",
    "imgs": 14,
    "img": "XM4AAeSw9FBrLknm",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "366908751543",
@@ -884171,7 +884578,9 @@
    "made": "2026-12-28",
    "imgs": 12,
    "img": "UJYAAeSwyz9rMiGC",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "900184665371",
@@ -884791,7 +885200,9 @@
    "made": "2026-12-26",
    "imgs": 7,
    "img": "rg0AAeSwsP1rL4~W",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Very Good"
   },
   {
    "id": "128247903277",
@@ -885035,7 +885446,9 @@
    "made": "2025-07-23",
    "imgs": 10,
    "img": "p9UAAeSwFDhogJ~F",
-   "flag": ""
+   "flag": "damage: wear",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "307344497044",
@@ -889972,7 +890385,9 @@
    "made": "2026-11-09",
    "imgs": 12,
    "img": "CU4AAeSwnvxq7cVv",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "800996696338",
@@ -893245,7 +893660,9 @@
    "made": "2026-12-30",
    "imgs": 12,
    "img": "OR4AAeSwHj5rNJih",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "366889743272",
@@ -893270,7 +893687,9 @@
    "made": "2026-12-18",
    "imgs": 11,
    "img": "C7kAAeSw8OxrJLQN",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "366876551779",
@@ -893295,7 +893714,9 @@
    "made": "2026-12-12",
    "imgs": 10,
    "img": "E74AAeSwG-RrHOr1",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "801032207229",
@@ -894101,7 +894522,9 @@
    "made": "2026-12-05",
    "imgs": 10,
    "img": "YYcAAeSwEV5rE7Wy",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "920284574419",
@@ -895603,7 +896026,9 @@
    "made": "2026-12-11",
    "imgs": 6,
    "img": "PvYAAeSwbPBrHBV2",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Very Good"
   },
   {
    "id": "801077448082",
@@ -897000,7 +897425,9 @@
    "made": "2026-12-05",
    "imgs": 6,
    "img": "1JwAAeSw1OxrE-T8",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "147483677249",
@@ -907917,7 +908344,9 @@
    "made": "2026-06-13",
    "imgs": 19,
    "img": "5LMAAeSwG2hqSTc7",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "138003544601",
@@ -908114,7 +908543,9 @@
    "made": "2026-12-11",
    "imgs": 19,
    "img": "ktUAAeSwC~xrG2MH",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "840075159343",
@@ -908138,7 +908569,9 @@
    "made": "2026-10-30",
    "imgs": 2,
    "img": "7q0AAeSwLfZq5K0N",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "377453080719",
@@ -908380,7 +908813,9 @@
    "made": "2026-12-07",
    "imgs": 6,
    "img": "2jcAAeSwlCxrFmKA",
-   "flag": "unverified"
+   "flag": "damage: mp",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "206752481070",
@@ -908405,7 +908840,9 @@
    "made": "2026-12-07",
    "imgs": 6,
    "img": "2jcAAeSwlCxrFmKA",
-   "flag": "unverified"
+   "flag": "damage: mp",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "801049979389",
@@ -908454,7 +908891,9 @@
    "made": "2026-12-20",
    "imgs": 24,
    "img": "B-4AAeSwBGxqUbVC",
-   "flag": "unverified"
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "801081949554",
@@ -908503,7 +908942,9 @@
    "made": "2026-12-24",
    "imgs": 12,
    "img": "TdkAAeSwwPhrLSId",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better"
   },
   {
    "id": "407206917736",
@@ -908527,7 +908968,9 @@
    "made": "2026-09-10",
    "imgs": 14,
    "img": "awgAAeSwbf5rKpWp",
-   "flag": "unverified"
+   "flag": "damage: wear",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "407206680432",
@@ -908551,7 +908994,9 @@
    "made": "2026-09-10",
    "imgs": 14,
    "img": "awgAAeSwbf5rKpWp",
-   "flag": "unverified"
+   "flag": "damage: wear",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "366903428771",
@@ -908728,7 +909173,9 @@
    "made": "2026-12-30",
    "imgs": 2,
    "img": "UooAAeSwtjhrNGLE",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "168956868492",
@@ -908752,7 +909199,9 @@
    "made": "2026-12-30",
    "imgs": 2,
    "img": "2lIAAeSwNChrNHBx",
-   "flag": "unverified"
+   "flag": "damage: heavily",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "377737380532",
@@ -909897,7 +910346,9 @@
    "made": "2026-12-24",
    "imgs": 10,
    "img": "ff8AAeSwvBxrLSIl",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Near Mint or Better"
   },
   {
    "id": "136553228257",
@@ -909921,7 +910372,9 @@
    "made": "2025-10-06",
    "imgs": 3,
    "img": "OtMAAeSwSApqYKvM",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "366897456108",
@@ -909945,7 +910398,9 @@
    "made": "2026-12-21",
    "imgs": 24,
    "img": "pkgAAeSwxsNqPg5W",
-   "flag": "unverified"
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "307357978883",
@@ -909969,7 +910424,9 @@
    "made": "2026-12-28",
    "imgs": 10,
    "img": "E8UAAeSw-OlrMtPb",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "800539895324",
@@ -911671,7 +912128,9 @@
    "made": "2026-12-28",
    "imgs": 2,
    "img": "QcIAAeSwVyVrMmlH",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "366903336582",
@@ -911696,7 +912155,9 @@
    "made": "2026-12-25",
    "imgs": 4,
    "img": "UWAAAeSwN0trLbD1",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "800738685730",
@@ -921573,7 +922034,9 @@
    "made": "2026-09-13",
    "imgs": 10,
    "img": "3OIAAeSwK7pqprZF",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "186809068936",
@@ -932827,8 +933290,10 @@
    "made": "2026-11-18",
    "imgs": 8,
    "img": "fDEAAeSwwbJrJ1B2",
-   "flag": "unverified",
-   "stale": 1
+   "flag": "damage: heavily",
+   "stale": 1,
+   "checked": 1,
+   "cardCondition": "Heavily played (Poor)"
   },
   {
    "id": "377667158983",
@@ -933226,7 +933691,9 @@
    "made": "2026-12-10",
    "imgs": 5,
    "img": "AxgAAeSwaD9rGt8y",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 9"
   },
   {
    "id": "800949701892",
@@ -939751,7 +940218,9 @@
    "made": "2026-12-05",
    "imgs": 11,
    "img": "CvwAAeSwY61rE~ff",
-   "flag": "unverified"
+   "flag": "damage: poor",
+   "checked": 1,
+   "cardCondition": "Heavily Played (Poor)"
   },
   {
    "id": "801100130366",
@@ -939799,7 +940268,9 @@
    "made": "2026-12-16",
    "imgs": 24,
    "img": "xnMAAeSw6JBrInN3",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "800968643432",
@@ -939876,7 +940347,9 @@
    "made": "2026-10-27",
    "imgs": 18,
    "img": "WUwAAeSwyhVq4Oxi",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "801051461777",
@@ -940181,7 +940654,9 @@
    "made": "2026-11-30",
    "imgs": 2,
    "img": "V~cAAeSwAItrDaW0",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "880166798092",
@@ -940206,7 +940681,9 @@
    "made": "2026-12-01",
    "imgs": 2,
    "img": "V~cAAeSwAItrDaW0",
-   "flag": "unverified"
+   "flag": "damage: moderately",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "206746882390",
@@ -940231,7 +940708,9 @@
    "made": "2026-12-04",
    "imgs": 10,
    "img": "oHcAAeSwijxrExaW",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "801049979340",
@@ -940256,7 +940735,9 @@
    "made": "2026-12-16",
    "imgs": 2,
    "img": "EkUAAeSwuvprIq3K",
-   "flag": "unverified"
+   "flag": "damage: bend",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "407357955302",
@@ -940658,7 +941139,9 @@
    "made": "2026-12-20",
    "imgs": 2,
    "img": "h78AAeSwM-NrL0DE",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "880014681229",
@@ -944961,7 +945444,9 @@
    "made": "2026-12-28",
    "imgs": 2,
    "img": "SfQAAeSw1LRrMnKe",
-   "flag": "unverified"
+   "flag": "damage: lightly",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "801094767900",
@@ -945878,7 +946363,9 @@
    "made": "2026-04-28",
    "imgs": 3,
    "img": "a38AAeSw4G1p8L50",
-   "flag": "unverified"
+   "flag": "damage: dent",
+   "checked": 1,
+   "cardCondition": "Moderately played (Very good)"
   },
   {
    "id": "820525514745",
@@ -952624,7 +953111,9 @@
    "made": "2026-12-24",
    "imgs": 16,
    "img": "KGQAAeSwQYhrK35U",
-   "flag": "unverified"
+   "flag": "damage: scratch",
+   "checked": 1,
+   "cardCondition": "Lightly played (Excellent)"
   },
   {
    "id": "860172047396",
@@ -967410,7 +967899,9 @@
    "made": "2026-12-26",
    "imgs": 10,
    "img": "-NoAAeSwvBxrLwgl",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "801082132136",
@@ -971872,7 +972363,9 @@
    "made": "2026-11-09",
    "imgs": 13,
    "img": "PQAAAeSwCCxq8jq~",
-   "flag": ""
+   "flag": "damage: wear",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "389986349264",
@@ -976580,7 +977073,9 @@
    "made": "2026-12-09",
    "imgs": 7,
    "img": "q30AAeSw1r1rGdr3",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 10"
   },
   {
    "id": "800991994162",
@@ -989999,7 +990494,9 @@
    "made": "2026-12-04",
    "imgs": 4,
    "img": "yAwAAeSw9HVrEyJP",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 10"
   },
   {
    "id": "801050114388",
@@ -997488,7 +997985,9 @@
    "made": "2026-11-09",
    "imgs": 8,
    "img": "2VAAAeSwBC5rK-iK",
-   "flag": ""
+   "flag": "",
+   "checked": 1,
+   "grader": "Professional Sports Authenticator (PSA) 9"
   },
   {
    "id": "800896902841",
@@ -1066579,7 +1067078,9 @@
    "made": "2026-09-28",
    "imgs": 7,
    "img": "~GsAAeSwTTtqugUM",
-   "flag": ""
+   "flag": "damage: hp",
+   "checked": 1,
+   "cardCondition": "Near mint or better"
   },
   {
    "id": "166972098180",

@@ -1,6 +1,18 @@
 {
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "cards": [
+  {
+   "label": "Japanese Megalo Cannon Exeggcute 083/076 1st Ed",
+   "grade": "PSA 9",
+   "value": 2593,
+   "copies": 3,
+   "under": 3,
+   "sellers": 3,
+   "median_ratio": 0.33,
+   "src": "PriceCharting 2026-11-27 (90-day sales median where 3+ sales)",
+   "pc": "/game/pokemon-japanese-megalo-cannon/exeggcute-1st-edition-83",
+   "id": "jp:83/76:exeggcute:1"
+  },
   {
    "label": "Japanese Thunderclap Spark Ditto Prism Star #43   Pokemon Japanese Thunderclap Spark 43/60",
    "grade": "PSA 10",
@@ -8,22 +20,22 @@
    "copies": 12,
    "under": 12,
    "sellers": 9,
-   "median_ratio": 0.55,
+   "median_ratio": 0.54,
    "src": "PriceCharting 2026-12-27 (90-day sales median where 3+ sales)",
    "pc": "/game/pokemon-japanese-thunderclap-spark/ditto-prism-star-43",
    "id": "auto:JP:/game/pokemon-japanese-thunderclap-spark/ditto-prism-star-43:JP|43/60|ditto||||prism spark thunderclap"
   },
   {
-   "label": "Great Encounters Palkia LV. X #106   Pokemon Great Encounters 106/106",
-   "grade": "Raw",
-   "value": 309,
-   "copies": 4,
-   "under": 4,
+   "label": "Japanese Tag All Stars Darkrai Prism Star #77   Pokemon Japanese Tag All Stars 77/173",
+   "grade": "PSA 10",
+   "value": 755,
+   "copies": 5,
+   "under": 5,
    "sellers": 4,
-   "median_ratio": 0.11,
-   "src": "PriceCharting 2026-12-18 (90-day sales median where 3+ sales); TCGplayer market A$356",
-   "pc": "/game/pokemon-great-encounters/palkia-lv-x-106",
-   "id": "https://www.tcgplayer.com/product/87919"
+   "median_ratio": 0.73,
+   "src": "PriceCharting 2026-12-26 (90-day sales median where 3+ sales)",
+   "pc": "/game/pokemon-japanese-tag-all-stars/darkrai-prism-star-77",
+   "id": "auto:JP:/game/pokemon-japanese-tag-all-stars/darkrai-prism-star-77"
   },
   {
    "label": "Japanese Promo Butler's Kirlia #39/ADV-P   Pokemon Japanese Promo",
@@ -45,7 +57,7 @@
    "under": 4,
    "sellers": 4,
    "median_ratio": 0.51,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/108602"
   },
@@ -69,7 +81,7 @@
    "under": 3,
    "sellers": 3,
    "median_ratio": 0.16,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/587780"
   },
@@ -81,33 +93,21 @@
    "under": 6,
    "sellers": 3,
    "median_ratio": 0.31,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/598392"
   },
   {
    "label": "Ns Zorua 200 SV P (SV-P Promotional Cards, Holofoil)",
    "grade": "Raw",
-   "value": 28,
+   "value": 29,
    "copies": 3,
    "under": 3,
    "sellers": 2,
-   "median_ratio": 0.42,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "median_ratio": 0.41,
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/713800"
-  },
-  {
-   "label": "Evolutions Mewtwo [Cracked Ice Holo] #51   Pokemon Evolutions 51/108",
-   "grade": "Raw",
-   "value": 27,
-   "copies": 3,
-   "under": 3,
-   "sellers": 3,
-   "median_ratio": 0.74,
-   "src": "PokeInvest 2026-12-30 (sold-price medians)",
-   "pc": "/game/pokemon-evolutions/mewtwo-cracked-ice-holo-51",
-   "id": "auto:EN:/game/pokemon-evolutions/mewtwo-cracked-ice-holo-51"
   },
   {
    "label": "Psyduck 262 (SV-P Promotional Cards, Normal)",
@@ -117,7 +117,7 @@
    "under": 3,
    "sellers": 3,
    "median_ratio": 0.52,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/654781"
   },
@@ -129,7 +129,7 @@
    "under": 3,
    "sellers": 2,
    "median_ratio": 0.5,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/684573"
   },
@@ -141,7 +141,7 @@
    "under": 3,
    "sellers": 3,
    "median_ratio": 0.71,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/198532"
   },
@@ -153,19 +153,19 @@
    "under": 3,
    "sellers": 2,
    "median_ratio": 0.58,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/587909"
   },
   {
    "label": "Sprigatito 213 SV P (SV-P Promotional Cards, Holofoil)",
    "grade": "Raw",
-   "value": 15,
+   "value": 16,
    "copies": 9,
    "under": 9,
    "sellers": 3,
-   "median_ratio": 0.33,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "median_ratio": 0.31,
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/587920"
   },
@@ -177,7 +177,7 @@
    "under": 3,
    "sellers": 3,
    "median_ratio": 0.67,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/587782"
   },
@@ -189,7 +189,7 @@
    "under": 4,
    "sellers": 5,
    "median_ratio": 0.67,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/598434"
   },
@@ -197,11 +197,11 @@
    "label": "Gengar 050 088 (Prize Pack Series Cards, Normal)",
    "grade": "Raw",
    "value": 7,
-   "copies": 5,
-   "under": 4,
+   "copies": 9,
+   "under": 8,
    "sellers": 3,
    "median_ratio": 0.57,
-   "src": "TCGplayer market price 2026-12-30 (no PriceCharting value)",
+   "src": "TCGplayer market price 2026-12-31 (no PriceCharting value)",
    "pc": "",
    "id": "https://www.tcgplayer.com/product/704418"
   }
