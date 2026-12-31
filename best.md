@@ -1,5 +1,5 @@
 # Best buys 2026-12-31
-11,295 valued listings compared; 0 finalists dropped after their eBay page was read.
+11,289 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$611 landed, fair price A$994 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: lowest price seen in 30 days · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
@@ -23,12 +23,12 @@
 - offer up to A$310 on A$370 (84%) — 1996 Pokemon Japanese Base Set #130 Gyarados Holo PSA 9 Mint (PSA 9, AU, jttcollectables) https://www.ebay.com.au/itm/257922559302
 - offer up to A$405 on A$531 (76%) — 2001 Pokémon TCG Neo Discovery Scizor Holo 10/75 PSA 9 (PSA 9, AU, 11dmitch11) https://www.ebay.com.au/itm/840120156958
 - offer up to A$600 on A$900 (67%) — PSA 8 NM-MINT 2001 Pokemon Japanese Expedition 1st Edition #127 Tyranitar Holo (PSA 8, AU, nich7642) https://www.ebay.com.au/itm/287787770520
-- offer up to A$305 on A$340 (90%) — Latios EX 113/116 XY Full Art Holo Ultra Rare English HP170 40 ATK (Raw, AU, nicola198712) https://www.ebay.com.au/itm/168868317520
 - offer up to A$575 on A$745 (77%) — Pokemon Smeargle Neo Discovery 11/75 Holo Rare SWIRL Unlimited CGC 9.5 Mint + (CGC 9.5 (valued at 70% of PSA 9), AU, possumcollectablestcg) https://www.ebay.com.au/itm/880148360442
 - offer up to A$365 on A$478 (76%) — Charizard EX - Full Art Holo XY Flashfire Pokemon Card #100/106 TCG 8 NM/MT (Raw, AU, limpclips) https://www.ebay.com.au/itm/287261633872
 - offer up to A$635 on A$855 (74%) — 1998 POKEMON JAPANESE GYM #107 ROCKET'S HITMONCHAN-HOLO PSA 10 (PSA 10, AU, youngmastercharles1) https://www.ebay.com.au/itm/206580639640
 - offer up to A$625 on A$965 (65%) — Cramorant PSA 10 2021 Japanese Pokémon TCG S-P Promo Full Art 226/S-P (PSA 10, AU, dacisn_9162) https://www.ebay.com.au/itm/860085306755
 - offer up to A$485 on A$699 (69%) — PSA 10 2000 Entei Neo 3 Promo #244 Premium File Old Back Japanese Pokemon Card (PSA 10, AU, keepem.collectables) https://www.ebay.com.au/itm/960317347897
+- offer up to A$300 on A$340 (88%) — Latios EX 113/116 XY Full Art Holo Ultra Rare English HP170 40 ATK (Raw, AU, nicola198712) https://www.ebay.com.au/itm/168868317520
 - offer up to A$435 on A$635 (69%) — 2001 POKEMON JAPANESE NEO 4 #196 DARK ESPEON-HOLO PSA 9 (PSA 9, AU, applin_8270) https://www.ebay.com.au/itm/206728132087
 
 ## Sitting 60+ days and open to offers
@@ -59,9 +59,7 @@
 - start A$210, up to A$280 on A$299, 93 days — Pikachu 84/144 Skyridge Non Holo Pokemon Vintage 2003 (Raw, AU, cardbrothersemporium) · careful: value is TCGplayer's alone and can run high: check sold copies https://www.ebay.com.au/itm/206589237355
 
 ## Auctions ending soon
-- top bid A$60 before postage, now A$32 with 9 bids — Pokemon PSA 9 Giovanni's Machamp Holo 1999 No.068 Gym 2 Japanese (PSA 9, CN) ends 2026-12-31T02:05:54.000Z https://www.ebay.com.au/itm/801090666886
-- top bid A$125 before postage, now A$36 with 10 bids — Pokemon PSA 9 Typhlosion Holo 2000 No.157 Neo Japanese (PSA 9, CN) ends 2026-12-31T02:06:50.000Z https://www.ebay.com.au/itm/801090668856
-- top bid A$155 before postage, now A$118 with 17 bids — Darkrai LV.X DP19 Diamond & Pearl Promos Holo Black Star Promo - Pokemon TCG (Raw, AU) ends 2026-12-31T09:45:00.000Z https://www.ebay.com.au/itm/198885490152
+- top bid A$155 before postage, now A$128 with 17 bids — Darkrai LV.X DP19 Diamond & Pearl Promos Holo Black Star Promo - Pokemon TCG (Raw, AU) ends 2026-12-31T09:45:00.000Z https://www.ebay.com.au/itm/198885490152
 - top bid A$795 before postage, now A$152 with 10 bids — Pokemon Card Umbreon 115/BW-P Dark Rush Promo Japanese PSA 10 GEM MINT (PSA 10, AU) ends 2027-01-02T04:24:35.000Z https://www.ebay.com.au/itm/801084192211
 - top bid A$440 before postage, now A$355 with 17 bids — Rowlet 290/SM-P BGS 8.5 Edvard Munch's Scream Promo 2018 Pokemon Card Japanese (BGS 8.5 (valued at 70% of PSA 8), AU) ends 2027-01-02T08:05:01.000Z https://www.ebay.com.au/itm/267884126570
 - top bid A$350 before postage, now A$286 with 28 bids — PSA 9 Mega Charizard X ex MUR 116/080 Inferno X M2 Japanese Pokemon $1 Auction (PSA 9, JP) ends 2027-01-03T02:30:37.000Z https://www.ebay.com.au/itm/820529803557
