@@ -1,11 +1,15 @@
 # Shop pricer 2026-12-31
 US$1 = A$1.5448. Value = median of the last 90 days' sales at the card's grade (raw = NM), or of the last 30 days when lower, or PriceCharting's average marked ⚠️THIN when there were under 3 sales. Cost = shop price + post. Graded net = value x 0.90 (Australian resale) less eBay fees, minus A$90 all-in grading.
 
-## Mega Cash movement, last 7 days: 1 price cuts, 70 sold or removed
+## Mega Cash movement, last 7 days: 1 price cuts, 81 sold or removed
 - ⬇️ -38% **A$499** (was A$799) [Pokemon- Ditto ( Charmander ) 012/086 - PSA 9 (JPN)](https://megacash.com.au/products/pokemon-ditto-charmander-012-086-psa-9-jpn) · listed 2026-10-23
+- ✔️ gone: Pokémon - Gengar H9/H32 Holo Skyridge PSA 7 · last A$9299 · listed 2026-12-21
+- ✔️ gone: Pokémon - Umbreon H30/H32 Holo Skyridge PSA 6 · last A$4699 · listed 2026-12-21
+- ✔️ gone: Pokémon - Dark Dragonite 5/110 Rev Holo Legendary Collection PSA 6 · last A$2099 · listed 2026-12-21
 - ✔️ gone: Pokémon - Mewtwo 56/165 Rev Holo Expedition · last A$599 · listed 2026-10-23
 - ✔️ gone: Pokémon - PSA 9 Magikarp - 203/193 - Paldea Evolved · last A$499 · listed 2026-08-17
 - ✔️ gone: Pokémon- Primal Groudon Ex 97/98 Ancient Origins · last A$499 · listed 2026-11-05
+- ✔️ gone: Pokémon - Rabsca 079/071 BGS 10 Black Label (JPN) · last A$399 · listed 2026-12-22
 - ✔️ gone: Pokémon- Poliwrath H24/H32 Skyridge · last A$389 · listed 2026-11-06
 - ✔️ gone: Pokemon - Dark Charmeleon 32/82 W Stamped WOTC Promo · last A$349 · listed 2026-11-30
 - ✔️ gone: Pokémon - Dragonair 181/165 S&V 151 PSA 10 · last A$329 · listed 2026-12-21
@@ -19,11 +23,7 @@ US$1 = A$1.5448. Value = median of the last 90 days' sales at the card's grade (
 - ✔️ gone: Pokemon- Vileplume GX 062/049   PSA 10- Dream League (JPN) · last A$189 · listed 2026-07-20
 - ✔️ gone: Pokémon - Blastoise Ex XY122 Black Star Promo PSA 3 · last A$179 · listed 2026-12-23
 - ✔️ gone: Pokémon - Pikachu 291/SV-P PSA 10 · last A$149 · listed 2026-12-16
-- ✔️ gone: Pokémon -  Kangaskhan Ex 190/165 S&V 151 PSA 10 · last A$139 · listed 2026-12-21
-- ✔️ gone: Pokémon - Arbok Ex 185/165 S&V 151 PSA 10 · last A$139 · listed 2026-12-21
-- ✔️ gone: Pokemon - Charmeleon - 169/165 PSA 9 - 151 · last A$139 · listed 2026-09-25
-- ✔️ gone: Pokemon PSA 9 Rainbow Energy Holo Team Rocket Japanese · last A$129 · listed 2026-08-19
-- 📦 stock lot 443774: 212 still listed (A$94,683), 3 gone
+- 📦 stock lot 443774: 208 still listed (A$78,507), 7 gone
 - 📦 stock lot 98243: 20 still listed (A$5,790), 0 gone
 - 📦 stock lot 448398: 11 still listed (A$3,919), 5 gone
 - 📦 stock lot 441303: 10 still listed (A$5,262), 0 gone

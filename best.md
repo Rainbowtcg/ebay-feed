@@ -1,5 +1,5 @@
 # Best buys 2026-12-31
-11,289 valued listings compared; 0 finalists dropped after their eBay page was read.
+11,262 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$611 landed, fair price A$994 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: lowest price seen in 30 days · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
@@ -59,9 +59,9 @@
 - start A$210, up to A$280 on A$299, 93 days — Pikachu 84/144 Skyridge Non Holo Pokemon Vintage 2003 (Raw, AU, cardbrothersemporium) · careful: value is TCGplayer's alone and can run high: check sold copies https://www.ebay.com.au/itm/206589237355
 
 ## Auctions ending soon
-- top bid A$155 before postage, now A$128 with 17 bids — Darkrai LV.X DP19 Diamond & Pearl Promos Holo Black Star Promo - Pokemon TCG (Raw, AU) ends 2026-12-31T09:45:00.000Z https://www.ebay.com.au/itm/198885490152
 - top bid A$795 before postage, now A$152 with 10 bids — Pokemon Card Umbreon 115/BW-P Dark Rush Promo Japanese PSA 10 GEM MINT (PSA 10, AU) ends 2027-01-02T04:24:35.000Z https://www.ebay.com.au/itm/801084192211
 - top bid A$440 before postage, now A$355 with 17 bids — Rowlet 290/SM-P BGS 8.5 Edvard Munch's Scream Promo 2018 Pokemon Card Japanese (BGS 8.5 (valued at 70% of PSA 8), AU) ends 2027-01-02T08:05:01.000Z https://www.ebay.com.au/itm/267884126570
 - top bid A$350 before postage, now A$286 with 28 bids — PSA 9 Mega Charizard X ex MUR 116/080 Inferno X M2 Japanese Pokemon $1 Auction (PSA 9, JP) ends 2027-01-03T02:30:37.000Z https://www.ebay.com.au/itm/820529803557
+- top bid A$180 before postage, now A$130 with 14 bids — 2010 Pokemon CELEBI #92/102 Triumphant Holo Rare Minor Miscut English CGC 8.5 (CGC 8.5 (valued at 60% of PSA 8), SG) ends 2027-01-03T23:39:00.000Z https://www.ebay.com.au/itm/307349202414
 
 ## Several fair cards from one seller
