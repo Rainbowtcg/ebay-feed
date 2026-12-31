@@ -132,41 +132,44 @@ def suggest(domain, q):
     import store_scan as S
     u = f"https://{domain}/search/suggest.json?" + urllib.parse.urlencode(
         {"q": q, "resources[type]": "product", "resources[limit]": "10", "resources[options][unavailable_products]": "hide"})
-    return S.get(u, tries=1)["resources"]["results"].get("products") or []
+    return S.get(u, tries=3)["resources"]["results"].get("products") or []     # waits when a shop says "slow down"
 
 
 def find_shops(st, now):
-    """Once a week: which of the shops in shops.txt sell soccer singles at all."""
-    if st.get("shops_at", "") > f"{now - timedelta(days=7):%Y-%m-%d}":
-        return
-    from concurrent.futures import ThreadPoolExecutor
+    """Which of the shops in shops.txt sell soccer singles at all: four are tried each look, each again after two weeks.
+    (Asking them all at once gets "too many requests": Shopify counts one computer's visits across all its shops.)"""
+    tried, old = st.setdefault("tried", {}), f"{now - timedelta(days=14):%Y-%m-%d}"
+    st.pop("shops_at", None); st.pop("shops_tried", None)
     doms = []
     for l in open(os.path.join(HERE, "shops.txt"), encoding="utf-8"):
         f = [x.strip() for x in l.split("#")[0].split("|")]
-        if len(f) >= 4 and f[3] == "shopify" and f[2] in ("AU", "NZ") and "/" not in f[0]:
+        if len(f) >= 4 and f[3] == "shopify" and f[2] in ("AU", "NZ") and "/" not in f[0] and (tried.get(f[0]) or [""])[0] < old:
             doms.append((f[0], f[2]))
-
-    def one(d):
+    keep = {d[0]: d[1] for d in st.get("shops") or []}
+    keep.setdefault("cherrycollectables.com.au", "AU")
+    for d, cc in doms[:4]:
+        time.sleep(4)
         try:
-            hits = [p["title"] for q in ("topps chrome uefa rookie", "liverpool topps") for p in suggest(d[0], q)]
+            hits = [p["title"] for p in suggest(d, "topps chrome uefa rookie")]
+            n = sum(bool(re.search(r"topps|panini|prizm|merlin", h, re.I) and re.search(r"soccer|uefa|premier league|epl|liverpool|fifa|merlin", h, re.I)
+                         and not re.search(r"\b(box|pack|tin|blaster|case|break)\b", h, re.I)) for h in hits)
         except Exception as e:
-            return d, None, str(e)[:60]
-        return d, sum(bool(re.search(r"topps|panini|prizm|merlin", h, re.I) and re.search(r"soccer|uefa|premier league|epl|liverpool|fifa|merlin", h, re.I)
-                           and not re.search(r"\b(box|pack|tin|blaster)\b", h, re.I)) for h in hits), ""
-    with ThreadPoolExecutor(6) as ex:
-        res = list(ex.map(one, doms))
-    st["shops"] = [list(d) for d, n, _ in res if n] or st.get("shops") or [["cherrycollectables.com.au", "AU"]]
-    st["shops_at"] = f"{now:%Y-%m-%d}"
-    st["shops_tried"] = {d[0]: (n if n is not None else e) for d, n, e in res}
-    print("soccer watch: shops with soccer singles:", [d[0] for d in st["shops"]])
+            n = -1
+            print("soccer watch: shop not read:", d, str(e)[:60])
+        tried[d] = [f"{now:%Y-%m-%d}", n]
+        if n > 0:
+            keep[d] = cc
+        elif n == 0 and d != "cherrycollectables.com.au":
+            keep.pop(d, None)
+    st["shops"] = sorted([d, c] for d, c in keep.items())
 
 
 def shops(st, who, now):
     found, seen = [], st.setdefault("shop", {})
-    for dom, cc in st.get("shops") or []:
+    for dom, cc in st.get("shops") or [["cherrycollectables.com.au", "AU"]]:
         live, ok = {}, True
         for p in who:
-            for extra in ("", " auto", " chrome", " finest", " merlin", " prizm", " topps") if "cherry" in dom else ("",):
+            for extra in ("", " auto", " merlin", " prizm") if "cherry" in dom else ("",):
                 try:
                     for r in suggest(dom, p["q"] + extra):
                         if r.get("available") and p["rx"].search(r.get("title") or ""):
@@ -175,7 +178,8 @@ def shops(st, who, now):
                     ok = False
                     print("soccer watch: shop failed:", dom, str(e)[:80])
                     break
-                time.sleep(1)
+                time.sleep(3)
+        st.setdefault("read", {})[dom] = [f"{now:%Y-%m-%d %H:%M}", len(live), "ok" if ok else "cut short"]
         for i, r in live.items():
             t, k = r["title"], classify(r["title"], who)
             if not k:
@@ -221,7 +225,7 @@ def main():
         st = {}
     was, who, found = json.dumps(st, sort_keys=True), players(), []
     if not quick:
-        for f in (lambda: find_shops(st, now) or [], lambda: shops(st, who, now)):
+        for f in (lambda: shops(st, who, now), lambda: find_shops(st, now) or []):
             try:
                 found += f()
             except Exception as e:
