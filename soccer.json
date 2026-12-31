@@ -1,95 +1,81 @@
 {
 "far_at": "2026-12-30T23:54:53.347245+00:00",
-"shop": {},
-"shops": [
-[
-"ozziecollectables.com",
-"AU"
+"read": {
+"cherrycollectables.com.au": [
+"2026-12-31 00:06",
+20,
+"ok"
 ],
+"frenlybricks.store": [
+"2026-12-31 00:06",
+0,
+"ok"
+],
+"ozziecollectables.com": [
+"2026-12-31 00:06",
+0,
+"ok"
+],
+"thecardcave.com.au": [
+"2026-12-31 00:06",
+0,
+"ok"
+]
+},
+"shop": {
+"cherrycollectables.com.au:8559909863478": {
+"at": "2026-12-31",
+"in": 1,
+"p": 599.99,
+"t": "2026 Topps Finest Premier League RIO NGUMOHA Finest Rookie Auto Sky Blue 96/150"
+},
+"cherrycollectables.com.au:8559911075894": {
+"at": "2026-12-31",
+"in": 1,
+"p": 799.99,
+"t": "2026 Topps Finest Premier League RIO NGUMOHA Finest Rookie Auto Blue 72/99"
+},
+"cherrycollectables.com.au:9104796778550": {
+"at": "2026-12-31",
+"in": 1,
+"p": 79.99,
+"t": "2025-26 Prizm FIFA GIOVANNI LEONI Rookie White Lazer 3/25 #95"
+}
+},
+"shops": [
 [
 "cherrycollectables.com.au",
 "AU"
 ],
 [
-"thecardcave.com.au",
+"frenlybricks.store",
 "AU"
 ],
 [
-"frenlybricks.store",
+"ozziecollectables.com",
+"AU"
+],
+[
+"thecardcave.com.au",
 "AU"
 ]
 ],
-"shops_at": "2026-12-30",
-"shops_tried": {
-"acecollectibles.com.au": "HTTP Error 429: Too Many Requests",
-"beholdgames.com.au": "HTTP Error 429: Too Many Requests",
-"cardbard.co.nz": "HTTP Error 429: Too Many Requests",
-"cardhouse.com.au": "HTTP Error 429: Too Many Requests",
-"cardmerchantchristchurch.co.nz": "HTTP Error 429: Too Many Requests",
-"cardmerchanthamilton.co.nz": "HTTP Error 429: Too Many Requests",
-"cardmerchanthenderson.co.nz": "HTTP Error 429: Too Many Requests",
-"cardmerchantnelson.co.nz": "HTTP Error 429: Too Many Requests",
-"cardmerchantnewplymouth.co.nz": "HTTP Error 429: Too Many Requests",
-"cardnova.co.nz": "HTTP Error 429: Too Many Requests",
-"cardsensei.co.nz": "HTTP Error 429: Too Many Requests",
-"cherrycollectables.com.au": 17,
-"clickandcollectables.com.au": 0,
-"collectiblemadness.com.au": "HTTP Error 429: Too Many Requests",
-"curacards.com.au": "HTTP Error 429: Too Many Requests",
-"dropstore.com.au": "HTTP Error 429: Too Many Requests",
-"eastsidecollectables.com.au": "HTTP Error 429: Too Many Requests",
-"frenlybricks.store": 17,
-"gameology.com.au": "HTTP Error 429: Too Many Requests",
-"gamerscombined.com.au": 0,
-"gamesportal.com.au": "HTTP Error 429: Too Many Requests",
-"gapgames.com.au": "HTTP Error 429: Too Many Requests",
-"generalgames.com.au": "HTTP Error 429: Too Many Requests",
-"ggadelaide.com.au": "HTTP Error 429: Too Many Requests",
-"gggreensborough.com.au": "HTTP Error 429: Too Many Requests",
-"goblingames.nz": "HTTP Error 429: Too Many Requests",
-"goodgames.com.au": "HTTP Error 429: Too Many Requests",
-"goodgamesmorley.com.au": "HTTP Error 429: Too Many Requests",
-"grailborne.com.au": "HTTP Error 429: Too Many Requests",
-"herostash.com.au": 0,
-"hobbycollectorsaustralia.com.au": "HTTP Error 429: Too Many Requests",
-"hollowlogcards.co.nz": 0,
-"kollecter.com.au": "HTTP Error 429: Too Many Requests",
-"lightofcards.com.au": 0,
-"lunacards.com.au": "HTTP Error 429: Too Many Requests",
-"magicatwillis.co.nz": "HTTP Error 429: Too Many Requests",
-"mayhemcollectables.com.au": 0,
-"megacash.com.au": "HTTP Error 429: Too Many Requests",
-"mintcollectables.com.au": "HTTP Error 429: Too Many Requests",
-"monstermart.com.au": 0,
-"mrcollectable.com.au": 0,
-"opbcollectors.com.au": "HTTP Error 429: Too Many Requests",
-"otakumart.co.nz": "HTTP Error 429: Too Many Requests",
-"ozziecollectables.com": 2,
-"pidoofcollectibles.com": "HTTP Error 429: Too Many Requests",
-"pikacards.com.au": "HTTP Error 429: Too Many Requests",
-"pokebox.com.au": 0,
-"pokemoncardsperth.com.au": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls ",
-"pokesource.com.au": "HTTP Error 429: Too Many Requests",
-"progamers.com.au": "HTTP Error 429: Too Many Requests",
-"purplishtcg.com": 0,
-"pushas.com.au": "HTTP Error 429: Too Many Requests",
-"pwatcg.com": 0,
-"roningames.com.au": "HTTP Error 429: Too Many Requests",
-"shop.area52.com.au": "HTTP Error 429: Too Many Requests",
-"shuffled.com.au": "HTTP Error 429: Too Many Requests",
-"spellboundgames.co.nz": "HTTP Error 429: Too Many Requests",
-"tcg.irresistibleforce.com.au": "HTTP Error 429: Too Many Requests",
-"tcg.tabernaclegames.com.au": "HTTP Error 429: Too Many Requests",
-"tcgcollectornz.com": "HTTP Error 429: Too Many Requests",
-"thatgamestore.com.au": "HTTP Error 429: Too Many Requests",
-"thecardcave.com.au": 1,
-"thecardhub.co.nz": 0,
-"thecardhubaustralia.com.au": "HTTP Error 429: Too Many Requests",
-"thecardspot.com.au": "HTTP Error 429: Too Many Requests",
-"thepocketportfolio.nz": "HTTP Error 429: Too Many Requests",
-"urbanempirecollectables.com": 0,
-"www.goodgamescannington.com.au": "HTTP Error 429: Too Many Requests",
-"www.goodgamesnorth.com.au": "HTTP Error 429: Too Many Requests",
-"www.trollaustralia.com.au": 0
+"tried": {
+"clickandcollectables.com.au": [
+"2026-12-31",
+0
+],
+"mayhemcollectables.com.au": [
+"2026-12-31",
+0
+],
+"ozziecollectables.com": [
+"2026-12-31",
+1
+],
+"www.trollaustralia.com.au": [
+"2026-12-31",
+0
+]
 }
 }
