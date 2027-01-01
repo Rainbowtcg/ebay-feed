@@ -530,6 +530,40 @@ def scan_safe(s):
                          "collections": [], "photos": "", "photo_hints": {}}]
 
 
+HOLD_DAYS = 3      # how long a shop's last good stock list stays up when its website gives us nothing
+
+
+def keep_last(items, status, seen, path="stores.json"):
+    """Some days most shop websites refuse the scan (1 Jan 2027: 72 of 75). A shop that gives nothing keeps the stock it
+    had at its last good read, marked held=<that day>, for HOLD_DAYS; before this, one refused scan wiped every shop."""
+    today = datetime.datetime.now(datetime.timezone.utc).date()
+    try:
+        prev = json.load(open(path, encoding="utf-8"))
+        day = str(prev.get("generated"))[:10]
+    except Exception:
+        return 0
+    old = {}
+    for x in prev.get("items") or []:
+        old.setdefault(x.get("seller"), []).append(x)
+    n = 0
+    for st in status:
+        if st["items"]:
+            continue
+        for x in old.get(st["shop"], []):
+            held = x.get("held") or day
+            try:
+                if (today - datetime.date.fromisoformat(held)).days > HOLD_DAYS:
+                    continue
+            except ValueError:
+                continue
+            if x["id"] not in seen:
+                seen.add(x["id"]); items.append(dict(x, held=held)); n += 1
+                st["held"] = held; st["held_items"] = st.get("held_items", 0) + 1
+    if n:
+        print(n, "items kept from earlier scans for", sum(1 for s in status if s.get("held")), "shops that gave nothing this time")
+    return n
+
+
 def main(shop_file="shops.txt", out_file="stores.json"):
     shops = []
     for line in open(shop_file, encoding="utf-8"):
@@ -552,6 +586,8 @@ def main(shop_file="shops.txt", out_file="stores.json"):
                 seen.add(r["id"]); items.append(r)
         sealed += boxes
         status += st
+    if out_file == "stores.json":
+        keep_last(items, status, seen)
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M+00:00"),
            "count": len(items), "shops": status, "items": items}
     json.dump(out, open(out_file, "w", encoding="utf-8"), ensure_ascii=False)
