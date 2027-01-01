@@ -1,6 +1,6 @@
 {
  "note": "Card values in A$ by grade. tg: rows come from the Slab Finder's TG benchmarks; others from PriceCharting (US$ x 1.4232). Edit or add entries freely: num = card number as printed (leading zeros dropped, or No.151 for old Japanese), words = name words that must all be in the title, keys = set words (any one must be in the title; empty = number is enough), first = 1st Edition only, rev = reverse/mirror only. slab = played-copy grading targets: low = typical low-grade (lowg) sale A$, mid = PSA 7 sale A$; the feed lists raw copies where grading clears fees.",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "cards": [
   {
    "id": "tg:Fossil 1st Edition Hypno 8/62",
@@ -40693,17 +40693,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 143,
+    "Raw": 141,
     "PSA 9": 209,
-    "PSA 10": 371
+    "PSA 10": 373
    },
-   "src": "PriceCharting 2026-12-23 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
    "pc": "/game/pokemon-japanese-aura-seeker/mega-lucario-z-ex-110",
-   "checked": "2026-12-23",
+   "checked": "2027-01-01",
    "thin": [
     "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-aura-seeker/mega-lucario-z-ex-110"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-promo/pikachu-44sm-p",
@@ -59002,22 +59003,22 @@
     "PSA 4": 43,
     "PSA 5": 43,
     "PSA 6": 56,
-    "PSA 7": 76,
-    "PSA 8": 145,
-    "PSA 9": 513,
-    "PSA 10": 12120
+    "PSA 7": 54,
+    "PSA 8": 107,
+    "PSA 9": 572,
+    "PSA 10": 22129
    },
-   "src": "PriceCharting 2026-12-09 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
    "pc": "/game/pokemon-base-set/chansey-3",
-   "checked": "2026-12-09",
+   "checked": "2027-01-01",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 10"
+    "PSA 6"
    ],
    "auto": 1,
-   "alias": 1
+   "alias": 1,
+   "pi": "https://www.pokeinvest.io/card/base-set-2/chansey-3"
   },
   {
    "id": "auto:EN:/game/pokemon-promo/fanfare-perayaan-374s-p",
@@ -93725,6 +93726,162 @@
    "checked": "2026-12-31",
    "src": "PokeInvest 2026-12-31 (sold-price medians)",
    "pi": "https://www.pokeinvest.io/card/team-rocket/dark-charizard-21"
+  },
+  {
+   "id": "pi:EN:88074",
+   "label": "Pikachu 84/144",
+   "lang": "EN",
+   "num": "84/144",
+   "words": [
+    "pikachu"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 279,
+    "PSA 10": 3070,
+    "PSA 9": 896,
+    "PSA 8": 548,
+    "PSA 7": 368
+   },
+   "auto": 1,
+   "thin": [],
+   "checked": "2027-01-01",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/skyridge/pikachu-84"
+  },
+  {
+   "id": "pi:EN:84830",
+   "label": "Ditto 51/144",
+   "lang": "EN",
+   "num": "51/144",
+   "words": [
+    "ditto"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 116,
+    "PSA 10": 1900,
+    "PSA 9": 378,
+    "PSA 8": 240,
+    "PSA 7": 88
+   },
+   "auto": 1,
+   "thin": [],
+   "checked": "2027-01-01",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/skyridge/ditto-51"
+  },
+  {
+   "id": "pi:EN:86676",
+   "label": "Latios EX 113 Full Art 113/116",
+   "lang": "EN",
+   "num": "113/116",
+   "words": [
+    "latios",
+    "ex"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 309,
+    "PSA 10": 9996,
+    "PSA 9": 2162,
+    "PSA 8": 1316,
+    "PSA 7": 652
+   },
+   "auto": 1,
+   "thin": [],
+   "checked": "2027-01-01",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/plasma-freeze/latios-ex-113"
+  },
+  {
+   "id": "pi:EN:84561",
+   "label": "Dark Ampharos 1/105",
+   "lang": "EN",
+   "num": "1/105",
+   "words": [
+    "dark",
+    "ampharos"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 121,
+    "PSA 10": 7647,
+    "PSA 9": 935,
+    "PSA 8": 309,
+    "PSA 7": 232
+   },
+   "auto": 1,
+   "thin": [],
+   "checked": "2027-01-01",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/neo-destiny/dark-ampharos-1"
+  },
+  {
+   "id": "pi:EN:44428",
+   "label": "Gengar 20 20/62",
+   "lang": "EN",
+   "num": "20/62",
+   "words": [
+    "gengar"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 38,
+    "PSA 10": 2935,
+    "PSA 9": 336,
+    "PSA 8": 140,
+    "PSA 7": 154
+   },
+   "auto": 1,
+   "thin": [
+    "PSA 7",
+    "PSA 8"
+   ],
+   "checked": "2027-01-01",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/fossil/gengar-20"
+  },
+  {
+   "id": "pi:EN:84586",
+   "label": "Dark Dragonite 22 22/82",
+   "lang": "EN",
+   "num": "22/82",
+   "words": [
+    "dark",
+    "dragonite"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 31,
+    "PSA 10": 1189,
+    "PSA 9": 176,
+    "PSA 8": 124,
+    "PSA 7": 82
+   },
+   "auto": 1,
+   "thin": [],
+   "checked": "2027-01-01",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/team-rocket/dark-dragonite-22"
   }
  ],
  "rate": {
