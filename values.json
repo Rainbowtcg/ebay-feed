@@ -3443,23 +3443,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 58,
-    "PSA 9": 216,
-    "PSA 7": 69,
-    "PSA 8": 105,
+    "Raw": 29,
+    "PSA 9": 262,
+    "PSA 7": 66,
+    "PSA 8": 122,
     "PSA 10": 4296,
     "PSA 4": 33,
     "PSA 5": 43,
     "PSA 6": 53
    },
-   "src": "PriceCharting 2026-11-23 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
    "pc": "/game/pokemon-jungle/mr-mime-6",
-   "checked": "2026-11-23",
+   "checked": "2027-01-01",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/jungle/mr-mime-6"
   },
   {
    "id": "tg:Jungle Nidoqueen 7/64",
@@ -5229,13 +5230,17 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 559,
-    "PSA 9": 2034
+    "Raw": 583,
+    "PSA 9": 2218,
+    "PSA 10": 11112,
+    "PSA 8": 1054,
+    "PSA 7": 826
    },
-   "src": "PriceCharting 2026-12-13 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-21",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "checked": "2027-01-01",
    "pc": "/search-products",
-   "thin": []
+   "thin": [],
+   "pi": "https://www.pokeinvest.io/card/gym-challenge/blaines-charizard-2"
   },
   {
    "id": "tg:Gym Challenge Brock's Ninetales 3/132",
@@ -5542,13 +5547,17 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 107,
-    "PSA 9": 409
+    "Raw": 116,
+    "PSA 9": 454,
+    "PSA 10": 4630,
+    "PSA 8": 317,
+    "PSA 7": 176
    },
-   "src": "PriceCharting 2026-12-09 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-21",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "checked": "2027-01-01",
    "pc": "/search-products",
-   "thin": []
+   "thin": [],
+   "pi": "https://www.pokeinvest.io/card/gym-challenge/rockets-zapdos-15"
   },
   {
    "id": "tg:Gym Challenge Sabrina's Alakazam 16/132",
@@ -7297,24 +7306,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 189,
-    "PSA 9": 675,
-    "PSA 10": 4710,
-    "PSA 7": 241,
-    "PSA 8": 389,
+    "Raw": 178,
+    "PSA 9": 813,
+    "PSA 10": 4692,
+    "PSA 7": 268,
+    "PSA 8": 427,
     "PSA 4": 102,
     "PSA 5": 121,
     "PSA 6": 166
    },
-   "src": "PriceCharting 2026-11-25 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
    "pc": "/game/pokemon-expedition/charizard-40",
-   "checked": "2026-11-25",
+   "checked": "2027-01-01",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 7"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/expedition/charizard-40"
   },
   {
    "id": "tg:Expedition Blastoise 4/165",
@@ -7670,23 +7679,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 1361,
+    "Raw": 839,
     "PSA 10": 32933,
     "PSA 4": 1320,
     "PSA 5": 1657,
     "PSA 6": 2013,
-    "PSA 7": 3402,
-    "PSA 8": 5594,
-    "PSA 9": 9071
+    "PSA 7": 3063,
+    "PSA 8": 4784,
+    "PSA 9": 11652
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales)",
-   "checked": "2026-12-01",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "checked": "2027-01-01",
    "pc": "/game/pokemon-team-rocket-returns/rocket%27s-mewtwo-ex-99",
    "thin": [
     "PSA 4",
     "PSA 5",
     "PSA 6"
-   ]
+   ],
+   "pi": "https://www.pokeinvest.io/card/team-rocket-returns/rockets-mewtwo-ex-99"
   },
   {
    "id": "tg:EX FireRed & LeafGreen Charizard ex 105/112",
@@ -9397,26 +9407,24 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 240,
-    "PSA 9": 874,
-    "PSA 10": 4949,
-    "PSA 7": 287,
-    "PSA 8": 473,
+    "Raw": 216,
+    "PSA 9": 837,
+    "PSA 10": 4707,
+    "PSA 7": 328,
+    "PSA 8": 512,
     "PSA 4": 175,
     "PSA 5": 207,
     "PSA 6": 258
    },
-   "src": "PriceCharting 2026-11-26 (90-day sales median where 3+ sales)",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
    "pc": "/game/pokemon-dark-explorers/archeops-110",
-   "checked": "2026-11-26",
+   "checked": "2027-01-01",
    "thin": [
     "PSA 4",
     "PSA 5",
-    "PSA 6",
-    "PSA 7",
-    "PSA 9",
-    "PSA 10"
-   ]
+    "PSA 6"
+   ],
+   "pi": "https://www.pokeinvest.io/card/dark-explorers/archeops-110"
   },
   {
    "id": "en:111/108",
@@ -27573,18 +27581,18 @@
    "sl": false,
    "rev": false,
    "g": {
-    "Raw": 66,
+    "Raw": 57,
     "PSA 4": 54,
     "PSA 5": 63,
     "PSA 6": 79,
-    "PSA 7": 98,
+    "PSA 7": 112,
     "PSA 8": 239,
-    "PSA 9": 263,
-    "PSA 10": 907
+    "PSA 9": 154,
+    "PSA 10": 851
    },
-   "src": "PriceCharting 2026-12-01 (90-day sales median where 3+ sales; auto-added from a live listing)",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
    "pc": "/game/pokemon-japanese-promo/salamence-195bw-p",
-   "checked": "2026-12-01",
+   "checked": "2027-01-01",
    "thin": [
     "PSA 4",
     "PSA 5",
@@ -27593,7 +27601,8 @@
     "PSA 8",
     "PSA 9"
    ],
-   "auto": 1
+   "auto": 1,
+   "pi": "https://www.pokeinvest.io/card/japanese-promo/salamence-195bw-p"
   },
   {
    "id": "auto:JP:/game/pokemon-japanese-dark-rush/archeops-75:JP|75/69|archeops|1st|||dark rush",
@@ -93882,6 +93891,33 @@
    "checked": "2027-01-01",
    "src": "PokeInvest 2027-01-01 (sold-price medians)",
    "pi": "https://www.pokeinvest.io/card/team-rocket/dark-dragonite-22"
+  },
+  {
+   "id": "pi:EN:94688",
+   "label": "Phantom Forces M Gengar EX 121 Secret Rare 121/119",
+   "lang": "EN",
+   "num": "121/119",
+   "words": [
+    "gengar",
+    "ex",
+    "rare"
+   ],
+   "keys": [],
+   "first": false,
+   "sl": false,
+   "rev": false,
+   "g": {
+    "Raw": 255,
+    "PSA 10": 22872,
+    "PSA 9": 2361,
+    "PSA 8": 756,
+    "PSA 7": 610
+   },
+   "auto": 1,
+   "thin": [],
+   "checked": "2027-01-01",
+   "src": "PokeInvest 2027-01-01 (sold-price medians)",
+   "pi": "https://www.pokeinvest.io/card/phantom-forces/m-gengar-ex-121"
   }
  ],
  "rate": {
