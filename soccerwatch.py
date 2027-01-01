@@ -33,6 +33,7 @@ BAD = re.compile(r"\b(posters?|framed?|jersey(?! (relic|patch))|shirt|photos?|ph
 
 ON_CARD = re.compile(r"\bon[- ]?card\b(?! (stock|number|back))|\bhard[- ]?signed\b|\b(not|no|non)[- ](a )?stickers?\b", re.I)
 STICKER = re.compile(r"(?<!not )(?<!not a )(?<!no )(?<!non )(?<!non-)\bsticker[- ]?(autos?|autographs?|signatures?|signed)\b|\b(autos?|autographs?|signed)( is)? (on|on a) sticker\b", re.I)
+ON_CARD_EXTRA = 1.25                      # an on-card autograph may cost this much more than the limit in watched_soccer.txt
 ORDER = {"on-card": 0, "unknown": 1, "not signed": 2, "sticker": 3}
 
 
@@ -71,6 +72,13 @@ def ink(title, page="", field=""):
     if box:                                    # 1 Jan 2027: three of the four "Hard Signed" boxes that could be checked were on sticker cards
         return "unknown", "the seller's details say on-card, but that box is often wrong; ask for a close photo"
     return "unknown", "ask for a photo tilted under a light"
+
+
+EXTRA_NOTE = " (25% more for on-card)"
+
+
+def limit(cap, kind):
+    return round(cap * ON_CARD_EXTRA, 2) if kind[0] == "on-card" else cap
 
 
 def mark(k):
@@ -162,21 +170,23 @@ def ebay(st, who, countries, now):
                 continue
             seen[i] = [pl, f"{now:%Y-%m-%d}"]
             offer = "BEST_OFFER" in opts
-            if pl > k[2] * (1.15 if offer else 1):          # a little over still counts when the seller takes offers
-                print(f"soccer watch: A${pl:,.0f} is over A${k[2]:,.0f}: {t[:80]}")
-                continue
-            when = f", ends {datetime.fromisoformat(end.replace('Z', '+00:00')).astimezone(ZoneInfo('Australia/Sydney')):%a %I:%M%p}" if auc else ""
-            page, field = "", ""
-            if AUTO.search(t):
+            slack, page, field = 1.15 if offer else 1, "", ""     # a little over still counts when the seller takes offers
+            kind = ink(t)
+            if kind[0] != "not signed" and pl <= k[2] * slack * ON_CARD_EXTRA:     # the page can settle on-card or sticker, and so the limit
                 try:
                     it2 = es.get_item(tok, i)
                     page, field = re.sub(r"<[^>]+>", " ", it2.get("description") or ""), es.aspects(it2).get("autograph format", "")
+                    kind = ink(t, page, field)
                 except Exception as e:
                     print("soccer watch: listing page not read:", i, str(e)[:80])
-            kind = ink(t, page, field)
+            cap = limit(k[2], kind)
+            if pl > cap * slack:
+                print(f"soccer watch: A${pl:,.0f} is over A${cap:,.0f} ({kind[0]}): {t[:80]}")
+                continue
+            when = f", ends {datetime.fromisoformat(end.replace('Z', '+00:00')).astimezone(ZoneInfo('Australia/Sydney')):%a %I:%M%p}" if auc else ""
             found.append(dict(ink=kind[0], t=f"{'on-card ' if kind[0] == 'on-card' else ''}{k[0]} A${pl:,.0f}{' (sticker)' if kind[0] == 'sticker' else ''}", line=(
                 f"- **{k[0]}** ({k[1]}): {t[:110]}  \n  {mark(kind)}{f'price drop from A${old:,.0f}, ' if old else ''}{'auction, now ' if auc else ''}**A${pl:,.2f}** delivered"
-                f"{'' if sh.get('value') not in (None, '') else ' (post is a guess)'}{when}{', takes offers' if offer else ''}; most to pay A${k[2]:,.0f}; "
+                f"{'' if sh.get('value') not in (None, '') else ' (post is a guess)'}{when}{', takes offers' if offer else ''}; most to pay A${cap:,.0f}{EXTRA_NOTE if cap > k[2] else ''}; "
                 f"{x['country']}, {(it.get('seller') or {}).get('username') or '?'} ({(it.get('seller') or {}).get('feedbackPercentage') or '?'}%)  \n  https://www.ebay.com.au/itm/{i}")))
         print(f"soccer watch: {c}: {len(its)} listings, {n} autographs or numbered")
     cut = f"{now - timedelta(days=60):%Y-%m-%d}"
@@ -248,13 +258,14 @@ def shops(st, who, now):
             back = bool(old and not old.get("in"))
             drop = old["p"] if old and old.get("in") else None
             seen[i] = {"p": round(price, 2), "in": 1, "at": f"{now:%Y-%m-%d}", "t": t[:110]}
-            if price + SHOP_POST > k[2]:
-                print(f"soccer watch: {dom} A${price:,.0f} is over A${k[2]:,.0f}: {t[:80]}")
-                continue
             kind = ink(t, re.sub(r"<[^>]+>", " ", r.get("body") or ""))
+            cap = limit(k[2], kind)
+            if price + SHOP_POST > cap:
+                print(f"soccer watch: {dom} A${price:,.0f} is over A${cap:,.0f}: {t[:80]}")
+                continue
             found.append(dict(ink=kind[0], t=f"{'on-card ' if kind[0] == 'on-card' else ''}{k[0]} A${price:,.0f} at {dom}{' (sticker)' if kind[0] == 'sticker' else ''}", line=(
                 f"- **{k[0]}** ({k[1]}): {t[:120]}  \n  {mark(kind)}{'back in stock, ' if back else ''}{f'price drop from A${drop:,.2f}, ' if drop else ''}**A${price:,.2f}** plus post"
-                f"; most to pay A${k[2]:,.0f}; shop website, not eBay  \n  https://{dom}{(r.get('url') or '').split('?')[0]}")))
+                f"; most to pay A${cap:,.0f}{EXTRA_NOTE if cap > k[2] else ''}; shop website, not eBay  \n  https://{dom}{(r.get('url') or '').split('?')[0]}")))
         if ok:                                     # not in stock any more: a restock is news again
             for i, v in seen.items():
                 if i.startswith(dom + ":") and i not in live and v.get("in"):
