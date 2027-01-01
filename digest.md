@@ -1,10 +1,10 @@
 # Slab Finder summary 2027-01-01
 ⚠ eBay search incomplete: 253 of 380 searches ran; 17,480 listings are carried over from an earlier day.
 
-44,220 live listings · 1,508 new · 496 price drops · 4,019 relisted · 11,724 with a card value
+43,745 live listings · 1,508 new · 496 price drops · 3,945 relisted · 11,704 with a card value
 Default view: no US/UK/CA sellers, damaged/reprint/wrong-grader tags hidden, slabs over A$1,000 hidden. Prices are landed (postage, plus GST on overseas items). Highlights need a sold value at or under the price, or, where there's no sold value yet, a price well under the other live copies.
 
-## SIR/SAR & IR/AR bulk — 547 bundles live, best value for show stock first
+## SIR/SAR & IR/AR bulk — 546 bundles live, best value for show stock first
 Ranked by price per card against other live bundles of the same rarity and language, then Australian sellers, buy now, chase Pokemon and condition. Landed prices (GST on overseas items). Card counts come from the titles. Check the photos for every card, condition and language before buying.
 - A$0.81 each · 86% under typical · A$6 for 8 · IR/AR · JP · AU, pikariya · auction, 0 bids — Japanese Pokemon Art Rare x8 Lot Primarina Armarouge Toucannon Spiritomb Dugtrio https://www.ebay.com.au/itm/366907234960
 - A$6.79 each · 67% under typical · A$34 for 5 · mixed · JP · JP, reight — Pokemon Card Japanese SAR AR Lot of 5 Gladion Jacinthe Yukari Azurill NM https://www.ebay.com.au/itm/860200471868
@@ -62,17 +62,17 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$564 Infernape E4 LV.X 108/111 Rising Rivals Holo Rare Pokémon TCG English 2009 (AU, tommytucker121): gem target: A$564 landed raw, at or under the A$861 max → PSA 8 ~A$1,586 · PSA 9 ~A$1,956 · PSA 10 ~A$165,387; net: PSA 7 +A$118 · PSA 8 +A$588 · PSA 9 +A$877 · expected +A$504 — private seller; gem rate 3% (15 PSA 10s of 502 graded) — weekly gem-rate list (2026-12-13). Only buy a copy that looks clean in the photos https://www.ebay.com.au/itm/800717954437
 - A$167 Pokémon TCG Lucario Furious Fists 107/111 Holo Full Art (AU, lof9523): grade play: A$167 landed raw → PSA 7 ~A$306 · PSA 8 ~A$893 · PSA 9 ~A$2,734 · PSA 10 ~A$3,694; net after A$90 grading and fees: PSA 7 −A$17 · PSA 8 +A$443 · PSA 9 +A$1,884 · expected +A$489 — private seller (PSA 10 rest on few sales) — PriceCharting 2026-12-28. Check the photos: raw 'NM' is the seller's word · gem rate 1% (18 PSA 10s of 1,242 graded); safe max raw A$197 (+1 more copy also flagged) https://www.ebay.com.au/itm/397263093969
 
-## Slab plays (want list) — 3 listings, 0 new, 0 drops, 0 under value
-- A$130 [HP] Charizard ex 012/052 Starter Deck Holo Pokemon Card Japanese p439 (JP, toyclo-japan): slab play: low grade (PSA 1–4) ~A$300 → +A$15; PSA 7 ~A$503 → +A$174 after grading and fees (eBay sold Sep–Oct 2026; PSA 7 US$354 Jul 2026) (+2 more copies also flagged) https://www.ebay.com.au/itm/920300801699
+## Slab plays (want list) — 2 listings, 0 new, 0 drops, 0 under value
+- A$133 Charizard ex 012/052 Holo Charizard Starter Deck 2004 Pokemon Card Japanese (JP, hanacardsjp): slab play: low grade (PSA 1–4) ~A$300 → +A$12; PSA 7 ~A$503 → +A$171 after grading and fees (eBay sold Sep–Oct 2026; PSA 7 US$354 Jul 2026) (+1 more copy also flagged) https://www.ebay.com.au/itm/820404551529
 
-## e-Card era — 1,007 listings, 18 new, 27 drops, 13 under value
+## e-Card era — 1,004 listings, 18 new, 27 drops, 13 under value
 - A$652 Mewtwo 20/165 Reverse Holo E-Reader Expedition (AU, mapeu_79): A$652 landed, 44% under A$1,159 value, A$1,043 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/407446513104
 - A$86 Machamp Holo 121/128 1st Edition e Series E1 Expedition Japanese Pokemon Rare (AU, deannnick): A$86 landed, 41% under A$147 value, A$132 at Australian resale (Raw, PriceCharting 2026-12-27) https://www.ebay.com.au/itm/285807092362
 - A$186 Primeape 029/147 Aquapolis Reverse Holo Pokemon TCG (AU, wizcollectibles22): A$186 landed, 40% under A$309 value, A$278 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/227656987106
 - A$128 Exeggcute 77/147 Common Aquapolis Pokemon Reverse Holo Near Mint (AU, cardslingersaus): A$128 landed, 36% under A$201 value, A$181 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/117441468076
 - A$100 POKEMON E SERIES SKYRIDGE HAUNTER     63/144 Common Non-Holo (AU, thecardvaultco7315): A$100 landed, 34% under A$151 value, A$136 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/920264299624
 
-## EX era (want list) — 1,266 listings, 24 new, 11 drops, 3 under value
+## EX era (want list) — 1,261 listings, 24 new, 11 drops, 3 under value
 - A$48 Feraligatr Delta Species 026/068 1st Edition Japanese Pokemon Card Holo (AU, poke-sushi-japan): A$48 landed, 44% under A$85 value, A$76 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/237234761240
 - A$815 Absol #15 PSA 9 Pokemon EX Legend Maker Reverse Stamped Holo 2006 15/92 (AU, yarran123): A$815 landed, 33% under A$1,215 value, A$1,094 at Australian resale (PSA 9, PriceCharting 2026-12-27) https://www.ebay.com.au/itm/860103507702
 
@@ -89,21 +89,21 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 ## XY Generations — 364 listings, 4 new, 2 drops, 2 under value
 - A$65 Pokémon TCG ULTRA-RARE Leafeon EX 10/83 (Generations XY) 2016 - *NEAR MINT* (AU, cards_and_cookies): price dropped A$72 → A$65; A$65 landed is 97% of A$67 value (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/900198509297
 
-## Celebi / Prism Star / promos (want list) — 1,772 listings, 25 new, 36 drops, 5 under value
+## Celebi / Prism Star / promos (want list) — 1,770 listings, 25 new, 36 drops, 5 under value
 - A$47 Celebi & Venusaur GX 096/095 Tag Bolt Holo Pokemon Japanese NM (AU, savage_collectables): A$47 landed, 48% under A$90 value, A$81 at Australian resale (Raw, PriceCharting 2026-11-27) https://www.ebay.com.au/itm/237228237344
 - A$666 2016 Pokemon Japanese Dream Shine Collection Celebi-Holo #001 1st Edition PSA 10 (JP, sado-japan): A$666 landed incl. GST, 40% under A$1,110 value, A$999 at Australian resale (PSA 10, PriceCharting 2026-12-09) https://www.ebay.com.au/itm/128278223619
 - A$505 PSA 10 Darkrai Prism Star 077/173 SM12a Holo Pokemon GX Tag Team Japanese 2019 (JP, japan_collectablecard_333): A$505 landed, 33% under A$757 value, A$681 at Australian resale (PSA 10, PriceCharting 2026-12-24); next-cheapest other seller A$534, typical asking A$588 across 6 sellers (+1 more copy also flagged) https://www.ebay.com.au/itm/880026690275
 - A$15 Galarian Ponyta SWSH013 Cosmos Holo, Sword & Shield Promo Pokemon TCG (AU, da_bitz_boss, + postage): 40% under the next-cheapest other seller; A$15 landed is 79% of A$19 value (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/920177531155
 - A$830 PSA 10 Latios Prism Star 067/096 SM7 Sky-Splitting Charisma Pokemon Japanese (JP, wa-yashop): relisted cheaper (A$1,065 → A$830); A$830 landed is 81% of A$1,026 value (PSA 10, PriceCharting 2026-12-27) (+1 more copy also flagged) https://www.ebay.com.au/itm/880196176545
 
-## WotC classics — 2,275 listings, 69 new, 26 drops, 4 under value
+## WotC classics — 2,264 listings, 69 new, 26 drops, 4 under value
 - A$666 2016 Pokemon Japanese Dream Shine Collection Celebi-Holo #001 1st Edition PSA 10 (JP, sado-japan): A$666 landed incl. GST, 40% under A$1,110 value, A$999 at Australian resale (PSA 10, PriceCharting 2026-12-09) https://www.ebay.com.au/itm/128278223619
 - A$70 Muk #13/62 - PSA 9 | Damaged - Sun Faded  | Pokemon TCG Fossil Holo (AU, games.and.collectables): A$70 landed, 34% under A$106 value, A$95 at Australian resale (PSA 9, PokeInvest 2026-12-30) https://www.ebay.com.au/itm/407428690651
 - A$550 1999 POKEMON JOLTEON HOLO JUNGLE UNLIMITED PSA 9 MINT 4/64 WOTC (AU, dosh24-5): A$550 landed, 25% under A$729 value, A$656 at Australian resale (PSA 9, PokeInvest 2026-12-30) https://www.ebay.com.au/itm/147742021964
 - A$1,000 PSA 10 Espeon Holo 1st Edition Japanese Reviving Legends L2 024/080 Pokemon Card (AU, brayden191): 21% under the next-cheapest other seller; A$1,000 landed is 88% of A$1,139 value (PSA 10, PriceCharting 2026-12-27) https://www.ebay.com.au/itm/900159531365
 - A$567 PSA 10 MEW HOLO 027/078 1ST EDITION AWAKENING PSYCHIC KING POKEMON JAPANESE (AU, dencollectables): relisted cheaper (A$717 → A$567); A$567 landed is 94% of A$603 value (PSA 10, PriceCharting 2026-11-27) https://www.ebay.com.au/itm/257888913838
 
-## Japanese vintage — 1,396 listings, 37 new, 18 drops, 1 under value
+## Japanese vintage — 1,393 listings, 37 new, 18 drops, 1 under value
 - A$189 PSA 9 2000 Pokémon TCG Japanese Neo 3 Entei Promo 244 Holo Ken Sugimori (AU, shinycardboard_collectables): A$189 landed, 40% under A$315 value, A$284 at Australian resale (PSA 9, PriceCharting 2026-12-23) https://www.ebay.com.au/itm/407396488304
 
 ## Misspellings — 47 listings, 0 new, 0 drops, 0 under value
@@ -119,12 +119,12 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$310 PSA 10 Mew 343/S-P Extra Battle Day Promo 2022 Pokemon Card Japanese Gem Mint (JP, i3-japan): relisted cheaper (A$403 → A$310); A$310 landed is 91% of A$340 value (PSA 10, PriceCharting 2026-12-08) https://www.ebay.com.au/itm/397800031141
 - A$129 PSA 9 2007 Pokemon TCG Japanese Darkrai DP-P Promo Black Star 046/DP-P 80 HP (JP, super10_collectors): relisted cheaper (A$144 → A$129); A$129 landed is 97% of A$133 value (PSA 9, PriceCharting 2026-12-06) https://www.ebay.com.au/itm/820342696208
 
-## Undaunted reverse & Scyther (want list) — 44 listings, 1 new, 0 drops, 3 under value
+## Undaunted reverse & Scyther (want list) — 43 listings, 1 new, 0 drops, 3 under value
 - A$60 Eevee 48/90 Reverse Holo Undaunted  (AU, fluffyland, + postage): A$60 landed, 30% under A$85 value, A$76 at Australian resale (Raw, TCGplayer market 2026-12-31, under PriceCharting's A$87) https://www.ebay.com.au/itm/406999201029
 
-## Want list: other (want list) — 460 listings, 30 new, 13 drops, 5 under value
+## Want list: other (want list) — 459 listings, 30 new, 13 drops, 5 under value
 
-## XY Evolutions (want list) — 137 listings, 0 new, 0 drops, 0 under value
+## XY Evolutions (want list) — 136 listings, 0 new, 0 drops, 0 under value
 - A$180 PSA 8 Charizard Holo XY Evolutions Set - 11/108 Pokemon Card [2016  Chip on Case (AU, davidjm97): 43% under the next-cheapest other seller; A$180 landed is 95% of A$189 value (PSA 8, PriceCharting 2026-12-28) https://www.ebay.com.au/itm/366869527728
 
 ## Shining / Legend / POP — 10 listings, 0 new, 0 drops, 0 under value
@@ -140,7 +140,7 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 ## Under-watched (want list) — 944 listings, 4 new, 4 drops, 3 under value
 - A$815 Absol #15 PSA 9 Pokemon EX Legend Maker Reverse Stamped Holo 2006 15/92 (AU, yarran123): A$815 landed, 33% under A$1,215 value, A$1,094 at Australian resale (PSA 9, PriceCharting 2026-12-27) https://www.ebay.com.au/itm/860103507702
 
-## Promos: WotC & Japanese vintage (want list) — 893 listings, 2 new, 4 drops, 5 under value
+## Promos: WotC & Japanese vintage (want list) — 882 listings, 2 new, 4 drops, 5 under value
 - A$26 Dusknoir DP33 Nintendo 2008 Holo English Diamond & Pearl Black Star Promo (AU, maz1er): A$26 landed, 55% under A$58 value, A$52 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/237251374844
 - A$189 PSA 9 2000 Pokémon TCG Japanese Neo 3 Entei Promo 244 Holo Ken Sugimori (AU, shinycardboard_collectables): A$189 landed, 40% under A$315 value, A$284 at Australian resale (PSA 9, PriceCharting 2026-12-23) https://www.ebay.com.au/itm/407396488304
 - A$59 Nintendo Pokémon TCG Rayquaza-EX BW47 BW Black Star Promos Holo Promo EX (AU, ru56604): A$59 landed, 24% under A$78 value, A$70 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/147681330717
@@ -154,14 +154,14 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$110 Totodile 007/L-P Promo Pokemon Card Japanese HGSS (JP, jumping-ninja-man): A$110 landed, 29% under A$154 value, A$139 at Australian resale (Raw, TCGplayer market 2026-12-31, under PriceCharting's A$195) (+1 more copy also flagged) https://www.ebay.com.au/itm/377761236480
 - A$129 PSA 9 2007 Pokemon TCG Japanese Darkrai DP-P Promo Black Star 046/DP-P 80 HP (JP, super10_collectors): relisted cheaper (A$144 → A$129); A$129 landed is 97% of A$133 value (PSA 9, PriceCharting 2026-12-06) https://www.ebay.com.au/itm/820342696208
 
-## Promos: BW & XY (want list) — 1,159 listings, 47 new, 10 drops, 23 under value
+## Promos: BW & XY (want list) — 1,158 listings, 47 new, 10 drops, 23 under value
 - A$42 M Metagross-EX Promo 102/XY-P XY Promos - Pokemon Card Japanese (JP, katanacards): A$42 landed, 55% under A$93 value, A$84 at Australian resale (Raw, PriceCharting 2026-12-06) (+1 more copy also flagged) https://www.ebay.com.au/itm/186795719000
 - A$56 M Salamence-EX Promo 257/XY-P XY Promos - Pokemon Card Japanese (JP, katanacards): A$56 landed, 47% under A$106 value, A$95 at Australian resale (Raw, PriceCharting 2026-12-08); next-cheapest other seller A$94, typical asking A$106 across 4 sellers (+1 more copy also flagged) https://www.ebay.com.au/itm/186831513179
 - A$64 White Kyurem - XY81 - Full Art Holo - XY Black Star Promo - Pokemon Card - 1 (AU, geohar-797801): A$64 landed, 39% under A$105 value, A$94 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/227434913602
 - A$107 Pokémon TCG Palkia XY75 Black Star Promo Card Holo Foil 2015 NM VERY RARE (AU, mazingo35, + postage): A$107 landed, 39% under A$174 value, A$157 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/147738188945
 - A$133 Jirachi XY112 Full Art XY Black Star Promo 2016 Pokemon NM (AU, hfcards_au): A$133 landed, 29% under A$188 value, A$169 at Australian resale (Raw, TCGplayer market price 2026-12-31) (+1 more copy also flagged) https://www.ebay.com.au/itm/287700269624
 
-## Promos: SM / SWSH / SV / Mega (want list) — 2,150 listings, 2 new, 8 drops, 55 under value
+## Promos: SM / SWSH / SV / Mega (want list) — 2,144 listings, 2 new, 8 drops, 55 under value
 - A$45 Pikachu 024/S-P Pokemon Japanese 2019 Gym Promo Sword & Shield - NM (AU, pokemum2023): A$45 landed, 57% under A$104 value, A$94 at Australian resale (Raw, PriceCharting 2026-12-03) (+1 more copy also flagged) https://www.ebay.com.au/itm/168936736559
 - A$327 Yokohama's Pikachu 283/SM-P Sun & Moon Promos Pokemon Japanese Holo (AU, pokeduckk_collectables): A$327 landed, 54% under A$711 value, A$640 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/801061209690
 - A$262 Pokemon Tea Party Pikachu 325/SM-P Promo Kyoto Limited Japanese Card (JP, mo-652851): A$262 landed incl. GST, 40% under A$433 value, A$390 at Australian resale (Raw, PriceCharting 2026-12-08) https://www.ebay.com.au/itm/377669167761
@@ -171,7 +171,7 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 ## Movie & event promos (want list) — 388 listings, 0 new, 0 drops, 0 under value
 - A$30 Regigigas 009/009 Holo Promo 11th Movie Set Pokemon Japanese Near Mint SWIRL (AU, okfdex_tcg): relisted cheaper (A$40 → A$30); A$30 landed is 81% of A$37 value (Raw, PriceCharting 2026-11-23) https://www.ebay.com.au/itm/960323025573
 
-## Mew (want list) — 740 listings, 23 new, 11 drops, 1 under value
+## Mew (want list) — 739 listings, 23 new, 11 drops, 1 under value
 - A$141 Pokemon Card Mew 343/S-P Extra Battle Day Promo Japanese 2022 (JP, decision-store-japan): A$141 landed, 24% under A$184 value, A$166 at Australian resale (Raw, PriceCharting 2026-12-08); next-cheapest other seller A$150, typical asking A$176 across 11 sellers https://www.ebay.com.au/itm/168773545631
 - A$143 Mew 343/S-P Extra Battle Day PROMO Sword & Shield Pokemon Card Japanese NM (JP, i3-japan): relisted cheaper (A$379 → A$143); A$143 landed is 78% of A$184 value (Raw, PriceCharting 2026-12-08) https://www.ebay.com.au/itm/397800009602
 - A$457 PSA 7 Mew Holo #151 Southern Islands Promo 1999 Pokemon Japanese Vintage NM (JP, tokyodrop, + postage): 47% under the next-cheapest other seller; A$457 landed is 88% of A$522 value (PSA 7, PriceCharting 2026-12-01) https://www.ebay.com.au/itm/206798414846
@@ -189,27 +189,27 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 
 ## Slab play cards (want list) — 3 listings, 0 new, 0 drops, 0 under value
 
-## BW / Plasma-era secret rares (want list) — 352 listings, 13 new, 20 drops, 1 under value
+## BW / Plasma-era secret rares (want list) — 348 listings, 13 new, 20 drops, 1 under value
 - A$467 Zekrom (Full Art Secret Rare) 115/113 Holo Legendary Treasures Pokemon NM (AU, rngmart): A$467 landed, 34% under A$705 value, A$634 at Australian resale (Raw, PriceCharting 2026-12-27) https://www.ebay.com.au/itm/800453156963
 
 ## Yuka Morii (want list) — 355 listings, 22 new, 0 drops, 2 under value
 - A$125 Bruno's Hitmonlee 082/141 - Yuka Morii - VS Series - Japanese Pokemon TCG - NM (AU, jirachimart): A$125 landed, 32% under A$184 value, A$166 at Australian resale (Raw, TCGplayer market price 2026-12-31) https://www.ebay.com.au/itm/168959501904
 
-## Sealed: ETBs & booster boxes — 310 listings, 27 new, 18 drops, 7 under value
+## Sealed: ETBs & booster boxes — 307 listings, 27 new, 18 drops, 7 under value
 - A$276 Pokemon TCG - ME03 Mega Evolution - Perfect Order Booster Box - Sealed (AU, massa092): at or under RRP: A$276 vs A$306 Booster box (36 packs) RRP (10% under) https://www.ebay.com.au/itm/307361872973
 - A$286 Chaos Rising Booster Box - Mega Evolution - Pokemon TCG - NEW SEALED (AU, cardvault.tcg): at or under RRP: A$286 vs A$306 Booster box (36 packs) RRP (6% under) https://www.ebay.com.au/itm/358734760665
 - A$290 Chaos Rising Booster Display Box (36 packs) | Sealed | Pokemon TCG (AU, peapulls): at or under RRP: A$290 vs A$306 Booster box (36 packs) RRP (5% under) https://www.ebay.com.au/itm/840245755269
 - A$290 Pokemon TCG Mega Evolution: Pitch Black Booster Box Sealed (AU, cardboardmadness): at or under RRP: A$290 vs A$306 Booster box (36 packs) RRP (5% under) https://www.ebay.com.au/itm/840219875099
 - A$292 Pokemon TCG Mega Evolution Delta Reign Sealed Booster Box (1) English 36 Packs (AU, kristykelly23): at or under RRP: A$292 vs A$306 Booster box (36 packs) RRP (5% under) https://www.ebay.com.au/itm/940202119180
 
-## Binders & lots — 240 listings, 95 new, 20 drops, 0 under value
+## Binders & lots — 239 listings, 95 new, 20 drops, 0 under value
 - A$160 Pokemon TCG Base Set 1999 WOTC Original 4 Pocket Binder Folder - Vintage (AU, jadesquwi0): new: A$160. Check the photos for holos and condition https://www.ebay.com.au/itm/840261464106
 - A$59 Wizards Pokemon TCG Base, Jungle, Neo 60-Card Mixed Lot LP to DMG (AU, omz2142): new: A$59. Check the photos for holos and condition https://www.ebay.com.au/itm/267886844133
 - A$102 Pokemon Bulbasaur Charmander Squirtle Set Japanese Base Set 1996 Old Back Lot (JP, tokyodrop): new: A$102 incl. GST. Check the photos for holos and condition https://www.ebay.com.au/itm/206801618471
 - A$102 Pokemon Slowpoke Lot 4 Sabrina's Fossil Rocket Neo Japanese Old Back Komiya (JP, tokyodrop): new: A$102 incl. GST. Check the photos for holos and condition https://www.ebay.com.au/itm/206801568106
 - A$110 Pokemon Dark Vaporeon Flareon Jolteon Lot 3 Team Rocket Japanese 1997 Old Back (JP, tokyodrop): new: A$110 incl. GST. Check the photos for holos and condition https://www.ebay.com.au/itm/206801762464
 
-## Modern SIR/SAR & IR/AR bulk — 556 listings, 42 new, 15 drops, 0 under value
+## Modern SIR/SAR & IR/AR bulk — 555 listings, 42 new, 15 drops, 0 under value
 - A$80 X 3 Mega Froslass ex SAR 233/193 M2a MEGA Dream ex - Pokemon Card Japanese MEGA (AU, hammy92): best-value bundle: A$26.73 each for 3 SIR/SAR (JP), 57% under the typical live bundle. Check the photos: every card, condition, language https://www.ebay.com.au/itm/407135552569
 - A$30 POKEMON TCG: Aipom & Ambipom Cards Bundle X11 Illustration Rare Full Art Holo (AU, p0pfusion): best-value bundle: A$2.72 each for 11 IR/AR (EN), 55% under the typical live bundle. Check the photos: every card, condition, language https://www.ebay.com.au/itm/298099947031
 - A$620 Pokemon Card Japanese Lot 22 Cards Mega Latias ex SAR Palkia Holo Set Pre-Owned (JP, zen_luxe_japan2): best-value bundle: A$28.17 each for 22 SIR/SAR (JP), 54% under the typical live bundle. Check the photos: every card, condition, language https://www.ebay.com.au/itm/801074649674
@@ -230,7 +230,7 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$711 PSA 10 Genesect Holo 231/BW-P EX Battle Boost Promo 2013 Japanese Pokemon Card (JP, sho_store_jp): new, cheapest of 3 copies seen in 30 days; A$711 landed is 86% of A$828 value (PSA 10, PriceCharting 2026-12-07) https://www.ebay.com.au/itm/336940371327
 - A$344 PSA 8 Rayquaza 144/BW-P Nobunaga’s Ambition Pokemon TCG Japanese Holo 2012 (AU, bagg-6674): price dropped A$365 → A$344; no sold value yet — A$344 landed, the cheapest live copy (next-cheapest other seller A$368, typical asking A$408 across 6 sellers) https://www.ebay.com.au/itm/206737337630
 
-## Other — 517 listings, 0 new, 1 drops, 0 under value
+## Other — 181 listings, 0 new, 1 drops, 0 under value
 
 ## Values to recheck — 17
 Most live copies sit well under these values, so the value or the card match is probably off. Not counted as under value.
