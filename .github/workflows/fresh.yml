@@ -10,7 +10,7 @@ on:
     workflows: ["eBay feed", "Shop scan"]
     types: [completed]
   push:
-    paths: ["fresh.py", "auctions.py", "bins.py", "soccerwatch.py", "watched_soccer.txt"]
+    paths: ["fresh.py", "auctions.py", "bins.py", "soccerwatch.py", "watched_soccer.txt", "autoink.txt"]
 permissions:
   contents: write
   issues: write

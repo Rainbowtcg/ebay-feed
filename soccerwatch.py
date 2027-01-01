@@ -5,6 +5,7 @@
 
 Shops change prices far more slowly than eBay sellers, and checking them costs no eBay calls, so they are read even when the
 day's eBay calls have run out. Auctions are only reported in their last 12 hours, when the price means something.
+Each autograph is marked on-card, sticker or unknown (see ink()), and on-card ones come first in an alert.
 State lives in soccer.json. Read only: it never bids, buys or contacts anyone."""
 import json
 import os
@@ -30,6 +31,50 @@ BAD = re.compile(r"\b(posters?|framed?|jersey(?! (relic|patch))|shirt|photos?|ph
                  r"choose|pick|you pick|break|breaks|spot|mystery|stickers?|match attax|damaged|creased|box|pack)\b", re.I)
 
 
+ON_CARD = re.compile(r"\bon[- ]?card\b(?! (stock|number|back))|\bhard[- ]?signed\b|\b(not|no|non)[- ](a )?stickers?\b", re.I)
+STICKER = re.compile(r"(?<!not )(?<!not a )(?<!no )(?<!non )(?<!non-)\bsticker[- ]?(autos?|autographs?|signatures?|signed)\b|\b(autos?|autographs?|signed)( is)? (on|on a) sticker\b", re.I)
+ORDER = {"on-card": 0, "unknown": 1, "not signed": 2, "sticker": 3}
+
+
+def ink_sets():
+    out = []
+    for l in open(os.path.join(HERE, "autoink.txt"), encoding="utf-8"):
+        if l.strip() and not l.startswith("#"):
+            p, yes, no, kind, why = [x.strip() for x in l.split(" | ")]
+            out.append((re.compile(p, re.I), re.compile(yes, re.I), None if no == "-" else re.compile(no, re.I), kind, why))
+    return out
+
+
+def words(text):
+    on, st = bool(ON_CARD.search(text or "")), bool(STICKER.search(text or ""))
+    return "on-card" if on and not st else "sticker" if st and not on else None
+
+
+def ink(title, page="", field=""):
+    """(on-card / sticker / unknown / not signed, why). What the seller writes in the title or description counts first, then what
+    photos of the same set showed (autoink.txt), then eBay's "Autograph Format" box, which sellers often fill in without looking.
+    When the seller's words and the photos disagree it stays unknown."""
+    if not AUTO.search(title):
+        return "not signed", ""
+    said = words(title) or words(page)
+    seen = next(((k, why) for p, yes, no, k, why in ink_sets() if p.search(title) and yes.search(title) and not (no and no.search(title))), None)
+    f = field.lower()
+    box = "sticker" if re.search("sticker|label", f) else "on-card" if re.search(r"hard|on[- ]card", f) else None
+    if said and seen and said != seen[0]:
+        return "unknown", f"seller says {said}, but other copies looked {seen[0]}"
+    if said:
+        return said, "seller says so"
+    if seen:
+        return seen[0], f"likely: {seen[1]}" + (f"; the seller's details say {box}" if box and box != seen[0] else "")
+    if box:
+        return box, "from the seller's details, often filled in wrongly"
+    return "unknown", "ask for a photo tilted under a light"
+
+
+def mark(k):
+    return "" if k[0] == "not signed" else f"**{k[0].upper()}** ({k[1]})  \n  "
+
+
 def players():
     out = []
     for l in open(os.path.join(HERE, "watched_soccer.txt"), encoding="utf-8"):
@@ -53,7 +98,7 @@ def serial(t):
 
 def classify(t, who):
     """(player, what it is, most to pay) or None when the title isn't one of the wanted cards."""
-    if BAD.search(t):
+    if BAD.search(STICKER.sub(" auto ", ON_CARD.sub(" ", t))):       # "sticker auto" and "not a sticker" describe the signature, not the item
         return None
     for p in who:
         if not p["rx"].search(t):
@@ -119,8 +164,16 @@ def ebay(st, who, countries, now):
                 print(f"soccer watch: A${pl:,.0f} is over A${k[2]:,.0f}: {t[:80]}")
                 continue
             when = f", ends {datetime.fromisoformat(end.replace('Z', '+00:00')).astimezone(ZoneInfo('Australia/Sydney')):%a %I:%M%p}" if auc else ""
-            found.append(dict(t=f"{k[0]} A${pl:,.0f}", line=(
-                f"- **{k[0]}** ({k[1]}): {t[:110]}  \n  {f'price drop from A${old:,.0f}, ' if old else ''}{'auction, now ' if auc else ''}**A${pl:,.2f}** delivered"
+            page, field = "", ""
+            if AUTO.search(t):
+                try:
+                    it2 = es.get_item(tok, i)
+                    page, field = re.sub(r"<[^>]+>", " ", it2.get("description") or ""), es.aspects(it2).get("autograph format", "")
+                except Exception as e:
+                    print("soccer watch: listing page not read:", i, str(e)[:80])
+            kind = ink(t, page, field)
+            found.append(dict(ink=kind[0], t=f"{'on-card ' if kind[0] == 'on-card' else ''}{k[0]} A${pl:,.0f}{' (sticker)' if kind[0] == 'sticker' else ''}", line=(
+                f"- **{k[0]}** ({k[1]}): {t[:110]}  \n  {mark(kind)}{f'price drop from A${old:,.0f}, ' if old else ''}{'auction, now ' if auc else ''}**A${pl:,.2f}** delivered"
                 f"{'' if sh.get('value') not in (None, '') else ' (post is a guess)'}{when}{', takes offers' if offer else ''}; most to pay A${k[2]:,.0f}; "
                 f"{x['country']}, {(it.get('seller') or {}).get('username') or '?'} ({(it.get('seller') or {}).get('feedbackPercentage') or '?'}%)  \n  https://www.ebay.com.au/itm/{i}")))
         print(f"soccer watch: {c}: {len(its)} listings, {n} autographs or numbered")
@@ -196,8 +249,9 @@ def shops(st, who, now):
             if price + SHOP_POST > k[2]:
                 print(f"soccer watch: {dom} A${price:,.0f} is over A${k[2]:,.0f}: {t[:80]}")
                 continue
-            found.append(dict(t=f"{k[0]} A${price:,.0f} at {dom}", line=(
-                f"- **{k[0]}** ({k[1]}): {t[:120]}  \n  {'back in stock, ' if back else ''}{f'price drop from A${drop:,.2f}, ' if drop else ''}**A${price:,.2f}** plus post"
+            kind = ink(t, re.sub(r"<[^>]+>", " ", r.get("body") or ""))
+            found.append(dict(ink=kind[0], t=f"{'on-card ' if kind[0] == 'on-card' else ''}{k[0]} A${price:,.0f} at {dom}{' (sticker)' if kind[0] == 'sticker' else ''}", line=(
+                f"- **{k[0]}** ({k[1]}): {t[:120]}  \n  {mark(kind)}{'back in stock, ' if back else ''}{f'price drop from A${drop:,.2f}, ' if drop else ''}**A${price:,.2f}** plus post"
                 f"; most to pay A${k[2]:,.0f}; shop website, not eBay  \n  https://{dom}{(r.get('url') or '').split('?')[0]}")))
         if ok:                                     # not in stock any more: a restock is news again
             for i, v in seen.items():
@@ -207,6 +261,7 @@ def shops(st, who, now):
 
 
 def alert(found):
+    found = sorted(found, key=lambda f: ORDER[f["ink"]])       # on-card first, stickers last
     who = os.environ.get("ALERT_MENTION", "Rainbowtcg")
     more = f" +{len(found) - 1} more" if len(found) > 1 else ""
     r = subprocess.run(["gh", "issue", "create", "--title", f"Soccer: {found[0]['t'][:80]}{more}", "--body",
