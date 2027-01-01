@@ -34,7 +34,7 @@ US$1 = A$1.5433. Value = median of the last 90 days' sales at the card's grade (
 
 ## Not on PriceCharting yet, at or under a rough TCGplayer value: 2
 - **A$25** [Pokemon TCG - Hitmontop - Holo - 3 / 75 - Neo Discovery](https://www.ebay.com.au/itm/840237447370) · rough A$33 (-24%, Neo Discovery)
-- **A$140** [Pokemon TCG Pikachu Holo 26/83 - 20th Promo Sealed](https://www.ebay.com.au/itm/188841030109) · rough A$160 (-12%, Miscellaneous Cards & Products)
+- **A$140** [Pokemon TCG Pikachu Holo 26/83 - 20th Promo Sealed](https://www.ebay.com.au/itm/188841030109) · rough A$159 (-12%, Miscellaneous Cards & Products)
 
 ## Under value (cost 20%+ below value): 1 (0 new)
 - **A$300** [Pokemon TCG Raichu 27/99 Prerelease Promo Arceus 2009 TCG 7.5 NM](https://www.ebay.com.au/itm/840090240666) · raw · Mega Cash eBay (Best Offer) · value A$1543 (-81%) · ⚠️THIN · PriceCharting average (mixed condition), 0 sales/90d, last 2026-09-04 · import A$1725 · cheapest live [AU A$300](https://www.ebay.com.au/itm/840090240666) (1 copies) · graded PSA 8 +72 / PSA 9 +944 · [PC: Raichu [Prerelease Staff] #27   Pokemon Arceus](https://www.pricecharting.com/game/pokemon-arceus/raichu-prerelease-staff-27) · [AU](https://www.ebay.com.au/sch/i.html?_nkw=raichu+%2827%2F99%2C027%2F99%29+-reverse&LH_PrefLoc=1) [JP](https://www.ebay.com.au/sch/i.html?_nkw=raichu+%2827%2F99%2C027%2F99%29+-reverse&LH_LocatedIn=1&_salic=104) [CN](https://www.ebay.com.au/sch/i.html?_nkw=raichu+%2827%2F99%2C027%2F99%29+-reverse&LH_LocatedIn=1&_salic=45) [Sold](https://www.ebay.com.au/sch/i.html?_nkw=raichu+%2827%2F99%2C027%2F99%29+-reverse&LH_Sold=1&LH_Complete=1&LH_PrefLoc=2)
