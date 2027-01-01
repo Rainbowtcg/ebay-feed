@@ -1,0 +1,16 @@
+# Whether a set's autographs are signed on the card or on a clear sticker, for the players in watched_soccer.txt.
+# Used by soccerwatch.py. Each line comes from looking closely at photos of copies for sale on 1 Jan 2027, so it says "likely":
+# a set can mix both, and a different player in the same set can differ. Leave out anything the photos didn't settle.
+# player (regex) | title must match | title must not match | on-card or sticker | what the photos showed
+nyoni | black lazer | - | on-card | ink runs over the printing below it on two graded copies
+nyoni | merlin | - | sticker | sticker outline on a 2024-25 gold /50
+ngumoha | royalty | - | on-card | no outline on the Royalty /15 and patch /99
+ngumoha | personal endorsements? | - | on-card | no outline on a red /5, and its seller says on-card
+ngumoha | stadium club | - | sticker | sticker outline on the purple /75
+ngumoha | museum | archival | sticker | sticker outline on a /50
+ngumoha | merlin | - | sticker | faint sticker edges on a 2025-26 gold /50
+ngumoha | finest | - | sticker | sticker outline on a blue /99
+ngumoha | black edge | - | sticker | sticker outline on a /99
+ngumoha | pristine | personal endorsement | sticker | sticker outline on the base and patch autographs
+ngumoha | chrome(?=.*(uefa|ucc|ca-rn|sapphire))|(uefa|ucc|ca-rn)(?=.*chrome) | black la[sz]er|bla-rn|stadium club|merlin|future stars|marks of excellence|retro | sticker | sticker outline on two /199 copies
+leoni | chrome(?=.*(uefa|ucc|ca-gl|sapphire))|(uefa|ucc|ca-gl)(?=.*chrome) | black la[sz]er|stadium club|merlin|future stars|marks of excellence|retro | sticker | sticker outline on a Sapphire /25
