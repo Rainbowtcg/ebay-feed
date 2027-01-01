@@ -530,6 +530,34 @@ def scan_safe(s):
                          "collections": [], "photos": "", "photo_hints": {}}]
 
 
+REST_HOURS = 3     # a repeat run this soon after a good read uses that read instead of asking every shop again
+
+
+def sealed_row(x):
+    """A shop's sealed listing in stores.json, back in the shape sealed.json uses."""
+    return {"title": x["title"], "price": float(x["price"]), "shop": x["seller"], "kind": x["sealed"],
+            "pid": x["id"].rsplit("-", 1)[-1], "lang": x.get("lang", "EN"), "url": x["url"]}
+
+
+def resting(path="stores.json"):
+    """True when the shops shouldn't be asked now: a break in pause.txt, or a good read under REST_HOURS old.
+    The stock lists stay exactly as they are; sealed.json is made from them for the finder page."""
+    import pause
+    try:
+        d = json.load(open(path, encoding="utf-8"))
+        age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(d["generated"])).total_seconds() / 3600
+        read = sum(1 for s in d["shops"] if s.get("items"))
+    except Exception:
+        return False
+    till = pause.paused("shops")
+    if not till and not (age < REST_HOURS and read >= len(d["shops"]) / 2):
+        return False
+    print(f"shops left alone: {'on a break until ' + till.isoformat() if till else f'read {age:.1f} h ago'}; keeping {len(d['items'])} items")
+    json.dump({"generated": d["generated"], "items": [sealed_row(x) for x in d["items"] if x.get("sealed")]},
+              open("sealed.json", "w", encoding="utf-8"), ensure_ascii=False)
+    return True
+
+
 HOLD_DAYS = 3      # how long a shop's last good stock list stays up when its website gives us nothing
 
 
@@ -577,6 +605,8 @@ def main(shop_file="shops.txt", out_file="stores.json"):
         link = f[6] if len(f) > 6 and f[6] else ""   # host for product links when the bare domain doesn't open pages
         shops.append({"domain": domain, "name": name, "country": country, "platform": platform,
                       "collections": colls, "currency": cur, "link": link})
+    if out_file == "stores.json" and resting():
+        return
     items, status, seen, sealed = [], [], set(), []
     with ThreadPoolExecutor(WORKERS) as pool:
         results = list(pool.map(scan_safe, shops))
@@ -588,6 +618,7 @@ def main(shop_file="shops.txt", out_file="stores.json"):
         status += st
     if out_file == "stores.json":
         keep_last(items, status, seen)
+        sealed += [sealed_row(x) for x in items if x.get("held") and x.get("sealed")]
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M+00:00"),
            "count": len(items), "shops": status, "items": items}
     json.dump(out, open(out_file, "w", encoding="utf-8"), ensure_ascii=False)

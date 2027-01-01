@@ -47,7 +47,9 @@ jobs:
           except Exception:
               age = 999
           done, _, total = str(d.get("searches_done", "")).partition("/") if age < 999 else ("0", "", "0")
-          full = done == total and not d.get("partial") if age < 999 else False    # a cut-off or failed search never blocks the next one
+          # a run that died partway never blocks the next one. One that finished short of calls does block GitHub's late repeats:
+          # eBay's count hasn't restarted by then, so they'd search nothing and only ask every shop website all over again
+          full = (done == total or (os.environ.get("EV") == "schedule" and int(done or 0) > 0)) and not d.get("partial") if age < 999 else False
           print("go=" + ("false" if age < limit and full else "true"))
           EOF
         env:

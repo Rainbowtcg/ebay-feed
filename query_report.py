@@ -49,7 +49,9 @@ def main():
     day = str(L.get("generated", ""))[:10] or datetime.now(timezone.utc).date().isoformat()
     run = {"day": day, "q": {q: [s.get("new", 0), s.get("returned", 0), s.get("by_country", {})] for q, s in qs.items()
                              if s.get("ran", True)}}
-    H["runs"] = [r for r in H["runs"] if r["day"] != day] + [run]
+    if run["q"]:          # a day when nothing was searched says nothing about the searches
+        H["runs"] = [r for r in H["runs"] if r["day"] != day] + [run]
+    H["runs"] = [r for r in H["runs"] if r.get("q")]
     H["runs"] = H["runs"][-KEEP_RUNS:]
     json.dump(H, open(P("query_history.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 

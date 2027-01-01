@@ -218,17 +218,17 @@ PROBE_EVERY = 7        # ... and tried again every 7 days in case something turn
 
 
 def dead_pairs(queries):
-    """(line, country) pairs that kept no listings in each of the last DEAD_RUNS recorded runs (query_history.json)."""
+    """(line, country) pairs that kept no listings in each of the last DEAD_RUNS runs that searched that line
+    (query_history.json). Counted line by line: a day cut short must not switch the resting off for every search, which
+    doubled the calls each search cost and so kept every later day short too (30 Dec 2026 to 2 Jan 2027)."""
     try:
         runs = json.load(open(os.path.join(HERE, "query_history.json"), encoding="utf-8")).get("runs") or []
     except Exception:
         return set()
-    runs = runs[-DEAD_RUNS:]
-    if len(runs) < DEAD_RUNS:
-        return set()
-    out = set()
+    every, out = runs, set()
     for q in queries:
-        if not all(q in r.get("q", {}) for r in runs):
+        runs = [r for r in every if q in r.get("q", {})][-DEAD_RUNS:]
+        if len(runs) < DEAD_RUNS:
             continue                                   # new or changed line: always searched
         _, opts = line_options(q)
         if opts.get("pawn") or opts.get("trusted") or opts.get("sealed") or opts.get("lots") or opts.get("bulk"):

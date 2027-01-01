@@ -293,7 +293,10 @@ def main():
     except Exception:
         st = {}
     was, who, found = json.dumps(st, sort_keys=True), players(), []
-    if not quick:
+    import pause
+    # one shops round is about 90 requests, and Shopify counts them together with the shop scan's: every three hours, not every look
+    if not quick and not pause.paused("shops") and st.get("shops_read", "") <= (now - timedelta(minutes=175)).isoformat():
+        st["shops_read"] = now.isoformat()
         for f in (lambda: shops(st, who, now), lambda: find_shops(st, now) or []):
             try:
                 found += f()
