@@ -66,8 +66,10 @@ def ink(title, page="", field=""):
         return said, "seller says so"
     if seen:
         return seen[0], f"likely: {seen[1]}" + (f"; the seller's details say {box}" if box and box != seen[0] else "")
-    if box:
-        return box, "from the seller's details, often filled in wrongly"
+    if box == "sticker":
+        return box, "from the seller's details"
+    if box:                                    # 1 Jan 2027: three of the four "Hard Signed" boxes that could be checked were on sticker cards
+        return "unknown", "the seller's details say on-card, but that box is often wrong; ask for a close photo"
     return "unknown", "ask for a photo tilted under a light"
 
 
