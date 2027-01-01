@@ -1,21 +1,20 @@
 # PokeInvest prices 2027-01-01
-10 cards priced with 14 calls (free key); 116 more waiting. US$1 = A$1.5433 (open.er-api.com).
+12 cards priced with 13 calls (free key); 104 more waiting. US$1 = A$1.5433 (open.er-api.com).
 Prices by [PokeInvest](https://www.pokeinvest.io).
 
 ## Priced
-- Team Rocket Dark Hypno 9/82: Raw A$43, PSA 10 A$2,643, PSA 9 A$230, PSA 8 A$158, PSA 7 A$107
-- Charizard 6/108: Raw A$247, PSA 10 A$28,613, PSA 9 A$3,148, PSA 8 A$749, PSA 7 A$737
-- Japanese Vs Lt. Surge's Raichu #53   Pokemon Japanese VS 53/141: Raw A$131, PSA 10 A$995, PSA 9 A$304, PSA 8 A$231
-- Japanese Promo Yokohamas Pikachu #283/SM-P   Pokemon Japanese Promo: Raw A$377, PSA 10 A$1,387, PSA 9 A$598, PSA 8 A$465, PSA 7 A$432
-- Diamond & Pearl Empoleon LV.X #120   Pokemon Diamond & Pearl 120/130: Raw A$70, PSA 10 A$43,521, PSA 8 A$1,042, PSA 7 A$262
-- Japanese Mega Dream Ex Mega Dragonite ex #250   Pokemon Japanese Mega Dream ex 250/193: Raw A$176, PSA 10 A$479, PSA 9 A$154, PSA 8 A$158, PSA 7 A$153
-- Supreme Victors Staraptor FB LV. X #147   Pokemon Supreme Victors 147/147: Raw A$62, PSA 10 A$8,642, PSA 9 A$772, PSA 8 A$323, PSA 7 A$170
-- Majestic Dawn Leafeon LV.X #99   Pokemon Majestic Dawn 99/100: Raw A$926, PSA 8 A$5,579, PSA 7 A$1,775
-- Promo Venusaur #13   Pokemon Promo 13/53: Raw A$275, PSA 9 A$7,524, PSA 7 A$463
-- Evolutions Dragonite EX #106   Pokemon Evolutions 106/108: Raw A$62, PSA 10 A$909, PSA 9 A$199, PSA 8 A$130
+- Legends Awakened Rhyperior LV.X #145   Pokemon Legends Awakened 145/146: Raw A$59, PSA 10 A$10,957, PSA 9 A$774, PSA 8 A$340, PSA 7 A$224
+- Evolutions Charizard EX #12   Pokemon Evolutions 12/108: Raw A$23, PSA 10 A$324, PSA 9 A$77, PSA 8 A$60, PSA 7 A$40
+- Japanese Promo Bulbasaur [Illustration Contest 2022] #337/S-P   Pokemon Japanese Promo: Raw A$46, PSA 10 A$93, PSA 9 A$54, PSA 8 A$50
+- Japanese Vstar Universe Mew #183   Pokemon Japanese VSTAR Universe 183/172: Raw A$60, PSA 10 A$136, PSA 9 A$73, PSA 8 A$62, PSA 7 A$46
+- Japanese Promo Pikachu Vmax #265/S-P   Pokemon Japanese Promo: Raw A$25, PSA 10 A$127, PSA 9 A$43, PSA 8 A$39, PSA 7 A$33
+- Japanese Promo Bulbasaur [Illustration Contest 2022] #337/S-P   Pokemon Japanese Promo: Raw A$46, PSA 10 A$93, PSA 9 A$54, PSA 8 A$50
+- Japanese Promo Red's Pikachu #270/SM-P   Pokemon Japanese Promo: Raw A$556, PSA 10 A$1,407, PSA 9 A$625, PSA 8 A$619, PSA 7 A$548
+- Ancient Origins M Sceptile EX #8   Pokemon Ancient Origins 8/98: Raw A$23, PSA 10 A$664, PSA 9 A$131, PSA 8 A$66, PSA 7 A$50
+- Japanese Promo Marnie #140/S-P   Pokemon Japanese Promo: Raw A$56, PSA 10 A$253, PSA 9 A$71, PSA 8 A$57, PSA 7 A$33
+- Japanese Promo Cynthia #155/S-P   Pokemon Japanese Promo: Raw A$73, PSA 10 A$185, PSA 9 A$75, PSA 7 A$35
+- Japanese Promo Ditto #108/PCG-P   Pokemon Japanese Promo: Raw A$55, PSA 10 A$3,696, PSA 9 A$427, PSA 8 A$90, PSA 7 A$117
+- Japanese Promo Espeon #179/S-P   Pokemon Japanese Promo: Raw A$19, PSA 10 A$117, PSA 9 A$75, PSA 8 A$33
 
 ## Not used
-- Plasma Blast Virizion EX 96/101: answered with Virizion EX #96, not used
-- Japanese Collection Pack Regigigas LV.X #11   Pokemon Japanese Collection Pack 11/12: HTTP 404
-- Japanese Meiji Promo Eevee #111/PCG-P   Pokemon Japanese Meiji Promo: no usable sales
-- Great Encounters Dialga LV. X #105   Pokemon Great Encounters 105/106: answered with Dialga LV. X #105, not used
+- Meganium Prime 109/123: answered with Meganium #109, not used

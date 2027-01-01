@@ -1,5 +1,5 @@
 # Best buys 2027-01-02
-11,090 valued listings compared; 1 finalists dropped after their eBay page was read.
+11,089 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$615 landed, fair price A$849 (PSA 10) — 2016 Pokemon Japanese Dream Shine Collection Celebi-Holo #001 1st Edition PSA 10 (JP, sado-japan) · for: photo matches the card; lowest price seen in 30 days; cut from A$661 · careful: no other live copy to compare with; value last checked 24 days ago: look at recent sales https://www.ebay.com.au/itm/128278223619
@@ -74,7 +74,7 @@
 - top bid A$795 before postage, now A$600 with 19 bids — Pokemon Card Umbreon 115/BW-P Dark Rush Promo Japanese PSA 10 GEM MINT (PSA 10, AU) ends 2027-01-02T04:24:35.000Z https://www.ebay.com.au/itm/801084192211
 - top bid A$180 before postage, now A$138 with 21 bids — 2010 Pokemon CELEBI #92/102 Triumphant Holo Rare Minor Miscut English CGC 8.5 (CGC 8.5 (valued at 60% of PSA 8), SG) ends 2027-01-03T23:39:00.000Z https://www.ebay.com.au/itm/307349202414
 - top bid A$215 before postage, now A$157 with 7 bids — The Pokémon Company 2021 Japanese Pikachu 208/S-P Holo Promo PSA 10 (PSA 10, AU) ends 2027-01-04T04:40:52.000Z https://www.ebay.com.au/itm/168952885811
-- top bid A$200 before postage, now A$126 with 1 bids — Wizards of the Coast 1999 English Magneton 9/102 Base Set Holo Rare PSA 9 (PSA 9, AU) ends 2027-01-04T04:45:57.000Z https://www.ebay.com.au/itm/168952889876
+- top bid A$200 before postage, now A$107 with 1 bids — Wizards of the Coast 1999 English Magneton 9/102 Base Set Holo Rare PSA 9 (PSA 9, AU) ends 2027-01-04T04:45:57.000Z https://www.ebay.com.au/itm/168952889876
 - top bid A$70 before postage, now A$18 with 3 bids — NM) Pokemon Card Celebi No.251 Japanese Old-Back Era Premium File Holo-Rare 1999 (Raw, JP) ends 2027-01-04T05:12:01.000Z https://www.ebay.com.au/itm/880225302920
 - top bid A$140 before postage, now A$51 with 9 bids — Arceus Prism Star Forbidden Light Holo Prism Rare EN 96/131 PSA 7 (PSA 7, AU) ends 2027-01-05T01:53:05.000Z https://www.ebay.com.au/itm/138037589190
 
