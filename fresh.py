@@ -444,6 +444,13 @@ def main():
 
     # 3. save: finds from the last 3 days, vague ones from the last 2
     old = load("fresh.json", {"finds": [], "vague": []})
+    def still(f):                                # finds kept from earlier looks are judged by today's markdown, not the one they were found with
+        if f.get("gone") or f.get("photo") or not any("TCGplayer's alone" in c for c in f.get("con") or []):
+            return True
+        f["fair"] = min(f["fair"], round(f["v"] * AU_RESALE * TCG_ONLY))
+        f["gap"], f["tcg"] = f["fair"] - f["pl"], 1
+        return f["pl"] <= UNDER * f["fair"] and f["gap"] >= MIN_SAVE
+    old["finds"] = [f for f in old["finds"] if still(f)]
     have = {f["id"] for f in finds}
     keep = [f for f in old["finds"] if f["id"] not in have and ts(f["seen"]) > now - timedelta(days=3)]
     allf = sorted(finds + keep, key=lambda f: f["seen"], reverse=True)
