@@ -84,6 +84,13 @@ def plain(d):
     return not re.search(r"reverse|1st|first ed|jumbo|stamp|staff|error", str(d.get("name") or ""), re.I)
 
 
+def same_name(d, c):
+    """The answer names the same Pokemon. Apostrophes are ignored on both sides: "Rocket's Zapdos" used to be thrown away."""
+    low = lambda s: re.sub(r"[^a-z ]", "", str(s or "").lower())
+    words = [low(w) for w in c["words"] if low(w) not in ("rare", "secret", "full", "art", "holo")]
+    return all(w in low(d.get("name")) for w in words[-2:] if len(w) > 2 and w not in ("lv",))
+
+
 def new_row(title, hit, num):
     """A values.json row for a card without a sold price until now."""
     aud, label, url = hit
@@ -177,7 +184,7 @@ def main():
             bad.append(f"- {c['label']}: {str(e)[:120]}")
             continue
         first = first or {k: (v if not isinstance(v, list) else v[:3]) for k, v in d.items()}
-        if not plain(d) or not all(w in re.sub(r"[^a-z ]", "", str(d.get("name") or "").lower()) for w in c["words"][-2:] if len(w) > 2 and w not in ("fa", "lv")):
+        if not plain(d) or not same_name(d, c):
             bad.append(f"- {c['label']}: answered with {str(d.get('name'))[:60]}, not used")
             no[str(pid)] = today.isoformat()
             continue
