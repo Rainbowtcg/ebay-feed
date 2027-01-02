@@ -2,11 +2,11 @@
  "day": "2027-01-02",
  "generated": "2027-01-01T18:08+00:00",
  "totals": {
-  "listings": 71553,
+  "listings": 71513,
   "new": 1378,
   "drops": 837,
-  "relisted": 4340,
-  "valued": 12545
+  "relisted": 4326,
+  "valued": 12539
  },
  "first_day": false,
  "warnings": [
@@ -348,10 +348,10 @@
   {
    "cat": "EX era",
    "want": true,
-   "total": 1297,
+   "total": 1294,
    "new": 30,
    "drops": 25,
-   "relisted": 105,
+   "relisted": 102,
    "under": 4,
    "hi": [
     {
@@ -492,7 +492,7 @@
   {
    "cat": "HGSS & Prime",
    "want": true,
-   "total": 239,
+   "total": 238,
    "new": 13,
    "drops": 7,
    "relisted": 17,
@@ -542,10 +542,10 @@
   {
    "cat": "Celebi / Prism Star / promos",
    "want": true,
-   "total": 1755,
+   "total": 1749,
    "new": 28,
    "drops": 18,
-   "relisted": 156,
+   "relisted": 155,
    "under": 6,
    "hi": [
     {
@@ -653,10 +653,10 @@
   {
    "cat": "WotC classics",
    "want": false,
-   "total": 2393,
+   "total": 2391,
    "new": 15,
    "drops": 27,
-   "relisted": 134,
+   "relisted": 133,
    "under": 4,
    "hi": [
     {
@@ -859,26 +859,12 @@
   {
    "cat": "Trusted sellers",
    "want": false,
-   "total": 3141,
+   "total": 3140,
    "new": 124,
    "drops": 69,
    "relisted": 315,
    "under": 1,
    "hi": [
-    {
-     "id": "801066370057",
-     "t": "[NM] Meganium Pokemon Card Japanese 001/L-P Promo Challenge Road Legend 25De20",
-     "p": 88.09,
-     "pl": 96.9,
-     "cc": "JP",
-     "seller": "mayumi_card_shop",
-     "url": "https://www.ebay.com.au/itm/801066370057",
-     "why": "auction ends in 9h (Sat 2:33pm): A$97 incl. GST now, 58% under A$230 value (Raw; 8 bids) — the bid will rise",
-     "auc": true,
-     "shop": 0,
-     "post?": 0,
-     "ck": "1/L-P|||Raw|JP|meganium"
-    },
     {
      "id": "880088355551",
      "t": "Ash-Greninja EX XY133 Promo English 2016 Pokemon",
@@ -1238,7 +1224,7 @@
   {
    "cat": "Promos: EX / DP / HGSS",
    "want": true,
-   "total": 1037,
+   "total": 1036,
    "new": 36,
    "drops": 30,
    "relisted": 160,
@@ -1316,20 +1302,6 @@
      "more": 1
     },
     {
-     "id": "801066370057",
-     "t": "[NM] Meganium Pokemon Card Japanese 001/L-P Promo Challenge Road Legend 25De20",
-     "p": 88.09,
-     "pl": 96.9,
-     "cc": "JP",
-     "seller": "mayumi_card_shop",
-     "url": "https://www.ebay.com.au/itm/801066370057",
-     "why": "auction ends in 9h (Sat 2:33pm): A$97 incl. GST now, 58% under A$230 value (Raw; 8 bids) — the bid will rise",
-     "auc": true,
-     "shop": 0,
-     "post?": 0,
-     "ck": "1/L-P|||Raw|JP|meganium"
-    },
-    {
      "id": "188309319096",
      "t": "Tauros Promo 049/PCG-P PCG-P Promotional cards - Pokemon Card Japanese",
      "p": 55.99,
@@ -1356,16 +1328,30 @@
      "shop": 0,
      "post?": 0,
      "ck": "46/DP-P|||PSA 9|JP|darkrai"
+    },
+    {
+     "id": "257923148906",
+     "t": "Pokemon TCG 2003 Japanese Mcdonalds Promo Mudkip 005/ADV-P",
+     "p": 74.9,
+     "pl": 74.9,
+     "cc": "AU",
+     "seller": "timmi.dea",
+     "url": "https://www.ebay.com.au/itm/257923148906",
+     "why": "price dropped A$82 → A$75; A$75 landed is 97% of A$77 value (Raw, TCGplayer market price 2027-01-01)",
+     "auc": false,
+     "shop": 0,
+     "post?": 0,
+     "ck": "5/ADV-P|||raw?|JP|mcdonalds"
     }
    ]
   },
   {
    "cat": "Promos: BW & XY",
    "want": true,
-   "total": 1405,
+   "total": 1404,
    "new": 60,
    "drops": 21,
-   "relisted": 194,
+   "relisted": 193,
    "under": 23,
    "hi": [
     {
@@ -1488,10 +1474,10 @@
   {
    "cat": "Promos: SM / SWSH / SV / Mega",
    "want": true,
-   "total": 2238,
+   "total": 2230,
    "new": 107,
    "drops": 37,
-   "relisted": 205,
+   "relisted": 203,
    "under": 55,
    "hi": [
     {
@@ -1612,26 +1598,12 @@
   {
    "cat": "Movie & event promos",
    "want": true,
-   "total": 426,
+   "total": 425,
    "new": 17,
    "drops": 16,
-   "relisted": 46,
+   "relisted": 45,
    "under": 0,
    "hi": [
-    {
-     "id": "801084192211",
-     "t": "Pokemon Card Umbreon 115/BW-P Dark Rush Promo Japanese PSA 10 GEM MINT",
-     "p": 600.0,
-     "pl": 600.0,
-     "cc": "AU",
-     "seller": "nael-k54",
-     "url": "https://www.ebay.com.au/itm/801084192211",
-     "why": "auction ends in 10h (Sat 3:24pm): A$600 now, 52% under A$1,262 value (PSA 10; 19 bids) — the bid will rise",
-     "auc": true,
-     "shop": 0,
-     "post?": 0,
-     "ck": "115/BW-P|||PSA 10|JP|umbreon"
-    },
     {
      "id": "960323025573",
      "t": "Regigigas 009/009 Holo Promo 11th Movie Set Pokemon Japanese Near Mint SWIRL",
@@ -2348,7 +2320,7 @@
   {
    "cat": "Niche corners",
    "want": false,
-   "total": 955,
+   "total": 954,
    "new": 7,
    "drops": 7,
    "relisted": 26,
@@ -2421,10 +2393,10 @@
   {
    "cat": "Promos: Black & White",
    "want": true,
-   "total": 411,
+   "total": 410,
    "new": 6,
    "drops": 4,
-   "relisted": 36,
+   "relisted": 35,
    "under": 2,
    "hi": [
     {
@@ -2440,20 +2412,6 @@
      "shop": 0,
      "post?": 0,
      "ck": "BW47|||raw?|EN|nintendo"
-    },
-    {
-     "id": "801084192211",
-     "t": "Pokemon Card Umbreon 115/BW-P Dark Rush Promo Japanese PSA 10 GEM MINT",
-     "p": 600.0,
-     "pl": 600.0,
-     "cc": "AU",
-     "seller": "nael-k54",
-     "url": "https://www.ebay.com.au/itm/801084192211",
-     "why": "auction ends in 10h (Sat 3:24pm): A$600 now, 52% under A$1,262 value (PSA 10; 19 bids) — the bid will rise",
-     "auc": true,
-     "shop": 0,
-     "post?": 0,
-     "ck": "115/BW-P|||PSA 10|JP|umbreon"
     }
    ]
   },

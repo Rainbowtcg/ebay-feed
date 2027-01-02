@@ -1,5 +1,5 @@
 # Best buys 2027-01-02
-11,443 valued listings compared; 0 finalists dropped after their eBay page was read.
+11,437 valued listings compared; 0 finalists dropped after their eBay page was read.
 
 ## Best buys
 - A$611 landed, fair price A$994 (PSA 8) — 1998 Pokémon Japanese Moltres No. 146 Red & Green Gift Set Holo PSA 8 NM-MT (AU, Urban Empire Collectables) · for: lowest price seen in 30 days · careful: no other live copy to compare with https://urbanempirecollectables.com/products/1998-pokemon-japanese-moltres-no-146-red-green-gift-set-holo-psa-8-nm-mt
@@ -72,7 +72,6 @@
 - A$382 landed, next copy A$525 from 2 other sellers — PSA 9 Mega Greninja ex MUR 120/083 M4 Ninja Spinner Pokemon Card Japanese (PSA 9, JP, wa-yashop) https://www.ebay.com.au/itm/880161177311
 
 ## Auctions ending soon
-- top bid A$795 before postage, now A$600 with 19 bids — Pokemon Card Umbreon 115/BW-P Dark Rush Promo Japanese PSA 10 GEM MINT (PSA 10, AU) ends 2027-01-02T04:24:35.000Z https://www.ebay.com.au/itm/801084192211
 - top bid A$180 before postage, now A$138 with 21 bids — 2010 Pokemon CELEBI #92/102 Triumphant Holo Rare Minor Miscut English CGC 8.5 (CGC 8.5 (valued at 60% of PSA 8), SG) ends 2027-01-03T23:39:00.000Z https://www.ebay.com.au/itm/307349202414
 - top bid A$215 before postage, now A$157 with 7 bids — The Pokémon Company 2021 Japanese Pikachu 208/S-P Holo Promo PSA 10 (PSA 10, AU) ends 2027-01-04T04:40:52.000Z https://www.ebay.com.au/itm/168952885811
 - top bid A$200 before postage, now A$107 with 1 bids — Wizards of the Coast 1999 English Magneton 9/102 Base Set Holo Rare PSA 9 (PSA 9, AU) ends 2027-01-04T04:45:57.000Z https://www.ebay.com.au/itm/168952889876
