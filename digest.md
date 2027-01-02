@@ -1,7 +1,7 @@
 # Slab Finder summary 2027-01-02
 ⚠ eBay search incomplete: 203 of 380 searches ran; 15,758 listings are carried over from an earlier day.
 
-71,590 live listings · 1,378 new · 837 price drops · 4,343 relisted · 12,546 with a card value
+71,573 live listings · 1,378 new · 837 price drops · 4,342 relisted · 12,545 with a card value
 Default view: no US/UK/CA sellers, damaged/reprint/wrong-grader tags hidden, slabs over A$1,000 hidden. Prices are landed (postage, plus GST on overseas items). Highlights need a sold value at or under the price, or, where there's no sold value yet, a price well under the other live copies.
 
 ## SIR/SAR & IR/AR bulk — 542 bundles live, best value for show stock first
@@ -156,7 +156,7 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$59 Nintendo Pokémon TCG Rayquaza-EX BW47 BW Black Star Promos Holo Promo EX (AU, ru56604): A$59 landed, 24% under A$78 value, A$70 at Australian resale (Raw, TCGplayer market price 2027-01-01) https://www.ebay.com.au/itm/147681330717
 - A$129 PSA 9 2007 Pokemon TCG Japanese Darkrai DP-P Promo Black Star 046/DP-P 80 HP (JP, super10_collectors): relisted cheaper (A$144 → A$129); A$129 landed is 97% of A$133 value (PSA 9, PriceCharting 2026-12-06) https://www.ebay.com.au/itm/820342696208
 
-## Promos: EX / DP / HGSS (want list) — 1,039 listings, 36 new, 30 drops, 9 under value
+## Promos: EX / DP / HGSS (want list) — 1,038 listings, 36 new, 30 drops, 9 under value
 - A$274 [NM] Pichu PROMO 112/DP-P Pokemon Card Japanese (JP, lumiere.tcg.store): A$274 landed incl. GST, 59% under A$675 value, A$608 at Australian resale (Raw, PriceCharting 2026-12-01) https://www.ebay.com.au/itm/377633769018
 - A$26 Dusknoir DP33 Nintendo 2008 Holo English Diamond & Pearl Black Star Promo (AU, maz1er): A$26 landed, 55% under A$58 value, A$52 at Australian resale (Raw, TCGplayer market price 2027-01-01) https://www.ebay.com.au/itm/237251374844
 - A$112 Pokemon TCG Red Gyarados [Holo] 004/L-P Pokemon Japanese Promo JP (AU, pwcollections_4): A$112 landed, 44% under A$198 value, A$178 at Australian resale (Raw, PriceCharting 2026-12-09) https://www.ebay.com.au/itm/287546176340
