@@ -1,7 +1,7 @@
 # Slab Finder summary 2027-01-02
 ⚠ eBay search incomplete: 203 of 380 searches ran; 15,758 listings are carried over from an earlier day.
 
-71,573 live listings · 1,378 new · 837 price drops · 4,342 relisted · 12,545 with a card value
+71,553 live listings · 1,378 new · 837 price drops · 4,340 relisted · 12,545 with a card value
 Default view: no US/UK/CA sellers, damaged/reprint/wrong-grader tags hidden, slabs over A$1,000 hidden. Prices are landed (postage, plus GST on overseas items). Highlights need a sold value at or under the price, or, where there's no sold value yet, a price well under the other live copies.
 
 ## SIR/SAR & IR/AR bulk — 542 bundles live, best value for show stock first
@@ -120,7 +120,7 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 
 ## Cracked ice holos — 148 listings, 0 new, 0 drops, 2 under value
 
-## Trusted sellers — 3,142 listings, 124 new, 69 drops, 1 under value
+## Trusted sellers — 3,141 listings, 124 new, 69 drops, 1 under value
 - A$97 [NM] Meganium Pokemon Card Japanese 001/L-P Promo Challenge Road Legend 25De20 (JP, mayumi_card_shop, auction): auction ends in 9h (Sat 2:33pm): A$97 incl. GST now, 58% under A$230 value (Raw; 8 bids) — the bid will rise https://www.ebay.com.au/itm/801066370057
 - A$75 Ash-Greninja EX XY133 Promo English 2016 Pokemon (AU, 2026bankstarman, + postage): no sold value yet — A$75 landed, 39% under the next-cheapest other seller A$122, typical asking A$151 across 5 sellers https://www.ebay.com.au/itm/880088355551
 - A$143 Mew 343/S-P Extra Battle Day PROMO Sword & Shield Pokemon Card Japanese NM (JP, i3-japan): relisted cheaper (A$379 → A$143); A$143 landed is 78% of A$184 value (Raw, PriceCharting 2026-12-08) https://www.ebay.com.au/itm/397800009602
@@ -156,7 +156,7 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$59 Nintendo Pokémon TCG Rayquaza-EX BW47 BW Black Star Promos Holo Promo EX (AU, ru56604): A$59 landed, 24% under A$78 value, A$70 at Australian resale (Raw, TCGplayer market price 2027-01-01) https://www.ebay.com.au/itm/147681330717
 - A$129 PSA 9 2007 Pokemon TCG Japanese Darkrai DP-P Promo Black Star 046/DP-P 80 HP (JP, super10_collectors): relisted cheaper (A$144 → A$129); A$129 landed is 97% of A$133 value (PSA 9, PriceCharting 2026-12-06) https://www.ebay.com.au/itm/820342696208
 
-## Promos: EX / DP / HGSS (want list) — 1,038 listings, 36 new, 30 drops, 9 under value
+## Promos: EX / DP / HGSS (want list) — 1,037 listings, 36 new, 30 drops, 9 under value
 - A$274 [NM] Pichu PROMO 112/DP-P Pokemon Card Japanese (JP, lumiere.tcg.store): A$274 landed incl. GST, 59% under A$675 value, A$608 at Australian resale (Raw, PriceCharting 2026-12-01) https://www.ebay.com.au/itm/377633769018
 - A$26 Dusknoir DP33 Nintendo 2008 Holo English Diamond & Pearl Black Star Promo (AU, maz1er): A$26 landed, 55% under A$58 value, A$52 at Australian resale (Raw, TCGplayer market price 2027-01-01) https://www.ebay.com.au/itm/237251374844
 - A$112 Pokemon TCG Red Gyarados [Holo] 004/L-P Pokemon Japanese Promo JP (AU, pwcollections_4): A$112 landed, 44% under A$198 value, A$178 at Australian resale (Raw, PriceCharting 2026-12-09) https://www.ebay.com.au/itm/287546176340
@@ -170,7 +170,7 @@ Only NM copies that still pay on a realistic grade mix (30% PSA 7, 50% PSA 8, up
 - A$64 White Kyurem - XY81 - Full Art Holo - XY Black Star Promo - Pokemon Card - 1 (AU, geohar-797801): A$64 landed, 39% under A$105 value, A$94 at Australian resale (Raw, TCGplayer market price 2027-01-01) https://www.ebay.com.au/itm/227434913602
 - A$107 Pokémon TCG Palkia XY75 Black Star Promo Card Holo Foil 2015 NM VERY RARE (AU, mazingo35): A$107 landed, 39% under A$174 value, A$157 at Australian resale (Raw, TCGplayer market price 2027-01-01) https://www.ebay.com.au/itm/147738188945
 
-## Promos: SM / SWSH / SV / Mega (want list) — 2,249 listings, 107 new, 37 drops, 55 under value
+## Promos: SM / SWSH / SV / Mega (want list) — 2,238 listings, 107 new, 37 drops, 55 under value
 - A$45 Pikachu 024/S-P Pokemon Japanese 2019 Gym Promo Sword & Shield - NM (AU, pokemum2023): A$45 landed, 57% under A$104 value, A$94 at Australian resale (Raw, PriceCharting 2026-12-03) (+1 more copy also flagged) https://www.ebay.com.au/itm/168936736559
 - A$327 Yokohama's Pikachu 283/SM-P Sun & Moon Promos Pokemon Japanese Holo (AU, pokeduckk_collectables): A$327 landed, 54% under A$710 value, A$639 at Australian resale (Raw, TCGplayer market price 2027-01-01) https://www.ebay.com.au/itm/801061209690
 - A$1,181 Pokemon Card Japanese Poncho Wearing Eevee Leafeon 142/SM-P Promo NM (JP, sakurashop_japan_select): A$1,181 landed, 41% under A$2,014 value, A$1,813 at Australian resale (Raw, PriceCharting 2026-12-02) https://www.ebay.com.au/itm/407454738237
